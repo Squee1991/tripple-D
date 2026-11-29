@@ -7,6 +7,7 @@ import adventDays from './adventDays.json'
 import SnowClose from '~/assets/images/event-rewards/winter-event/winter-words/snowflake.svg'
 import LockedGift from '~/assets/images/mery-christmas/Present.svg'
 import { treeImageUrl, TREE_VIEWBOX, TREE_LIGHTS, TREE_STAR, starPoints } from './adventTree.js'
+import { isPreviewEvent } from '~/utils/eventPreview.js'
 
 const props = defineProps({
   questsProgress: { type: Object, default: () => ({}) }
@@ -87,6 +88,7 @@ const treeSparkles = Array.from({ length: 14 }, (_, i) => ({
 
 // Окошко N открывается N декабря; в январе (до конца ивента) открыты все, чтобы догнать пропущенное.
 const isUnlocked = (day) => {
+  if (isPreviewEvent('winter')) return true
   const date = now.value
   const month = date.getMonth()
   if (month === 0) return true
