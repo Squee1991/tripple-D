@@ -7,6 +7,7 @@ if (admin.apps.length === 0) admin.initializeApp();
 
 const { Resend} = require("resend");
 const cors = require("cors")({origin: true});
+const crypto = require("crypto");
 const db = admin.firestore();
 
 const CYCLE_MS = 24 * 60 * 60 * 1000;
@@ -597,6 +598,207 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 		return { text: String(parsedContent.text || "").trim() };
 	} catch (err) {
 		console.error("TRANSCRIBE ERROR:", err);
+		return { error: String(err.message || err) };
+	}
+});
+
+const DIALOGUE_DAILY_LIMIT = 300;
+const VOICE_DAILY_LIMIT = 400;
+const HEDGEHOG_VOICE = "Leda";
+const HEDGEHOG_VOICE_MODEL = "gemini-3.8-flash-lite-tts";
+const HEDGEHOG_VOICE_STYLE = "young woman, native speaker from Germany, standard German pronunciation, never an English accent, friendly, speaking slowly and clearly for a beginner";
+
+const findAudioData = (node) => {
+	if (!node || typeof node !== 'object') return null;
+	if (node.type === 'audio' && typeof node.data === 'string') return node.data;
+	const children = Array.isArray(node) ? node : Object.values(node);
+	let found = null;
+	for (const child of children) {
+		const data = findAudioData(child);
+		if (data) found = data;
+	}
+	return found;
+};
+
+exports.hedgehogVoice = onCall({
+	secrets: [GEMINI_API_KEY],
+	memory: "256Mi",
+	timeoutSeconds: 60,
+	cors: true
+}, async (request) => {
+	if (!request.auth || !request.auth.uid) {
+		return { error: "UNAUTHORIZED" };
+	}
+
+	const text = String((request.data || {}).text || "").trim().slice(0, 200);
+	if (!text) return { error: "NO_TEXT" };
+
+	const cacheKey = crypto
+		.createHash("sha1")
+		.update(`${HEDGEHOG_VOICE_MODEL}|${HEDGEHOG_VOICE}|${HEDGEHOG_VOICE_STYLE}|${text}`)
+		.digest("hex");
+	const cacheRef = db.collection("voiceCache").doc(cacheKey);
+
+	try {
+		const cached = await cacheRef.get();
+		if (cached.exists) return { audio: cached.data().audio, mimeType: "audio/wav" };
+
+		const today = new Date().toISOString().split('T')[0];
+		const usageRef = db.collection("users").doc(request.auth.uid).collection("usage").doc(today);
+		const usageSnap = await usageRef.get();
+		const voicesToday = usageSnap.exists ? (usageSnap.data().voiceCount || 0) : 0;
+		if (voicesToday >= VOICE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
+
+		const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
+			method: 'POST',
+			headers: {
+				'Content-Type': 'application/json',
+				'x-goog-api-key': GEMINI_API_KEY.value()
+			},
+			body: JSON.stringify({
+				model: HEDGEHOG_VOICE_MODEL,
+				input: [{
+					type: "user_input",
+					content: [{
+						type: "text",
+						text,
+						annotations: [{ type: "speech_metadata", style: HEDGEHOG_VOICE_STYLE }]
+					}]
+				}],
+				response_format: { type: "audio", mime_type: "audio/wav" },
+				generation_config: { speech_config: [{ voice: HEDGEHOG_VOICE }] }
+			})
+		});
+
+		const resText = await response.text();
+		if (!response.ok) {
+			console.error("VOICE ERROR:", response.status, resText);
+			return { error: `Gemini error: ${response.status}` };
+		}
+
+		const audio = findAudioData(JSON.parse(resText));
+		if (!audio) {
+			console.error("VOICE EMPTY:", resText.slice(0, 500));
+			return { error: "EMPTY" };
+		}
+
+		await Promise.all([
+			cacheRef.set({ audio, text, createdAt: admin.firestore.FieldValue.serverTimestamp() }),
+			usageRef.set({
+				voiceCount: admin.firestore.FieldValue.increment(1),
+				updatedAt: admin.firestore.FieldValue.serverTimestamp()
+			}, { merge: true })
+		]);
+
+		return { audio, mimeType: "audio/wav" };
+	} catch (err) {
+		console.error("VOICE ERROR:", err);
+		return { error: String(err.message || err) };
+	}
+});
+
+exports.hedgehogDialogue = onCall({
+	secrets: [GEMINI_API_KEY],
+	memory: "512Mi",
+	timeoutSeconds: 60,
+	cors: true
+}, async (request) => {
+	if (!request.auth || !request.auth.uid) {
+		return { error: "UNAUTHORIZED" };
+	}
+
+	const dataIn = request.data || {};
+	const rawAudio = String(dataIn.audioBase64 || "");
+	const mimeType = String(dataIn.mimeType || "audio/webm").split(';')[0].trim();
+	const question = String(dataIn.question || "").slice(0, 300);
+	const expect = String(dataIn.expect || "").slice(0, 400);
+	const level = String(dataIn.level || "A1").slice(0, 2);
+	const context = String(dataIn.context || "").slice(0, 1000);
+	const userLocale = String(dataIn.userLocale || 'ru').split('-')[0].trim();
+	const feedbackLanguage = getExamLanguageName(userLocale, 'Russian');
+	if (!rawAudio) return { error: "NO_AUDIO" };
+	if (!question) return { error: "NO_QUESTION" };
+
+	const audioBase64 = rawAudio.includes('base64,') ? rawAudio.split('base64,')[1] : rawAudio;
+	if (audioBase64.length > 5 * 1024 * 1024) return { error: "TOO_LARGE" };
+
+	const today = new Date().toISOString().split('T')[0];
+	const usageRef = db.collection("users").doc(request.auth.uid).collection("usage").doc(today);
+
+	try {
+		const usageSnap = await usageRef.get();
+		const turnsToday = usageSnap.exists ? (usageSnap.data().dialogueCount || 0) : 0;
+		if (turnsToday >= DIALOGUE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
+
+		const prompt = `You are a friendly conversation partner who talks with a beginner student of German (level ${level}) in a short spoken dialogue.
+Situation: ${context}
+You just asked the student: "${question}"
+What we expect from the student: ${expect}
+
+Listen to the audio with the student's answer and respond ONLY with valid JSON:
+{
+  "heard": "exact transcript of what the student said, word for word, in German, without correcting anything",
+  "fits": true or false,
+  "correct": true or false,
+  "correction": "string",
+  "feedback": "string",
+  "reaction": "string"
+}
+
+RULES:
+- "fits" is true when the student answered the question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. It is false when there is no speech, the speech is not German, or the answer has nothing to do with the question.
+- "correct" is true when the answer is correct German for level ${level}. Do not be pedantic: missing greetings, short answers and missing punctuation are fine. Ignore capitalization.
+- "correction": when "correct" is false, a short natural German version of what the student wanted to say. Otherwise an empty string.
+- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}. If correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what kind of answer is expected. Never use the dash characters "—" or "–".
+- "reaction": what you say first, in German, 1 to 4 very simple words a beginner knows, reacting to what the student actually said and fitting the situation (for example "Schön, Anna!", "Prima!", "Oh, toll!", "Genau!", "Danke!"). Never use words that are also English, like "Super", "OK", "Cool" or "Nice". It must not be a question. If "fits" is false, use "Wie bitte?".`;
+
+		const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
+		const response = await fetch(url, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				contents: [{
+					role: 'user',
+					parts: [
+						{ text: prompt },
+						{ inline_data: { mime_type: mimeType, data: audioBase64 } }
+					]
+				}],
+				generationConfig: {
+					temperature: 0.2,
+					response_mime_type: "application/json"
+				}
+			})
+		});
+
+		const resText = await response.text();
+		if (!response.ok) {
+			console.error("DIALOGUE ERROR:", response.status, resText);
+			return { error: `Gemini error: ${response.status}` };
+		}
+
+		const content = JSON.parse(resText).candidates?.[0]?.content?.parts?.[0]?.text;
+		if (!content) return { error: "EMPTY" };
+		let answer = JSON.parse(content);
+		if (Array.isArray(answer)) answer = answer[0] || {};
+
+		await usageRef.set({
+			dialogueCount: admin.firestore.FieldValue.increment(1),
+			updatedAt: admin.firestore.FieldValue.serverTimestamp()
+		}, { merge: true });
+
+		const heard = String(answer.heard || "").trim();
+		const fits = answer.fits === true && heard.length > 0;
+		return {
+			heard,
+			fits,
+			correct: fits && answer.correct === true,
+			correction: String(answer.correction || "").trim(),
+			feedback: String(answer.feedback || "").trim(),
+			reaction: String(answer.reaction || (fits ? "Super!" : "Wie bitte?")).trim()
+		};
+	} catch (err) {
+		console.error("DIALOGUE ERROR:", err);
 		return { error: String(err.message || err) };
 	}
 });

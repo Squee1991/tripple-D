@@ -13542,14 +13542,9 @@
     "levelB1": "O‘rta",
     "title": "Til yerlarining xaritasi",
     "access": "Kirish ochiq",
-    "accessWithLevel": "Kirish darajadan boshlab",
     "landLockTitle": "Mavjud emas",
-    "landLockHint": "Uni ikki usuldan biri bilan oching",
-    "landLockLevel": "{level}-darajaga yeting",
-    "landLockLevelNow": "Hozir darajangiz {level}",
     "landLockPrev": "\"{land}\" hududini yakunlang",
     "landLockPrevNow": "Bajarilgan kvestlar: {done} / {total}",
-    "landLockOr": "yoki",
     "choose": "Tanlash"
   },
   "locationNames": {
@@ -13923,8 +13918,6 @@
     "articlusDescription": "Umumiy toifasidagi 'Zaxiralarni tugatish' yutug'i uchun beriladi",
     "registerAchievement": "Ishtirokchi nishoni",
     "registerAchievementDescription": "Umumiy toifasidagi 'Birinchi qadam' yutug'i uchun beriladi",
-    "level10": "Qanotli kubok",
-    "level10Description": "Maxsus yutuqlar toifasidagi 'Osmondan baland' yutug'i uchun beriladi",
     "oneYearVeteran": "Faxriy medali",
     "oneYearVeteranDescription": "Maxsus yutuqlar toifasidagi 'Faxriy' yutug'i uchun beriladi",
     "wrong100Answers": "Sabr tumori",
@@ -17579,9 +17572,6 @@
     "generalLabel": "Umumiy yutuqlar",
     "generalFirstLabel": "Mingta artikl",
     "generalFirstText": "1000 tanımlık toplayın: Tanım Çalışması görevlerini tamamlayarak",
-    "generalSecondLabel": "Osmon ustida",
-    "generalSecondText": "20-darajaga yeting.",
-    "generalSecondAward": "Mukofot: Qanotli kubok",
     "generalThirdLabel": "Yuz artiklyus... va do‘stlar ham",
     "generalThirdText": "100 ta artiklyus oling.",
     "generalFourthLabel": "Veteran",
@@ -17665,8 +17655,6 @@
     "edgeText": "Qiyin rejimda 50 ta so‘zdan iborat streak qiling. Taymer 2 soniyadan pastga tushmasin.",
     "firstArtiklusLabel": "Birinchi valyuta",
     "firstArtiklusText": "Birinchi Artiklyusni oling!",
-    "horizontLabel": "Yangi ufq",
-    "horizontText": "Artikl mashqlarini bajarib 2-darajaga tajriba to‘plang",
     "polyglotLabel": "Poliglot-boshlovchi",
     "polyglotText": "Artikl mashqlarida barcha rejimlarda 50 ta so‘z o‘rganing",
     "magisterLabel": "So‘z magistri",
@@ -21346,5 +21334,28 @@
     "ok": "Tushunarli",
     "needDoors": "{count} ta kalendar derazachasini oching",
     "doorsProgress": "Kalendar derazachalari: {done} / {need}"
+  },
+  "continueQuest": {
+    "title": "Davom etish",
+    "quest": "Topshiriq {number}/{total}"
+  },
+  "hedgehogDialogue": {
+    "title": "Gapirish mashqi",
+    "yourAnswer": "Sizning javobingiz",
+    "locked": "Suhbatni ochish uchun hududni yakunlang",
+    "speaking": "Tinglang",
+    "intro": "Bu yurtda o‘rganganlaring haqida nemischa gaplash",
+    "start": "Boshlash",
+    "tapToTalk": "Bos va gapir",
+    "listening": "Tinglanmoqda…",
+    "thinking": "Tekshirilmoqda…",
+    "hint": "Maslahat",
+    "replay": "Yana tinglash",
+    "error": "Eshitilmadi. Yana urinib ko‘ring.",
+    "finishTitle": "Suhbat tugadi!",
+    "finishScore": "To‘g‘ri javoblar: {correct}/{total}",
+    "backToLand": "Yerga qaytish",
+    "again": "Yana suhbatlashish",
+    "talk": "Suhbatlashish"
   }
 }

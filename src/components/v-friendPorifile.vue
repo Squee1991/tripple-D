@@ -11,8 +11,6 @@
       <div class="info">
         <div class="name">{{ friend.name }}</div>
         <div class="email">{{ friend.email }}</div>
-        <div class="exp">Опыт: {{ friend.exp }}</div>
-        <div class="level">Уровень: {{ friend.isLeveling }}</div>
         <div class="premium" v-if="friend.gotPremiumBonus">Premium ✔</div>
       </div>
     </div>
@@ -66,7 +64,7 @@ const props = defineProps({
   font-style: italic;
 }
 
-.exp, .level, .premium {
+.premium {
   font-size: 0.95rem;
   color: #222;
 }

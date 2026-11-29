@@ -13549,14 +13549,9 @@
     "levelB1": "Intermediate",
     "title": "Map of Language Lands",
     "access": "Access granted",
-    "accessWithLevel": "Access from level",
     "landLockTitle": "Unavailable",
-    "landLockHint": "Unlock it in one of two ways",
-    "landLockLevel": "Reach level {level}",
-    "landLockLevelNow": "You are level {level} now",
     "landLockPrev": "Complete \"{land}\"",
     "landLockPrevNow": "Quests done: {done} of {total}",
-    "landLockOr": "or",
     "choose": "Choose"
   },
   "locationNames": {
@@ -13933,8 +13928,6 @@
     "articlusDescription": "Awarded for completing the achievement in the General category: 'Drain the Reserves'",
     "registerAchievement": "Participant Badge",
     "registerAchievementDescription": "Awarded for completing the achievement in the General category: 'First Step'",
-    "level10": "Winged Cup",
-    "level10Description": "Awarded for completing the achievement in the Special category: 'Above the Sky'",
     "oneYearVeteran": "Veteran Medal",
     "oneYearVeteranDescription": "Awarded for completing the achievement in the Special category: 'Veteran'",
     "wrong100Answers": "Talisman of Patience",
@@ -17589,9 +17582,6 @@
     "generalLabel": "General Achievements",
     "generalFirstLabel": "A Thousand Articles",
     "generalFirstText": "Collect 1000 articles by completing tasks in Article Practice",
-    "generalSecondLabel": "Above the Sky",
-    "generalSecondText": "Reach level twenty.",
-    "generalSecondAward": "Reward: Winged Cup",
     "generalThirdLabel": "Have a Hundred Artiklus... and Friends Too",
     "generalThirdText": "Earn 100 Artiklus.",
     "generalFourthLabel": "Veteran",
@@ -17675,8 +17665,6 @@
     "edgeText": "Make a 50-word streak in hard mode. Timer must not drop below 2 seconds.",
     "firstArtiklusLabel": "First Currency",
     "firstArtiklusText": "Earn your first Artiklus!",
-    "horizontLabel": "New Horizon",
-    "horizontText": "Gain experience to reach Level 2 by completing the Article Practice tasks",
     "polyglotLabel": "Beginner Polyglot",
     "polyglotText": "Learn 50 words in all modes in Article Practice",
     "magisterLabel": "Word Master",
@@ -21356,5 +21344,28 @@
     "days": "{d}d",
     "daysHours": "{d}d {h}h",
     "hoursMinutes": "{h}h {m}m"
+  },
+  "continueQuest": {
+    "title": "Continue",
+    "quest": "Quest {number} of {total}"
+  },
+  "hedgehogDialogue": {
+    "title": "Speaking practice",
+    "yourAnswer": "Your answer",
+    "locked": "Finish the land to unlock the conversation",
+    "speaking": "Listen",
+    "intro": "Speak German about everything you learned in this land",
+    "start": "Start",
+    "tapToTalk": "Tap and speak",
+    "listening": "Listening…",
+    "thinking": "Checking…",
+    "hint": "Hint",
+    "replay": "Listen again",
+    "error": "Couldn’t catch that. Try again.",
+    "finishTitle": "Chat finished!",
+    "finishScore": "Correct answers: {correct} of {total}",
+    "backToLand": "Back to the land",
+    "again": "Chat again",
+    "talk": "Chat"
   }
 }

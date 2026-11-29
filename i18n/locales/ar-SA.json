@@ -13542,14 +13542,9 @@
     "levelB1": "متوسط",
     "title": "خريطة أراضي اللغة",
     "access": "الوصول مفتوح",
-    "accessWithLevel": "الوصول من المستوى",
     "landLockTitle": "غير متاح",
-    "landLockHint": "افتحها بإحدى الطريقتين",
-    "landLockLevel": "صل إلى المستوى {level}",
-    "landLockLevelNow": "مستواك الآن {level}",
     "landLockPrev": "أكمل \"{land}\"",
     "landLockPrevNow": "المهام المكتملة: {done} من {total}",
-    "landLockOr": "أو",
     "choose": "اختر"
   },
   "locationNames": {
@@ -13926,8 +13921,6 @@
     "articlusDescription": "تُمنح لإكمال الإنجاز في الفئة العامة: \"استنفاد الاحتياطيات\"",
     "registerAchievement": "شارة المشارك",
     "registerAchievementDescription": "تُمنح لإكمال الإنجاز في الفئة العامة: \"الخطوة الأولى\"",
-    "level10": "كأس مجنح",
-    "level10Description": "تُمنح لإكمال الإنجاز في فئة إنجازات خاصة: \"فوق السماء\"",
     "oneYearVeteran": "ميدالية المخضرم",
     "oneYearVeteranDescription": "تُمنح لإكمال الإنجاز في فئة إنجازات خاصة: \"مخضرم\"",
     "wrong100Answers": "تميمة الصبر",
@@ -17582,9 +17575,6 @@
     "generalLabel": "الإنجازات العامة",
     "generalFirstLabel": "ألف أداة تعريف",
     "generalFirstText": "اجمع 1000 أداة تعريف من خلال التمارين في ممارسة أدوات التعريف",
-    "generalSecondLabel": "فوق السماء",
-    "generalSecondText": "وصل إلى المستوى العشرين.",
-    "generalSecondAward": "جائزة: كأس بأجنحة",
     "generalThirdLabel": "امتلك مئة أرتيكلوس... وأصدقاء أيضًا",
     "generalThirdText": "احصل على 100 أرتيكلوس.",
     "generalFourthLabel": "المخضرم",
@@ -17668,8 +17658,6 @@
     "edgeText": "حقق سلسلة من 50 كلمة في الوضع الصعب. يجب ألا ينخفض المؤقت عن ثانيتين.",
     "firstArtiklusLabel": "أول عملة",
     "firstArtiklusText": "احصل على أول «أرتيكلوس»!",
-    "horizontLabel": "أفق جديد",
-    "horizontText": "اجمع خبرة للوصول إلى المستوى 2 عبر مهام «تمرين أدوات التعريف».",
     "polyglotLabel": "متعدد اللغات – مبتدئ",
     "polyglotText": "تعلّم 50 كلمة في جميع أوضاع «تمرين أدوات التعريف».",
     "magisterLabel": "سيد الكلمات",
@@ -21349,5 +21337,28 @@
     "ok": "حسنًا",
     "needDoors": "افتح نوافذ التقويم: {count}",
     "doorsProgress": "نوافذ التقويم: {done} من {need}"
+  },
+  "continueQuest": {
+    "title": "متابعة",
+    "quest": "المهمة {number} من {total}"
+  },
+  "hedgehogDialogue": {
+    "title": "تدريب المحادثة",
+    "yourAnswer": "إجابتك",
+    "locked": "أكمل الأرض لفتح المحادثة",
+    "speaking": "استمع",
+    "intro": "تحدّث بالألمانية عن كل ما تعلّمته في هذه الأرض",
+    "start": "ابدأ",
+    "tapToTalk": "اضغط وتكلم",
+    "listening": "جارٍ الاستماع…",
+    "thinking": "جارٍ التحقق…",
+    "hint": "تلميح",
+    "replay": "استمع مرة أخرى",
+    "error": "لم يُسمع جيدًا. حاول مرة أخرى.",
+    "finishTitle": "انتهت المحادثة!",
+    "finishScore": "الإجابات الصحيحة: {correct} من {total}",
+    "backToLand": "العودة إلى الأرض",
+    "again": "تحدث مرة أخرى",
+    "talk": "تحدث"
   }
 }

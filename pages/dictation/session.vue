@@ -358,8 +358,6 @@ async function finishAndSave() {
   await store.saveProgress(currentRegionId.value, finalResults)
 
   if (passed) {
-    langStore.exp += 5
-    langStore.handleLeveling()
     await langStore.addPoints(5)
     playLevelCompleted()
   }

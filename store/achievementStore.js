@@ -264,7 +264,7 @@ export const useAchievementStore = defineStore('achievementStore', () => {
 
 	function updateCollectionCount() {
 		const awardAchievementIds = [
-			'explorer', 'adventures', 'Articlus', 'registerAchievement', 'level10', 'languageLands50',
+			'explorer', 'adventures', 'Articlus', 'registerAchievement', 'languageLands50',
 			'OneYearVeteran', 'wrong100Answers', 'LastChance', 'guessedFastWords', 'guessSixHundred',
 			'daily', 'guessedSafeWords', 'all_cases', 'all_adjectives', 'all_verbs',
 			'FiveHearts', 'daily42', 'iAmGroot',
@@ -461,7 +461,6 @@ export const useAchievementStore = defineStore('achievementStore', () => {
 		const baseTrackers = [
 			{ id: 'firstAcademicCap', source: () => authStore.totalHats, compute: v => v || 0 },
 			{ id: 'daily', source: () => questStore.dailyQuestCount, compute: v => v || 0 },
-			{ id: 'levelUpExp', source: () => langStore.exp, compute: v => v || 0 },
 			{ id: 'grandmaster_sentences', source: () => statsStore.constructedSentences, compute: v => v || 0 },
 			{ id: 'learned10Words', source: () => langStore.learnedWords.length, compute: v => v },
 			{ id: 'learned100Words', source: () => langStore.learnedWords.length, compute: v => v },
@@ -578,7 +577,6 @@ export const useAchievementStore = defineStore('achievementStore', () => {
 		}, { immediate: true, deep: true })
 
 		watch(() => { const t = gameStore.totalCorrectAnswers || []; return (t[1] || 0) + (t[2] || 0) + (t[3] || 0) }, total => updateProgress('totalArticles1000', total), { immediate: true })
-		watch(() => langStore.isLeveling, lvl => updateProgress('level10', lvl), { immediate: true })
 		watch(() => statsStore.constructedSentences, n => updateProgress('sentences-master', n), { immediate: true })
 		watch(() => langStore.totalEarnedPoints, pts => updateProgress('Hunderd', pts), { immediate: true })
 		watch(() => langStore.articlesSpentForAchievement, spent => updateProgress('Articlus', Number(spent) || 0), { immediate: true })

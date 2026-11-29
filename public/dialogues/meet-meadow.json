@@ -1,0 +1,503 @@
+{
+  "region": "meet-meadow",
+  "level": "A1",
+  "context": "Speaking practice at the end of the second land of the course. You are a friendly German woman with no name. You talk with the student and go through exactly what the land taught: sein (ich bin, du bist, er ist, wir sind), haben (ich habe, du hast), verb endings (ich wohne, du wohnst, er wohnt), age, the German course, family in the third person, friends, pets, hobbies with gern, Hunger, Durst, Zeit, drinks. The student also knows the first land: greetings, name, origin, numbers, cafe words, family and jobs. Known words include neu, hier, auch, gern, heute, jetzt, zusammen, viel, müde, krank, glücklich, nett, alt, Jahre, Kurs, Foto, Freunde, Eltern, Hund, Katze, Fußball, spielen, tanzen, arbeiten, lernen, trinken, machen. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Bist du neu hier?",
+      "translation": {
+        "ru": "Привет! Ты здесь недавно?",
+        "uk": "Привіт! Ти тут недавно?",
+        "en": "Hi! Are you new here?",
+        "pl": "Cześć! Jesteś tu od niedawna?",
+        "es": "¡Hola! ¿Eres nuevo aquí?",
+        "fr": "Salut ! Tu es nouveau ici ?",
+        "tr": "Merhaba! Burada yeni misin?",
+        "ro": "Salut! Ești nou aici?",
+        "uz": "Salom! Sen bu yerda yangimisan?",
+        "hi": "हाय! क्या तुम यहाँ नए हो?",
+        "ar": "مرحبًا! هل أنت جديد هنا؟"
+      },
+      "expect": "The student answers yes or no, ideally with sein: Ja, ich bin neu hier. / Ja! / Nein, ich wohne hier. A short answer is fine.",
+      "example": "Ja, ich bin neu hier.",
+      "exampleTranslation": {
+        "ru": "Да, я здесь недавно.",
+        "uk": "Так, я тут недавно.",
+        "en": "Yes, I am new here.",
+        "pl": "Tak, jestem tu od niedawna.",
+        "es": "Sí, soy nuevo aquí.",
+        "fr": "Oui, je suis nouveau ici.",
+        "tr": "Evet, burada yeniyim.",
+        "ro": "Da, sunt nou aici.",
+        "uz": "Ha, men bu yerda yangiman.",
+        "hi": "हाँ, मैं यहाँ नया हूँ।",
+        "ar": "نعم، أنا جديد هنا."
+      }
+    },
+    {
+      "hedgehog": "Ich bin auch neu. Wie heißt du?",
+      "translation": {
+        "ru": "Я тоже здесь недавно. Как тебя зовут?",
+        "uk": "Я теж тут недавно. Як тебе звати?",
+        "en": "I am new too. What is your name?",
+        "pl": "Ja też jestem tu od niedawna. Jak masz na imię?",
+        "es": "Yo también soy nueva. ¿Cómo te llamas?",
+        "fr": "Moi aussi, je suis nouvelle. Comment tu t’appelles ?",
+        "tr": "Ben de yeniyim. Adın ne?",
+        "ro": "Și eu sunt nouă. Cum te cheamă?",
+        "uz": "Men ham yangiman. Isming nima?",
+        "hi": "मैं भी नई हूँ। तुम्हारा नाम क्या है?",
+        "ar": "أنا أيضًا جديدة. ما اسمك؟"
+      },
+      "expect": "The student says their name: Ich heiße ..., Ich bin ..., Mein Name ist ...",
+      "example": "Ich heiße Paul.",
+      "exampleTranslation": {
+        "ru": "Меня зовут Пауль.",
+        "uk": "Мене звати Пауль.",
+        "en": "My name is Paul.",
+        "pl": "Mam na imię Paul.",
+        "es": "Me llamo Paul.",
+        "fr": "Je m’appelle Paul.",
+        "tr": "Benim adım Paul.",
+        "ro": "Mă numesc Paul.",
+        "uz": "Mening ismim Paul.",
+        "hi": "मेरा नाम पॉल है।",
+        "ar": "اسمي باول."
+      }
+    },
+    {
+      "hedgehog": "Freut mich! Woher kommst du?",
+      "translation": {
+        "ru": "Очень приятно! Откуда ты?",
+        "uk": "Дуже приємно! Звідки ти?",
+        "en": "Nice to meet you! Where are you from?",
+        "pl": "Miło mi! Skąd jesteś?",
+        "es": "¡Encantada! ¿De dónde eres?",
+        "fr": "Enchantée ! D’où viens-tu ?",
+        "tr": "Memnun oldum! Nerelisin?",
+        "ro": "Încântată! De unde ești?",
+        "uz": "Tanishganimdan xursandman! Qayerdansan?",
+        "hi": "मिलकर ख़ुशी हुई! तुम कहाँ से हो?",
+        "ar": "تشرفنا! من أين أنت؟"
+      },
+      "expect": "The student says where they come from: Ich komme aus ... or Ich bin aus ...",
+      "example": "Ich komme aus Polen.",
+      "exampleTranslation": {
+        "ru": "Я из Польши.",
+        "uk": "Я з Польщі.",
+        "en": "I am from Poland.",
+        "pl": "Jestem z Polski.",
+        "es": "Soy de Polonia.",
+        "fr": "Je viens de Pologne.",
+        "tr": "Polonya’lıyım.",
+        "ro": "Sunt din Polonia.",
+        "uz": "Men Polshadanman.",
+        "hi": "मैं पोलैंड से हूँ।",
+        "ar": "أنا من بولندا."
+      }
+    },
+    {
+      "hedgehog": "Und wie alt bist du?",
+      "translation": {
+        "ru": "А сколько тебе лет?",
+        "uk": "А скільки тобі років?",
+        "en": "And how old are you?",
+        "pl": "A ile masz lat?",
+        "es": "¿Y cuántos años tienes?",
+        "fr": "Et tu as quel âge ?",
+        "tr": "Peki kaç yaşındasın?",
+        "ro": "Și câți ani ai?",
+        "uz": "Yoshing nechada?",
+        "hi": "और तुम्हारी उम्र कितनी है?",
+        "ar": "وكم عمرك؟"
+      },
+      "expect": "The student says their age: Ich bin ... Jahre alt. A number alone is also understandable. Any age is fine.",
+      "example": "Ich bin zwanzig Jahre alt.",
+      "exampleTranslation": {
+        "ru": "Мне двадцать лет.",
+        "uk": "Мені двадцять років.",
+        "en": "I am twenty years old.",
+        "pl": "Mam dwadzieścia lat.",
+        "es": "Tengo veinte años.",
+        "fr": "J’ai vingt ans.",
+        "tr": "Yirmi yaşındayım.",
+        "ro": "Am douăzeci de ani.",
+        "uz": "Men yigirma yoshdaman.",
+        "hi": "मैं बीस साल का हूँ।",
+        "ar": "عمري عشرون سنة."
+      }
+    },
+    {
+      "hedgehog": "Ich bin Lehrerin. Und du? Was machst du?",
+      "translation": {
+        "ru": "Я учительница. А ты? Чем ты занимаешься?",
+        "uk": "Я вчителька. А ти? Чим ти займаєшся?",
+        "en": "I am a teacher. And you? What do you do?",
+        "pl": "Jestem nauczycielką. A ty? Czym się zajmujesz?",
+        "es": "Soy profesora. ¿Y tú? ¿A qué te dedicas?",
+        "fr": "Je suis professeure. Et toi ? Tu fais quoi ?",
+        "tr": "Ben öğretmenim. Ya sen? Ne iş yapıyorsun?",
+        "ro": "Sunt profesoară. Și tu? Cu ce te ocupi?",
+        "uz": "Men o‘qituvchiman. Sen-chi? Nima ish qilasan?",
+        "hi": "मैं टीचर हूँ। और तुम? तुम क्या करते हो?",
+        "ar": "أنا معلمة. وأنت؟ ماذا تعمل؟"
+      },
+      "expect": "The student says what they do: Ich bin Student, Ich arbeite als Koch, Ich lerne Deutsch and so on.",
+      "example": "Ich bin Student.",
+      "exampleTranslation": {
+        "ru": "Я студент.",
+        "uk": "Я студент.",
+        "en": "I am a student.",
+        "pl": "Jestem studentem.",
+        "es": "Soy estudiante.",
+        "fr": "Je suis étudiant.",
+        "tr": "Öğrenciyim.",
+        "ro": "Sunt student.",
+        "uz": "Men talabaman.",
+        "hi": "मैं छात्र हूँ।",
+        "ar": "أنا طالب."
+      }
+    },
+    {
+      "hedgehog": "Lernst du hier Deutsch?",
+      "translation": {
+        "ru": "Ты учишь здесь немецкий?",
+        "uk": "Ти вчиш тут німецьку?",
+        "en": "Are you learning German here?",
+        "pl": "Uczysz się tu niemieckiego?",
+        "es": "¿Aprendes alemán aquí?",
+        "fr": "Tu apprends l’allemand ici ?",
+        "tr": "Burada Almanca mı öğreniyorsun?",
+        "ro": "Înveți germana aici?",
+        "uz": "Bu yerda nemis tilini o‘rganyapsanmi?",
+        "hi": "क्या तुम यहाँ जर्मन सीख रहे हो?",
+        "ar": "هل تتعلم الألمانية هنا؟"
+      },
+      "expect": "The student answers with lernen: Ja, ich lerne Deutsch. / Ja, ich lerne hier Deutsch im Kurs. Ja alone is too short.",
+      "example": "Ja, ich lerne Deutsch im Kurs.",
+      "exampleTranslation": {
+        "ru": "Да, я учу немецкий на курсах.",
+        "uk": "Так, я вчу німецьку на курсах.",
+        "en": "Yes, I am learning German in a course.",
+        "pl": "Tak, uczę się niemieckiego na kursie.",
+        "es": "Sí, aprendo alemán en un curso.",
+        "fr": "Oui, j’apprends l’allemand dans un cours.",
+        "tr": "Evet, kursta Almanca öğreniyorum.",
+        "ro": "Da, învăț germana la curs.",
+        "uz": "Ha, kursda nemis tilini o‘rganyapman.",
+        "hi": "हाँ, मैं कोर्स में जर्मन सीख रहा हूँ।",
+        "ar": "نعم، أتعلم الألمانية في دورة."
+      }
+    },
+    {
+      "hedgehog": "Ist der Kurs gut?",
+      "translation": {
+        "ru": "Курсы хорошие?",
+        "uk": "Курси хороші?",
+        "en": "Is the course good?",
+        "pl": "Czy kurs jest dobry?",
+        "es": "¿El curso es bueno?",
+        "fr": "Le cours est bien ?",
+        "tr": "Kurs iyi mi?",
+        "ro": "E bun cursul?",
+        "uz": "Kurs yaxshimi?",
+        "hi": "क्या कोर्स अच्छा है?",
+        "ar": "هل الدورة جيدة؟"
+      },
+      "expect": "The student says what the course is like: Ja, der Kurs ist sehr gut. / Er ist gut. / Ja, sehr gut!",
+      "example": "Ja, der Kurs ist sehr gut.",
+      "exampleTranslation": {
+        "ru": "Да, курсы очень хорошие.",
+        "uk": "Так, курси дуже хороші.",
+        "en": "Yes, the course is very good.",
+        "pl": "Tak, kurs jest bardzo dobry.",
+        "es": "Sí, el curso es muy bueno.",
+        "fr": "Oui, le cours est très bien.",
+        "tr": "Evet, kurs çok iyi.",
+        "ro": "Da, cursul e foarte bun.",
+        "uz": "Ha, kurs juda yaxshi.",
+        "hi": "हाँ, कोर्स बहुत अच्छा है।",
+        "ar": "نعم، الدورة جيدة جدًا."
+      }
+    },
+    {
+      "hedgehog": "Das ist meine Mutter auf dem Foto. Sie ist Ärztin. Und deine Mutter? Arbeitet sie auch?",
+      "translation": {
+        "ru": "Это моя мама на фото. Она врач. А твоя мама? Она тоже работает?",
+        "uk": "Це моя мама на фото. Вона лікарка. А твоя мама? Вона теж працює?",
+        "en": "This is my mother in the photo. She is a doctor. And your mother? Does she work too?",
+        "pl": "To moja mama na zdjęciu. Jest lekarką. A twoja mama? Też pracuje?",
+        "es": "Esta es mi madre en la foto. Es médica. ¿Y tu madre? ¿También trabaja?",
+        "fr": "C’est ma mère sur la photo. Elle est médecin. Et ta mère ? Elle travaille aussi ?",
+        "tr": "Fotoğraftaki benim annem. O doktor. Ya senin annen? O da çalışıyor mu?",
+        "ro": "Ea e mama mea în poză. E medic. Și mama ta? Lucrează și ea?",
+        "uz": "Suratdagi mening onam. U shifokor. Sening onang-chi? U ham ishlaydimi?",
+        "hi": "फ़ोटो में यह मेरी माँ हैं। वे डॉक्टर हैं। और तुम्हारी माँ? क्या वे भी काम करती हैं?",
+        "ar": "هذه أمي في الصورة. هي طبيبة. وأمك؟ هل تعمل أيضًا؟"
+      },
+      "expect": "The student talks about their mother in the third person: Ja, sie arbeitet als Lehrerin. / Ja, sie arbeitet viel. / Nein, sie arbeitet nicht. The verb must fit sie (arbeitet, ist).",
+      "example": "Ja, sie arbeitet als Lehrerin.",
+      "exampleTranslation": {
+        "ru": "Да, она работает учительницей.",
+        "uk": "Так, вона працює вчителькою.",
+        "en": "Yes, she works as a teacher.",
+        "pl": "Tak, pracuje jako nauczycielka.",
+        "es": "Sí, trabaja de profesora.",
+        "fr": "Oui, elle travaille comme professeure.",
+        "tr": "Evet, öğretmen olarak çalışıyor.",
+        "ro": "Da, lucrează ca profesoară.",
+        "uz": "Ha, u o‘qituvchi bo‘lib ishlaydi.",
+        "hi": "हाँ, वे टीचर का काम करती हैं।",
+        "ar": "نعم، تعمل معلمة."
+      }
+    },
+    {
+      "hedgehog": "Und wo wohnen deine Eltern?",
+      "translation": {
+        "ru": "А где живут твои родители?",
+        "uk": "А де живуть твої батьки?",
+        "en": "And where do your parents live?",
+        "pl": "A gdzie mieszkają twoi rodzice?",
+        "es": "¿Y dónde viven tus padres?",
+        "fr": "Et où habitent tes parents ?",
+        "tr": "Peki ailen nerede oturuyor?",
+        "ro": "Și unde locuiesc părinții tăi?",
+        "uz": "Ota-onang qayerda yashaydi?",
+        "hi": "और तुम्हारे माता-पिता कहाँ रहते हैं?",
+        "ar": "وأين يسكن والداك؟"
+      },
+      "expect": "The student says where their parents live, in the plural: Sie wohnen in ... / Meine Eltern wohnen in ... The verb must be wohnen.",
+      "example": "Meine Eltern wohnen in Warschau.",
+      "exampleTranslation": {
+        "ru": "Мои родители живут в Варшаве.",
+        "uk": "Мої батьки живуть у Варшаві.",
+        "en": "My parents live in Warsaw.",
+        "pl": "Moi rodzice mieszkają w Warszawie.",
+        "es": "Mis padres viven en Varsovia.",
+        "fr": "Mes parents habitent à Varsovie.",
+        "tr": "Ailem Varşova’da oturuyor.",
+        "ro": "Părinții mei locuiesc în Varșovia.",
+        "uz": "Ota-onam Varshavada yashaydi.",
+        "hi": "मेरे माता-पिता वारसॉ में रहते हैं।",
+        "ar": "والداي يسكنان في وارسو."
+      }
+    },
+    {
+      "hedgehog": "Hast du hier Freunde?",
+      "translation": {
+        "ru": "У тебя здесь есть друзья?",
+        "uk": "У тебе тут є друзі?",
+        "en": "Do you have friends here?",
+        "pl": "Masz tu przyjaciół?",
+        "es": "¿Tienes amigos aquí?",
+        "fr": "Tu as des amis ici ?",
+        "tr": "Burada arkadaşların var mı?",
+        "ro": "Ai prieteni aici?",
+        "uz": "Bu yerda do‘stlaring bormi?",
+        "hi": "क्या यहाँ तुम्हारे दोस्त हैं?",
+        "ar": "هل لديك أصدقاء هنا؟"
+      },
+      "expect": "The student answers with haben: Ja, ich habe hier Freunde. / Ja, zwei Freunde. / Nein, ich bin neu hier.",
+      "example": "Ja, ich habe hier Freunde.",
+      "exampleTranslation": {
+        "ru": "Да, у меня здесь есть друзья.",
+        "uk": "Так, у мене тут є друзі.",
+        "en": "Yes, I have friends here.",
+        "pl": "Tak, mam tu przyjaciół.",
+        "es": "Sí, tengo amigos aquí.",
+        "fr": "Oui, j’ai des amis ici.",
+        "tr": "Evet, burada arkadaşlarım var.",
+        "ro": "Da, am prieteni aici.",
+        "uz": "Ha, bu yerda do‘stlarim bor.",
+        "hi": "हाँ, यहाँ मेरे दोस्त हैं।",
+        "ar": "نعم، لدي أصدقاء هنا."
+      }
+    },
+    {
+      "hedgehog": "Ich habe einen Hund. Hast du einen Hund oder eine Katze?",
+      "translation": {
+        "ru": "У меня есть собака. А у тебя есть собака или кошка?",
+        "uk": "У мене є собака. А в тебе є собака чи кішка?",
+        "en": "I have a dog. Do you have a dog or a cat?",
+        "pl": "Mam psa. Masz psa albo kota?",
+        "es": "Tengo un perro. ¿Tienes un perro o un gato?",
+        "fr": "J’ai un chien. Tu as un chien ou un chat ?",
+        "tr": "Benim bir köpeğim var. Senin köpeğin ya da kedin var mı?",
+        "ro": "Am un câine. Ai un câine sau o pisică?",
+        "uz": "Mening itim bor. Seningda it yoki mushuk bormi?",
+        "hi": "मेरे पास एक कुत्ता है। क्या तुम्हारे पास कुत्ता या बिल्ली है?",
+        "ar": "عندي كلب. هل عندك كلب أو قطة؟"
+      },
+      "expect": "The student answers with haben: Ich habe eine Katze. / Ja, ich habe einen Hund. / Nein. A simple Nein is accepted too.",
+      "example": "Ich habe eine Katze.",
+      "exampleTranslation": {
+        "ru": "У меня есть кошка.",
+        "uk": "У мене є кішка.",
+        "en": "I have a cat.",
+        "pl": "Mam kota.",
+        "es": "Tengo un gato.",
+        "fr": "J’ai un chat.",
+        "tr": "Benim bir kedim var.",
+        "ro": "Am o pisică.",
+        "uz": "Mening mushugim bor.",
+        "hi": "मेरे पास एक बिल्ली है।",
+        "ar": "عندي قطة."
+      }
+    },
+    {
+      "hedgehog": "Ich spiele gern Fußball. Und du? Was machst du gern?",
+      "translation": {
+        "ru": "Я люблю играть в футбол. А ты? Что ты любишь делать?",
+        "uk": "Я люблю грати у футбол. А ти? Що ти любиш робити?",
+        "en": "I like playing football. And you? What do you like doing?",
+        "pl": "Lubię grać w piłkę nożną. A ty? Co lubisz robić?",
+        "es": "Me gusta jugar al fútbol. ¿Y a ti? ¿Qué te gusta hacer?",
+        "fr": "J’aime jouer au foot. Et toi ? Qu’est-ce que tu aimes faire ?",
+        "tr": "Futbol oynamayı severim. Ya sen? Ne yapmayı seversin?",
+        "ro": "Îmi place să joc fotbal. Și ție? Ce îți place să faci?",
+        "uz": "Men futbol o‘ynashni yaxshi ko‘raman. Sen-chi? Nima qilishni yaxshi ko‘rasan?",
+        "hi": "मुझे फ़ुटबॉल खेलना पसंद है। और तुम? तुम्हें क्या करना पसंद है?",
+        "ar": "أحب لعب كرة القدم. وأنت؟ ماذا تحب أن تفعل؟"
+      },
+      "expect": "The student says what they like doing with gern: Ich tanze gern. / Ich spiele auch gern Fußball. / Ich lerne gern Sprachen.",
+      "example": "Ich lerne gern Sprachen.",
+      "exampleTranslation": {
+        "ru": "Я люблю учить языки.",
+        "uk": "Я люблю вчити мови.",
+        "en": "I like learning languages.",
+        "pl": "Lubię uczyć się języków.",
+        "es": "Me gusta aprender idiomas.",
+        "fr": "J’aime apprendre des langues.",
+        "tr": "Dil öğrenmeyi severim.",
+        "ro": "Îmi place să învăț limbi.",
+        "uz": "Men til o‘rganishni yaxshi ko‘raman.",
+        "hi": "मुझे भाषाएँ सीखना पसंद है।",
+        "ar": "أحب تعلّم اللغات."
+      }
+    },
+    {
+      "hedgehog": "Hast du heute Zeit?",
+      "translation": {
+        "ru": "У тебя сегодня есть время?",
+        "uk": "У тебе сьогодні є час?",
+        "en": "Do you have time today?",
+        "pl": "Masz dziś czas?",
+        "es": "¿Tienes tiempo hoy?",
+        "fr": "Tu as du temps aujourd’hui ?",
+        "tr": "Bugün vaktin var mı?",
+        "ro": "Ai timp azi?",
+        "uz": "Bugun vaqting bormi?",
+        "hi": "क्या आज तुम्हारे पास समय है?",
+        "ar": "هل عندك وقت اليوم؟"
+      },
+      "expect": "The student answers with haben: Ja, ich habe heute Zeit. / Ja, heute habe ich Zeit. / Nein, heute arbeite ich.",
+      "example": "Ja, heute habe ich Zeit.",
+      "exampleTranslation": {
+        "ru": "Да, сегодня у меня есть время.",
+        "uk": "Так, сьогодні в мене є час.",
+        "en": "Yes, I have time today.",
+        "pl": "Tak, dziś mam czas.",
+        "es": "Sí, hoy tengo tiempo.",
+        "fr": "Oui, aujourd’hui j’ai du temps.",
+        "tr": "Evet, bugün vaktim var.",
+        "ro": "Da, azi am timp.",
+        "uz": "Ha, bugun vaqtim bor.",
+        "hi": "हाँ, आज मेरे पास समय है।",
+        "ar": "نعم، عندي وقت اليوم."
+      }
+    },
+    {
+      "hedgehog": "Ich habe Hunger! Und du? Hast du auch Hunger oder Durst?",
+      "translation": {
+        "ru": "Я голодная! А ты? Ты тоже голоден или хочешь пить?",
+        "uk": "Я голодна! А ти? Ти теж голодний чи хочеш пити?",
+        "en": "I am hungry! And you? Are you hungry or thirsty too?",
+        "pl": "Jestem głodna! A ty? Też jesteś głodny albo spragniony?",
+        "es": "¡Tengo hambre! ¿Y tú? ¿Tienes hambre o sed?",
+        "fr": "J’ai faim ! Et toi ? Tu as faim ou soif ?",
+        "tr": "Acıktım! Ya sen? Sen de aç mısın, susadın mı?",
+        "ro": "Mi-e foame! Și ție? Ți-e foame sau sete?",
+        "uz": "Qornim och! Sen-chi? Sen ham ochmisan yoki chanqadingmi?",
+        "hi": "मुझे भूख लगी है! और तुम? तुम्हें भी भूख या प्यास लगी है?",
+        "ar": "أنا جائعة! وأنت؟ هل أنت جائع أو عطشان؟"
+      },
+      "expect": "The student answers with haben: Ich habe Durst. / Ja, ich habe auch Hunger. / Ich habe Hunger und Durst.",
+      "example": "Ich habe Durst.",
+      "exampleTranslation": {
+        "ru": "Я хочу пить.",
+        "uk": "Я хочу пити.",
+        "en": "I am thirsty.",
+        "pl": "Chce mi się pić.",
+        "es": "Tengo sed.",
+        "fr": "J’ai soif.",
+        "tr": "Susadım.",
+        "ro": "Mi-e sete.",
+        "uz": "Men chanqadim.",
+        "hi": "मुझे प्यास लगी है।",
+        "ar": "أنا عطشان."
+      }
+    },
+    {
+      "hedgehog": "Ich trinke gern Kaffee mit Milch. Was trinkst du gern?",
+      "translation": {
+        "ru": "Я люблю кофе с молоком. А что ты любишь пить?",
+        "uk": "Я люблю каву з молоком. А що ти любиш пити?",
+        "en": "I like drinking coffee with milk. What do you like to drink?",
+        "pl": "Lubię kawę z mlekiem. A co ty lubisz pić?",
+        "es": "Me gusta el café con leche. ¿Qué te gusta beber?",
+        "fr": "J’aime le café au lait. Qu’est-ce que tu aimes boire ?",
+        "tr": "Sütlü kahve içmeyi severim. Sen ne içmeyi seversin?",
+        "ro": "Îmi place cafeaua cu lapte. Ce îți place să bei?",
+        "uz": "Men sutli qahvani yaxshi ko‘raman. Sen nima ichishni yaxshi ko‘rasan?",
+        "hi": "मुझे दूध वाली कॉफ़ी पसंद है। तुम्हें क्या पीना पसंद है?",
+        "ar": "أحب القهوة بالحليب. ماذا تحب أن تشرب؟"
+      },
+      "expect": "The student says what they like to drink with trinken and gern: Ich trinke gern Tee. / Ich trinke gern Wasser. / Ich trinke auch gern Kaffee.",
+      "example": "Ich trinke gern Tee.",
+      "exampleTranslation": {
+        "ru": "Я люблю пить чай.",
+        "uk": "Я люблю пити чай.",
+        "en": "I like drinking tea.",
+        "pl": "Lubię pić herbatę.",
+        "es": "Me gusta beber té.",
+        "fr": "J’aime boire du thé.",
+        "tr": "Çay içmeyi severim.",
+        "ro": "Îmi place să beau ceai.",
+        "uz": "Men choy ichishni yaxshi ko‘raman.",
+        "hi": "मुझे चाय पीना पसंद है।",
+        "ar": "أحب شرب الشاي."
+      }
+    },
+    {
+      "hedgehog": "Wir trinken zusammen einen Kaffee, ja?",
+      "translation": {
+        "ru": "Выпьем вместе кофе, да?",
+        "uk": "Вип’ємо разом кави, так?",
+        "en": "Let’s have a coffee together, yes?",
+        "pl": "Napijemy się razem kawy, tak?",
+        "es": "Tomamos un café juntos, ¿sí?",
+        "fr": "On boit un café ensemble, d’accord ?",
+        "tr": "Birlikte bir kahve içelim mi?",
+        "ro": "Bem împreună o cafea, da?",
+        "uz": "Birga qahva ichamizmi?",
+        "hi": "साथ में कॉफ़ी पिएँ, ठीक है?",
+        "ar": "نشرب قهوة معًا، صحيح؟"
+      },
+      "expect": "The student accepts or declines the invitation: Ja, gern! / Ja! / Nein, danke. A short answer is fine.",
+      "example": "Ja, gern!",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием!",
+        "uk": "Так, із задоволенням!",
+        "en": "Yes, gladly!",
+        "pl": "Tak, chętnie!",
+        "es": "¡Sí, con gusto!",
+        "fr": "Oui, volontiers !",
+        "tr": "Evet, memnuniyetle!",
+        "ro": "Da, cu plăcere!",
+        "uz": "Ha, bajonidil!",
+        "hi": "हाँ, ज़रूर!",
+        "ar": "نعم، بكل سرور!"
+      }
+    }
+  ]
+}

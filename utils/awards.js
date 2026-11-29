@@ -1,6 +1,5 @@
 import WasteMoney from '~/assets/awards/wasteMoney.svg'
 import IdCard from '~/assets/awards/idUser.svg'
-import Wings from '~/assets/awards/Wing.svg'
 import veteranMedal from '~/assets/awards/medal.svg'
 import talismanOfPatience from '~/assets/awards/talisman of patience.svg'
 import LastChance from '~/assets/awards/last-chance.svg'
@@ -61,12 +60,6 @@ export const AWARDS = [
 		title: 'awards.registerAchievement',
 		description: 'awards.registerAchievementDescription',
 		icon: IdCard
-	},
-	{
-		key: 'level10',
-		title: 'awards.level10',
-		description: 'awards.level10Description',
-		icon: Wings
 	},
 	{
 		key: 'languageLands50',

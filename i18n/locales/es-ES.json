@@ -13542,14 +13542,9 @@
     "levelB1": "Intermedio",
     "title": "Mapa de las tierras lingüísticas",
     "access": "Acceso abierto",
-    "accessWithLevel": "Acceso desde el nivel",
     "landLockTitle": "No disponible",
-    "landLockHint": "Desbloquéala de una de estas formas",
-    "landLockLevel": "Alcanza el nivel {level}",
-    "landLockLevelNow": "Ahora tienes el nivel {level}",
     "landLockPrev": "Completa «{land}»",
     "landLockPrevNow": "Misiones completadas: {done} de {total}",
-    "landLockOr": "o",
     "choose": "Elegir"
   },
   "locationNames": {
@@ -13926,8 +13921,6 @@
     "articlusDescription": "Premio por completar el logro en la categoría General: «Agotar las reservas»",
     "registerAchievement": "Insignia de participante",
     "registerAchievementDescription": "Premio por completar el logro en la categoría General: «Primer paso»",
-    "level10": "Copa con alas",
-    "level10Description": "Premio por completar el logro en la categoría Logros especiales: «Más allá del cielo»",
     "oneYearVeteran": "Medalla de veterano",
     "oneYearVeteranDescription": "Premio por completar el logro en la categoría Logros especiales: «Veterano»",
     "wrong100Answers": "Talismán de paciencia",
@@ -17582,9 +17575,6 @@
     "generalLabel": "Logros generales",
     "generalFirstLabel": "Mil artículos",
     "generalFirstText": "Reúne 1000 artículos completando tareas en Práctica de artículos",
-    "generalSecondLabel": "Más alto que el cielo",
-    "generalSecondText": "Alcanza el nivel veinte.",
-    "generalSecondAward": "Premio: Copa con alas",
     "generalThirdLabel": "Ten cien articulus... y amigos también",
     "generalThirdText": "Obtén 100 articulus.",
     "generalFourthLabel": "Veterano",
@@ -17668,8 +17658,6 @@
     "edgeText": "Haz una racha de 50 palabras en modo difícil. El temporizador no debe bajar de 2 s.",
     "firstArtiklusLabel": "Primera moneda",
     "firstArtiklusText": "¡Obtén tu primer Articlus!",
-    "horizontLabel": "Nuevo horizonte",
-    "horizontText": "Acumula experiencia para alcanzar el nivel 2 realizando tareas de la Práctica de artículos",
     "polyglotLabel": "Políglota principiante",
     "polyglotText": "Aprende 50 palabras en todos los modos en la Práctica de artículos",
     "magisterLabel": "Magíster de palabras",
@@ -21347,5 +21335,28 @@
     "ok": "Entendido",
     "needDoors": "abre {count} ventanitas del calendario",
     "doorsProgress": "Ventanitas del calendario: {done} de {need}"
+  },
+  "continueQuest": {
+    "title": "Continuar",
+    "quest": "Misión {number} de {total}"
+  },
+  "hedgehogDialogue": {
+    "title": "Práctica oral",
+    "yourAnswer": "Tu respuesta",
+    "locked": "Completa la tierra para desbloquear la conversación",
+    "speaking": "Escucha",
+    "intro": "Habla en alemán sobre todo lo que aprendiste en esta tierra",
+    "start": "Empezar",
+    "tapToTalk": "Pulsa y habla",
+    "listening": "Escuchando…",
+    "thinking": "Comprobando…",
+    "hint": "Pista",
+    "replay": "Escuchar otra vez",
+    "error": "No se ha entendido. Inténtalo de nuevo.",
+    "finishTitle": "¡Charla terminada!",
+    "finishScore": "Respuestas correctas: {correct} de {total}",
+    "backToLand": "Volver a la tierra",
+    "again": "Charlar otra vez",
+    "talk": "Charlar"
   }
 }

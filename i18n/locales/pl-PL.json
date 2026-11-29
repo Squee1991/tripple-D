@@ -13542,14 +13542,9 @@
     "levelB1": "Średniozaawansowany",
     "title": "Mapa językowych krain",
     "access": "Dostęp otwarty",
-    "accessWithLevel": "Dostęp od poziomu",
     "landLockTitle": "Niedostępne",
-    "landLockHint": "Odblokuj ją na jeden ze sposobów",
-    "landLockLevel": "Osiągnij poziom {level}",
-    "landLockLevelNow": "Teraz masz poziom {level}",
     "landLockPrev": "Ukończ krainę „{land}”",
     "landLockPrevNow": "Ukończone zadania: {done} z {total}",
-    "landLockOr": "lub",
     "choose": "Wybierz"
   },
   "locationNames": {
@@ -13926,8 +13921,6 @@
     "articlusDescription": "Nagroda za osiągnięcie w kategorii Ogólne: „Wyczerpać zapasy”",
     "registerAchievement": "Odznaka uczestnika",
     "registerAchievementDescription": "Nagroda za osiągnięcie w kategorii Ogólne: „Pierwszy krok”",
-    "level10": "Skrzydlaty Puchar",
-    "level10Description": "Nagroda za osiągnięcie w kategorii Specjalne: „Ponad niebem”",
     "oneYearVeteran": "Medal weterana",
     "oneYearVeteranDescription": "Nagroda za osiągnięcie w kategorii Specjalne: „Weteran”",
     "wrong100Answers": "Talisman cierpliwości",
@@ -17582,9 +17575,6 @@
     "generalLabel": "Ogólne osiągnięcia",
     "generalFirstLabel": "Tysiąc rodzajników",
     "generalFirstText": "Zbierz 1000 rodzajników wykonując zadania w Ćwiczeniu rodzajników",
-    "generalSecondLabel": "Ponad niebem",
-    "generalSecondText": "Osiągnij poziom dwudziesty.",
-    "generalSecondAward": "Nagroda: Puchar ze skrzydłami",
     "generalThirdLabel": "Miej sto Artiklusa... i przyjaciół też",
     "generalThirdText": "Zdobądź 100 Artiklusa.",
     "generalFourthLabel": "Weteran",
@@ -17668,8 +17658,6 @@
     "edgeText": "Zrób serię 50 słów w trudnym trybie. Czas nie może spaść poniżej 2 sekund.",
     "firstArtiklusLabel": "Pierwsza waluta",
     "firstArtiklusText": "Zdobądź swojego pierwszego Artiklusa!",
-    "horizontLabel": "Nowy horyzont",
-    "horizontText": "Zdobądź doświadczenie, aby osiągnąć poziom 2, wykonując zadania Ćwiczenia z rodzajnikami",
     "polyglotLabel": "Początkujący poliglota",
     "polyglotText": "Naucz się 50 słów we wszystkich trybach w Ćwiczeniach z rodzajnikami",
     "magisterLabel": "Mistrz słów",
@@ -21350,5 +21338,28 @@
     "ok": "Rozumiem",
     "needDoors": "otwórz okienka kalendarza: {count}",
     "doorsProgress": "Okienka kalendarza: {done} z {need}"
+  },
+  "continueQuest": {
+    "title": "Kontynuuj",
+    "quest": "Zadanie {number} z {total}"
+  },
+  "hedgehogDialogue": {
+    "title": "Praktyka mówienia",
+    "yourAnswer": "Twoja odpowiedź",
+    "locked": "Ukończ krainę, aby odblokować rozmowę",
+    "speaking": "Słuchaj",
+    "intro": "Porozmawiaj po niemiecku o wszystkim, czego nauczyłeś się w tej krainie",
+    "start": "Zacznij",
+    "tapToTalk": "Naciśnij i mów",
+    "listening": "Słucham…",
+    "thinking": "Sprawdzam…",
+    "hint": "Podpowiedź",
+    "replay": "Posłuchaj jeszcze raz",
+    "error": "Nie udało się usłyszeć. Spróbuj jeszcze raz.",
+    "finishTitle": "Rozmowa zakończona!",
+    "finishScore": "Poprawne odpowiedzi: {correct} z {total}",
+    "backToLand": "Wróć do krainy",
+    "again": "Porozmawiaj jeszcze raz",
+    "talk": "Porozmawiaj"
   }
 }

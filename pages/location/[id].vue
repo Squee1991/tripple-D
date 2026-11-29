@@ -27,6 +27,9 @@
               :write-progress="writeProgress"
               :chest-claimed="chestClaimed"
               :chest-reward="CHEST_REWARD"
+              :has-dialogue="dialogueStore.hasDialogue(currentRegion?.id)"
+              :dialogue-result="dialogueStore.resultOf(currentRegion?.id)"
+              @talk="handleTalk"
               @start="handleStartQuest"
               @learn="handleLearnWords"
               @write="handleWrite"
@@ -72,6 +75,7 @@ import VLandIntro from "~/src/components/V-landIntro.vue";
 import {isLandIntroSeen} from "~/utils/landIntro.js";
 import {requestReviewAtPeak} from "~/utils/appReview.js";
 import {useDictationStore} from "~/store/dictationStore.js";
+import {useDialogueStore} from "~/store/dialogueStore.js";
 
 const route = useRoute();
 const router = useRouter();
@@ -80,6 +84,7 @@ const chainStore = userChainStore();
 const langStore = userlangStore();
 const authStore = userAuthStore();
 const dictationStore = useDictationStore();
+const dialogueStore = useDialogueStore();
 const { $track } = useNuxtApp()
 const questList = ref([]);
 const isLoading = ref(true);
@@ -256,6 +261,10 @@ const CHEST_REWARD = 10;
 
 const chestClaimed = computed(() => dictationStore.isChestClaimed(currentRegion.value?.id));
 
+function handleTalk() {
+  router.push({path: '/location/dialogue', query: {region: currentRegion.value?.id}});
+}
+
 async function handleClaimChest() {
   const regionId = currentRegion.value?.id;
   if (!regionId) return;
@@ -354,6 +363,7 @@ onMounted(async () => {
   await chainStore.loadProgressFromFirebase();
   updateRemainingAds();
   await dictationStore.loadUserProgress();
+  await dialogueStore.loadUserProgress();
 });
 </script>
 

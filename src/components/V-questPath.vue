@@ -153,6 +153,41 @@
           {{ t('questPath.chestOpen') }}
         </button>
       </div>
+      <div v-if="hasDialogue" class="land-talk" :class="{ 'land-talk--locked': !isTalkOpen }">
+        <button type="button" class="land-talk__btn" :class="{ 'land-chest__btn--shake': talkShaking }"
+                data-track="region_dialogue_clicked" @click="onTalkClick">
+          <svg class="land-talk__art" viewBox="0 0 120 110" aria-hidden="true">
+            <ellipse cx="60" cy="103" rx="40" ry="6" fill="rgba(107, 58, 23, 0.15)"/>
+            <g class="land-talk__bubble land-talk__bubble--back">
+              <path d="M14 14h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H34l-12 11v-11h-8A10 10 0 0 1 4 50V24a10 10 0 0 1 10-10z"
+                    fill="#ffb02e" stroke="#d97f00" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M14 18h56a6 6 0 0 1 6 6v4H8v-4a6 6 0 0 1 6-6z" fill="#fff" opacity="0.3"/>
+              <circle class="land-talk__dot" cx="26" cy="37" r="5" fill="#fff"/>
+              <circle class="land-talk__dot" cx="42" cy="37" r="5" fill="#fff"/>
+              <circle class="land-talk__dot" cx="58" cy="37" r="5" fill="#fff"/>
+            </g>
+            <g class="land-talk__bubble land-talk__bubble--front">
+              <path d="M50 42h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-8v11l-12-11H50a10 10 0 0 1-10-10V52a10 10 0 0 1 10-10z"
+                    fill="#fff" stroke="#c99a5b" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M50 46h56a6 6 0 0 1 6 6v20H44V52a6 6 0 0 1 6-6z" fill="#fff7e8"/>
+              <circle class="land-talk__dot land-talk__dot--late" cx="62" cy="65" r="5" fill="#c99a5b"/>
+              <circle class="land-talk__dot land-talk__dot--late" cx="78" cy="65" r="5" fill="#c99a5b"/>
+              <circle class="land-talk__dot land-talk__dot--late" cx="94" cy="65" r="5" fill="#c99a5b"/>
+            </g>
+          </svg>
+          <span v-if="!isTalkOpen" class="land-chest__lock" aria-hidden="true">🔒</span>
+        </button>
+        <span class="passport__title passport__title--chest">{{ t('hedgehogDialogue.title') }}</span>
+        <span v-if="!isTalkOpen || dialogueResult" class="land-talk__sub">
+          <template v-if="!isTalkOpen">{{ t('hedgehogDialogue.locked') }}</template>
+          <template v-else>
+            {{ t('hedgehogDialogue.finishScore', { correct: dialogueResult.correct, total: dialogueResult.total }) }}
+          </template>
+        </span>
+        <button v-if="isTalkOpen" type="button" class="land-talk__cta" @click="onTalkClick">
+          {{ t('hedgehogDialogue.talk') }}
+        </button>
+      </div>
       <!-- вершина уровня пройдена: открывается итоговый тест, он ничего не блокирует -->
       <NuxtLink
           v-if="locationTestLevel"
@@ -273,10 +308,27 @@ const props = defineProps({
   // { [questId]: { done, total } } — фразы диктанта, написанные без ошибок
   writeProgress: { type: Object, default: () => ({}) },
   chestClaimed: { type: Boolean, default: false },
-  chestReward: { type: Number, default: 10 }
+  chestReward: { type: Number, default: 10 },
+  hasDialogue: { type: Boolean, default: false },
+  dialogueResult: { type: Object, default: null }
 })
 
-const emit = defineEmits(['start', 'learn', 'write', 'claim-chest'])
+const emit = defineEmits(['start', 'learn', 'write', 'claim-chest', 'talk'])
+
+const TALK_NEEDS_LAND = false
+const talkShaking = ref(false)
+const isTalkOpen = computed(() => !TALK_NEEDS_LAND || landComplete.value)
+
+function onTalkClick() {
+  if (isTalkOpen.value) {
+    vibrateTap()
+    emit('talk')
+    return
+  }
+  vibrateError()
+  talkShaking.value = false
+  nextTick(() => { talkShaking.value = true })
+}
 
 const { t } = useI18n()
 
@@ -1237,6 +1289,145 @@ onBeforeUnmount(() => {
   transform: translateY(4px);
   box-shadow: 0 1px 0 #e5a400;
 }
+
+.land-talk {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  padding-top: 52px;
+}
+
+.land-talk::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 10px;
+  height: 46px;
+  margin-left: -5px;
+  background: radial-gradient(circle, #e6c89a 4px, transparent 4.5px) center top / 10px 14px repeat-y;
+}
+
+.land-talk__btn {
+  position: relative;
+  width: 116px;
+  height: 106px;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.15s;
+}
+
+.land-talk__btn:active {
+  transform: scale(0.94);
+}
+
+.land-talk__art {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.land-talk--locked .land-talk__art {
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+.land-talk__sub {
+  max-width: 230px;
+  font-size: 13px;
+  font-weight: 700;
+  text-align: center;
+  color: var(--ink);
+  opacity: 0.75;
+}
+
+.land-talk__cta {
+  padding: 10px 26px;
+  border: none;
+  border-radius: 56px;
+  background: linear-gradient(180deg, #ffbe3d, #ffa412);
+  box-shadow: 0 5px 0 #d97f00;
+  color: #fff;
+  font-family: "Nunito", sans-serif;
+  font-size: 16px;
+  font-weight: 900;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 rgba(150, 80, 0, 0.4);
+}
+
+.land-talk__cta:active {
+  transform: translateY(4px);
+  box-shadow: 0 1px 0 #d97f00;
+}
+
+.land-talk__bubble {
+  transform-box: fill-box;
+  animation: talk-float 3s ease-in-out infinite;
+}
+
+.land-talk__bubble--back {
+  transform-origin: 20% 100%;
+}
+
+.land-talk__bubble--front {
+  transform-origin: 80% 100%;
+  animation-delay: -1.5s;
+}
+
+.land-talk__dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: talk-dot 1.5s ease-in-out infinite;
+}
+
+.land-talk__dot:nth-of-type(2) {
+  animation-delay: 0.2s;
+}
+
+.land-talk__dot:nth-of-type(3) {
+  animation-delay: 0.4s;
+}
+
+.land-talk__dot--late {
+  animation-delay: 0.75s;
+}
+
+.land-talk__dot--late:nth-of-type(2) {
+  animation-delay: 0.95s;
+}
+
+.land-talk__dot--late:nth-of-type(3) {
+  animation-delay: 1.15s;
+}
+
+.land-talk--locked .land-talk__bubble,
+.land-talk--locked .land-talk__dot {
+  animation: none;
+}
+
+@keyframes talk-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(-2deg); }
+}
+
+@keyframes talk-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.55; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .land-talk__bubble,
+  .land-talk__dot {
+    animation: none;
+  }
+}
+
 
 /* открытие сундука на весь экран */
 .chest-modal {

@@ -13540,14 +13540,9 @@
     "levelB1": "मध्यम",
     "title": "भाषाई भूमि का मैप",
     "access": "पहुंच उपलब्ध है",
-    "accessWithLevel": "इस स्तर से पहुंच:",
     "landLockTitle": "उपलब्ध नहीं",
-    "landLockHint": "इसे इनमें से किसी एक तरीके से खोलें",
-    "landLockLevel": "स्तर {level} तक पहुँचें",
-    "landLockLevelNow": "अभी आपका स्तर {level} है",
     "landLockPrev": "\"{land}\" पूरा करें",
     "landLockPrevNow": "पूरे किए गए क्वेस्ट: {total} में से {done}",
-    "landLockOr": "या",
     "choose": "चुनें"
   },
   "locationNames": {
@@ -13924,8 +13919,6 @@
     "articlusDescription": "सामान्य श्रेणी में उपलब्धि के लिए पुरस्कृत: 'भंडार खाली करें'",
     "registerAchievement": "प्रतिभागी बैज",
     "registerAchievementDescription": "सामान्य श्रेणी में उपलब्धि के लिए पुरस्कृत: 'पहला कदम'",
-    "level10": "पंखों वाला कप",
-    "level10Description": "विशेष उपलब्धियां श्रेणी में उपलब्धि के लिए पुरस्कृत: 'आसमान से ऊपर'",
     "oneYearVeteran": "दिग्गज पदक",
     "oneYearVeteranDescription": "विशेष उपलब्धियां श्रेणी में उपलब्धि के लिए पुरस्कृत: 'दिग्गज'",
     "wrong100Answers": "धैर्य का ताबीज",
@@ -17580,9 +17573,6 @@
     "generalLabel": "सामान्य उपलब्धियाँ",
     "generalFirstLabel": "हज़ार आर्टिकल",
     "generalFirstText": "आर्टिकल अभ्यास में 1000 आर्टिक्लस इकट्ठा करें",
-    "generalSecondLabel": "आसमान से ऊँचा",
-    "generalSecondText": "स्तर बीस तक पहुँचें।",
-    "generalSecondAward": "पुरस्कार: पंखों वाला कप",
     "generalThirdLabel": "सौ आर्टिक्लस... और दोस्त भी",
     "generalThirdText": "100 आर्टिक्लस प्राप्त करें।",
     "generalFourthLabel": "दिग्गज (Veteran)",
@@ -17666,8 +17656,6 @@
     "edgeText": "कठिन मोड में 50 शब्दों की स्ट्रिक बनाएं। टाइमर 2 सेकंड से नीचे नहीं गिरना चाहिए।",
     "firstArtiklusLabel": "पहली मुद्रा",
     "firstArtiklusText": "अपना पहला आर्टिक्लस (Artiklus) प्राप्त करें!",
-    "horizontLabel": "नया क्षितिज",
-    "horizontText": "आर्टिकल प्रैक्टिस के कार्य पूरे करके दूसरे स्तर (Level 2) तक पहुँचने के लिए अनुभव जमा करें",
     "polyglotLabel": "शुरुआती बहुभाषाविद",
     "polyglotText": "आर्टिकल प्रैक्टिस के सभी मोड में 50 शब्द सीखें",
     "magisterLabel": "शब्दों के उस्ताद",
@@ -21347,5 +21335,28 @@
     "ok": "समझ गया",
     "needDoors": "कैलेंडर की {count} खिड़कियाँ खोलें",
     "doorsProgress": "कैलेंडर की खिड़कियाँ: {need} में से {done}"
+  },
+  "continueQuest": {
+    "title": "जारी रखें",
+    "quest": "क्वेस्ट {total} में से {number}"
+  },
+  "hedgehogDialogue": {
+    "title": "बोलने का अभ्यास",
+    "yourAnswer": "आपका जवाब",
+    "locked": "बातचीत खोलने के लिए यह भूमि पूरी करें",
+    "speaking": "सुनें",
+    "intro": "इस भूमि में जो कुछ सीखा, उसके बारे में जर्मन में बात करो",
+    "start": "शुरू करें",
+    "tapToTalk": "दबाओ और बोलो",
+    "listening": "सुन रहे हैं…",
+    "thinking": "जाँच हो रही है…",
+    "hint": "संकेत",
+    "replay": "फिर से सुनें",
+    "error": "ठीक से सुनाई नहीं दिया। फिर से कोशिश करें।",
+    "finishTitle": "बातचीत खत्म!",
+    "finishScore": "सही जवाब: {total} में से {correct}",
+    "backToLand": "भूमि पर लौटें",
+    "again": "फिर से बात करें",
+    "talk": "बात करें"
   }
 }

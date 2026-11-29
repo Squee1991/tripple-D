@@ -1,0 +1,503 @@
+{
+  "region": "east-plain",
+  "level": "A1",
+  "context": "Speaking practice at the end of the first land of the course. You are a friendly German woman with no name. You talk with the student and go through exactly what the land taught, in this order: greeting, name, how are you, where you come from and live, jobs, family, ordering a drink, prices, paying, phone numbers, goodbye. The student knows only these phrases: greetings and goodbyes, Wie geht’s with gut, schlecht, es geht, danke, Und dir?, Ich heiße, Ich bin, Mein Name ist, Freut mich, Ich komme aus, Ich wohne in, er ist, sie ist, numbers up to 100, Euro, Was kostet das?, Ich möchte einen Kaffee, Tee, Wasser, mit Milch, bitte, danke, die Rechnung, bar oder mit Karte, Telefonnummer, family words Mutter, Vater, Bruder, Schwester, Familie, jobs Lehrer, Arzt, Koch, Kellner, Student, ja, nein, Entschuldigung. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Guten Tag!",
+      "translation": {
+        "ru": "Добрый день!",
+        "uk": "Добрий день!",
+        "en": "Good afternoon!",
+        "pl": "Dzień dobry!",
+        "es": "¡Buenas tardes!",
+        "fr": "Bonjour !",
+        "tr": "İyi günler!",
+        "ro": "Bună ziua!",
+        "uz": "Xayrli kun!",
+        "hi": "नमस्कार!",
+        "ar": "نهارك سعيد!"
+      },
+      "expect": "The student greets back: Guten Tag!, Hallo! or a similar greeting. Very short answer.",
+      "example": "Guten Tag!",
+      "exampleTranslation": {
+        "ru": "Добрый день!",
+        "uk": "Добрий день!",
+        "en": "Good afternoon!",
+        "pl": "Dzień dobry!",
+        "es": "¡Buenas tardes!",
+        "fr": "Bonjour !",
+        "tr": "İyi günler!",
+        "ro": "Bună ziua!",
+        "uz": "Xayrli kun!",
+        "hi": "नमस्कार!",
+        "ar": "نهارك سعيد!"
+      }
+    },
+    {
+      "hedgehog": "Wie heißt du?",
+      "translation": {
+        "ru": "Как тебя зовут?",
+        "uk": "Як тебе звати?",
+        "en": "What is your name?",
+        "pl": "Jak masz na imię?",
+        "es": "¿Cómo te llamas?",
+        "fr": "Comment tu t’appelles ?",
+        "tr": "Adın ne?",
+        "ro": "Cum te cheamă?",
+        "uz": "Isming nima?",
+        "hi": "तुम्हारा नाम क्या है?",
+        "ar": "ما اسمك؟"
+      },
+      "expect": "The student says their name: Ich heiße ..., Ich bin ..., Mein Name ist ...",
+      "example": "Ich heiße Anna.",
+      "exampleTranslation": {
+        "ru": "Меня зовут Анна.",
+        "uk": "Мене звати Анна.",
+        "en": "My name is Anna.",
+        "pl": "Mam na imię Anna.",
+        "es": "Me llamo Anna.",
+        "fr": "Je m’appelle Anna.",
+        "tr": "Benim adım Anna.",
+        "ro": "Mă numesc Anna.",
+        "uz": "Mening ismim Anna.",
+        "hi": "मेरा नाम अन्ना है।",
+        "ar": "اسمي آنا."
+      }
+    },
+    {
+      "hedgehog": "Freut mich! Wie geht’s?",
+      "translation": {
+        "ru": "Очень приятно! Как дела?",
+        "uk": "Дуже приємно! Як справи?",
+        "en": "Nice to meet you! How are you?",
+        "pl": "Miło mi! Jak się masz?",
+        "es": "¡Encantada! ¿Qué tal?",
+        "fr": "Enchantée ! Ça va ?",
+        "tr": "Memnun oldum! Nasılsın?",
+        "ro": "Încântată! Ce faci?",
+        "uz": "Tanishganimdan xursandman! Ishlar qalay?",
+        "hi": "मिलकर ख़ुशी हुई! कैसे हो?",
+        "ar": "تشرفنا! كيف الحال؟"
+      },
+      "expect": "The student says how they are: Gut, danke. / Sehr gut! / Es geht. / Schlecht. Asking back with Und dir? is a plus, not required.",
+      "example": "Gut, danke. Und dir?",
+      "exampleTranslation": {
+        "ru": "Хорошо, спасибо. А у тебя?",
+        "uk": "Добре, дякую. А в тебе?",
+        "en": "Good, thanks. And you?",
+        "pl": "Dobrze, dziękuję. A ty?",
+        "es": "Bien, gracias. ¿Y tú?",
+        "fr": "Bien, merci. Et toi ?",
+        "tr": "İyiyim, teşekkürler. Ya sen?",
+        "ro": "Bine, mulțumesc. Și tu?",
+        "uz": "Yaxshi, rahmat. O‘zingchi?",
+        "hi": "अच्छा, धन्यवाद। और तुम?",
+        "ar": "بخير، شكرًا. وأنتِ؟"
+      }
+    },
+    {
+      "hedgehog": "Danke, gut! Woher kommst du?",
+      "translation": {
+        "ru": "Спасибо, хорошо! Откуда ты?",
+        "uk": "Дякую, добре! Звідки ти?",
+        "en": "Good, thanks! Where are you from?",
+        "pl": "Dziękuję, dobrze! Skąd jesteś?",
+        "es": "¡Bien, gracias! ¿De dónde eres?",
+        "fr": "Bien, merci ! D’où viens-tu ?",
+        "tr": "İyiyim, teşekkürler! Nerelisin?",
+        "ro": "Bine, mulțumesc! De unde ești?",
+        "uz": "Rahmat, yaxshi! Qayerdansan?",
+        "hi": "धन्यवाद, अच्छी हूँ! तुम कहाँ से हो?",
+        "ar": "بخير، شكرًا! من أين أنت؟"
+      },
+      "expect": "The student says where they come from: Ich komme aus ... (any country or city).",
+      "example": "Ich komme aus Spanien.",
+      "exampleTranslation": {
+        "ru": "Я из Испании.",
+        "uk": "Я з Іспанії.",
+        "en": "I am from Spain.",
+        "pl": "Jestem z Hiszpanii.",
+        "es": "Soy de España.",
+        "fr": "Je viens d’Espagne.",
+        "tr": "İspanya’lıyım.",
+        "ro": "Sunt din Spania.",
+        "uz": "Men Ispaniyadanman.",
+        "hi": "मैं स्पेन से हूँ।",
+        "ar": "أنا من إسبانيا."
+      }
+    },
+    {
+      "hedgehog": "Ich komme aus Deutschland, aus Hamburg. Und wo wohnst du jetzt?",
+      "translation": {
+        "ru": "Я из Германии, из Гамбурга. А где ты сейчас живёшь?",
+        "uk": "Я з Німеччини, з Гамбурга. А де ти зараз живеш?",
+        "en": "I am from Germany, from Hamburg. And where do you live now?",
+        "pl": "Jestem z Niemiec, z Hamburga. A gdzie teraz mieszkasz?",
+        "es": "Soy de Alemania, de Hamburgo. ¿Y dónde vives ahora?",
+        "fr": "Je viens d’Allemagne, de Hambourg. Et où habites-tu maintenant ?",
+        "tr": "Ben Almanya’lıyım, Hamburg’dan. Peki şimdi nerede oturuyorsun?",
+        "ro": "Sunt din Germania, din Hamburg. Și unde locuiești acum?",
+        "uz": "Men Germaniyadanman, Gamburgdan. Hozir qayerda yashaysan?",
+        "hi": "मैं जर्मनी से हूँ, हैम्बर्ग से। और तुम अभी कहाँ रहते हो?",
+        "ar": "أنا من ألمانيا، من هامبورغ. وأين تسكن الآن؟"
+      },
+      "expect": "The student says where they live: Ich wohne in ... (any city).",
+      "example": "Ich wohne in Berlin.",
+      "exampleTranslation": {
+        "ru": "Я живу в Берлине.",
+        "uk": "Я живу в Берліні.",
+        "en": "I live in Berlin.",
+        "pl": "Mieszkam w Berlinie.",
+        "es": "Vivo en Berlín.",
+        "fr": "J’habite à Berlin.",
+        "tr": "Berlin’de oturuyorum.",
+        "ro": "Locuiesc în Berlin.",
+        "uz": "Men Berlinda yashayman.",
+        "hi": "मैं बर्लिन में रहता हूँ।",
+        "ar": "أسكن في برلين."
+      }
+    },
+    {
+      "hedgehog": "Ich bin Lehrerin. Und du? Bist du Student?",
+      "translation": {
+        "ru": "Я учительница. А ты? Ты студент?",
+        "uk": "Я вчителька. А ти? Ти студент?",
+        "en": "I’m a teacher. And you? Are you a student?",
+        "pl": "Jestem nauczycielką. A ty? Jesteś studentem?",
+        "es": "Soy profesora. ¿Y tú? ¿Eres estudiante?",
+        "fr": "Je suis professeure. Et toi ? Tu es étudiant ?",
+        "tr": "Ben öğretmenim. Ya sen? Öğrenci misin?",
+        "ro": "Eu sunt profesoară. Și tu? Ești student?",
+        "uz": "Men o‘qituvchiman. Sen-chi? Talabamisan?",
+        "hi": "मैं टीचर हूँ। और तुम? क्या तुम स्टूडेंट हो?",
+        "ar": "أنا معلمة. وأنت؟ هل أنت طالب؟"
+      },
+      "expect": "The student says ja or nein and names their job or says they are a student, for example Ja, ich bin Student, Nein, ich bin Koch or Ich bin Ärztin. Any job is fine, no article before the job.",
+      "example": "Nein, ich bin Koch.",
+      "exampleTranslation": {
+        "ru": "Нет, я повар.",
+        "uk": "Ні, я кухар.",
+        "en": "No, I’m a cook.",
+        "pl": "Nie, jestem kucharzem.",
+        "es": "No, soy cocinero.",
+        "fr": "Non, je suis cuisinier.",
+        "tr": "Hayır, ben aşçıyım.",
+        "ro": "Nu, sunt bucătar.",
+        "uz": "Yo‘q, men oshpazman.",
+        "hi": "नहीं, मैं कुक हूँ।",
+        "ar": "لا، أنا طباخ."
+      }
+    },
+    {
+      "hedgehog": "Das ist meine Familie. Meine Schwester ist Ärztin, mein Bruder ist Kellner. Und deine Familie?",
+      "translation": {
+        "ru": "Это моя семья. Моя сестра врач, мой брат официант. А твоя семья?",
+        "uk": "Це моя родина. Моя сестра лікарка, мій брат офіціант. А твоя родина?",
+        "en": "This is my family. My sister is a doctor, my brother is a waiter. And your family?",
+        "pl": "To moja rodzina. Moja siostra jest lekarką, mój brat jest kelnerem. A twoja rodzina?",
+        "es": "Esta es mi familia. Mi hermana es médica, mi hermano es camarero. ¿Y tu familia?",
+        "fr": "C’est ma famille. Ma sœur est médecin, mon frère est serveur. Et ta famille ?",
+        "tr": "Bu benim ailem. Kız kardeşim doktor, erkek kardeşim garson. Ya senin ailen?",
+        "ro": "Aceasta e familia mea. Sora mea e medic, fratele meu e chelner. Și familia ta?",
+        "uz": "Bu mening oilam. Singlim shifokor, akam ofitsiant. Sening oilang-chi?",
+        "hi": "यह मेरा परिवार है। मेरी बहन डॉक्टर है, मेरा भाई वेटर है। और तुम्हारा परिवार?",
+        "ar": "هذه عائلتي. أختي طبيبة، وأخي نادل. وعائلتك؟"
+      },
+      "expect": "The student says something about their family, for example Meine Familie wohnt in ..., Meine Mutter ist Lehrerin, Mein Vater ist Koch or Mein Bruder ist Student. One sentence is enough.",
+      "example": "Meine Familie wohnt in München. Meine Mutter ist Lehrerin.",
+      "exampleTranslation": {
+        "ru": "Моя семья живёт в Мюнхене. Моя мама учительница.",
+        "uk": "Моя родина живе в Мюнхені. Моя мама вчителька.",
+        "en": "My family lives in Munich. My mother is a teacher.",
+        "pl": "Moja rodzina mieszka w Monachium. Moja mama jest nauczycielką.",
+        "es": "Mi familia vive en Múnich. Mi madre es profesora.",
+        "fr": "Ma famille habite à Munich. Ma mère est professeure.",
+        "tr": "Ailem Münih’te yaşıyor. Annem öğretmen.",
+        "ro": "Familia mea locuiește în München. Mama mea e profesoară.",
+        "uz": "Oilam Myunxenda yashaydi. Onam o‘qituvchi.",
+        "hi": "मेरा परिवार म्यूनिख में रहता है। मेरी माँ टीचर हैं।",
+        "ar": "عائلتي تسكن في ميونخ. أمي معلمة."
+      }
+    },
+    {
+      "hedgehog": "Wie heißt deine Mutter?",
+      "translation": {
+        "ru": "Как зовут твою маму?",
+        "uk": "Як звати твою маму?",
+        "en": "What is your mother’s name?",
+        "pl": "Jak ma na imię twoja mama?",
+        "es": "¿Cómo se llama tu madre?",
+        "fr": "Comment s’appelle ta mère ?",
+        "tr": "Annenin adı ne?",
+        "ro": "Cum o cheamă pe mama ta?",
+        "uz": "Onangning ismi nima?",
+        "hi": "तुम्हारी माँ का नाम क्या है?",
+        "ar": "ما اسم أمك؟"
+      },
+      "expect": "The student says their mother’s name: Sie heißt ... or Meine Mutter heißt ... A name alone is also fine.",
+      "example": "Sie heißt Maria.",
+      "exampleTranslation": {
+        "ru": "Её зовут Мария.",
+        "uk": "Її звати Марія.",
+        "en": "Her name is Maria.",
+        "pl": "Ma na imię Maria.",
+        "es": "Se llama María.",
+        "fr": "Elle s’appelle Maria.",
+        "tr": "Onun adı Maria.",
+        "ro": "O cheamă Maria.",
+        "uz": "Uning ismi Mariya.",
+        "hi": "उनका नाम मारिया है।",
+        "ar": "اسمها ماريا."
+      }
+    },
+    {
+      "hedgehog": "Und wo wohnt sie?",
+      "translation": {
+        "ru": "А где она живёт?",
+        "uk": "А де вона живе?",
+        "en": "And where does she live?",
+        "pl": "A gdzie ona mieszka?",
+        "es": "¿Y dónde vive ella?",
+        "fr": "Et où habite-t-elle ?",
+        "tr": "Peki o nerede oturuyor?",
+        "ro": "Și unde locuiește ea?",
+        "uz": "U qayerda yashaydi?",
+        "hi": "और वे कहाँ रहती हैं?",
+        "ar": "وأين تسكن؟"
+      },
+      "expect": "The student says where their mother lives: Sie wohnt in ... or Meine Mutter wohnt in ...",
+      "example": "Sie wohnt in Madrid.",
+      "exampleTranslation": {
+        "ru": "Она живёт в Мадриде.",
+        "uk": "Вона живе в Мадриді.",
+        "en": "She lives in Madrid.",
+        "pl": "Mieszka w Madrycie.",
+        "es": "Vive en Madrid.",
+        "fr": "Elle habite à Madrid.",
+        "tr": "Madrid’de oturuyor.",
+        "ro": "Locuiește în Madrid.",
+        "uz": "U Madridda yashaydi.",
+        "hi": "वे मैड्रिड में रहती हैं।",
+        "ar": "تسكن في مدريد."
+      }
+    },
+    {
+      "hedgehog": "Ist deine Mutter Lehrerin?",
+      "translation": {
+        "ru": "Твоя мама учительница?",
+        "uk": "Твоя мама вчителька?",
+        "en": "Is your mother a teacher?",
+        "pl": "Czy twoja mama jest nauczycielką?",
+        "es": "¿Tu madre es profesora?",
+        "fr": "Ta mère est professeure ?",
+        "tr": "Annen öğretmen mi?",
+        "ro": "Mama ta e profesoară?",
+        "uz": "Onang o‘qituvchimi?",
+        "hi": "क्या तुम्हारी माँ टीचर हैं?",
+        "ar": "هل أمك معلمة؟"
+      },
+      "expect": "The student answers about their mother’s job: Ja, sie ist Lehrerin. or Nein, sie ist Ärztin / Köchin / Kellnerin. Ja or Nein with the job is enough.",
+      "example": "Nein, sie ist Ärztin.",
+      "exampleTranslation": {
+        "ru": "Нет, она врач.",
+        "uk": "Ні, вона лікарка.",
+        "en": "No, she is a doctor.",
+        "pl": "Nie, jest lekarką.",
+        "es": "No, es médica.",
+        "fr": "Non, elle est médecin.",
+        "tr": "Hayır, doktor.",
+        "ro": "Nu, e medic.",
+        "uz": "Yo‘q, u shifokor.",
+        "hi": "नहीं, वे डॉक्टर हैं।",
+        "ar": "لا، هي طبيبة."
+      }
+    },
+    {
+      "hedgehog": "Ich möchte einen Kaffee. Und du? Kaffee, Tee oder Wasser?",
+      "translation": {
+        "ru": "Я хочу кофе. А ты? Кофе, чай или воду?",
+        "uk": "Я хочу каву. А ти? Каву, чай чи воду?",
+        "en": "I would like a coffee. And you? Coffee, tea or water?",
+        "pl": "Chcę kawę. A ty? Kawę, herbatę czy wodę?",
+        "es": "Quiero un café. ¿Y tú? ¿Café, té o agua?",
+        "fr": "Je voudrais un café. Et toi ? Café, thé ou eau ?",
+        "tr": "Kahve istiyorum. Ya sen? Kahve, çay mı su mu?",
+        "ro": "Aș vrea o cafea. Și tu? Cafea, ceai sau apă?",
+        "uz": "Men qahva xohlayman. Sen-chi? Qahva, choy yoki suv?",
+        "hi": "मुझे कॉफ़ी चाहिए। और तुम? कॉफ़ी, चाय या पानी?",
+        "ar": "أريد قهوة. وأنت؟ قهوة أم شاي أم ماء؟"
+      },
+      "expect": "The student orders a drink: Ich möchte einen Tee, Einen Kaffee, bitte, Wasser, bitte, Tee mit Milch and so on. Naming a drink with bitte is enough.",
+      "example": "Ich möchte einen Tee, bitte.",
+      "exampleTranslation": {
+        "ru": "Я хочу чай, пожалуйста.",
+        "uk": "Я хочу чай, будь ласка.",
+        "en": "I would like a tea, please.",
+        "pl": "Poproszę herbatę.",
+        "es": "Quiero un té, por favor.",
+        "fr": "Je voudrais un thé, s’il te plaît.",
+        "tr": "Bir çay istiyorum, lütfen.",
+        "ro": "Aș vrea un ceai, te rog.",
+        "uz": "Men choy xohlayman, iltimos.",
+        "hi": "मुझे चाय चाहिए, कृपया।",
+        "ar": "أريد شايًا من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Mit Milch?",
+      "translation": {
+        "ru": "С молоком?",
+        "uk": "З молоком?",
+        "en": "With milk?",
+        "pl": "Z mlekiem?",
+        "es": "¿Con leche?",
+        "fr": "Avec du lait ?",
+        "tr": "Sütlü mü?",
+        "ro": "Cu lapte?",
+        "uz": "Sut bilanmi?",
+        "hi": "दूध के साथ?",
+        "ar": "بالحليب؟"
+      },
+      "expect": "The student says yes or no: Ja, bitte! / Ja, mit Milch, bitte. / Nein, danke.",
+      "example": "Nein, danke.",
+      "exampleTranslation": {
+        "ru": "Нет, спасибо.",
+        "uk": "Ні, дякую.",
+        "en": "No, thank you.",
+        "pl": "Nie, dziękuję.",
+        "es": "No, gracias.",
+        "fr": "Non, merci.",
+        "tr": "Hayır, teşekkürler.",
+        "ro": "Nu, mulțumesc.",
+        "uz": "Yo‘q, rahmat.",
+        "hi": "नहीं, धन्यवाद।",
+        "ar": "لا، شكرًا."
+      }
+    },
+    {
+      "hedgehog": "Der Kaffee kostet drei Euro, der Tee kostet fünf Euro. Was kostet das?",
+      "translation": {
+        "ru": "Кофе стоит три евро, чай стоит пять евро. Сколько это стоит?",
+        "uk": "Кава коштує три євро, чай коштує п’ять євро. Скільки це коштує?",
+        "en": "The coffee costs three euros, the tea costs five euros. How much is that?",
+        "pl": "Kawa kosztuje trzy euro, herbata pięć euro. Ile to kosztuje?",
+        "es": "El café cuesta tres euros, el té cuesta cinco euros. ¿Cuánto es?",
+        "fr": "Le café coûte trois euros, le thé coûte cinq euros. Ça fait combien ?",
+        "tr": "Kahve üç euro, çay beş euro. Toplam ne kadar?",
+        "ro": "Cafeaua costă trei euro, ceaiul costă cinci euro. Cât costă?",
+        "uz": "Qahva uch yevro, choy besh yevro. Hammasi qancha?",
+        "hi": "कॉफ़ी तीन यूरो की है, चाय पाँच यूरो की। कुल कितना हुआ?",
+        "ar": "القهوة بثلاثة يوروهات، والشاي بخمسة يوروهات. كم المجموع؟"
+      },
+      "expect": "The student adds the prices and says the total: Das kostet acht Euro. or Acht Euro. The number must be acht (8); a different number is a mistake.",
+      "example": "Das kostet acht Euro.",
+      "exampleTranslation": {
+        "ru": "Это стоит восемь евро.",
+        "uk": "Це коштує вісім євро.",
+        "en": "That costs eight euros.",
+        "pl": "To kosztuje osiem euro.",
+        "es": "Son ocho euros.",
+        "fr": "Ça fait huit euros.",
+        "tr": "Sekiz euro tutuyor.",
+        "ro": "Costă opt euro.",
+        "uz": "Sakkiz yevro bo‘ladi.",
+        "hi": "आठ यूरो हुए।",
+        "ar": "المجموع ثمانية يوروهات."
+      }
+    },
+    {
+      "hedgehog": "Die Rechnung, bitte! Bar oder mit Karte?",
+      "translation": {
+        "ru": "Счёт, пожалуйста! Наличными или картой?",
+        "uk": "Рахунок, будь ласка! Готівкою чи карткою?",
+        "en": "The bill, please! Cash or card?",
+        "pl": "Rachunek, proszę! Gotówką czy kartą?",
+        "es": "¡La cuenta, por favor! ¿En efectivo o con tarjeta?",
+        "fr": "L’addition, s’il vous plaît ! En espèces ou par carte ?",
+        "tr": "Hesap, lütfen! Nakit mi, kart mı?",
+        "ro": "Nota, vă rog! Cash sau cu cardul?",
+        "uz": "Hisob, iltimos! Naqdmi yoki karta bilanmi?",
+        "hi": "बिल, कृपया! कैश या कार्ड?",
+        "ar": "الحساب من فضلك! نقدًا أم بالبطاقة؟"
+      },
+      "expect": "The student chooses how to pay, for example Mit Karte, bitte, Bar, bitte or Bar. A short answer is fine.",
+      "example": "Mit Karte, bitte.",
+      "exampleTranslation": {
+        "ru": "Картой, пожалуйста.",
+        "uk": "Карткою, будь ласка.",
+        "en": "By card, please.",
+        "pl": "Kartą, proszę.",
+        "es": "Con tarjeta, por favor.",
+        "fr": "Par carte, s’il vous plaît.",
+        "tr": "Kartla, lütfen.",
+        "ro": "Cu cardul, vă rog.",
+        "uz": "Karta bilan, iltimos.",
+        "hi": "कार्ड से, कृपया।",
+        "ar": "بالبطاقة من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Meine Telefonnummer ist null, eins, sieben, fünf, zwei. Und wie ist deine Telefonnummer?",
+      "translation": {
+        "ru": "Мой номер телефона: ноль, один, семь, пять, два. А какой у тебя номер телефона?",
+        "uk": "Мій номер телефону: нуль, один, сім, п’ять, два. А який у тебе номер телефону?",
+        "en": "My phone number is zero, one, seven, five, two. And what is your phone number?",
+        "pl": "Mój numer telefonu to zero, jeden, siedem, pięć, dwa. A jaki jest twój numer telefonu?",
+        "es": "Mi número de teléfono es cero, uno, siete, cinco, dos. ¿Y cuál es tu número de teléfono?",
+        "fr": "Mon numéro de téléphone est zéro, un, sept, cinq, deux. Et quel est ton numéro ?",
+        "tr": "Telefon numaram sıfır, bir, yedi, beş, iki. Peki senin telefon numaran ne?",
+        "ro": "Numărul meu de telefon este zero, unu, șapte, cinci, doi. Și care e numărul tău?",
+        "uz": "Mening telefon raqamim nol, bir, yetti, besh, ikki. Seningniki qanday?",
+        "hi": "मेरा फ़ोन नंबर है शून्य, एक, सात, पाँच, दो। और तुम्हारा फ़ोन नंबर क्या है?",
+        "ar": "رقم هاتفي صفر، واحد، سبعة، خمسة، اثنان. وما رقم هاتفك؟"
+      },
+      "expect": "The student says a phone number in German digits, any digits are fine (it does not have to be real): Meine Telefonnummer ist null, drei, ... Saying only the digits is also fine. Judge only whether the German numbers are said correctly.",
+      "example": "Meine Telefonnummer ist null, drei, neun, vier, sechs.",
+      "exampleTranslation": {
+        "ru": "Мой номер телефона: ноль, три, девять, четыре, шесть.",
+        "uk": "Мій номер телефону: нуль, три, дев’ять, чотири, шість.",
+        "en": "My phone number is zero, three, nine, four, six.",
+        "pl": "Mój numer telefonu to zero, trzy, dziewięć, cztery, sześć.",
+        "es": "Mi número de teléfono es cero, tres, nueve, cuatro, seis.",
+        "fr": "Mon numéro de téléphone est zéro, trois, neuf, quatre, six.",
+        "tr": "Telefon numaram sıfır, üç, dokuz, dört, altı.",
+        "ro": "Numărul meu de telefon este zero, trei, nouă, patru, șase.",
+        "uz": "Mening telefon raqamim nol, uch, to‘qqiz, to‘rt, olti.",
+        "hi": "मेरा फ़ोन नंबर है शून्य, तीन, नौ, चार, छह।",
+        "ar": "رقم هاتفي صفر، ثلاثة، تسعة، أربعة، ستة."
+      }
+    },
+    {
+      "hedgehog": "Danke! Tschüss!",
+      "translation": {
+        "ru": "Спасибо! Пока!",
+        "uk": "Дякую! Бувай!",
+        "en": "Thank you! Bye!",
+        "pl": "Dziękuję! Cześć!",
+        "es": "¡Gracias! ¡Adiós!",
+        "fr": "Merci ! Salut !",
+        "tr": "Teşekkürler! Hoşça kal!",
+        "ro": "Mulțumesc! Pa!",
+        "uz": "Rahmat! Xayr!",
+        "hi": "धन्यवाद! बाय!",
+        "ar": "شكرًا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Auf Wiedersehen! / Danke, tschüss!",
+      "example": "Tschüss!",
+      "exampleTranslation": {
+        "ru": "Пока!",
+        "uk": "Бувай!",
+        "en": "Bye!",
+        "pl": "Cześć!",
+        "es": "¡Adiós!",
+        "fr": "Salut !",
+        "tr": "Hoşça kal!",
+        "ro": "Pa!",
+        "uz": "Xayr!",
+        "hi": "बाय!",
+        "ar": "مع السلامة!"
+      }
+    }
+  ]
+}

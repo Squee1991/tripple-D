@@ -199,13 +199,7 @@ export const userAuthStore = defineStore('auth', () => {
         claimedBonuses.value = data.claimedBonuses || [];
 
         if (data.points !== undefined) langStore.points = data.points;
-        if (data.exp !== undefined) langStore.exp = data.exp;
         if (data.totalEarnedPoints !== undefined) langStore.totalEarnedPoints = data.totalEarnedPoints;
-        if (data.isLeveling !== undefined) langStore.isLeveling = data.isLeveling;
-        if (langStore.isLeveling === 0 && langStore.totalEarnedPoints >= 100) {
-            langStore.isLeveling = Math.floor(langStore.totalEarnedPoints / 100);
-            langStore.exp = langStore.totalEarnedPoints % 100;
-        }
         premiumDiscount.value = {
             sale_3: data.sale_3 || false,
             sale_5: data.sale_5 || false,

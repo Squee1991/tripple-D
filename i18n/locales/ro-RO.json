@@ -13542,14 +13542,9 @@
     "levelB1": "Intermediar",
     "title": "Harta ținuturilor lingvistice",
     "access": "Acces deschis",
-    "accessWithLevel": "Acces de la nivelul",
     "landLockTitle": "Indisponibil",
-    "landLockHint": "Deblochează-l într-unul din aceste moduri",
-    "landLockLevel": "Ajunge la nivelul {level}",
-    "landLockLevelNow": "Acum ai nivelul {level}",
     "landLockPrev": "Termină ținutul „{land}”",
     "landLockPrevNow": "Misiuni terminate: {done} din {total}",
-    "landLockOr": "sau",
     "choose": "Alege"
   },
   "locationNames": {
@@ -13926,8 +13921,6 @@
     "articlusDescription": "Premiu obținut pentru realizarea din categoria Generale: „Epuizarea rezervelor”",
     "registerAchievement": "Insigna de participant",
     "registerAchievementDescription": "Premiu obținut pentru realizarea din categoria Generale: „Primul pas”",
-    "level10": "Cupa cu aripi",
-    "level10Description": "Premiu obținut pentru realizarea din categoria Realizări Speciale: „Deasupra cerului”",
     "oneYearVeteran": "Medalia de veteran",
     "oneYearVeteranDescription": "Premiu obținut pentru realizarea din categoria Realizări Speciale: „Veteran”",
     "wrong100Answers": "Talismanul răbdării",
@@ -17582,9 +17575,6 @@
     "generalLabel": "Realizări generale",
     "generalFirstLabel": "O mie de articole",
     "generalFirstText": "Adună 1000 de articole pentru finalizarea sarcinilor în Practica Articolelor",
-    "generalSecondLabel": "Mai sus de cer",
-    "generalSecondText": "Atinge nivelul douăzeci.",
-    "generalSecondAward": "Recompensă: Cupa cu aripi",
     "generalThirdLabel": "Să ai o sută de articluși... și prieteni la fel",
     "generalThirdText": "Obține 100 de articluși.",
     "generalFourthLabel": "Veteran",
@@ -17668,8 +17658,6 @@
     "edgeText": "Fă un streak de 50 de cuvinte în modul dificil. Cronometrul nu trebuie să scadă sub 2 secunde.",
     "firstArtiklusLabel": "Prima monedă",
     "firstArtiklusText": "Obține primul tău Articluș!",
-    "horizontLabel": "Orizont Nou",
-    "horizontText": "Acumulează experiență pentru a atinge nivelul 2 completând sarcini în Practica Articolelor",
     "polyglotLabel": "Poliglot Începător",
     "polyglotText": "Învață 50 de cuvinte în toate modurile în Practica Articolelor",
     "magisterLabel": "Magistru al Cuvintelor",
@@ -21347,5 +21335,28 @@
     "ok": "Am înțeles",
     "needDoors": "deschide ferestruici din calendar: {count}",
     "doorsProgress": "Ferestruici din calendar: {done} din {need}"
+  },
+  "continueQuest": {
+    "title": "Continuă",
+    "quest": "Misiunea {number} din {total}"
+  },
+  "hedgehogDialogue": {
+    "title": "Exersarea vorbirii",
+    "yourAnswer": "Răspunsul tău",
+    "locked": "Termină ținutul ca să deblochezi conversația",
+    "speaking": "Ascultă",
+    "intro": "Vorbește în germană despre tot ce ai învățat în acest ținut",
+    "start": "Începe",
+    "tapToTalk": "Apasă și vorbește",
+    "listening": "Ascult…",
+    "thinking": "Verific…",
+    "hint": "Indiciu",
+    "replay": "Ascultă din nou",
+    "error": "Nu s-a auzit bine. Mai încearcă o dată.",
+    "finishTitle": "Discuție încheiată!",
+    "finishScore": "Răspunsuri corecte: {correct} din {total}",
+    "backToLand": "Înapoi la ținut",
+    "again": "Vorbește din nou",
+    "talk": "Vorbește"
   }
 }

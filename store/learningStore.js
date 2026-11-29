@@ -1,6 +1,6 @@
 import {defineStore} from 'pinia'
 import {ref, computed} from 'vue'
-import {doc, setDoc, getDoc, getFirestore, updateDoc, runTransaction} from 'firebase/firestore'
+import {doc, setDoc, getDoc, getFirestore, runTransaction} from 'firebase/firestore'
 import {getAuth, onAuthStateChanged} from 'firebase/auth'
 import {dailyStore} from './dailyStore.js'
 import {
@@ -28,8 +28,6 @@ export const userlangStore = defineStore('learning', () => {
 	const articlesSpentForAchievement = ref(0)
 	const currentIndex = ref(0)
 	const currentModeIndex = ref(0)
-	const exp = ref(0)
-	const isLeveling = ref(0)
 	const isLoaded = ref(false)
 	// Чей прогресс сейчас в памяти. Сохраняем только в документ этого же пользователя
 	const loadedUid = ref(null)
@@ -72,11 +70,8 @@ export const userlangStore = defineStore('learning', () => {
 			if (modeKey !== 'wordTranslate') {
 				points.value++
 				totalEarnedPoints.value++
-				exp.value++
-				handleLeveling()
 				try {
 					daily.addPoints(1)
-					daily.addExp(1)
 				} catch {}
 			}
 			try {
@@ -158,14 +153,6 @@ export const userlangStore = defineStore('learning', () => {
 		currentIndex.value = 0
 		currentModeIndex.value = 0
 		// await saveToFirebase()
-	}
-
-	const handleLeveling = () => {
-		const LEVEL_UP_XP = 100
-		while (exp.value >= LEVEL_UP_XP) {
-			isLeveling.value++
-			exp.value -= LEVEL_UP_XP
-		}
 	}
 
 	const setSelectedTopics = async (topics) => {
@@ -292,11 +279,8 @@ export const userlangStore = defineStore('learning', () => {
 	const rewardCorrectAnswer = (taskType) => {
 		points.value++
 		totalEarnedPoints.value++
-		exp.value++
-		handleLeveling()
 		try {
 			daily.addPoints(1)
-			daily.addExp(1)
 			if (taskType === 'wordArticle') daily.addWordArticle(1)
 			if (taskType === 'plural') daily.addPlural(1)
 			if (taskType === 'audio') daily.addAudioArticle(1)
@@ -387,18 +371,6 @@ export const userlangStore = defineStore('learning', () => {
 		const localLearnedWords = isSameUser ? learnedWords.value : []
 		if (docSnap.exists()) {
 			const data = docSnap.data()
-			if (!data.expRecovered && data.questProgress) {
-				let totalRecoveredExp = 0;
-				for (const key in data.questProgress) {
-					if (data.questProgress[key].completed === true) {
-						totalRecoveredExp += 10;
-					}
-				}
-				if (totalRecoveredExp > 0) {
-					data.exp = (data.exp || 0) + totalRecoveredExp;
-					await updateDoc(userDoc, { exp: data.exp, expRecovered: true });
-				}
-			}
 			words.value = mergeWordLists(data.words || [], localWords)
 			learnedWords.value = mergeLearnedWords(data.learnedWords || [], localLearnedWords)
 			wrongAnswers.value = data.wrongAnswers || []
@@ -407,8 +379,6 @@ export const userlangStore = defineStore('learning', () => {
 			totalEarnedPoints.value = data.totalEarnedPoints || 0
 			articlesSpentForAchievement.value = data.articlesSpentForAchievement || 0
 			points.value = data.points || 0
-			exp.value = data.exp || 0
-			isLeveling.value = data.isLeveling ?? 0
 			currentIndex.value = data.currentIndex || 0
 			currentModeIndex.value = data.currentModeIndex || 0
 			gotPremiumBonus.value = data.gotPremiumBonus || false
@@ -423,11 +393,8 @@ export const userlangStore = defineStore('learning', () => {
 
 		loadedUid.value = user.uid
 		isLoaded.value = true
-		const prevExp = exp.value
-		const prevLvl = isLeveling.value
-		handleLeveling()
 		const isMigrated = migrateToWordLevels()
-		if (isMigrated || exp.value !== prevExp || isLeveling.value !== prevLvl) {
+		if (isMigrated) {
 			await saveToFirebase()
 		}
 	}
@@ -499,8 +466,6 @@ export const userlangStore = defineStore('learning', () => {
 			points: points.value,
 			totalEarnedPoints: totalEarnedPoints.value,
 			articlesSpentForAchievement: articlesSpentForAchievement.value,
-			exp: exp.value,
-			isLeveling: isLeveling.value,
 			currentIndex: currentIndex.value,
 			currentModeIndex: currentModeIndex.value,
 			gotPremiumBonus: gotPremiumBonus.value,
@@ -525,10 +490,8 @@ export const userlangStore = defineStore('learning', () => {
 		selectedTopics.value = []
 		selectedWords.value = []
 		points.value = 0
-		exp.value = 0
 		totalEarnedPoints.value = 0
 		articlesSpentForAchievement.value = 0
-		isLeveling.value = 0
 		currentIndex.value = 0
 		currentModeIndex.value = 0
 		bestStreakAnyMode.value = 0
@@ -544,16 +507,13 @@ export const userlangStore = defineStore('learning', () => {
 		selectedTopics,
 		selectedWords,
 		points,
-		exp,
 		totalEarnedPoints,
-		isLeveling,
 		currentIndex,
 		currentModeIndex,
 		topicStats,
 		articlesSpentForAchievement,
 		isLoaded,
 		learningLang,
-		handleLeveling,
 		markProgress,
 		markAsLearned,
 		setSelectedTopics,

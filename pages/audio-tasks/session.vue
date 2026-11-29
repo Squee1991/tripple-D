@@ -427,8 +427,6 @@ const finishAndSave = async () => {
   await store.saveTopicProgress(currentTopic.value.id, finalTaskResults)
 
   if (isSessionPassed) {
-    langStore.exp += 5
-    langStore.handleLeveling()
     await langStore.addPoints(5)
     playLevelCompleted()
   }

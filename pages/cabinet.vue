@@ -89,21 +89,10 @@
                         </div>
                         <div class="user-info-container">
                           <div class="user__name">{{ authStore.name }}</div>
-                          <div v-if="learningStore" class="top-panel-layout">
-                            <div class="custom-progress">
-                              <div class="progress_exp-bar">
-                                <div class="progress__bar" :style="{ width: `${learningStore.exp}%` }">
-                                  <div class="glare"></div>
-                                </div>
-                              </div>
-                              <div class="progress-circle">
-                                {{ learningStore.exp }} / 100
-                              </div>
-                            </div>
-                            <div class="level-display">
-                              <span class="level-value">{{ learningStore.isLeveling || '0' }}</span>
-                            </div>
-                          </div>
+                          <!-- где игрок в курсе: уровень немецкого -->
+                          <span class="user-course" :style="{ '--course-color': courseInfo.color }">
+                            {{ courseInfo.level }} · {{ t(`locationsMenu.level${courseInfo.level}`) }}
+                          </span>
                         </div>
                       </div>
                       <div class="account-tabs">
@@ -301,6 +290,11 @@ import {userlangStore} from '../store/learningStore.js'
 import {useAchievementStore} from '../store/achievementStore.js'
 import {useEventSessionStore} from '~/store/eventsStore.js'
 import {AWARDS} from '~/utils/awards'
+import {userChainStore} from '~/store/chainStore.js'
+import {regions} from '~/utils/regions.js'
+import {levelOfCategory, visibleRegionCategories} from '~/utils/germanLevel.js'
+import {landsWithProgress} from '~/utils/landProgress.js'
+import {LEVEL_COLORS} from '~/utils/guideMenu.js'
 
 import {
   MAIN_NAV_ITEMS,
@@ -318,6 +312,18 @@ const authStore = userAuthStore()
 const learningStore = userlangStore()
 const achievementStore = useAchievementStore()
 const eventStore = useEventSessionStore()
+const chainStore = userChainStore()
+
+// Уровень курса, где сейчас игрок: раздел самой дальней земли с прогрессом
+// (без прогресса выбранный уровень немецкого)
+const courseInfo = computed(() => {
+  const played = landsWithProgress(chainStore.questProgress)
+  let level = authStore.germanLevel || 'A1'
+  for (const key of visibleRegionCategories(authStore.germanLevel)) {
+    if ((regions[key] || []).some(r => played.has(r.id))) level = levelOfCategory(key) || level
+  }
+  return {level, color: LEVEL_COLORS[level]}
+})
 
 const MAIN_TAB_KEY = 'cabinet_active_main_tab'
 const ACC_TAB_KEY = 'cabinet_active_acc_tab'
@@ -1084,6 +1090,19 @@ onMounted(async () => {
   gap: 5px;
   margin-left: 20px;
   flex: 1;
+  min-width: 0;
+}
+
+/* уровень немецкого под именем */
+.user-course {
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 10px;
+  background: var(--course-color);
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--course-color) 70%, #000);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 900;
 }
 
 .no-transition {
@@ -1095,77 +1114,6 @@ onMounted(async () => {
   .tab__component-wrapper {
     padding: 16px;
   }
-}
-
-.top-panel-layout {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  gap: 8px;
-}
-
-.custom-progress {
-  position: relative;
-  width: 100%;
-}
-
-.custom-progress .progress_exp-bar {
-  height: 27px;
-}
-
-.progress-circle {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  padding: 4px 12px;
-  font-size: 13px;
-  font-weight: 800;
-  color: #313030;
-  white-space: nowrap;
-  z-index: 2;
-}
-
-.level-display {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.level-value {
-  background: #8868db;
-  border: none;
-  border-radius: 10px;
-  padding: 4px 12px;
-  color: white;
-  font-size: 20px;
-  font-weight: 700;
-}
-
-.progress_exp-bar {
-  flex: 1;
-  height: 25px;
-  background: #e8eae5;
-  border-radius: 20px;
-  overflow: hidden;
-}
-
-.progress__bar {
-  height: 100%;
-  background-color: #10b981;
-  border-radius: 8px;
-  transition: width 0.4s ease-out;
-  position: relative;
-}
-
-.glare {
-  background: rgba(255, 255, 255, 0.5);
-  position: absolute;
-  top: 3px;
-  left: 8px;
-  right: 8px;
-  height: 4px;
-  border-radius: 4px;
 }
 
 .effect-unicorn {

@@ -90,16 +90,6 @@ export const cpecialGroupAchievment = [
 		title: 'specialCategory.generalLabel',
 		achievements: [
 			{
-				id: "level10",
-				type: "level",
-				name: "specialCategory.generalSecondLabel",
-				description: "specialCategory.generalSecondText",
-				icon: "⬆️",
-				awards: "specialCategory.generalSecondAward",
-				currentProgress: 0,
-				targetProgress: 20
-			},
-			{
 				id: "iAmGroot",
 				name: "specialCategory.specialGrotText",
 				description: "specialCategory.specialGrotLabel",
