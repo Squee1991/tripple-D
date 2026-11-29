@@ -17,6 +17,10 @@ const firebaseConfig = {
 let adminConfig = undefined
 const rawJson = process.env.GOOGLE_APPLICATION_CREDENTIALS_JSON || env.GOOGLE_APPLICATION_CREDENTIALS_JSON
 
+if (!process.env.GOOGLE_APPLICATION_CREDENTIALS && typeof rawJson === 'string' && rawJson.trim().startsWith('{')) {
+	process.env.GOOGLE_APPLICATION_CREDENTIALS = rawJson.trim()
+}
+
 if (rawJson) {
 	try {
 		const parsed = typeof rawJson === 'string' ? JSON.parse(rawJson) : rawJson
