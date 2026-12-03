@@ -21352,6 +21352,7 @@
     "thinking": "Comprobando…",
     "hint": "Pista",
     "replay": "Escuchar otra vez",
+    "tooShort": "No se oye nada. Pulsa, di tu respuesta y pulsa otra vez",
     "error": "No se ha entendido. Inténtalo de nuevo.",
     "finishTitle": "¡Charla terminada!",
     "finishScore": "Respuestas correctas: {correct} de {total}",

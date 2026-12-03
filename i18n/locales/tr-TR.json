@@ -21353,6 +21353,7 @@
     "thinking": "Kontrol ediliyor…",
     "hint": "İpucu",
     "replay": "Tekrar dinle",
+    "tooShort": "Hiçbir şey duyulmadı. Dokun, cevabını söyle ve tekrar dokun",
     "error": "Anlaşılamadı. Tekrar dene.",
     "finishTitle": "Sohbet bitti!",
     "finishScore": "Doğru cevaplar: {correct}/{total}",

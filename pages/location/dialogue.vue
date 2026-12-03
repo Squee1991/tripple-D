@@ -107,8 +107,8 @@
       </div>
 
       <div v-if="isHintOpen && currentLine" class="hint">
-        <span class="hint__de">{{ currentLine.example }}</span>
-        <span class="hint__tr">{{ currentLine.exampleTranslation[language] }}</span>
+        <span class="hint__de">{{ repeatTarget || currentLine.example }}</span>
+        <span v-if="!repeatTarget" class="hint__tr">{{ currentLine.exampleTranslation[language] }}</span>
       </div>
 
       <p v-if="errorText" class="dialogue__error">{{ errorText }}</p>
@@ -169,10 +169,14 @@ const messages = ref([])
 const chat = ref(null)
 const lineIndex = ref(0)
 const attempts = ref(0)
+const repeatTarget = ref('')
 const correctCount = ref(0)
 const isHintOpen = ref(false)
 const errorText = ref('')
 let messageId = 0
+
+const MAX_ATTEMPTS = 3
+const MIN_RECORDING_MS = 800
 
 const regionId = computed(() => String(route.query.region || ''))
 const region = computed(() => Object.values(regions).flat().find(item => item.id === regionId.value))
@@ -213,12 +217,13 @@ const addMessage = (message) => {
   scrollDown()
 }
 
-const partnerSays = async (reaction) => {
+const partnerSays = async ({ say = '', sayTranslation = '', withQuestion = true } = {}) => {
   phase.value = 'partner'
   isHintOpen.value = false
   const line = currentLine.value
-  const text = reaction ? `${reaction} ${line.hedgehog}` : line.hedgehog
-  addMessage({ from: 'partner', text, translation: line.translation[language.value] })
+  const text = [say, withQuestion ? line.hedgehog : ''].filter(Boolean).join(' ')
+  const translation = [sayTranslation, withQuestion ? line.translation[language.value] : ''].filter(Boolean).join(' ')
+  addMessage({ from: 'partner', text, translation })
   await voice.speak(text)
   phase.value = 'user'
 }
@@ -235,23 +240,29 @@ const startDialogue = async () => {
   messages.value = []
   lineIndex.value = 0
   attempts.value = 0
+  repeatTarget.value = ''
   correctCount.value = 0
   errorText.value = ''
-  await partnerSays('')
+  await partnerSays()
 }
 
 const finishDialogue = async () => {
   phase.value = 'finished'
+  correctCount.value = Math.min(correctCount.value, script.value.lines.length)
   await dialogueStore.saveResult(regionId.value, correctCount.value, script.value.lines.length)
 }
 
 const checkAnswer = async (recording) => {
   const hedgehogDialogue = httpsCallable(getFunctions(undefined, 'us-central1'), 'hedgehogDialogue')
+  const nextLine = script.value.lines[lineIndex.value + 1]
   const response = await hedgehogDialogue({
     audioBase64: recording.audioBase64,
     mimeType: recording.mimeType,
     question: currentLine.value.hedgehog,
     expect: currentLine.value.expect,
+    nextQuestion: nextLine?.hedgehog || '',
+    nextExpect: nextLine?.expect || '',
+    repeatTarget: repeatTarget.value,
     level: script.value.level,
     context: script.value.context,
     userLocale: language.value
@@ -260,33 +271,58 @@ const checkAnswer = async (recording) => {
   return response.data
 }
 
-const handleAnswer = async (result) => {
-  const isCorrect = result.correct && result.fits
-  addMessage({
-    from: 'me',
-    heard: result.heard || '…',
-    correction: result.correct ? '' : result.correction,
-    feedback: result.feedback,
-    correct: isCorrect
-  })
-
-  if (!result.fits) {
-    attempts.value += 1
-    vibrateError()
-    await partnerSays(result.reaction)
-    return
-  }
-
-  if (result.correct && attempts.value === 0) correctCount.value += 1
+const moveOn = async (step, result) => {
   attempts.value = 0
-
-  const isLastLine = lineIndex.value === script.value.lines.length - 1
-  if (isLastLine) {
+  repeatTarget.value = ''
+  const nextIndex = lineIndex.value + step
+  if (nextIndex >= script.value.lines.length) {
     await finishDialogue()
     return
   }
-  lineIndex.value += 1
-  await partnerSays(result.reaction)
+  lineIndex.value = nextIndex
+  await partnerSays({ say: result.say, sayTranslation: result.sayTranslation })
+}
+
+const stayOnLine = async (result) => {
+  attempts.value += 1
+  vibrateError()
+  if (attempts.value >= MAX_ATTEMPTS) {
+    await moveOn(1, { say: '', sayTranslation: '' })
+    return
+  }
+  await partnerSays({ say: result.say, sayTranslation: result.sayTranslation, withQuestion: false })
+}
+
+const handleAnswer = async (result) => {
+  addMessage({
+    from: 'me',
+    heard: result.heard || '…',
+    correction: result.correction,
+    feedback: result.feedback,
+    correct: result.correct
+  })
+
+  if (repeatTarget.value) {
+    if (result.fits) await moveOn(1, result)
+    else await stayOnLine(result)
+    return
+  }
+
+  if (result.action === 'next' || result.action === 'skip') {
+    const step = result.action === 'skip' ? 2 : 1
+    if (attempts.value === 0) correctCount.value += step
+    await moveOn(step, result)
+    return
+  }
+
+  if (result.action === 'retry' && result.correction) {
+    repeatTarget.value = result.correction
+    attempts.value += 1
+    await partnerSays({ say: result.say, sayTranslation: result.sayTranslation, withQuestion: false })
+    return
+  }
+
+  await stayOnLine(result)
 }
 
 const talk = async () => {
@@ -311,6 +347,10 @@ const talk = async () => {
     return
   }
   if (!recording) return
+  if (recording.durationMs < MIN_RECORDING_MS) {
+    errorText.value = t('hedgehogDialogue.tooShort')
+    return
+  }
 
   phase.value = 'thinking'
   scrollDown()
@@ -358,13 +398,14 @@ onBeforeUnmount(() => {
 .dialogue__header {
   display: flex;
   align-items: center;
-  gap: 14px;
-  padding: 5px 0 6px;
+  gap: 15px;
+  margin: -6px -6px 0;
+  padding: 5px 0 15px;
 }
 
 .dialogue__title {
   flex: 1;
-  font-size: 22px;
+  font-size: 23px;
   color: var(--title);
   text-shadow: 0 1px var(--title);
 }
@@ -831,8 +872,8 @@ onBeforeUnmount(() => {
 }
 
 .dialogue__primary {
-  background: linear-gradient(180deg, #6fdc2a, #58cc02);
-  box-shadow: 0 5px 0 #46a302;
+  background: #3b82f6;
+  box-shadow: 0 6px 0 #1d4ed8;
   color: #fff;
 }
 

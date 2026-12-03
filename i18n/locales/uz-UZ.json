@@ -21351,6 +21351,7 @@
     "thinking": "Tekshirilmoqda…",
     "hint": "Maslahat",
     "replay": "Yana tinglash",
+    "tooShort": "Hech narsa eshitilmadi. Bosing, javobingizni ayting va yana bosing",
     "error": "Eshitilmadi. Yana urinib ko‘ring.",
     "finishTitle": "Suhbat tugadi!",
     "finishScore": "To‘g‘ri javoblar: {correct}/{total}",

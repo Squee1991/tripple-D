@@ -21355,6 +21355,7 @@
     "thinking": "Vérification…",
     "hint": "Indice",
     "replay": "Réécouter",
+    "tooShort": "On n’entend rien. Appuie, dis ta réponse et appuie encore",
     "error": "Je n’ai pas bien entendu. Réessaie.",
     "finishTitle": "Discussion terminée !",
     "finishScore": "Bonnes réponses : {correct} sur {total}",

@@ -141,6 +141,43 @@
           <div class="passport__route" aria-hidden="true"></div>
         </li>
       </ol>
+      <div v-if="hasDialogue" class="land-talk" :class="{ 'land-talk--locked': !isTalkOpen }">
+        <button type="button" class="visa land-talk__btn" :class="['visa--' + talkState, { 'visa--shake': talkShaking }]"
+                :aria-label="t('hedgehogDialogue.title')" data-track="region_dialogue_clicked" @click="onTalkClick">
+          <span class="visa__ring land-talk__ring">
+            <svg class="land-talk__art" viewBox="0 0 120 110" aria-hidden="true">
+              <g class="land-talk__bubble land-talk__bubble--back">
+                <path d="M14 14h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H34l-12 11v-11h-8A10 10 0 0 1 4 50V24a10 10 0 0 1 10-10z"
+                      fill="#ffb02e" stroke="#d97f00" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M14 18h56a6 6 0 0 1 6 6v4H8v-4a6 6 0 0 1 6-6z" fill="#fff" opacity="0.3"/>
+                <circle class="land-talk__dot" cx="26" cy="37" r="5" fill="#fff"/>
+                <circle class="land-talk__dot" cx="42" cy="37" r="5" fill="#fff"/>
+                <circle class="land-talk__dot" cx="58" cy="37" r="5" fill="#fff"/>
+              </g>
+              <g class="land-talk__bubble land-talk__bubble--front">
+                <path d="M50 42h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-8v11l-12-11H50a10 10 0 0 1-10-10V52a10 10 0 0 1 10-10z"
+                      fill="#fff" stroke="#c99a5b" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M50 46h56a6 6 0 0 1 6 6v20H44V52a6 6 0 0 1 6-6z" fill="#fff7e8"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="62" cy="65" r="5" fill="#c99a5b"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="78" cy="65" r="5" fill="#c99a5b"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="94" cy="65" r="5" fill="#c99a5b"/>
+              </g>
+            </svg>
+          </span>
+          <span v-if="talkState === 'perfect'" class="visa__badge" :aria-label="t('locationQuests.done')">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="4"
+                 stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 12 10 18 20 6"></polyline>
+            </svg>
+          </span>
+          <span v-else-if="talkState === 'locked'" class="visa__badge visa__badge--lock">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/>
+            </svg>
+          </span>
+        </button>
+        <span class="passport__title">{{ t('hedgehogDialogue.title') }}</span>
+      </div>
       <div class="land-chest" :class="'land-chest--' + chestState">
         <button type="button" class="land-chest__btn" :class="{ 'land-chest__btn--shake': chestShaking }"
                 :aria-label="chestLabel" data-track="region_chest_clicked" @click="onChestClick">
@@ -151,41 +188,6 @@
         <span class="passport__title passport__title--chest">{{ chestLabel }}</span>
         <button v-if="chestState === 'ready'" type="button" class="land-chest__cta" @click="onChestClick">
           {{ t('questPath.chestOpen') }}
-        </button>
-      </div>
-      <div v-if="hasDialogue" class="land-talk" :class="{ 'land-talk--locked': !isTalkOpen }">
-        <button type="button" class="land-talk__btn" :class="{ 'land-chest__btn--shake': talkShaking }"
-                data-track="region_dialogue_clicked" @click="onTalkClick">
-          <svg class="land-talk__art" viewBox="0 0 120 110" aria-hidden="true">
-            <ellipse cx="60" cy="103" rx="40" ry="6" fill="rgba(107, 58, 23, 0.15)"/>
-            <g class="land-talk__bubble land-talk__bubble--back">
-              <path d="M14 14h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H34l-12 11v-11h-8A10 10 0 0 1 4 50V24a10 10 0 0 1 10-10z"
-                    fill="#ffb02e" stroke="#d97f00" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M14 18h56a6 6 0 0 1 6 6v4H8v-4a6 6 0 0 1 6-6z" fill="#fff" opacity="0.3"/>
-              <circle class="land-talk__dot" cx="26" cy="37" r="5" fill="#fff"/>
-              <circle class="land-talk__dot" cx="42" cy="37" r="5" fill="#fff"/>
-              <circle class="land-talk__dot" cx="58" cy="37" r="5" fill="#fff"/>
-            </g>
-            <g class="land-talk__bubble land-talk__bubble--front">
-              <path d="M50 42h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-8v11l-12-11H50a10 10 0 0 1-10-10V52a10 10 0 0 1 10-10z"
-                    fill="#fff" stroke="#c99a5b" stroke-width="4" stroke-linejoin="round"/>
-              <path d="M50 46h56a6 6 0 0 1 6 6v20H44V52a6 6 0 0 1 6-6z" fill="#fff7e8"/>
-              <circle class="land-talk__dot land-talk__dot--late" cx="62" cy="65" r="5" fill="#c99a5b"/>
-              <circle class="land-talk__dot land-talk__dot--late" cx="78" cy="65" r="5" fill="#c99a5b"/>
-              <circle class="land-talk__dot land-talk__dot--late" cx="94" cy="65" r="5" fill="#c99a5b"/>
-            </g>
-          </svg>
-          <span v-if="!isTalkOpen" class="land-chest__lock" aria-hidden="true">🔒</span>
-        </button>
-        <span class="passport__title passport__title--chest">{{ t('hedgehogDialogue.title') }}</span>
-        <span v-if="!isTalkOpen || dialogueResult" class="land-talk__sub">
-          <template v-if="!isTalkOpen">{{ t('hedgehogDialogue.locked') }}</template>
-          <template v-else>
-            {{ t('hedgehogDialogue.finishScore', { correct: dialogueResult.correct, total: dialogueResult.total }) }}
-          </template>
-        </span>
-        <button v-if="isTalkOpen" type="button" class="land-talk__cta" @click="onTalkClick">
-          {{ t('hedgehogDialogue.talk') }}
         </button>
       </div>
       <!-- вершина уровня пройдена: открывается итоговый тест, он ничего не блокирует -->
@@ -301,6 +303,7 @@ import { vibrateTap, vibrateError, vibrateSuccess } from '~/utils/haptics.js'
 import { playLevelCompleted } from '~/utils/soundManager.js'
 import CoinIcon from '~/assets/images/article.svg'
 import VLandChest from '~/src/components/V-landChest.vue'
+import { TALK_NEEDS_LAND } from '~/store/dialogueStore.js'
 
 const props = defineProps({
   quests: { type: Array, required: true },
@@ -315,9 +318,12 @@ const props = defineProps({
 
 const emit = defineEmits(['start', 'learn', 'write', 'claim-chest', 'talk'])
 
-const TALK_NEEDS_LAND = false
 const talkShaking = ref(false)
 const isTalkOpen = computed(() => !TALK_NEEDS_LAND || landComplete.value)
+const talkState = computed(() => {
+  if (!isTalkOpen.value) return 'locked'
+  return props.dialogueResult ? 'perfect' : 'talk'
+})
 
 function onTalkClick() {
   if (isTalkOpen.value) {
@@ -811,8 +817,7 @@ onBeforeUnmount(() => {
 
 /* отступ между рядами */
 .passport__route {
-  height: 26px;
-  margin: 2px 0;
+  height: 10px;
 }
 
 /* сплошная дорожка из точек от центра одного квеста до центра следующего (под кружками) */
@@ -1291,79 +1296,38 @@ onBeforeUnmount(() => {
 }
 
 .land-talk {
-  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 8px;
-  margin-top: 8px;
-  padding-top: 52px;
-}
-
-.land-talk::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 50%;
-  width: 10px;
-  height: 46px;
-  margin-left: -5px;
-  background: radial-gradient(circle, #e6c89a 4px, transparent 4.5px) center top / 10px 14px repeat-y;
+  margin-top: 10px;
 }
 
 .land-talk__btn {
-  position: relative;
-  width: 116px;
-  height: 106px;
-  padding: 0;
-  border: none;
-  background: none;
-  cursor: pointer;
   -webkit-tap-highlight-color: transparent;
-  transition: transform 0.15s;
 }
 
-.land-talk__btn:active {
-  transform: scale(0.94);
+.visa--talk {
+  --stamp: #ffb02e;
+  --stamp-dark: #d97f00;
+}
+
+.land-talk__ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7e8;
 }
 
 .land-talk__art {
-  width: 100%;
-  height: 100%;
+  width: 64px;
+  height: 59px;
   overflow: visible;
 }
 
 .land-talk--locked .land-talk__art {
   filter: grayscale(1);
-  opacity: 0.6;
-}
-
-.land-talk__sub {
-  max-width: 230px;
-  font-size: 13px;
-  font-weight: 700;
-  text-align: center;
-  color: var(--ink);
-  opacity: 0.75;
-}
-
-.land-talk__cta {
-  padding: 10px 26px;
-  border: none;
-  border-radius: 56px;
-  background: linear-gradient(180deg, #ffbe3d, #ffa412);
-  box-shadow: 0 5px 0 #d97f00;
-  color: #fff;
-  font-family: "Nunito", sans-serif;
-  font-size: 16px;
-  font-weight: 900;
-  text-transform: uppercase;
-  text-shadow: 0 1px 0 rgba(150, 80, 0, 0.4);
-}
-
-.land-talk__cta:active {
-  transform: translateY(4px);
-  box-shadow: 0 1px 0 #d97f00;
+  opacity: 0.45;
 }
 
 .land-talk__bubble {

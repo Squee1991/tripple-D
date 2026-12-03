@@ -3,7 +3,8 @@ import { ref } from 'vue'
 import { getAuth } from 'firebase/auth'
 import { getFirestore, doc, getDoc, setDoc } from 'firebase/firestore'
 
-export const DIALOGUE_LANDS = ['east-plain', 'meet-meadow']
+export const DIALOGUE_LANDS = ['east-plain', 'meet-meadow', 'stone-reach', 'question-gorge']
+export const TALK_NEEDS_LAND = false
 
 export const useDialogueStore = defineStore('dialogueStore', () => {
 	const db = getFirestore()

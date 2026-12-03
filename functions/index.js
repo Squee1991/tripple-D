@@ -603,6 +603,24 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 });
 
 const DIALOGUE_DAILY_LIMIT = 300;
+const DIALOGUE_ACTIONS = ["next", "skip", "retry", "longer", "stay"];
+
+const normalizeSentence = (text) => text.toLowerCase().replace(/[^a-zäöüß ]/g, "").replace(/\s+/g, " ").trim();
+
+const removeRepeatedQuestion = (say, nextQuestion) => {
+	const plannedText = normalizeSentence(nextQuestion);
+	const sentences = say.match(/[^.!?]+[.!?]*/g) || [];
+	return sentences
+		.map(sentence => sentence.trim())
+		.filter(sentence => sentence && !sentence.endsWith("?"))
+		.filter(sentence => !plannedText.includes(normalizeSentence(sentence)))
+		.join(" ");
+};
+const DIALOGUE_LEVEL_RULES = {
+	A1: "only very simple, frequent words, present tense, short main clauses, no subordinate clauses.",
+	A2: "simple everyday words, present and Perfekt, short sentences, simple connectors like und, aber, weil.",
+	B1: "everyday words, all common tenses, natural sentences with subordinate clauses, still clear and not too long."
+};
 const VOICE_DAILY_LIMIT = 400;
 const HEDGEHOG_VOICE = "Leda";
 const HEDGEHOG_VOICE_MODEL = "gemini-3.8-flash-lite-tts";
@@ -712,7 +730,10 @@ exports.hedgehogDialogue = onCall({
 	const mimeType = String(dataIn.mimeType || "audio/webm").split(';')[0].trim();
 	const question = String(dataIn.question || "").slice(0, 300);
 	const expect = String(dataIn.expect || "").slice(0, 400);
-	const level = String(dataIn.level || "A1").slice(0, 2);
+	const nextQuestion = String(dataIn.nextQuestion || "").slice(0, 300);
+	const nextExpect = String(dataIn.nextExpect || "").slice(0, 400);
+	const repeatTarget = String(dataIn.repeatTarget || "").slice(0, 300);
+	const level = String(dataIn.level || "A1").slice(0, 2).toUpperCase();
 	const context = String(dataIn.context || "").slice(0, 1000);
 	const userLocale = String(dataIn.userLocale || 'ru').split('-')[0].trim();
 	const feedbackLanguage = getExamLanguageName(userLocale, 'Russian');
@@ -730,27 +751,59 @@ exports.hedgehogDialogue = onCall({
 		const turnsToday = usageSnap.exists ? (usageSnap.data().dialogueCount || 0) : 0;
 		if (turnsToday >= DIALOGUE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
 
-		const prompt = `You are a friendly conversation partner who talks with a beginner student of German (level ${level}) in a short spoken dialogue.
-Situation: ${context}
-You just asked the student: "${question}"
-What we expect from the student: ${expect}
-
-Listen to the audio with the student's answer and respond ONLY with valid JSON:
+		const levelRules = DIALOGUE_LEVEL_RULES[level] || DIALOGUE_LEVEL_RULES.A1;
+		const answerFormat = `Respond ONLY with valid JSON:
 {
-  "heard": "exact transcript of what the student said, word for word, in German, without correcting anything",
+  "heard": "exact transcript of what the student said, word for word, without correcting anything, or an empty string",
   "fits": true or false,
   "correct": true or false,
   "correction": "string",
   "feedback": "string",
-  "reaction": "string"
-}
+  "action": "next" | "skip" | "retry" | "longer" | "stay",
+  "say": "string",
+  "sayTranslation": "string"
+}`;
+		const commonRules = `- "heard" contains only words that are really audible in the recording. If the recording is silent, too short, only noise or unclear, "heard" is an empty string and "fits" is false. Never invent an answer, never take words or names from these instructions.
+- "say" is spoken German. Language level ${level}: ${levelRules} Stay strictly inside the topic of the dialogue. Never use words that are also English, like "Super", "OK", "Cool" or "Nice". At most 12 words.
+- "sayTranslation": the translation of "say" into ${feedbackLanguage}, empty when "say" is empty.
+- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}.
+- Never use the dash characters "—" or "–" anywhere.`;
+
+		const prompt = repeatTarget
+			? `You check a student of German (level ${level}) who repeats a corrected sentence.
+The student must say: "${repeatTarget}"
+
+Listen to the audio. ${answerFormat}
 
 RULES:
-- "fits" is true when the student answered the question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. It is false when there is no speech, the speech is not German, or the answer has nothing to do with the question.
-- "correct" is true when the answer is correct German for level ${level}. Do not be pedantic: missing greetings, short answers and missing punctuation are fine. Ignore capitalization.
+- "fits" is true when the student said the target sentence, small pronunciation differences are fine. Otherwise false.
+- "correct" equals "fits". "correction" is "${repeatTarget}" when "fits" is false, otherwise empty.
+- "action" is "next" when "fits" is true, otherwise "stay".
+- "say": when "fits" is true, 1 to 3 words of praise (for example "Genau!", "Sehr gut!", "Richtig!"). When false, a very short kind request to say the sentence once more.
+- "feedback": praise when correct, otherwise name what is still different.
+${commonRules}`
+			: `You lead a short spoken dialogue with a student of German (level ${level}). The questions come from a fixed plan, your job is to react to what the student really said.
+Topic of the dialogue: ${context}
+Your current question: "${question}"
+What we expect from the student: ${expect}
+Next question in the plan: "${nextQuestion || "(none, this is the last one)"}"
+What the next question expects: ${nextExpect || "(none)"}
+
+Listen to the audio with the student's answer. ${answerFormat}
+
+RULES:
+- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. It is false when there is no speech, the speech is not German, or the answer has nothing to do with the question.
+- "correct" is true when the answer is correct German for level ${level}. Do not be pedantic: missing greetings and punctuation are fine. Ignore capitalization.
 - "correction": when "correct" is false, a short natural German version of what the student wanted to say. Otherwise an empty string.
-- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}. If correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what kind of answer is expected. Never use the dash characters "—" or "–".
-- "reaction": what you say first, in German, 1 to 4 very simple words a beginner knows, reacting to what the student actually said and fitting the situation (for example "Schön, Anna!", "Prima!", "Oh, toll!", "Genau!", "Danke!"). Never use words that are also English, like "Super", "OK", "Cool" or "Nice". It must not be a question. If "fits" is false, use "Wie bitte?".`;
+- Choose "action":
+  - "stay": "fits" is false. "say" asks the current question again in other, simpler words, or kindly brings the student back to the question.
+  - "longer": "fits" is true, but the student only said one or two words where the expectation needs a sentence. "say" asks for a whole sentence and gives its start, for example "Sag bitte einen ganzen Satz: Ich wohne in ...".
+  - "retry": "fits" is true but "correct" is false. "say" is a very short kind request to say the corrected sentence once more, for example "Fast! Sag es noch einmal.". Do not repeat the correction in "say".
+  - "skip": "fits" and "correct" are true and the student also already answered the next question in the plan.
+  - "next": "fits" and "correct" are true otherwise.
+- For "next" and "skip", "say" is a short natural reaction to what the student actually said (for example "Schön!", "Aus Polen, toll!", using the name or detail the student really said). If the student asked you something (for example "Und du?"), answer it briefly first. It must not contain a question, because the next question from the plan follows right after it. If the next question already starts with a reaction like "Freut mich!" or "Danke, gut!", do not repeat a similar reaction.
+- "feedback": if correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what kind of answer is expected.
+${commonRules}`;
 
 		const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
 		const response = await fetch(url, {
@@ -789,13 +842,22 @@ RULES:
 
 		const heard = String(answer.heard || "").trim();
 		const fits = answer.fits === true && heard.length > 0;
+		const correct = fits && answer.correct === true;
+		const chosenAction = DIALOGUE_ACTIONS.includes(answer.action) ? answer.action : (fits ? "next" : "stay");
+		const action = fits ? chosenAction : "stay";
+		const rawSay = String(answer.say || "").trim();
+		const isMovingOn = !repeatTarget && (action === "next" || action === "skip");
+		const say = isMovingOn ? removeRepeatedQuestion(rawSay, nextQuestion) : rawSay;
+		const sayTranslation = say && say === rawSay ? String(answer.sayTranslation || "").trim() : "";
 		return {
 			heard,
 			fits,
-			correct: fits && answer.correct === true,
-			correction: String(answer.correction || "").trim(),
+			correct,
+			correction: correct ? "" : String(answer.correction || "").trim(),
 			feedback: String(answer.feedback || "").trim(),
-			reaction: String(answer.reaction || (fits ? "Super!" : "Wie bitte?")).trim()
+			action,
+			say: say || (fits ? "" : "Wie bitte?"),
+			sayTranslation
 		};
 	} catch (err) {
 		console.error("DIALOGUE ERROR:", err);

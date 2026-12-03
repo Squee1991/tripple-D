@@ -21361,6 +21361,7 @@
     "thinking": "Checking…",
     "hint": "Hint",
     "replay": "Listen again",
+    "tooShort": "Nothing heard. Tap, say your answer and tap again",
     "error": "Couldn’t catch that. Try again.",
     "finishTitle": "Chat finished!",
     "finishScore": "Correct answers: {correct} of {total}",

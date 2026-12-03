@@ -1,0 +1,503 @@
+{
+  "region": "question-gorge",
+  "level": "A1",
+  "context": "Speaking practice at the end of the fourth land of the course. You are a friendly German woman with no name. You ask the student questions and go through exactly what the land taught: yes or no questions with the verb first and oder; question words wer, was, wo, woher, wie; Was ist das, Wer ist das, Wie ist...; the pronoun by gender (der Computer, er); nicht before an adjective, at the end, before a place and before gern; kein, keine and keinen after haben; nicht or kein; Doch as a yes to a negative question; immer, oft, manchmal, nie right after the verb. Words of the land: Frage, Antwort, richtig, falsch, Zimmer, Schrank, Handy, Computer, schön, kalt, warm, teuer, billig, Auto, Geld, Garten, Kinder, Fahrrad, Balkon, hell, dunkel, Wohnung, Wohnzimmer, gemütlich, laut, ruhig, Hobby, schwimmen, kochen, reisen, Musik, leider, natürlich, vielleicht, genau. The student also knows the first three lands: greetings, name, origin, numbers, cafe, family, sein, haben, wohnen, gern, home, colours and plurals. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Trinkst du Kaffee oder Tee?",
+      "translation": {
+        "ru": "Привет! Ты пьёшь кофе или чай?",
+        "uk": "Привіт! Ти п’єш каву чи чай?",
+        "en": "Hi! Do you drink coffee or tea?",
+        "pl": "Cześć! Pijesz kawę czy herbatę?",
+        "es": "¡Hola! ¿Bebes café o té?",
+        "fr": "Salut ! Tu bois du café ou du thé ?",
+        "tr": "Merhaba! Kahve mi içersin, çay mı?",
+        "ro": "Salut! Bei cafea sau ceai?",
+        "uz": "Salom! Kofe ichasanmi yoki choy?",
+        "hi": "हाय! तुम कॉफ़ी पीते हो या चाय?",
+        "ar": "مرحبًا! هل تشرب القهوة أم الشاي؟"
+      },
+      "expect": "The student picks one option: Ich trinke Tee. / Kaffee, bitte. / Ich trinke Wasser. A one word answer is fine.",
+      "example": "Ich trinke Tee.",
+      "exampleTranslation": {
+        "ru": "Я пью чай.",
+        "uk": "Я п’ю чай.",
+        "en": "I drink tea.",
+        "pl": "Piję herbatę.",
+        "es": "Bebo té.",
+        "fr": "Je bois du thé.",
+        "tr": "Çay içerim.",
+        "ro": "Beau ceai.",
+        "uz": "Men choy ichaman.",
+        "hi": "मैं चाय पीता हूँ।",
+        "ar": "أشرب الشاي."
+      }
+    },
+    {
+      "hedgehog": "Du lernst Deutsch, richtig?",
+      "translation": {
+        "ru": "Ты учишь немецкий, верно?",
+        "uk": "Ти вчиш німецьку, правильно?",
+        "en": "You are learning German, right?",
+        "pl": "Uczysz się niemieckiego, prawda?",
+        "es": "Estudias alemán, ¿verdad?",
+        "fr": "Tu apprends l’allemand, c’est ça ?",
+        "tr": "Almanca öğreniyorsun, değil mi?",
+        "ro": "Înveți germană, nu-i așa?",
+        "uz": "Sen nemis tilini o'rganyapsan, to'g'rimi?",
+        "hi": "तुम जर्मन सीख रहे हो, है ना?",
+        "ar": "أنت تتعلم الألمانية، صحيح؟"
+      },
+      "expect": "The student confirms: Ja, richtig. / Ja, ich lerne Deutsch. / Ja!",
+      "example": "Ja, richtig. Ich lerne Deutsch.",
+      "exampleTranslation": {
+        "ru": "Да, верно. Я учу немецкий.",
+        "uk": "Так, правильно. Я вчу німецьку.",
+        "en": "Yes, right. I am learning German.",
+        "pl": "Tak, prawda. Uczę się niemieckiego.",
+        "es": "Sí, es verdad. Estudio alemán.",
+        "fr": "Oui, c’est ça. J’apprends l’allemand.",
+        "tr": "Evet, doğru. Almanca öğreniyorum.",
+        "ro": "Da, așa e. Învăț germană.",
+        "uz": "Ha, to'g'ri. Men nemis tilini o'rganyapman.",
+        "hi": "हाँ, सही। मैं जर्मन सीख रहा हूँ।",
+        "ar": "نعم، صحيح. أتعلم الألمانية."
+      }
+    },
+    {
+      "hedgehog": "Und wo wohnst du?",
+      "translation": {
+        "ru": "А где ты живёшь?",
+        "uk": "А де ти живеш?",
+        "en": "And where do you live?",
+        "pl": "A gdzie mieszkasz?",
+        "es": "¿Y dónde vives?",
+        "fr": "Et tu habites où ?",
+        "tr": "Peki nerede oturuyorsun?",
+        "ro": "Și unde locuiești?",
+        "uz": "Qayerda yashaysan?",
+        "hi": "और तुम कहाँ रहते हो?",
+        "ar": "وأين تسكن؟"
+      },
+      "expect": "The student names the city: Ich wohne in Berlin. / In Wien. / Berlin. Any real place is fine. A yes or no answer does not fit a question with wo.",
+      "example": "Ich wohne in Berlin.",
+      "exampleTranslation": {
+        "ru": "Я живу в Берлине.",
+        "uk": "Я живу в Берліні.",
+        "en": "I live in Berlin.",
+        "pl": "Mieszkam w Berlinie.",
+        "es": "Vivo en Berlín.",
+        "fr": "J’habite à Berlin.",
+        "tr": "Berlin'de oturuyorum.",
+        "ro": "Locuiesc în Berlin.",
+        "uz": "Men Berlinda yashayman.",
+        "hi": "मैं बर्लिन में रहता हूँ।",
+        "ar": "أسكن في برلين."
+      }
+    },
+    {
+      "hedgehog": "Was machst du heute?",
+      "translation": {
+        "ru": "Что ты делаешь сегодня?",
+        "uk": "Що ти робиш сьогодні?",
+        "en": "What are you doing today?",
+        "pl": "Co robisz dzisiaj?",
+        "es": "¿Qué haces hoy?",
+        "fr": "Qu’est-ce que tu fais aujourd’hui ?",
+        "tr": "Bugün ne yapıyorsun?",
+        "ro": "Ce faci azi?",
+        "uz": "Bugun nima qilyapsan?",
+        "hi": "तुम आज क्या कर रहे हो?",
+        "ar": "ماذا تفعل اليوم؟"
+      },
+      "expect": "The student says what they do with a verb: Ich arbeite heute. / Ich lerne Deutsch. / Ich spiele Fußball. A yes or no answer does not fit a question with was.",
+      "example": "Ich arbeite heute.",
+      "exampleTranslation": {
+        "ru": "Я сегодня работаю.",
+        "uk": "Я сьогодні працюю.",
+        "en": "I am working today.",
+        "pl": "Dzisiaj pracuję.",
+        "es": "Hoy trabajo.",
+        "fr": "Je travaille aujourd’hui.",
+        "tr": "Bugün çalışıyorum.",
+        "ro": "Azi lucrez.",
+        "uz": "Men bugun ishlayman.",
+        "hi": "मैं आज काम कर रहा हूँ।",
+        "ar": "أعمل اليوم."
+      }
+    },
+    {
+      "hedgehog": "Mein Handy ist alt. Wie ist dein Handy?",
+      "translation": {
+        "ru": "Мой телефон старый. А какой у тебя телефон?",
+        "uk": "Мій телефон старий. А який у тебе телефон?",
+        "en": "My phone is old. What is your phone like?",
+        "pl": "Mój telefon jest stary. A jaki jest twój telefon?",
+        "es": "Mi móvil es viejo. ¿Cómo es tu móvil?",
+        "fr": "Mon portable est vieux. Il est comment, ton portable ?",
+        "tr": "Telefonum eski. Seninki nasıl?",
+        "ro": "Telefonul meu e vechi. Cum e telefonul tău?",
+        "uz": "Mening telefonim eski. Sening telefoning qanaqa?",
+        "hi": "मेरा फ़ोन पुराना है। तुम्हारा फ़ोन कैसा है?",
+        "ar": "هاتفي قديم. كيف هاتفك؟"
+      },
+      "expect": "The student describes the phone with an adjective: Mein Handy ist neu. / Es ist schön. / Es ist auch alt.",
+      "example": "Mein Handy ist neu.",
+      "exampleTranslation": {
+        "ru": "Мой телефон новый.",
+        "uk": "Мій телефон новий.",
+        "en": "My phone is new.",
+        "pl": "Mój telefon jest nowy.",
+        "es": "Mi móvil es nuevo.",
+        "fr": "Mon portable est neuf.",
+        "tr": "Telefonum yeni.",
+        "ro": "Telefonul meu e nou.",
+        "uz": "Telefonim yangi.",
+        "hi": "मेरा फ़ोन नया है।",
+        "ar": "هاتفي جديد."
+      }
+    },
+    {
+      "hedgehog": "Und dein Computer? Ist er schön?",
+      "translation": {
+        "ru": "А твой компьютер? Он красивый?",
+        "uk": "А твій комп’ютер? Він гарний?",
+        "en": "And your computer? Is it nice?",
+        "pl": "A twój komputer? Jest ładny?",
+        "es": "¿Y tu ordenador? ¿Es bonito?",
+        "fr": "Et ton ordinateur ? Il est beau ?",
+        "tr": "Ya bilgisayarın? Güzel mi?",
+        "ro": "Și calculatorul tău? E frumos?",
+        "uz": "Kompyutering-chi? Chiroylimi?",
+        "hi": "और तुम्हारा कंप्यूटर? क्या वह सुंदर है?",
+        "ar": "وحاسوبك؟ هل هو جميل؟"
+      },
+      "expect": "The student answers with the pronoun er for der Computer: Ja, er ist schön. / Er ist alt. If they say es or sie, correct it to er.",
+      "example": "Ja, er ist schön. Er ist neu.",
+      "exampleTranslation": {
+        "ru": "Да, он красивый. Он новый.",
+        "uk": "Так, він гарний. Він новий.",
+        "en": "Yes, it is nice. It is new.",
+        "pl": "Tak, jest ładny. Jest nowy.",
+        "es": "Sí, es bonito. Es nuevo.",
+        "fr": "Oui, il est beau. Il est neuf.",
+        "tr": "Evet, güzel. Yeni.",
+        "ro": "Da, e frumos. E nou.",
+        "uz": "Ha, chiroyli. U yangi.",
+        "hi": "हाँ, वह सुंदर है। वह नया है।",
+        "ar": "نعم، إنه جميل. إنه جديد."
+      }
+    },
+    {
+      "hedgehog": "Ist es heute kalt?",
+      "translation": {
+        "ru": "Сегодня холодно?",
+        "uk": "Сьогодні холодно?",
+        "en": "Is it cold today?",
+        "pl": "Czy dzisiaj jest zimno?",
+        "es": "¿Hace frío hoy?",
+        "fr": "Il fait froid aujourd’hui ?",
+        "tr": "Bugün hava soğuk mu?",
+        "ro": "E frig azi?",
+        "uz": "Bugun sovuqmi?",
+        "hi": "क्या आज ठंड है?",
+        "ar": "هل الجو بارد اليوم؟"
+      },
+      "expect": "The student answers, with nicht before the adjective if the answer is no: Nein, es ist nicht kalt. / Ja, es ist kalt. / Es ist warm.",
+      "example": "Nein, es ist nicht kalt. Es ist warm.",
+      "exampleTranslation": {
+        "ru": "Нет, не холодно. Тепло.",
+        "uk": "Ні, не холодно. Тепло.",
+        "en": "No, it is not cold. It is warm.",
+        "pl": "Nie, nie jest zimno. Jest ciepło.",
+        "es": "No, no hace frío. Hace calor.",
+        "fr": "Non, il ne fait pas froid. Il fait chaud.",
+        "tr": "Hayır, soğuk değil. Hava ılık.",
+        "ro": "Nu, nu e frig. E cald.",
+        "uz": "Yo'q, sovuq emas. Iliq.",
+        "hi": "नहीं, ठंड नहीं है। गर्मी है।",
+        "ar": "لا، ليس باردًا. الجو دافئ."
+      }
+    },
+    {
+      "hedgehog": "Spielst du gern Fußball?",
+      "translation": {
+        "ru": "Ты любишь играть в футбол?",
+        "uk": "Ти любиш грати у футбол?",
+        "en": "Do you like playing football?",
+        "pl": "Lubisz grać w piłkę nożną?",
+        "es": "¿Te gusta jugar al fútbol?",
+        "fr": "Tu aimes jouer au foot ?",
+        "tr": "Futbol oynamayı sever misin?",
+        "ro": "Îți place să joci fotbal?",
+        "uz": "Futbol o'ynashni yoqtirasanmi?",
+        "hi": "क्या तुम्हें फ़ुटबॉल खेलना पसंद है?",
+        "ar": "هل تحب لعب كرة القدم؟"
+      },
+      "expect": "The student answers yes or no, with nicht before gern for no: Ja, ich spiele gern Fußball. / Nein, ich spiele nicht gern Fußball. / Nein.",
+      "example": "Nein, ich spiele nicht gern Fußball.",
+      "exampleTranslation": {
+        "ru": "Нет, я не люблю играть в футбол.",
+        "uk": "Ні, я не люблю грати у футбол.",
+        "en": "No, I don’t like playing football.",
+        "pl": "Nie, nie lubię grać w piłkę nożną.",
+        "es": "No, no me gusta jugar al fútbol.",
+        "fr": "Non, je n’aime pas jouer au foot.",
+        "tr": "Hayır, futbol oynamayı sevmem.",
+        "ro": "Nu, nu-mi place să joc fotbal.",
+        "uz": "Yo'q, futbol o'ynashni yoqtirmayman.",
+        "hi": "नहीं, मुझे फ़ुटबॉल खेलना पसंद नहीं है।",
+        "ar": "لا، لا أحب لعب كرة القدم."
+      }
+    },
+    {
+      "hedgehog": "Hast du ein Auto?",
+      "translation": {
+        "ru": "У тебя есть машина?",
+        "uk": "У тебе є машина?",
+        "en": "Do you have a car?",
+        "pl": "Masz samochód?",
+        "es": "¿Tienes coche?",
+        "fr": "Tu as une voiture ?",
+        "tr": "Araban var mı?",
+        "ro": "Ai mașină?",
+        "uz": "Mashinang bormi?",
+        "hi": "क्या तुम्हारे पास कार है?",
+        "ar": "هل عندك سيارة؟"
+      },
+      "expect": "The student answers, with kein for no: Nein, ich habe kein Auto. / Ja, ich habe ein Auto. If they say nicht ein Auto, correct it to kein Auto.",
+      "example": "Nein, ich habe kein Auto.",
+      "exampleTranslation": {
+        "ru": "Нет, у меня нет машины.",
+        "uk": "Ні, у мене немає машини.",
+        "en": "No, I don’t have a car.",
+        "pl": "Nie, nie mam samochodu.",
+        "es": "No, no tengo coche.",
+        "fr": "Non, je n’ai pas de voiture.",
+        "tr": "Hayır, arabam yok.",
+        "ro": "Nu, nu am mașină.",
+        "uz": "Yo'q, mashinam yo'q.",
+        "hi": "नहीं, मेरे पास कार नहीं है।",
+        "ar": "لا، ليس عندي سيارة."
+      }
+    },
+    {
+      "hedgehog": "Hast du einen Garten?",
+      "translation": {
+        "ru": "У тебя есть сад?",
+        "uk": "У тебе є сад?",
+        "en": "Do you have a garden?",
+        "pl": "Masz ogród?",
+        "es": "¿Tienes jardín?",
+        "fr": "Tu as un jardin ?",
+        "tr": "Bahçen var mı?",
+        "ro": "Ai grădină?",
+        "uz": "Bog'ing bormi?",
+        "hi": "क्या तुम्हारे पास बगीचा है?",
+        "ar": "هل عندك حديقة؟"
+      },
+      "expect": "der Garten after haben takes keinen: Nein, ich habe keinen Garten. / Ja, ich habe einen Garten. If they say kein Garten, correct it to keinen Garten.",
+      "example": "Nein, ich habe keinen Garten.",
+      "exampleTranslation": {
+        "ru": "Нет, у меня нет сада.",
+        "uk": "Ні, у мене немає саду.",
+        "en": "No, I don’t have a garden.",
+        "pl": "Nie, nie mam ogrodu.",
+        "es": "No, no tengo jardín.",
+        "fr": "Non, je n’ai pas de jardin.",
+        "tr": "Hayır, bahçem yok.",
+        "ro": "Nu, nu am grădină.",
+        "uz": "Yo'q, bog'im yo'q.",
+        "hi": "नहीं, मेरे पास बगीचा नहीं है।",
+        "ar": "لا، ليس عندي حديقة."
+      }
+    },
+    {
+      "hedgehog": "Hast du kein Fahrrad?",
+      "translation": {
+        "ru": "У тебя нет велосипеда?",
+        "uk": "У тебе немає велосипеда?",
+        "en": "Don’t you have a bike?",
+        "pl": "Nie masz roweru?",
+        "es": "¿No tienes bici?",
+        "fr": "Tu n’as pas de vélo ?",
+        "tr": "Bisikletin yok mu?",
+        "ro": "Nu ai bicicletă?",
+        "uz": "Velosipeding yo'qmi?",
+        "hi": "क्या तुम्हारे पास साइकिल नहीं है?",
+        "ar": "أليس عندك دراجة؟"
+      },
+      "expect": "A negative question: if the student has one, they say Doch: Doch, ich habe ein Fahrrad. / Nein, ich habe kein Fahrrad. If they answer Ja to mean yes, tell them Doch is the right word here.",
+      "example": "Doch, ich habe ein Fahrrad.",
+      "exampleTranslation": {
+        "ru": "Есть, у меня есть велосипед.",
+        "uk": "Є, у мене є велосипед.",
+        "en": "Yes, I do. I have a bike.",
+        "pl": "Ależ mam, mam rower.",
+        "es": "Sí, sí tengo bici.",
+        "fr": "Si, j’ai un vélo.",
+        "tr": "Var, bisikletim var.",
+        "ro": "Ba da, am bicicletă.",
+        "uz": "Bor, velosipedim bor.",
+        "hi": "है, मेरे पास साइकिल है।",
+        "ar": "بلى، عندي دراجة."
+      }
+    },
+    {
+      "hedgehog": "Ist dein Zimmer nicht hell?",
+      "translation": {
+        "ru": "Твоя комната не светлая?",
+        "uk": "Твоя кімната не світла?",
+        "en": "Isn’t your room bright?",
+        "pl": "Twój pokój nie jest jasny?",
+        "es": "¿Tu habitación no es luminosa?",
+        "fr": "Ta chambre n’est pas claire ?",
+        "tr": "Odan aydınlık değil mi?",
+        "ro": "Camera ta nu e luminoasă?",
+        "uz": "Xonang yorug' emasmi?",
+        "hi": "क्या तुम्हारा कमरा रोशन नहीं है?",
+        "ar": "أليست غرفتك مضيئة؟"
+      },
+      "expect": "A negative question again: Doch, mein Zimmer ist hell. / Nein, es ist dunkel. Both fit.",
+      "example": "Doch, mein Zimmer ist hell.",
+      "exampleTranslation": {
+        "ru": "Светлая, моя комната светлая.",
+        "uk": "Світла, моя кімната світла.",
+        "en": "Yes, it is. My room is bright.",
+        "pl": "Ależ jest, mój pokój jest jasny.",
+        "es": "Sí, mi habitación es luminosa.",
+        "fr": "Si, ma chambre est claire.",
+        "tr": "Aydınlık, odam aydınlık.",
+        "ro": "Ba da, camera mea e luminoasă.",
+        "uz": "Yorug', xonam yorug'.",
+        "hi": "है, मेरा कमरा रोशन है।",
+        "ar": "بلى، غرفتي مضيئة."
+      }
+    },
+    {
+      "hedgehog": "Ist deine Wohnung ruhig oder laut?",
+      "translation": {
+        "ru": "Твоя квартира тихая или шумная?",
+        "uk": "Твоя квартира тиха чи гучна?",
+        "en": "Is your flat quiet or noisy?",
+        "pl": "Twoje mieszkanie jest ciche czy głośne?",
+        "es": "¿Tu piso es tranquilo o ruidoso?",
+        "fr": "Ton appartement est calme ou bruyant ?",
+        "tr": "Evin sessiz mi, gürültülü mü?",
+        "ro": "Apartamentul tău e liniștit sau zgomotos?",
+        "uz": "Kvartirang tinchmi yoki shovqinli?",
+        "hi": "तुम्हारा फ़्लैट शांत है या शोर वाला?",
+        "ar": "هل شقتك هادئة أم صاخبة؟"
+      },
+      "expect": "The student picks one: Meine Wohnung ist ruhig. / Sie ist laut. / Sie ist nicht laut. A one word answer is fine.",
+      "example": "Meine Wohnung ist ruhig und gemütlich.",
+      "exampleTranslation": {
+        "ru": "Моя квартира тихая и уютная.",
+        "uk": "Моя квартира тиха й затишна.",
+        "en": "My flat is quiet and cosy.",
+        "pl": "Moje mieszkanie jest ciche i przytulne.",
+        "es": "Mi piso es tranquilo y acogedor.",
+        "fr": "Mon appartement est calme et confortable.",
+        "tr": "Evim sessiz ve rahat.",
+        "ro": "Apartamentul meu e liniștit și confortabil.",
+        "uz": "Kvartiram tinch va shinam.",
+        "hi": "मेरा फ़्लैट शांत और आरामदायक है।",
+        "ar": "شقتي هادئة ومريحة."
+      }
+    },
+    {
+      "hedgehog": "Was ist dein Hobby? Kochst du gern?",
+      "translation": {
+        "ru": "Какое у тебя хобби? Ты любишь готовить?",
+        "uk": "Яке в тебе хобі? Ти любиш готувати?",
+        "en": "What is your hobby? Do you like cooking?",
+        "pl": "Jakie masz hobby? Lubisz gotować?",
+        "es": "¿Cuál es tu hobby? ¿Te gusta cocinar?",
+        "fr": "C’est quoi, ton hobby ? Tu aimes cuisiner ?",
+        "tr": "Hobin ne? Yemek yapmayı sever misin?",
+        "ro": "Care e hobby-ul tău? Îți place să gătești?",
+        "uz": "Sevimli mashg'uloting nima? Ovqat pishirishni yoqtirasanmi?",
+        "hi": "तुम्हारा शौक क्या है? क्या तुम्हें खाना बनाना पसंद है?",
+        "ar": "ما هوايتك؟ هل تحب الطبخ؟"
+      },
+      "expect": "The student says what they like with gern or nicht gern: Ich koche gern. / Ich koche nicht gern, ich schwimme gern. / Mein Hobby ist Musik.",
+      "example": "Ich koche nicht gern. Ich reise gern.",
+      "exampleTranslation": {
+        "ru": "Я не люблю готовить. Я люблю путешествовать.",
+        "uk": "Я не люблю готувати. Я люблю подорожувати.",
+        "en": "I don’t like cooking. I like travelling.",
+        "pl": "Nie lubię gotować. Lubię podróżować.",
+        "es": "No me gusta cocinar. Me gusta viajar.",
+        "fr": "Je n’aime pas cuisiner. J’aime voyager.",
+        "tr": "Yemek yapmayı sevmem. Seyahat etmeyi severim.",
+        "ro": "Nu-mi place să gătesc. Îmi place să călătoresc.",
+        "uz": "Ovqat pishirishni yoqtirmayman. Sayohat qilishni yoqtiraman.",
+        "hi": "मुझे खाना बनाना पसंद नहीं है। मुझे घूमना पसंद है।",
+        "ar": "لا أحب الطبخ. أحب السفر."
+      }
+    },
+    {
+      "hedgehog": "Wie oft schwimmst du?",
+      "translation": {
+        "ru": "Как часто ты плаваешь?",
+        "uk": "Як часто ти плаваєш?",
+        "en": "How often do you swim?",
+        "pl": "Jak często pływasz?",
+        "es": "¿Con qué frecuencia nadas?",
+        "fr": "Tu nages souvent ?",
+        "tr": "Ne sıklıkla yüzersin?",
+        "ro": "Cât de des înoți?",
+        "uz": "Qanchalik tez-tez suzasan?",
+        "hi": "तुम कितनी बार तैरते हो?",
+        "ar": "كم مرة تسبح؟"
+      },
+      "expect": "The student answers with immer, oft, manchmal or nie right after the verb: Ich schwimme oft. / Ich schwimme nie. / Manchmal. If they say nie nicht, correct it to nie.",
+      "example": "Ich schwimme manchmal.",
+      "exampleTranslation": {
+        "ru": "Я иногда плаваю.",
+        "uk": "Я іноді плаваю.",
+        "en": "I sometimes swim.",
+        "pl": "Czasami pływam.",
+        "es": "Nado a veces.",
+        "fr": "Je nage parfois.",
+        "tr": "Bazen yüzerim.",
+        "ro": "Înot uneori.",
+        "uz": "Men ba'zan suzaman.",
+        "hi": "मैं कभी-कभी तैरता हूँ।",
+        "ar": "أسبح أحيانًا."
+      }
+    },
+    {
+      "hedgehog": "Leider habe ich jetzt keine Zeit. Tschüss!",
+      "translation": {
+        "ru": "К сожалению, у меня сейчас нет времени. Пока!",
+        "uk": "На жаль, у мене зараз немає часу. Бувай!",
+        "en": "Sorry, I don’t have time now. Bye!",
+        "pl": "Niestety nie mam teraz czasu. Cześć!",
+        "es": "Lo siento, ahora no tengo tiempo. ¡Adiós!",
+        "fr": "Désolée, je n’ai pas le temps maintenant. Salut !",
+        "tr": "Maalesef şimdi vaktim yok. Hoşça kal!",
+        "ro": "Din păcate, acum nu am timp. Pa!",
+        "uz": "Afsuski, hozir vaqtim yo'q. Xayr!",
+        "hi": "माफ़ करना, अभी मेरे पास समय नहीं है। अलविदा!",
+        "ar": "للأسف ليس عندي وقت الآن. مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Auf Wiedersehen! / Danke, tschüss!",
+      "example": "Tschüss!",
+      "exampleTranslation": {
+        "ru": "Пока!",
+        "uk": "Бувай!",
+        "en": "Bye!",
+        "pl": "Cześć!",
+        "es": "¡Adiós!",
+        "fr": "Salut !",
+        "tr": "Hoşça kal!",
+        "ro": "Pa!",
+        "uz": "Xayr!",
+        "hi": "अलविदा!",
+        "ar": "مع السلامة!"
+      }
+    }
+  ]
+}

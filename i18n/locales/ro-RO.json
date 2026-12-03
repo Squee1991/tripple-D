@@ -21352,6 +21352,7 @@
     "thinking": "Verific…",
     "hint": "Indiciu",
     "replay": "Ascultă din nou",
+    "tooShort": "Nu se aude nimic. Apasă, spune răspunsul și apasă din nou",
     "error": "Nu s-a auzit bine. Mai încearcă o dată.",
     "finishTitle": "Discuție încheiată!",
     "finishScore": "Răspunsuri corecte: {correct} din {total}",

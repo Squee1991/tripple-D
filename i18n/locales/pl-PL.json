@@ -21355,6 +21355,7 @@
     "thinking": "Sprawdzam…",
     "hint": "Podpowiedź",
     "replay": "Posłuchaj jeszcze raz",
+    "tooShort": "Nic nie słychać. Naciśnij, powiedz odpowiedź i naciśnij ponownie",
     "error": "Nie udało się usłyszeć. Spróbuj jeszcze raz.",
     "finishTitle": "Rozmowa zakończona!",
     "finishScore": "Poprawne odpowiedzi: {correct} z {total}",

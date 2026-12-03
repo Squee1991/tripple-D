@@ -62,10 +62,11 @@ export function useSpeechRecorder() {
 				}
 				const recordedType = mediaRecorder.mimeType || mimeType || 'audio/webm'
 				const audioBase64 = await blobToBase64(new Blob(chunks, { type: recordedType }))
-				resolve({ audioBase64, mimeType: recordedType })
+				resolve({ audioBase64, mimeType: recordedType, durationMs: Date.now() - startedAt })
 			}
 		})
 
+		const startedAt = Date.now()
 		mediaRecorder.start()
 		isRecording.value = true
 		stopTimer = setTimeout(stop, MAX_SECONDS * 1000)
