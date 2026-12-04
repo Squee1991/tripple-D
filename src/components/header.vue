@@ -562,6 +562,10 @@ onBeforeUnmount(() => {
   box-shadow: 6px 0 0 var(--bg);
 }
 
+.header:has(.global-overlay, .modal-overlay, .modal-overlay-streak) {
+  z-index: 10000;
+}
+
 .logo {
   display: flex;
   align-items: center;
