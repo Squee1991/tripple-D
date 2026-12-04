@@ -143,7 +143,6 @@
 <script setup>
 import { computed, ref, onMounted, onBeforeUnmount } from 'vue'
 import { useI18n } from 'vue-i18n'
-
 const props = defineProps({
   regions: { type: Array, default: () => [] },
   activeId: { type: String, default: '' },
@@ -159,7 +158,6 @@ const props = defineProps({
   testLevel: { type: String, default: '' },
   testOpen: { type: Boolean, default: false },
   isLocked: { type: Function, default: () => false },
-  needLevel: { type: Function, default: () => 0 },
   // сколько квестов земли пройдено: { done, total }
   progressOf: { type: Function, default: () => ({ done: 0, total: 0 }) },
   // земля, на которой игрок остановился

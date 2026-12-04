@@ -62,6 +62,7 @@ export const userAuthStore = defineStore('auth', () => {
     const hasSeenOnboarding = ref(false);
     // уровень немецкого: 'A1' | 'A2' | 'B1', null — ещё не выбирал (тогда на главной спрашиваем)
     const germanLevel = ref(null);
+    const legacyLevel = ref(0);
     const initialized = ref(false);
     const totalHats = ref(0);
     const hasAds = ref(true);
@@ -198,14 +199,10 @@ export const userAuthStore = defineStore('auth', () => {
         freezeEndsAt.value = toMillis(data.freezeEndsAt);
         claimedBonuses.value = data.claimedBonuses || [];
 
+        legacyLevel.value = data.isLeveling || 0;
+
         if (data.points !== undefined) langStore.points = data.points;
-        if (data.exp !== undefined) langStore.exp = data.exp;
         if (data.totalEarnedPoints !== undefined) langStore.totalEarnedPoints = data.totalEarnedPoints;
-        if (data.isLeveling !== undefined) langStore.isLeveling = data.isLeveling;
-        if (langStore.isLeveling === 0 && langStore.totalEarnedPoints >= 100) {
-            langStore.isLeveling = Math.floor(langStore.totalEarnedPoints / 100);
-            langStore.exp = langStore.totalEarnedPoints % 100;
-        }
         premiumDiscount.value = {
             sale_3: data.sale_3 || false,
             sale_5: data.sale_5 || false,
@@ -901,6 +898,7 @@ export const userAuthStore = defineStore('auth', () => {
         hasSeenOnboarding,
         setHasSeenOnboarding,
         germanLevel,
+        legacyLevel,
         setGermanLevel,
         shouldShowFeedbackSurvey,
         checkFeedbackSurveyEligibility,

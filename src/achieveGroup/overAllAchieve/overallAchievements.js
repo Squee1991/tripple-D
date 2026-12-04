@@ -144,14 +144,6 @@ export const overAchievment = [
 				targetProgress: 1,
 			},
 			{
-				id: 'levelUpExp',
-				name: 'generalCategory.horizontLabel',
-				description: 'generalCategory.horizontText',
-				icon: '🌟',
-				currentProgress: 0,
-				targetProgress: 100,
-			},
-			{
 				id: 'learned10Words',
 				name: 'generalCategory.polyglotLabel',
 				description: 'generalCategory.polyglotText',

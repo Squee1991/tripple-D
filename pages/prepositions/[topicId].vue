@@ -135,7 +135,6 @@ import { playCorrect, playWrong, playLevelCompleted, unlockAudioByUserGesture } 
 
 useSeoMeta({ robots: 'noindex, nofollow' })
 
-const AWARD_EXP = 5
 const AWARD_POINTS = 5
 const DELAY_MS = 4000
 const TARGET_LANG_CODE = 'de'
@@ -246,14 +245,10 @@ watch(() => store.quizCompleted, async (done) => {
   playLevelCompleted()
 
   if (store.score >= 8) {
-    const curExp = Number(learning.exp || 0)
-    const rawTargetExp = curExp + AWARD_EXP
     const targetPoints = Number(learning.points || 0) + AWARD_POINTS
 
     setTimeout(async () => {
-      learning.exp = rawTargetExp
       learning.points = targetPoints
-      learning.handleLeveling?.()
       await learning.saveToFirebase?.()
     }, DELAY_MS)
   }

@@ -105,7 +105,7 @@
                     <span class="guide__item-text">
                       <span class="guide__item-title">{{ link.label }}</span>
                       <span v-if="link.locked" class="guide__item-hint guide__item-hint--lock">
-                        {{ t('locationsMenu.accessWithLevel') }} {{ link.level }}
+                        {{ t('locationsMenu.landLockPrev', { land: link.prevLand }) }}
                       </span>
                       <span v-else-if="link.hint" class="guide__item-hint">{{ link.hint }}</span>
                     </span>
@@ -168,18 +168,16 @@ import VArrowNav from '~/src/components/V-arrowNav.vue'
 import { guideMenu, LEVEL_COLORS } from '~/utils/guideMenu.js'
 import { guideCatalog } from '~/utils/guideCatalog.js'
 import { regions } from '~/utils/regions.js'
-import { isRegionVisible, requiredLandLevel, levelOfCategory } from '~/utils/germanLevel.js'
+import { isRegionVisible, levelOfCategory } from '~/utils/germanLevel.js'
 import { userAuthStore } from '~/store/authStore.js'
 import { userChainStore } from '~/store/chainStore.js'
-import { landsWithProgress, isPrevLandDone } from '~/utils/landProgress.js'
-import { userlangStore } from '~/store/learningStore.js'
+import { isLandOpen, previousRegion } from '~/utils/landProgress.js'
 import { useEventSessionStore } from '~/store/eventsStore.js'
 import { vibrateTap, vibrateError } from '~/utils/haptics.js'
 
 const { t, locale } = useI18n()
 const router = useRouter()
 const authStore = userAuthStore()
-const langStore = userlangStore()
 const eventStore = useEventSessionStore()
 
 const isOpen = ref(false)
@@ -198,14 +196,12 @@ const options = computed(() => {
       || node.lands.some(id => !isLandHidden(id)))
 })
 
-// земля с прогрессом открыта всегда, как и на карте
-function landLevel(item) {
-  if (!item.id.startsWith('land-')) return null
+// закрытая земля: возвращает землю, которую надо пройти, чтобы открыть эту (правило как на карте)
+function lockedBy(item) {
+  if (!item.id.startsWith('land-') || authStore.isPremium) return null
   const region = regionById[item.id.slice(5)]
-  if (!region || landsWithProgress(chainStore.questProgress).has(region.id)) return null
-  // предыдущая земля пройдена целиком: открыта и без уровня
-  if (isPrevLandDone(chainStore.questProgress, region.id)) return null
-  return requiredLandLevel(region, authStore.germanLevel)
+  if (!region || isLandOpen(chainStore.questProgress, region.id, authStore.germanLevel, authStore.legacyLevel)) return null
+  return previousRegion(region.id) || region
 }
 
 // земли ниже выбранного уровня немецкого скрыты, как и на карте
@@ -215,10 +211,6 @@ function isLandHidden(id) {
   return id.startsWith('land-') && !isRegionVisible(id.slice(5), authStore.germanLevel)
 }
 
-function isLocked(level) {
-  if (level === null || authStore.isPremium) return false
-  return Math.max(langStore.isLeveling, 0) < level
-}
 
 const LAND_ICON = '🗺️'
 const LAND_COLOR = '#00897b'
@@ -271,7 +263,7 @@ function groupsOf(node) {
 
 function linksOf(ids) {
   return (ids || []).filter(id => !isLandHidden(id)).map(id => catalogById[id]).filter(Boolean).map(item => {
-    const level = landLevel(item)
+    const prev = lockedBy(item)
     const cefr = levelOfLand(item.id)
     return {
       id: item.id,
@@ -279,8 +271,8 @@ function linksOf(ids) {
       route: item.route,
       label: t(item.labelKey),
       hint: item.hintKey ? t(item.hintKey) : '',
-      level,
-      locked: isLocked(level)
+      prevLand: prev ? t(prev.name) : '',
+      locked: !!prev
     }
   })
 }

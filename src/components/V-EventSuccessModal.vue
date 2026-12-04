@@ -195,7 +195,7 @@ const handleLottieError = () => {
 }
 
 .success-lottie {
-  width: 340px;
+  width: 550px;
 }
 
 .success-hedgehog {

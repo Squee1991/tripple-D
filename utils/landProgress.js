@@ -1,6 +1,6 @@
 import { OLD_QUEST_LANDS } from '~/utils/questLandMap.js'
 import { regions } from '~/utils/regions.js'
-import { requiredLandLevel } from '~/utils/germanLevel.js'
+import { isRegionVisible } from '~/utils/germanLevel.js'
 import { LAND_QUESTS } from '~/utils/landQuests.js'
 
 // Сколько квестов земли пройдено (success), для кольца вокруг земли на карте.
@@ -40,20 +40,39 @@ export function landsWithProgress(questProgress) {
 	return lands
 }
 
-// Уровень аккаунта ровно по прогрессу игрока: открывает самую дальнюю землю, где он уже играл,
-// а если эту землю он прошёл целиком, то и следующую (до перестройки она у него уже была открыта).
-// После вставки новых земель старые игроки стоят дальше, чем позволяет их уровень: с этим уровнем
-// новые земли перед его землёй открыты, но не пройдены, их он проходит сам; дальше всё как обычно.
-export function levelForProgress(questProgress, germanLevel) {
-	const lands = landsWithProgress(questProgress)
-	const list = LAND_ORDER
-	let furthest = -1
-	list.forEach((region, i) => {
-		if (lands.has(region.id)) furthest = i
-	})
-	if (furthest === -1) return 0
-	const { done, total } = landCompletion(questProgress, list[furthest].id)
-	const next = list[furthest + 1]
-	const target = total > 0 && done >= total && next ? next : list[furthest]
-	return requiredLandLevel(target, germanLevel)
+function visibleLands(germanLevel) {
+	return LAND_ORDER.filter(region => isRegionVisible(region.id, germanLevel))
+}
+
+function furthestPlayedIndex(lands, questProgress) {
+	const playedLands = landsWithProgress(questProgress)
+	return lands.findLastIndex(region => playedLands.has(region.id))
+}
+
+function isOpenedByLegacyLevel(lands, landIndex, legacyLevel) {
+	if (!legacyLevel) return false
+	return (lands[landIndex].level || 0) - (lands[0].level || 0) <= legacyLevel
+}
+
+export function isLandOpen(questProgress, regionId, germanLevel, legacyLevel = 0) {
+	const lands = visibleLands(germanLevel)
+	const landIndex = lands.findIndex(region => region.id === regionId)
+	if (landIndex === -1) return false
+	if (landIndex === 0) return true
+	return landIndex <= furthestPlayedIndex(lands, questProgress)
+		|| isPrevLandDone(questProgress, regionId)
+		|| isOpenedByLegacyLevel(lands, landIndex, legacyLevel)
+}
+
+export function nextQuest(questProgress, germanLevel) {
+	const lands = visibleLands(germanLevel)
+	const startIndex = Math.max(furthestPlayedIndex(lands, questProgress), 0)
+	for (const region of lands.slice(startIndex)) {
+		const quests = LAND_QUESTS[region.id] || []
+		const questIndex = quests.findIndex(questIds => !questIds.some(questId => questProgress?.[questId]?.success))
+		if (questIndex !== -1) {
+			return { region, questId: quests[questIndex][0], number: questIndex + 1, total: quests.length }
+		}
+	}
+	return null
 }

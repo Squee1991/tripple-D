@@ -39,22 +39,10 @@ export function isRegionVisible(regionId, userLevel) {
 	return !category || visibleRegionCategories(userLevel).includes(category)
 }
 
-export function landLevelOffset(userLevel) {
-	const first = regions[visibleRegionCategories(userLevel)[0]]?.[0]
-	return first?.level || 0
-}
-
-export const UNLOCK_ALL_LANDS = false
-
 // вершина каждого уровня: итоговый тест открывается после её экзамена
 export const LEVEL_SUMMITS = { A1: 'a1-summit', A2: 'a2-summit', B1: 'wisdom-summit' }
 
 export function isLevelFinished(questProgress, level) {
 	const summit = LEVEL_SUMMITS[level]
 	return !!summit && !!questProgress?.[`${summit}-ten`]?.success
-}
-
-export function requiredLandLevel(region, userLevel) {
-	if (!region || UNLOCK_ALL_LANDS) return 0
-	return Math.max((region.level || 0) - landLevelOffset(userLevel), 0)
 }

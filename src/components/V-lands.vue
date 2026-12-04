@@ -44,24 +44,21 @@
                   <p v-if="isUnlocked" class="map-left__level ok">
                     <span>{{ t('locationsMenu.access') }}</span>
                   </p>
-                  <!-- закрытая земля: карточка с двумя способами открыть, у каждого видно, сколько уже есть -->
+                  <!-- закрытая земля: открывается прохождением предыдущей, видно, сколько уже пройдено -->
                   <div v-else class="land-lock">
                     <div class="land-lock__head">
                       <div class="land-lock__head-text">
                         <span class="land-lock__title">{{ t('locationsMenu.landLockTitle') }}</span>
-                        <span v-if="activePrevRegion" class="land-lock__hint">{{ t('locationsMenu.landLockHint') }}</span>
+                        <span class="land-lock__hint">{{ t('locationsMenu.landLockHint') }}</span>
                       </div>
                     </div>
-                    <div class="land-lock__way">
-                      <!-- значок уровня: сам номер нужного уровня, как медаль на карте -->
-                      <span class="land-lock__icon land-lock__icon--level" aria-hidden="true">
-                        <span class="land-lock__lvl-num">{{ needLevel(active) }}</span>
+                    <button class="land-lock__way land-lock__way--plus" type="button" data-track="land_lock_plus_clicked" @click="router.push('/pay')">
+                      <span class="land-lock__way-text">
+                        <img class="land-lock__plus-logo" :src="LogoPlus" alt="SkillUp+" decoding="async">
+                        <span class="land-lock__way-sub">{{ t('locationsMenu.landLockPlus') }}</span>
                       </span>
-                      <div class="land-lock__way-text">
-                        <span class="land-lock__way-title">{{ t('locationsMenu.landLockLevel', { level: needLevel(active) }) }}</span>
-                        <span class="land-lock__way-sub">{{ t('locationsMenu.landLockLevelNow', { level: clampedLevel }) }}</span>
-                      </div>
-                    </div>
+                      <VArrowNav/>
+                    </button>
                     <template v-if="activePrevRegion">
                       <div class="land-lock__or"><span>{{ t('locationsMenu.landLockOr') }}</span></div>
                       <div class="land-lock__way">
@@ -141,7 +138,6 @@
                   @test="openTest"
                   :prev-theme="index ? (levelOfCategory(categoryKeys[index - 1]) || 'A1').toLowerCase() : ''"
                   :is-locked="isRegionLocked"
-                  :need-level="needLevel"
                   :progress-of="progressOf"
                   :current-id="currentRegion?.id || ''"
                   @select="select"
@@ -167,25 +163,23 @@ import {ref, computed, onMounted, onBeforeUnmount, watch, nextTick} from 'vue'
 import {useRouter} from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import {regions} from '@/utils/regions.js'
-import {userlangStore} from '../../store/learningStore.js'
 import {userAuthStore} from "~/store/authStore.js";
-import {visibleRegionCategories, requiredLandLevel, levelOfCategory, LEVEL_SUMMITS, isLevelFinished} from "~/utils/germanLevel.js";
+import {visibleRegionCategories, levelOfCategory, LEVEL_SUMMITS, isLevelFinished} from "~/utils/germanLevel.js";
 import VLandsMap from "~/src/components/V-landsMap.vue";
 import VEventTile from "~/src/components/V-eventTile.vue";
 import VTestLockedModal from "~/src/components/V-testLockedModal.vue";
+import VArrowNav from "~/src/components/V-arrowNav.vue";
+import LogoPlus from '~/assets/images/PlusLogo.png'
 import {userChainStore} from "~/store/chainStore.js";
-import {landsWithProgress, landCompletion, isPrevLandDone, previousRegion} from "~/utils/landProgress.js";
+import {landsWithProgress, landCompletion, isLandOpen, previousRegion} from "~/utils/landProgress.js";
 
 const authStore = userAuthStore()
 const {t, locale} = useI18n()
-const langStore = userlangStore()
 const router = useRouter()
 const chainStore = userChainStore()
 // разделы ниже выбранного уровня немецкого скрыты (A2 не видит земли A1)
 const categoryKeys = computed(() => visibleRegionCategories(authStore.germanLevel))
 const activeCategory = ref(categoryKeys.value[0] || 'beginner')
-// уровень аккаунта для земли считается от первой видимой земли
-const needLevel = (region) => requiredLandLevel(region, authStore.germanLevel)
 
 const currentCategoryIndex = computed(() => categoryKeys.value.indexOf(activeCategory.value))
 const isFirstCategory = computed(() => currentCategoryIndex.value === 0)
@@ -289,13 +283,12 @@ const activeRegionLevel = computed(() => {
   return category ? levelOfCategory(category) : null
 })
 
-// земля закрыта, пока уровень аккаунта ниже нужного (премиум открывает всё)
-// земля закрыта, только если не хватает уровня и в ней ещё нет прогресса
+// земли с прогрессом: по ним карта находит, где игрок остановился
 const openedLands = computed(() => landsWithProgress(chainStore.questProgress))
-// или если предыдущая земля пройдена целиком: можно открыть уровнем или прохождением
-const isRegionLocked = (region) => !authStore.isPremium && !openedLands.value.has(region.id)
-    && clampedLevel.value < needLevel(region) && !isPrevLandDone(chainStore.questProgress, region.id)
-// подпись закрытой земли: какой уровень нужен и какую землю пройти
+// земля открыта по прохождению (isLandOpen в utils/landProgress.js), премиум открывает всё
+const isRegionLocked = (region) => !authStore.isPremium
+    && !isLandOpen(chainStore.questProgress, region.id, authStore.germanLevel, authStore.legacyLevel)
+// подпись закрытой земли: какую землю пройти
 const activePrevRegion = computed(() => active.value ? previousRegion(active.value.id) : null)
 const activePrevProgress = computed(() => activePrevRegion.value
     ? landCompletion(chainStore.questProgress, activePrevRegion.value.id)
@@ -375,8 +368,6 @@ function handleResize() {
     measureScrollHeight()
   }
 }
-
-const clampedLevel = computed(() => Math.max(langStore.isLeveling, 0))
 
 const isUnlocked = computed(() => {
   if (!active.value) return false
@@ -701,23 +692,10 @@ html.orange .map__title {
   font-size: 17px;
 }
 
-/* значок уровня: синий жетон с номером нужного уровня */
-.land-lock__icon--level {
-  border: 2px solid #fff;
-  background: radial-gradient(circle at 35% 30%, #7cc0ff, #2563eb);
-  box-shadow: 0 3px 0 #1a3f9e;
-  color: #fff;
-  line-height: 1;
-}
-
-.land-lock__lvl-num {
-  font-size: 16px;
-  font-weight: 900;
-  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.3);
-}
-
 /* картинка земли в круглой рамке */
 .land-lock__icon--land {
+  width: 46px;
+  height: 46px;
   overflow: hidden;
   border: 2px solid #fff;
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.3);
@@ -754,7 +732,6 @@ html.orange .map__title {
   transition: width 0.4s ease;
 }
 
-/* разделитель «или» с линиями по бокам */
 .land-lock__or {
   display: flex;
   align-items: center;
@@ -772,6 +749,28 @@ html.orange .map__title {
   height: 2px;
   border-radius: 1px;
   background: var(--lock-line);
+}
+
+.land-lock__way--plus {
+  width: 100%;
+  justify-content: space-between;
+  border: 2px solid var(--lock-line);
+  color: inherit;
+  font-family: inherit;
+  text-align: start;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.land-lock__way--plus:active {
+  transform: scale(0.98);
+}
+
+.land-lock__plus-logo {
+  flex-shrink: 0;
+  width: 96px;
+  height: auto;
+  filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.3));
 }
 
 .mal__left-content {

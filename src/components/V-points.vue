@@ -2,22 +2,6 @@
   <div class="points">
     <section id="points" class="points-card" aria-label="member_panel">
       <div class="points_header-title">{{ t('accountPanel.title') }}</div>
-      <div v-if="langStore" class="top-panel-layout">
-        <div class="level-display">
-          <span class="level-label">{{ t('stepHitLabels.levelTitle')}}:</span>
-          <span class="level-value">{{ langStore.isLeveling || '0' }}</span>
-        </div>
-        <div class="custom-progress">
-          <div class="progress_exp-bar">
-            <div class="progress__bar" :style="{ width: `${(langStore.exp / 100) * 100}%` }">
-              <div class="glare"></div>
-            </div>
-          </div>
-          <div class="progress-circle">
-            {{ langStore.exp }} / 100
-          </div>
-        </div>
-      </div>
       <ul v-if="langStore" class="action-menu__list">
         <li v-for="section in sections" :key="section.id" :id="section.id" class="action-menu__item">
           <NuxtLink :to="section.route" class="action-menu__link">
@@ -100,19 +84,6 @@ onMounted(() => {
 </script>
 
 <style scoped>
-.top-panel-layout {
-  margin: 20px 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.custom-progress {
-  position: relative;
-  width: 100%;
-  margin-bottom: 15px;
-}
-
 .action-menu__list {
   display: flex;
   flex-direction: column;
@@ -126,6 +97,7 @@ onMounted(() => {
   font-weight: 600;
   font-size: 23px;
   text-shadow: 0 1px var(--title);
+  margin-bottom: 20px;
 }
 
 .action-menu__link {
@@ -175,47 +147,6 @@ onMounted(() => {
   font-size: 16px;
   font-weight: 700;
   font-family: "Nunito", sans-serif;
-}
-
-.custom-progress .progress_exp-bar {
-  height: 27px;
-}
-
-.progress-circle {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  padding: 4px 12px;
-  font-size: 13px;
-  font-weight: 800;
-  color: #313030;
-  white-space: nowrap;
-  z-index: 2;
-}
-
-.level-display {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 12px;
-}
-
-.level-label {
-  color: var(--title);
-  font-size: 21px;
-  font-weight: 700;
-  text-shadow: 0 1px 0 var(--title);
-}
-
-.level-value {
-  background: #8868db;
-  border: none;
-  border-radius: 6px;
-  padding: 2px 8px;
-  color: white;
-  font-size: 19px;
-  font-weight: 600;
 }
 
 .premium-button {
@@ -343,32 +274,6 @@ onMounted(() => {
   margin-bottom: 14px;
   position: relative;
   z-index: 1;
-}
-
-.progress_exp-bar {
-  flex: 1;
-  height: 25px;
-  background: #e8eae5;
-  border-radius: 20px;
-  overflow: hidden;
-}
-
-.progress__bar {
-  height: 100%;
-  background-color: #10b981;
-  border-radius: 8px;
-  transition: width 0.4s ease-out;
-  position: relative;
-}
-
-.glare{
-  background: rgba(255, 255, 255, 0.5);
-  position: absolute;
-  top: 3px;
-  left: 8px;
-  right: 8px;
-  height: 4px;
-  border-radius: 4px
 }
 
 .points-card__item + .points-card__item {

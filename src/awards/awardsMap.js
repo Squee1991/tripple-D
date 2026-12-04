@@ -3,7 +3,6 @@ export const achievementToAwardMap = {
     adventures: 'awards.adventures',
     Articlus: 'awards.articlus',
     registerAchievement: 'awards.registerAchievement',
-    level10: 'awards.level10',
     languageLands50: 'awards.languageLands50',
     OneYearVeteran: 'awards.oneYearVeteran',
     wrong100Answers: 'awards.wrong100Answers',
