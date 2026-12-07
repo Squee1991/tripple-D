@@ -97,6 +97,7 @@ export const userAuthStore = defineStore('auth', () => {
 
     const isWebView = ref(false);
     const shouldShowFeedbackSurvey = ref(false);
+    const speakingRoomsSurvey = ref(null);
     let initPromise = null;
 
     const isGoogleUser = computed(() => providerId.value === 'google.com');
@@ -194,6 +195,7 @@ export const userAuthStore = defineStore('auth', () => {
         voiceConsentGiven.value = data.voiceConsentGiven === true;
         hasSeenOnboarding.value = data.hasSeenOnboarding === true;
         germanLevel.value = GERMAN_LEVELS.includes(data.germanLevel) ? data.germanLevel : null;
+        speakingRoomsSurvey.value = data.speakingRoomsSurvey || null;
         totalHats.value = data.totalHats || 0;
         hasAds.value = data.hasAds ?? true;
         streakCount.value = data.streakCount || 0;
@@ -768,6 +770,19 @@ export const userAuthStore = defineStore('auth', () => {
         }
     };
 
+    const saveSpeakingRoomsSurvey = async (answers) => {
+        speakingRoomsSurvey.value = answers;
+        const user = auth.currentUser;
+        if (!user) return;
+        try {
+            await updateDoc(doc(db, 'users', user.uid), {
+                speakingRoomsSurvey: { ...answers, answeredAt: serverTimestamp() }
+            });
+        } catch (e) {
+            console.error('Ошибка при сохранении speakingRoomsSurvey:', e);
+        }
+    };
+
     const setVoiceConsent = async (value = true) => {
         const user = auth.currentUser;
         if (!user) return;
@@ -908,6 +923,8 @@ export const userAuthStore = defineStore('auth', () => {
         setHasSeenOnboarding,
         germanLevel,
         setGermanLevel,
+        speakingRoomsSurvey,
+        saveSpeakingRoomsSurvey,
         shouldShowFeedbackSurvey,
         checkFeedbackSurveyEligibility,
         markFeedbackSurveyShown,

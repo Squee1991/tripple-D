@@ -21477,5 +21477,58 @@
     "ok": "Compris",
     "needDoors": "ouvre {count} cases du calendrier",
     "doorsProgress": "Cases du calendrier : {done} sur {need}"
+  },
+  "speakingSurvey": {
+    "close": "Fermer",
+    "skip": "Passer",
+    "next": "Suivant",
+    "intro": {
+      "title": "Salons de conversation : bientôt",
+      "text": "Nous préparons des salons de conversation : des échanges en allemand, en direct, avec d'autres apprenants. Répondez à quelques questions courtes : cela prend moins d'une minute et nous aidera à les rendre agréables.",
+      "start": "Répondre"
+    },
+    "want": {
+      "title": "Aimeriez-vous pratiquer l'allemand en parlant avec d'autres participants ?",
+      "yes": "Oui",
+      "unsure": "Pas sûr",
+      "no": "Non"
+    },
+    "practice": {
+      "title": "Pratiquez-vous l'allemand oral en ce moment ?",
+      "teacher": "Oui, avec un professeur ou en cours",
+      "friends": "Oui, avec des amis, des collègues ou en famille",
+      "apps": "Oui, dans des applications ou en ligne",
+      "none": "Non, je ne pratique pas"
+    },
+    "app": {
+      "title": "Dans quelle application ?",
+      "tutor": "italki ou Preply (avec un tuteur)",
+      "ai": "ChatGPT ou une autre IA",
+      "other": "Autre",
+      "placeholder": "Nom de l'application"
+    },
+    "help": {
+      "title": "Qu'est-ce qui vous aiderait le plus dans une conversation ?",
+      "words": "Des indices de mots pour mon niveau",
+      "questions": "Des questions et des sujets tout prêts",
+      "both": "Les deux",
+      "nothing": "Rien, je me débrouille"
+    },
+    "notify": {
+      "title": "Vous prévenir à l'ouverture des salons ?",
+      "yes": "Oui, prévenez-moi",
+      "no": "Non, merci"
+    },
+    "comment": {
+      "title": "Souhaitez-vous ajouter quelque chose ?",
+      "text": "Souhaits, idées ou doutes : tout nous intéresse. C'est facultatif.",
+      "placeholder": "Votre commentaire",
+      "send": "Envoyer"
+    },
+    "thanks": {
+      "title": "Merci !",
+      "text": "Vos réponses vont nous aider.",
+      "notify": "Vos réponses vont nous aider. Nous vous préviendrons à l'ouverture des salons."
+    }
   }
 }

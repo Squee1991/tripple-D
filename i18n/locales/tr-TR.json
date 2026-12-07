@@ -21475,5 +21475,58 @@
     "ok": "Anladım",
     "needDoors": "{count} takvim penceresi aç",
     "doorsProgress": "Takvim pencereleri: {done} / {need}"
+  },
+  "speakingSurvey": {
+    "close": "Kapat",
+    "skip": "Geç",
+    "next": "İleri",
+    "intro": {
+      "title": "Konuşma odaları çok yakında",
+      "text": "Konuşma odaları hazırlıyoruz: diğer öğrencilerle Almanca canlı sohbet. Birkaç kısa soruyu yanıtlayın: bir dakikadan az sürer ve odaları sizin için rahat hale getirmemize yardımcı olur.",
+      "start": "Yanıtla"
+    },
+    "want": {
+      "title": "Diğer katılımcılarla konuşarak Almanca pratiği yapmak ister misiniz?",
+      "yes": "Evet",
+      "unsure": "Emin değilim",
+      "no": "Hayır"
+    },
+    "practice": {
+      "title": "Şu anda Almanca konuşma pratiği yapıyor musunuz?",
+      "teacher": "Evet, öğretmenle veya kursta",
+      "friends": "Evet, arkadaşlarla, iş yerinde veya ailede",
+      "apps": "Evet, uygulamalarda veya çevrimiçi",
+      "none": "Hayır, yapmıyorum"
+    },
+    "app": {
+      "title": "Hangi uygulamada?",
+      "tutor": "italki veya Preply (özel öğretmenle)",
+      "ai": "ChatGPT veya başka bir yapay zekâ",
+      "other": "Diğer",
+      "placeholder": "Uygulamanın adı"
+    },
+    "help": {
+      "title": "Konuşurken size en çok ne yardımcı olur?",
+      "words": "Seviyeme uygun kelime ipuçları",
+      "questions": "Hazır sorular ve sohbet konuları",
+      "both": "İkisi de",
+      "nothing": "Hiçbiri, kendim hallederim"
+    },
+    "notify": {
+      "title": "Odalar açıldığında haber verelim mi?",
+      "yes": "Evet, haber verin",
+      "no": "Hayır, teşekkürler"
+    },
+    "comment": {
+      "title": "Eklemek istediğiniz bir şey var mı?",
+      "text": "İstekler, fikirler veya şüpheler: hepsi bizim için önemli. Bu adım isteğe bağlıdır.",
+      "placeholder": "Yorumunuz",
+      "send": "Gönder"
+    },
+    "thanks": {
+      "title": "Teşekkürler!",
+      "text": "Yanıtlarınız bize yardımcı olacak.",
+      "notify": "Yanıtlarınız bize yardımcı olacak. Odalar açıldığında haber vereceğiz."
+    }
   }
 }

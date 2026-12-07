@@ -21476,5 +21476,58 @@
     "ok": "Rozumiem",
     "needDoors": "otwórz okienka kalendarza: {count}",
     "doorsProgress": "Okienka kalendarza: {done} z {need}"
+  },
+  "speakingSurvey": {
+    "close": "Zamknij",
+    "skip": "Pomiń",
+    "next": "Dalej",
+    "intro": {
+      "title": "Pokoje rozmów — już wkrótce",
+      "text": "Tworzymy pokoje rozmów — rozmowy po niemiecku na żywo z innymi uczącymi się. Odpowiedz na kilka krótkich pytań: zajmie to mniej niż minutę i pomoże nam zrobić je wygodnymi.",
+      "start": "Odpowiedz"
+    },
+    "want": {
+      "title": "Czy chcesz ćwiczyć niemiecki, rozmawiając z innymi uczestnikami?",
+      "yes": "Tak",
+      "unsure": "Nie wiem",
+      "no": "Nie"
+    },
+    "practice": {
+      "title": "Czy ćwiczysz teraz mówienie po niemiecku?",
+      "teacher": "Tak, z nauczycielem lub na kursie",
+      "friends": "Tak, ze znajomymi, w pracy lub w rodzinie",
+      "apps": "Tak, w aplikacjach lub online",
+      "none": "Nie, nie ćwiczę"
+    },
+    "app": {
+      "title": "W jakiej aplikacji?",
+      "tutor": "italki lub Preply (z korepetytorem)",
+      "ai": "ChatGPT lub inna AI",
+      "other": "Inna",
+      "placeholder": "Nazwa aplikacji"
+    },
+    "help": {
+      "title": "Co najbardziej pomogłoby ci w rozmowie?",
+      "words": "Podpowiedzi słów na moim poziomie",
+      "questions": "Gotowe pytania i tematy do rozmowy",
+      "both": "Jedno i drugie",
+      "nothing": "Nic, poradzę sobie"
+    },
+    "notify": {
+      "title": "Powiadomić, gdy pokoje będą dostępne?",
+      "yes": "Tak, powiadom mnie",
+      "no": "Nie, dziękuję"
+    },
+    "comment": {
+      "title": "Chcesz coś dodać?",
+      "text": "Życzenia, pomysły lub wątpliwości — wszystko jest dla nas ważne. To nieobowiązkowe.",
+      "placeholder": "Twój komentarz",
+      "send": "Wyślij"
+    },
+    "thanks": {
+      "title": "Dziękujemy!",
+      "text": "Twoje odpowiedzi nam pomogą.",
+      "notify": "Twoje odpowiedzi nam pomogą. Damy znać, gdy pokoje będą dostępne."
+    }
   }
 }
