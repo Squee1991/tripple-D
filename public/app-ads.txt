@@ -5,6 +5,7 @@ google.com, pub-7535671094319234, DIRECT, f08c47fec0942fa0
 applovin.com, 1908733597, DIRECT, 20387b3e13d96406
 
 # Unity Ads & Partners
+undertone.com, 4325, RESELLER
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 anzu.io, 691e95644e633a6eee2567ee, RESELLER
 appads.in, 106246, RESELLER
@@ -52,6 +53,7 @@ media.net, 8CU9B72O6, RESELLER
 media.net, 8CUH46N56, RESELLER
 media.net, 8CUSC3UJ7, RESELLER
 media.net, 8CUUQ286L, RESELLER
+monetrix.ai, 10761, RESELLER
 my-cast.tv, 987033, RESELLER, 8c33fe1bd714ffd7
 nativo.com, 5958, RESELLER, 59521ca7cc5e9fee
 nativo.com, 6089, RESELLER, 59521ca7cc5e9fee
@@ -129,6 +131,7 @@ smartadserver.com, 5828, RESELLER, 060d053dcf45cbf3
 smartclip.net, 14679, RESELLER
 smartclip.net, 15458, RESELLER
 spinx.biz, 1373698903, RESELLER, 9f2711e9aaa9f992
+start.io, 131192070, RESELLER
 start.io, 197760873, RESELLER
 stroeer.com, 17379, RESELLER
 targetbetter.com, 82228, RESELLER
@@ -171,3 +174,4 @@ xandr.com, 13799, RESELLER
 xandr.com, 17779, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
+playdigo.com, 1965, RESELLER
