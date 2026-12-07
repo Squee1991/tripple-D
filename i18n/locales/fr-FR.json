@@ -21483,8 +21483,8 @@
     "skip": "Passer",
     "next": "Suivant",
     "intro": {
-      "title": "Salons de conversation : bientôt",
-      "text": "Nous préparons des salons de conversation : des échanges en allemand, en direct, avec d'autres apprenants. Répondez à quelques questions courtes : cela prend moins d'une minute et nous aidera à les rendre agréables.",
+      "title": "Salons de conversation, bientôt",
+      "text": "Nous préparons des salons de conversation pour échanger en allemand, en direct, avec d'autres apprenants. Répondez à quelques questions courtes. Cela prend moins d'une minute et nous aidera à rendre les salons agréables.",
       "start": "Répondre"
     },
     "want": {
@@ -21521,7 +21521,7 @@
     },
     "comment": {
       "title": "Souhaitez-vous ajouter quelque chose ?",
-      "text": "Souhaits, idées ou doutes : tout nous intéresse. C'est facultatif.",
+      "text": "Partagez vos souhaits, vos idées ou vos doutes. Tout nous intéresse. C'est facultatif.",
       "placeholder": "Votre commentaire",
       "send": "Envoyer"
     },

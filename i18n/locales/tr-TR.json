@@ -21482,7 +21482,7 @@
     "next": "İleri",
     "intro": {
       "title": "Konuşma odaları çok yakında",
-      "text": "Konuşma odaları hazırlıyoruz: diğer öğrencilerle Almanca canlı sohbet. Birkaç kısa soruyu yanıtlayın: bir dakikadan az sürer ve odaları sizin için rahat hale getirmemize yardımcı olur.",
+      "text": "Diğer öğrencilerle Almanca canlı sohbet edebileceğiniz konuşma odaları hazırlıyoruz. Birkaç kısa soruyu yanıtlayın. Bir dakikadan az sürer ve odaları sizin için rahat hale getirmemize yardımcı olur.",
       "start": "Yanıtla"
     },
     "want": {
@@ -21519,7 +21519,7 @@
     },
     "comment": {
       "title": "Eklemek istediğiniz bir şey var mı?",
-      "text": "İstekler, fikirler veya şüpheler: hepsi bizim için önemli. Bu adım isteğe bağlıdır.",
+      "text": "İsteklerinizi, fikirlerinizi veya şüphelerinizi yazın. Hepsi bizim için önemli. Bu adım isteğe bağlıdır.",
       "placeholder": "Yorumunuz",
       "send": "Gönder"
     },
