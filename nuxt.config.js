@@ -13,20 +13,6 @@ const firebaseConfig = {
 	messagingSenderId: process.env.FIREBASE_MESSAGING_SENDER_ID || env.FIREBASE_MESSAGING_SENDER_ID,
 	appId: process.env.FIREBASE_APP_ID || env.FIREBASE_APP_ID,
 }
-let adminConfig = undefined
-const rawJson = process.env.GOOGLE_APPLICATION_CREDENTIALS_JSON || env.GOOGLE_APPLICATION_CREDENTIALS_JSON
-
-if (rawJson) {
-	try {
-		const parsed = typeof rawJson === 'string' ? JSON.parse(rawJson) : rawJson
-		if (parsed.private_key) {
-			parsed.private_key = parsed.private_key.replace(/\\n/g, '\n')
-		}
-		adminConfig = {serviceAccount: parsed}
-	} catch (error) {
-		console.error('Ошибка инициализации Firebase Admin:', error)
-	}
-}
 
 const siteUrl = process.env.NUXT_SITE_URL || (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : 'http://localhost:3000')
 
@@ -55,7 +41,6 @@ export default defineNuxtConfig({
 		firestore: {
 			experimentalForceLongPolling: true,
 		},
-		...(adminConfig ? {admin: adminConfig} : {}),
 	},
 	runtimeConfig: {
 		stripeSecret: process.env.STRIPE_SECRET_KEY || env.STRIPE_SECRET_KEY,
@@ -73,6 +58,7 @@ export default defineNuxtConfig({
 			firebaseMessagingSenderId: firebaseConfig.messagingSenderId,
 			firebaseAppId: firebaseConfig.appId,
 			siteUrl,
+			eventPreview: process.env.VERCEL_ENV === 'preview',
 		},
 	},
 	app: {

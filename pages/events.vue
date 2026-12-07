@@ -72,6 +72,7 @@ import VBackBtnNav from "~/src/components/V-backBtnNav.vue"
 import Events from '../assets/images/app-nav-icons/events.svg'
 import VArrowNav from "~/src/components/V-arrowNav.vue"
 import VTransition from "~/src/components/V-transition.vue"
+import { isPreviewEvent } from '~/utils/eventPreview.js'
 
 definePageMeta({
   layout: 'footerlayout'
@@ -153,7 +154,7 @@ const formatToDisplayDate = (dateStr) => {
 
 const processedEvents = computed(() => {
   return eventStore.events.map(event => {
-    const active = isEventActive(event.start, event.end)
+    const active = isPreviewEvent(event.id) || isEventActive(event.start, event.end)
     return {
       ...event,
       title: t(event.valueKey),

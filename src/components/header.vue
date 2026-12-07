@@ -152,6 +152,7 @@ import Logout from '../../assets/images/logout.svg'
 import PadLock from '../../assets/images/padlock.svg'
 import HD from '../../assets/images/HD.svg'
 import VHeaderUserStats from "~/src/components/V-headerUserStats.vue";
+import { isPreviewEvent } from '~/utils/eventPreview.js'
 
 const easterEggsStore = useEasterEggsStore()
 const router = useRouter()
@@ -267,7 +268,7 @@ const menuItems = computed(() => {
     ]
     const processedEvents = allEvents.map(event => ({
       ...event,
-      url: isEventActive(event.startDate, event.endDate) ? event.url : null,
+      url: isPreviewEvent(event.eventKey) || isEventActive(event.startDate, event.endDate) ? event.url : null,
     }))
     items.push(
         {id: 'events', valueKey: 'nav.events', children: processedEvents}

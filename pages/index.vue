@@ -22,6 +22,7 @@ import VAppBanner from "~/src/components/V-appBanner.vue";
 import VHedgehogGuide from "~/src/components/V-hedgehogGuide.vue";
 import { useUiSettingsStore } from '~/store/uiSettingsStore.js'
 import VLevelPicker from "~/src/components/V-levelPicker.vue";
+import VSpeakingRoomsSurvey from "~/src/components/V-speakingRoomsSurvey.vue";
 import VSiteFooter from "~/src/components/V-siteFooter.vue";
 
 
@@ -106,6 +107,7 @@ watch(() => authStore.uid, (newUid) => {
 <template>
   <VLevelPicker v-model="showLevelPicker" mode="onboarding"/>
   <VEventAvailableModal @close="false" v-if="hydrated && authStore.initialized && !needsLevel"/>
+  <VSpeakingRoomsSurvey v-if="hydrated && authStore.initialized && !needsLevel"/>
   <VShowFall v-if="hydrated && eventStore.isSnowEnabled" :image="Snow"/>
   <ClientOnly>
     <template v-if="isHalloweenFx">

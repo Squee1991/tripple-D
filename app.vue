@@ -125,6 +125,7 @@ onUnmounted(() => {
 }
 
 .v-onboarding__step {
+
   pointer-events: auto !important;
 }
 

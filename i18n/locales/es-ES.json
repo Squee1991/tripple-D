@@ -21474,5 +21474,58 @@
     "ok": "Entendido",
     "needDoors": "abre {count} ventanitas del calendario",
     "doorsProgress": "Ventanitas del calendario: {done} de {need}"
+  },
+  "speakingSurvey": {
+    "close": "Cerrar",
+    "skip": "Omitir",
+    "next": "Siguiente",
+    "intro": {
+      "title": "Salas de conversación, muy pronto",
+      "text": "Estamos creando salas de conversación para hablar en alemán en vivo con otros estudiantes. Responde unas preguntas cortas. Te llevará menos de un minuto y nos ayudará a hacer las salas cómodas.",
+      "start": "Responder"
+    },
+    "want": {
+      "title": "¿Te gustaría practicar alemán hablando con otros participantes?",
+      "yes": "Sí",
+      "unsure": "No estoy seguro",
+      "no": "No"
+    },
+    "practice": {
+      "title": "¿Practicas alemán hablado ahora?",
+      "teacher": "Sí, con un profesor o en un curso",
+      "friends": "Sí, con amigos, compañeros o familia",
+      "apps": "Sí, en aplicaciones o en línea",
+      "none": "No, no practico"
+    },
+    "app": {
+      "title": "¿En qué aplicación?",
+      "tutor": "italki o Preply (con tutor)",
+      "ai": "ChatGPT u otra IA",
+      "other": "Otra",
+      "placeholder": "Nombre de la aplicación"
+    },
+    "help": {
+      "title": "¿Qué te ayudaría más en una conversación?",
+      "words": "Pistas de palabras para mi nivel",
+      "questions": "Preguntas y temas listos para conversar",
+      "both": "Las dos cosas",
+      "nothing": "Nada, me las arreglo"
+    },
+    "notify": {
+      "title": "¿Te avisamos cuando abran las salas?",
+      "yes": "Sí, avísenme",
+      "no": "No, gracias"
+    },
+    "comment": {
+      "title": "¿Quieres añadir algo?",
+      "text": "Cuéntanos tus deseos, ideas o dudas. Todo nos importa. Es opcional.",
+      "placeholder": "Tu comentario",
+      "send": "Enviar"
+    },
+    "thanks": {
+      "title": "¡Gracias!",
+      "text": "Tus respuestas nos ayudarán.",
+      "notify": "Tus respuestas nos ayudarán. Te avisaremos cuando abran las salas."
+    }
   }
 }

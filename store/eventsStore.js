@@ -8,6 +8,7 @@ import ChristmasDayNav from '~/assets/images/christmas-wreathNav.svg'
 import ValentineNav from '~/assets/images/valentineIcon.svg'
 import FoolDayNav from '~/assets/images/fooldayNav.svg'
 import HalloweenNav from '~/assets/images/halloweenIconNav.svg'
+import { isPreviewEvent } from '~/utils/eventPreview.js'
 
 export const useEventSessionStore = defineStore('eventSession', () => {
 	const db = getFirestore()
@@ -97,6 +98,7 @@ export const useEventSessionStore = defineStore('eventSession', () => {
 	const isEventActive = (id, now = new Date()) => {
 		const event = events.value.find(e => e.id === id)
 		if (!event) return false
+		if (isPreviewEvent(id)) return true
 		const parse = (str, y) => {
 			const [datePart, timePart] = str.split(' ')
 			const [month, day] = datePart.split('-').map(Number)

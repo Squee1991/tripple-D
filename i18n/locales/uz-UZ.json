@@ -21473,5 +21473,58 @@
     "ok": "Tushunarli",
     "needDoors": "{count} ta kalendar derazachasini oching",
     "doorsProgress": "Kalendar derazachalari: {done} / {need}"
+  },
+  "speakingSurvey": {
+    "close": "Yopish",
+    "skip": "Oʻtkazib yuborish",
+    "next": "Keyingi",
+    "intro": {
+      "title": "Suhbat xonalari — tez orada",
+      "text": "Biz boshqa oʻquvchilar bilan nemis tilida jonli muloqot qilish mumkin boʻlgan suhbat xonalarini tayyorlayapmiz. Bir nechta qisqa savolga javob bering. Bu bir daqiqadan kam vaqt oladi va xonalarni qulay qilishimizga yordam beradi.",
+      "start": "Javob berish"
+    },
+    "want": {
+      "title": "Boshqa ishtirokchilar bilan gaplashib, nemis tilini mashq qilishni xohlaysizmi?",
+      "yes": "Ha",
+      "unsure": "Ishonchim komil emas",
+      "no": "Yoʻq"
+    },
+    "practice": {
+      "title": "Hozir nemis tilida gapirishni mashq qilasizmi?",
+      "teacher": "Ha, oʻqituvchi bilan yoki kursda",
+      "friends": "Ha, doʻstlar, hamkasblar yoki oilada",
+      "apps": "Ha, ilovalarda yoki onlayn",
+      "none": "Yoʻq, mashq qilmayman"
+    },
+    "app": {
+      "title": "Qaysi ilovada?",
+      "tutor": "italki yoki Preply (repetitor bilan)",
+      "ai": "ChatGPT yoki boshqa sunʼiy intellekt",
+      "other": "Boshqa",
+      "placeholder": "Ilova nomi"
+    },
+    "help": {
+      "title": "Suhbatda sizga eng koʻp nima yordam berardi?",
+      "words": "Darajamga mos soʻz maslahatlari",
+      "questions": "Tayyor savollar va suhbat mavzulari",
+      "both": "Ikkalasi ham",
+      "nothing": "Hech narsa, oʻzim eplayman"
+    },
+    "notify": {
+      "title": "Xonalar ochilganda xabar beraylikmi?",
+      "yes": "Ha, xabar bering",
+      "no": "Yoʻq, rahmat"
+    },
+    "comment": {
+      "title": "Biror narsa qoʻshmoqchimisiz?",
+      "text": "Istaklaringiz, gʻoyalaringiz yoki shubhalaringizni yozing. Hammasi biz uchun muhim. Bu ixtiyoriy.",
+      "placeholder": "Sizning fikringiz",
+      "send": "Yuborish"
+    },
+    "thanks": {
+      "title": "Rahmat!",
+      "text": "Javoblaringiz bizga yordam beradi.",
+      "notify": "Javoblaringiz bizga yordam beradi. Xonalar ochilganda xabar beramiz."
+    }
   }
 }

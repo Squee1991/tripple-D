@@ -21476,5 +21476,58 @@
       "pictures": "{n} words",
       "final": "{n} tasks"
     }
+  },
+  "speakingSurvey": {
+    "close": "Close",
+    "skip": "Skip",
+    "next": "Next",
+    "intro": {
+      "title": "Speaking rooms are coming soon",
+      "text": "We are building speaking rooms where you can talk in German with other learners. Answer a few short questions. It takes less than a minute and helps us make the rooms comfortable for you.",
+      "start": "Answer"
+    },
+    "want": {
+      "title": "Would you like to practise German by talking with other learners?",
+      "yes": "Yes",
+      "unsure": "Not sure",
+      "no": "No"
+    },
+    "practice": {
+      "title": "Do you practise spoken German now?",
+      "teacher": "Yes, with a teacher or in a course",
+      "friends": "Yes, with friends, colleagues or family",
+      "apps": "Yes, in apps or online",
+      "none": "No, I don't"
+    },
+    "app": {
+      "title": "Which app?",
+      "tutor": "italki or Preply (with a tutor)",
+      "ai": "ChatGPT or another AI",
+      "other": "Other",
+      "placeholder": "App name"
+    },
+    "help": {
+      "title": "What would help you most in a conversation?",
+      "words": "Word hints for my level",
+      "questions": "Ready questions and topics to talk about",
+      "both": "Both",
+      "nothing": "Nothing, I can manage"
+    },
+    "notify": {
+      "title": "Shall we tell you when the rooms open?",
+      "yes": "Yes, tell me",
+      "no": "No, thanks"
+    },
+    "comment": {
+      "title": "Anything you want to add?",
+      "text": "Tell us your wishes, ideas or doubts. We want to hear them all. This step is optional.",
+      "placeholder": "Your comment",
+      "send": "Send"
+    },
+    "thanks": {
+      "title": "Thank you!",
+      "text": "Your answers will help us.",
+      "notify": "Your answers will help us. We will tell you when the rooms open."
+    }
   }
 }
