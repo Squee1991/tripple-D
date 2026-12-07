@@ -21481,7 +21481,7 @@
     "next": "Siguiente",
     "intro": {
       "title": "Salas de conversación, muy pronto",
-      "text": "Estamos creando salas de conversación: charlas en alemán en vivo con otros estudiantes. Responde unas preguntas cortas: te llevará menos de un minuto y nos ayudará a hacerlas cómodas.",
+      "text": "Estamos creando salas de conversación para hablar en alemán en vivo con otros estudiantes. Responde unas preguntas cortas. Te llevará menos de un minuto y nos ayudará a hacer las salas cómodas.",
       "start": "Responder"
     },
     "want": {
@@ -21518,7 +21518,7 @@
     },
     "comment": {
       "title": "¿Quieres añadir algo?",
-      "text": "Deseos, ideas o dudas: todo nos importa. Es opcional.",
+      "text": "Cuéntanos tus deseos, ideas o dudas. Todo nos importa. Es opcional.",
       "placeholder": "Tu comentario",
       "send": "Enviar"
     },

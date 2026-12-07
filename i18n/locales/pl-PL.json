@@ -21483,7 +21483,7 @@
     "next": "Dalej",
     "intro": {
       "title": "Pokoje rozmów — już wkrótce",
-      "text": "Tworzymy pokoje rozmów — rozmowy po niemiecku na żywo z innymi uczącymi się. Odpowiedz na kilka krótkich pytań: zajmie to mniej niż minutę i pomoże nam zrobić je wygodnymi.",
+      "text": "Tworzymy pokoje rozmów, w których porozmawiasz po niemiecku na żywo z innymi uczącymi się. Odpowiedz na kilka krótkich pytań. Zajmie to mniej niż minutę i pomoże nam zrobić pokoje wygodnymi.",
       "start": "Odpowiedz"
     },
     "want": {
@@ -21520,7 +21520,7 @@
     },
     "comment": {
       "title": "Chcesz coś dodać?",
-      "text": "Życzenia, pomysły lub wątpliwości — wszystko jest dla nas ważne. To nieobowiązkowe.",
+      "text": "Napisz swoje życzenia, pomysły lub wątpliwości. Wszystko jest dla nas ważne. To nieobowiązkowe.",
       "placeholder": "Twój komentarz",
       "send": "Wyślij"
     },

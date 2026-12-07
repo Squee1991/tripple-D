@@ -21480,7 +21480,7 @@
     "next": "Keyingi",
     "intro": {
       "title": "Suhbat xonalari — tez orada",
-      "text": "Biz suhbat xonalarini tayyorlayapmiz: boshqa oʻquvchilar bilan nemis tilida jonli muloqot. Bir nechta qisqa savolga javob bering: bu bir daqiqadan kam vaqt oladi va xonalarni qulay qilishimizga yordam beradi.",
+      "text": "Biz boshqa oʻquvchilar bilan nemis tilida jonli muloqot qilish mumkin boʻlgan suhbat xonalarini tayyorlayapmiz. Bir nechta qisqa savolga javob bering. Bu bir daqiqadan kam vaqt oladi va xonalarni qulay qilishimizga yordam beradi.",
       "start": "Javob berish"
     },
     "want": {
@@ -21517,7 +21517,7 @@
     },
     "comment": {
       "title": "Biror narsa qoʻshmoqchimisiz?",
-      "text": "Istaklar, gʻoyalar yoki shubhalar: hammasi biz uchun muhim. Bu ixtiyoriy.",
+      "text": "Istaklaringiz, gʻoyalaringiz yoki shubhalaringizni yozing. Hammasi biz uchun muhim. Bu ixtiyoriy.",
       "placeholder": "Sizning fikringiz",
       "send": "Yuborish"
     },

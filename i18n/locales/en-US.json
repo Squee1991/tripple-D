@@ -21483,7 +21483,7 @@
     "next": "Next",
     "intro": {
       "title": "Speaking rooms are coming soon",
-      "text": "We are building speaking rooms: live conversations in German with other learners. Answer a few short questions. It takes less than a minute and helps us make them comfortable for you.",
+      "text": "We are building speaking rooms where you can talk in German with other learners. Answer a few short questions. It takes less than a minute and helps us make the rooms comfortable for you.",
       "start": "Answer"
     },
     "want": {
@@ -21520,7 +21520,7 @@
     },
     "comment": {
       "title": "Anything you want to add?",
-      "text": "Wishes, ideas or doubts: we want to hear them all. This step is optional.",
+      "text": "Tell us your wishes, ideas or doubts. We want to hear them all. This step is optional.",
       "placeholder": "Your comment",
       "send": "Send"
     },
