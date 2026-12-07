@@ -21474,5 +21474,58 @@
     "ok": "Am înțeles",
     "needDoors": "deschide ferestruici din calendar: {count}",
     "doorsProgress": "Ferestruici din calendar: {done} din {need}"
+  },
+  "speakingSurvey": {
+    "close": "Închide",
+    "skip": "Sari peste",
+    "next": "Înainte",
+    "intro": {
+      "title": "Camere de conversație — în curând",
+      "text": "Pregătim camere de conversație: discuții pe viu în germană cu alți cursanți. Răspunde la câteva întrebări scurte: durează mai puțin de un minut și ne ajută să le facem comode.",
+      "start": "Răspunde"
+    },
+    "want": {
+      "title": "Ai vrea să exersezi germana vorbind cu alți participanți?",
+      "yes": "Da",
+      "unsure": "Nu sunt sigur",
+      "no": "Nu"
+    },
+    "practice": {
+      "title": "Exersezi acum germana vorbită?",
+      "teacher": "Da, cu un profesor sau la cursuri",
+      "friends": "Da, cu prieteni, colegi sau în familie",
+      "apps": "Da, în aplicații sau online",
+      "none": "Nu, nu exersez"
+    },
+    "app": {
+      "title": "În ce aplicație?",
+      "tutor": "italki sau Preply (cu meditator)",
+      "ai": "ChatGPT sau alt AI",
+      "other": "Alta",
+      "placeholder": "Numele aplicației"
+    },
+    "help": {
+      "title": "Ce te-ar ajuta cel mai mult într-o conversație?",
+      "words": "Indicii de cuvinte pentru nivelul meu",
+      "questions": "Întrebări și teme pregătite pentru discuție",
+      "both": "Amândouă",
+      "nothing": "Nimic, mă descurc"
+    },
+    "notify": {
+      "title": "Să te anunțăm când se deschid camerele?",
+      "yes": "Da, anunțați-mă",
+      "no": "Nu, mulțumesc"
+    },
+    "comment": {
+      "title": "Vrei să adaugi ceva?",
+      "text": "Dorințe, idei sau îndoieli: totul contează pentru noi. Este opțional.",
+      "placeholder": "Comentariul tău",
+      "send": "Trimite"
+    },
+    "thanks": {
+      "title": "Mulțumim!",
+      "text": "Răspunsurile tale ne vor ajuta.",
+      "notify": "Răspunsurile tale ne vor ajuta. Te anunțăm când se deschid camerele."
+    }
   }
 }
