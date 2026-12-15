@@ -1,9 +1,21 @@
 <template>
 	<div class="deck">
 		<h1 class="deck__title">{{ deckTitle }}</h1>
+		<div class="deck__builder">
+			<span class="deck__counter">Колода {{ battleDeck.length }} / {{ BATTLE_DECK_SIZE }}</span>
+			<button class="deck__action" type="button" @click="battleStore.autoFillBattleDeck()">Автоподбор</button>
+			<button class="deck__action deck__action--play" type="button" @click="router.push('/bot-battle')">В бой с ботом</button>
+		</div>
 		<div class="deck__content">
 			<div class="deck__list">
-				<div v-for="card in userDeck" :key="card.id" class="deck__card card">
+				<div
+						v-for="card in userDeck"
+						:key="card.de"
+						class="deck__card card"
+						:class="{ 'card--picked': battleDeck.includes(card.de), 'card--locked': isDeckFull && !battleDeck.includes(card.de) }"
+						@click="battleStore.toggleBattleCard(card.de)"
+				>
+					<span v-if="battleDeck.includes(card.de)" class="card__picked">✔</span>
 					<div class="card__frame">
 						<div class="card__header">
 							<span class="card__name">{{ card.de }}</span>
@@ -37,11 +49,14 @@
 <script setup>
 	import { computed } from 'vue'
 	import { storeToRefs } from 'pinia'
-	import { userBattleStore } from '../../store/BattleStore.js'
+	import { useRouter } from 'vue-router'
+	import { userBattleStore, BATTLE_DECK_SIZE } from '../../store/BattleStore.js'
 	import { useThemeCardStore } from '../../store/themeStore.js'
 	const battleStore = userBattleStore()
 	const useTheme = useThemeCardStore()
-	const { userDeck } = storeToRefs(battleStore)
+	const router = useRouter()
+	const { userDeck, battleDeck } = storeToRefs(battleStore)
+	const isDeckFull = computed(() => battleDeck.value.length >= BATTLE_DECK_SIZE)
 	function getSpellIcon(id) {
 		try {
 			return new URL(`../../assets/images/spellIcons/${id}.svg`, import.meta.url).href
@@ -81,6 +96,74 @@
 	.card__edit {
 		width: 200px;
 		height: 100vh
+	}
+
+	.deck__builder {
+		position: sticky;
+		top: 0;
+		z-index: 5;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 10px;
+		margin-bottom: 10px;
+		padding: 10px;
+		border-radius: 14px;
+		background: #e0caa2;
+		box-shadow: 0 4px 10px #00000033;
+	}
+
+	.deck__counter {
+		font-family: Georgia, serif;
+		font-size: 18px;
+		font-weight: bold;
+		color: #3e2e1f;
+	}
+
+	.deck__action {
+		padding: 8px 14px;
+		border: 3px solid #7a5b32;
+		border-radius: 12px;
+		background: #f8e1b7;
+		color: #3e2503;
+		font-family: Georgia, serif;
+		font-size: 14px;
+		font-weight: bold;
+		cursor: pointer;
+	}
+
+	.deck__action--play {
+		background: linear-gradient(120deg, #ffe08a, #a87709);
+	}
+
+	.card {
+		position: relative;
+	}
+
+	.card__picked {
+		position: absolute;
+		top: 4px;
+		right: 22px;
+		z-index: 3;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 30px;
+		height: 30px;
+		border: 3px solid #fff;
+		border-radius: 50%;
+		background: #48b85e;
+		color: #fff;
+		font-weight: bold;
+	}
+
+	.card--picked .card__frame {
+		box-shadow: 0 0 0 4px #48b85e, 0 4px 18px #48b85e99;
+	}
+
+	.card--locked {
+		opacity: 0.45;
 	}
 
 	.card__frame {

@@ -55,6 +55,9 @@
                         <button v-if="!sessionId && !loading" class="find-button" @click="findOpponent">Найти
                             противника
                         </button>
+                        <button v-if="!sessionId && !loading" class="find-button" @click="router.push('/bot-battle')">
+                            Играть с ботом
+                        </button>
                         <div v-else-if="loading || (sessionData && sessionData.status === 'waiting')"
                              class="status-message">
                             <div class="search-spinner"></div>

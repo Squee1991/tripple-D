@@ -1,6 +1,8 @@
 import {defineStore} from "pinia";
 import {ref, computed} from 'vue'
 
+export const BATTLE_DECK_SIZE = 16
+
 export const userBattleStore = defineStore('battle', () => {
 	// --- Основные состояния игры ---
 	const userHp = ref(40) // Очки здоровья игрока
@@ -14,6 +16,7 @@ export const userBattleStore = defineStore('battle', () => {
 	const enemyDeck = ref([]) // Колода противника
 	const enemyField = ref([]) // Игровое поле противника
 	const stepNumber = ref(1) // Номер текущего хода
+	const battleDeck = ref([])
 
 
 	const loadWords = async () => {
@@ -46,9 +49,9 @@ export const userBattleStore = defineStore('battle', () => {
 		const spellsData = await loadSpells();
 		const allWords = wordsData[selectedTheme.value] || [];
 
-		const derWords = allWords.filter(w => w.article === 'der').slice(0, 12);
-		const dieWords = allWords.filter(w => w.article === 'die').slice(0, 12);
-		const dasWords = allWords.filter(w => w.article === 'das').slice(0, 12);
+		const derWords = allWords.filter(w => w.article === 'der');
+		const dieWords = allWords.filter(w => w.article === 'die');
+		const dasWords = allWords.filter(w => w.article === 'das');
 
 		const fullUserDeck = [
 			...assignSpells(derWords, spellsData, 'der'),
@@ -57,6 +60,21 @@ export const userBattleStore = defineStore('battle', () => {
 		];
 
 		userDeck.value = fullUserDeck;
+		battleDeck.value = [];
+	};
+
+	const toggleBattleCard = (word) => {
+		if (battleDeck.value.includes(word)) {
+			battleDeck.value = battleDeck.value.filter(item => item !== word);
+		} else if (battleDeck.value.length < BATTLE_DECK_SIZE) {
+			battleDeck.value = [...battleDeck.value, word];
+		}
+	};
+
+	const autoFillBattleDeck = () => {
+		const free = userDeck.value.map(card => card.de).filter(word => !battleDeck.value.includes(word));
+		const shuffled = free.sort(() => Math.random() - 0.5);
+		battleDeck.value = [...battleDeck.value, ...shuffled.slice(0, BATTLE_DECK_SIZE - battleDeck.value.length)];
 	};
 
 
@@ -74,7 +92,10 @@ export const userBattleStore = defineStore('battle', () => {
 		loadWords,
 		loadSpells,
 		assignSpells,
-		generateuserDeck
+		generateuserDeck,
+		battleDeck,
+		toggleBattleCard,
+		autoFillBattleDeck
 
 	}
 
