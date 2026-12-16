@@ -2,6 +2,9 @@ import { ref } from 'vue'
 
 const MIME_TYPES = ['audio/webm;codecs=opus', 'audio/webm', 'audio/mp4', 'audio/aac', 'audio/ogg;codecs=opus']
 const MAX_SECONDS = 20
+const VOICE_LEVEL = 0.03
+const VOICE_FRAMES = 4
+const METER_INTERVAL_MS = 50
 
 export function useSpeechRecorder() {
 	const isRecording = ref(false)
@@ -9,15 +12,53 @@ export function useSpeechRecorder() {
 	let stream = null
 	let stopTimer = null
 	let isCancelled = false
+	let audioContext = null
+	let meterTimer = null
+	let loudFrames = 0
+	let isMeterWorking = false
 
 	const pickMimeType = () => {
 		if (typeof MediaRecorder === 'undefined' || !MediaRecorder.isTypeSupported) return ''
 		return MIME_TYPES.find(type => MediaRecorder.isTypeSupported(type)) || ''
 	}
 
+	const startMeter = () => {
+		loudFrames = 0
+		isMeterWorking = false
+		const AudioContextClass = window.AudioContext || window.webkitAudioContext
+		if (!AudioContextClass) return
+		try {
+			audioContext = new AudioContextClass()
+			const analyser = audioContext.createAnalyser()
+			analyser.fftSize = 1024
+			audioContext.createMediaStreamSource(stream).connect(analyser)
+			const samples = new Uint8Array(analyser.fftSize)
+			isMeterWorking = true
+			meterTimer = setInterval(() => {
+				analyser.getByteTimeDomainData(samples)
+				let sum = 0
+				for (const sample of samples) {
+					const level = (sample - 128) / 128
+					sum += level * level
+				}
+				if (Math.sqrt(sum / samples.length) >= VOICE_LEVEL) loudFrames++
+			}, METER_INTERVAL_MS)
+		} catch (error) {
+			isMeterWorking = false
+		}
+	}
+
+	const stopMeter = () => {
+		clearInterval(meterTimer)
+		meterTimer = null
+		audioContext?.close().catch(() => {})
+		audioContext = null
+	}
+
 	const releaseMicrophone = () => {
 		clearTimeout(stopTimer)
 		stopTimer = null
+		stopMeter()
 		stream?.getTracks().forEach(track => track.stop())
 		stream = null
 	}
@@ -54,6 +95,7 @@ export function useSpeechRecorder() {
 				if (event.data?.size) chunks.push(event.data)
 			}
 			mediaRecorder.onstop = async () => {
+				const hasVoice = !isMeterWorking || loudFrames >= VOICE_FRAMES
 				releaseMicrophone()
 				isRecording.value = false
 				if (isCancelled || !chunks.length) {
@@ -62,11 +104,12 @@ export function useSpeechRecorder() {
 				}
 				const recordedType = mediaRecorder.mimeType || mimeType || 'audio/webm'
 				const audioBase64 = await blobToBase64(new Blob(chunks, { type: recordedType }))
-				resolve({ audioBase64, mimeType: recordedType, durationMs: Date.now() - startedAt })
+				resolve({ audioBase64, mimeType: recordedType, durationMs: Date.now() - startedAt, hasVoice })
 			}
 		})
 
 		const startedAt = Date.now()
+		startMeter()
 		mediaRecorder.start()
 		isRecording.value = true
 		stopTimer = setTimeout(stop, MAX_SECONDS * 1000)

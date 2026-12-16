@@ -603,7 +603,8 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 });
 
 const DIALOGUE_DAILY_LIMIT = 300;
-const DIALOGUE_ACTIONS = ["next", "skip", "retry", "longer", "stay"];
+const DIALOGUE_ACTIONS = ["next", "retry", "longer", "stay"];
+const DIALOGUE_LOOK_AHEAD = 2;
 
 const normalizeSentence = (text) => text.toLowerCase().replace(/[^a-zäöüß ]/g, "").replace(/\s+/g, " ").trim();
 
@@ -730,8 +731,13 @@ exports.hedgehogDialogue = onCall({
 	const mimeType = String(dataIn.mimeType || "audio/webm").split(';')[0].trim();
 	const question = String(dataIn.question || "").slice(0, 300);
 	const expect = String(dataIn.expect || "").slice(0, 400);
-	const nextQuestion = String(dataIn.nextQuestion || "").slice(0, 300);
-	const nextExpect = String(dataIn.nextExpect || "").slice(0, 400);
+	const nextLines = (Array.isArray(dataIn.nextLines) ? dataIn.nextLines : [])
+		.slice(0, DIALOGUE_LOOK_AHEAD)
+		.map(line => ({
+			question: String(line?.question || "").slice(0, 300),
+			expect: String(line?.expect || "").slice(0, 400)
+		}))
+		.filter(line => line.question);
 	const repeatTarget = String(dataIn.repeatTarget || "").slice(0, 300);
 	const level = String(dataIn.level || "A1").slice(0, 2).toUpperCase();
 	const context = String(dataIn.context || "").slice(0, 1000);
@@ -752,14 +758,19 @@ exports.hedgehogDialogue = onCall({
 		if (turnsToday >= DIALOGUE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
 
 		const levelRules = DIALOGUE_LEVEL_RULES[level] || DIALOGUE_LEVEL_RULES.A1;
+		const plannedAhead = nextLines.length
+			? nextLines.map((line, index) => `${index + 1}. "${line.question}" expects: ${line.expect}`).join("\n")
+			: "(none, this is the last one)";
 		const answerFormat = `Respond ONLY with valid JSON:
 {
-  "heard": "exact transcript of what the student said, word for word, without correcting anything, or an empty string",
+  "heard": "exact transcript of everything the student said, word for word, including greetings and questions, without correcting or shortening anything, or an empty string",
+  "studentQuestion": "the question the student asked you in this answer (for example \"Wie geht's?\" or \"Und du?\"), or an empty string",
   "fits": true or false,
   "correct": true or false,
   "correction": "string",
   "feedback": "string",
-  "action": "next" | "skip" | "retry" | "longer" | "stay",
+  "action": "next" | "retry" | "longer" | "stay",
+  "answeredAhead": [numbers of the next planned questions the student already answered],
   "say": "string",
   "sayTranslation": "string"
 }`;
@@ -783,11 +794,12 @@ RULES:
 - "feedback": praise when correct, otherwise name what is still different.
 ${commonRules}`
 			: `You lead a short spoken dialogue with a student of German (level ${level}). The questions come from a fixed plan, your job is to react to what the student really said.
+You are the person described in the topic and have your own name from there. The student's name is never your name. When the student asks your name or says "und du?" after telling their name, answer with your own name, for example "Ich heiße Mia.".
 Topic of the dialogue: ${context}
 Your current question: "${question}"
 What we expect from the student: ${expect}
-Next question in the plan: "${nextQuestion || "(none, this is the last one)"}"
-What the next question expects: ${nextExpect || "(none)"}
+Next questions in the plan:
+${plannedAhead}
 
 Listen to the audio with the student's answer. ${answerFormat}
 
@@ -799,9 +811,9 @@ RULES:
   - "stay": "fits" is false. "say" asks the current question again in other, simpler words, or kindly brings the student back to the question.
   - "longer": "fits" is true, but the student only said one or two words where the expectation needs a sentence. "say" asks for a whole sentence and gives its start, for example "Sag bitte einen ganzen Satz: Ich wohne in ...".
   - "retry": "fits" is true but "correct" is false. "say" is a very short kind request to say the corrected sentence once more, for example "Fast! Sag es noch einmal.". Do not repeat the correction in "say".
-  - "skip": "fits" and "correct" are true and the student also already answered the next question in the plan.
-  - "next": "fits" and "correct" are true otherwise.
-- For "next" and "skip", "say" is a short natural reaction to what the student actually said (for example "Schön!", "Aus Polen, toll!", using the name or detail the student really said). If the student asked you something (for example "Und du?"), answer it briefly first. It must not contain a question, because the next question from the plan follows right after it. If the next question already starts with a reaction like "Freut mich!" or "Danke, gut!", do not repeat a similar reaction.
+  - "next": "fits" and "correct" are true.
+- "answeredAhead": only when "action" is "next", the numbers of the next planned questions (1 or 2) that the student already clearly answered in this answer, for example [1] or [2] or [1, 2]. Only count a question when its expectation is really fulfilled. Otherwise an empty array.
+- For "next", "say" is a short natural reaction to what the student actually said (for example "Schön!", "Aus Polen, toll!", using the name or detail the student really said). If "studentQuestion" is not empty, "say" must start with a short answer to it in German (for example "Mir geht es gut, danke!"), then the reaction. It must not contain a question, because the next open question from the plan follows right after it. If that question already starts with a reaction like "Freut mich!" or "Danke, gut!", do not repeat a similar reaction.
 - "feedback": if correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what kind of answer is expected.
 ${commonRules}`;
 
@@ -846,8 +858,11 @@ ${commonRules}`;
 		const chosenAction = DIALOGUE_ACTIONS.includes(answer.action) ? answer.action : (fits ? "next" : "stay");
 		const action = fits ? chosenAction : "stay";
 		const rawSay = String(answer.say || "").trim();
-		const isMovingOn = !repeatTarget && (action === "next" || action === "skip");
-		const say = isMovingOn ? removeRepeatedQuestion(rawSay, nextQuestion) : rawSay;
+		const isMovingOn = !repeatTarget && action === "next";
+		const answeredAhead = isMovingOn && correct && Array.isArray(answer.answeredAhead)
+			? [...new Set(answer.answeredAhead.map(Number))].filter(offset => offset >= 1 && offset <= nextLines.length)
+			: [];
+		const say = isMovingOn ? removeRepeatedQuestion(rawSay, nextLines.map(line => line.question).join(" ")) : rawSay;
 		const sayTranslation = say && say === rawSay ? String(answer.sayTranslation || "").trim() : "";
 		return {
 			heard,
@@ -856,6 +871,7 @@ ${commonRules}`;
 			correction: correct ? "" : String(answer.correction || "").trim(),
 			feedback: String(answer.feedback || "").trim(),
 			action,
+			answeredAhead,
 			say: say || (fits ? "" : "Wie bitte?"),
 			sayTranslation
 		};

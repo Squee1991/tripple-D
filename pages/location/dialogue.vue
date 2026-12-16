@@ -171,11 +171,13 @@ const lineIndex = ref(0)
 const attempts = ref(0)
 const repeatTarget = ref('')
 const correctCount = ref(0)
+const answeredLines = ref([])
 const isHintOpen = ref(false)
 const errorText = ref('')
 let messageId = 0
 
 const MAX_ATTEMPTS = 3
+const LOOK_AHEAD = 2
 const MIN_RECORDING_MS = 800
 
 const regionId = computed(() => String(route.query.region || ''))
@@ -242,6 +244,7 @@ const startDialogue = async () => {
   attempts.value = 0
   repeatTarget.value = ''
   correctCount.value = 0
+  answeredLines.value = []
   errorText.value = ''
   await partnerSays()
 }
@@ -252,16 +255,22 @@ const finishDialogue = async () => {
   await dialogueStore.saveResult(regionId.value, correctCount.value, script.value.lines.length)
 }
 
+const openLinesAhead = () => [...script.value.lines.keys()]
+  .filter(index => index > lineIndex.value && !answeredLines.value.includes(index))
+  .slice(0, LOOK_AHEAD)
+
 const checkAnswer = async (recording) => {
   const hedgehogDialogue = httpsCallable(getFunctions(undefined, 'us-central1'), 'hedgehogDialogue')
-  const nextLine = script.value.lines[lineIndex.value + 1]
+  const nextLines = openLinesAhead().map(index => ({
+    question: script.value.lines[index].hedgehog,
+    expect: script.value.lines[index].expect
+  }))
   const response = await hedgehogDialogue({
     audioBase64: recording.audioBase64,
     mimeType: recording.mimeType,
     question: currentLine.value.hedgehog,
     expect: currentLine.value.expect,
-    nextQuestion: nextLine?.hedgehog || '',
-    nextExpect: nextLine?.expect || '',
+    nextLines,
     repeatTarget: repeatTarget.value,
     level: script.value.level,
     context: script.value.context,
@@ -271,10 +280,11 @@ const checkAnswer = async (recording) => {
   return response.data
 }
 
-const moveOn = async (step, result) => {
+const moveOn = async (result) => {
   attempts.value = 0
   repeatTarget.value = ''
-  const nextIndex = lineIndex.value + step
+  let nextIndex = lineIndex.value + 1
+  while (answeredLines.value.includes(nextIndex)) nextIndex++
   if (nextIndex >= script.value.lines.length) {
     await finishDialogue()
     return
@@ -287,7 +297,7 @@ const stayOnLine = async (result) => {
   attempts.value += 1
   vibrateError()
   if (attempts.value >= MAX_ATTEMPTS) {
-    await moveOn(1, { say: '', sayTranslation: '' })
+    await moveOn({ say: '', sayTranslation: '' })
     return
   }
   await partnerSays({ say: result.say, sayTranslation: result.sayTranslation, withQuestion: false })
@@ -303,15 +313,17 @@ const handleAnswer = async (result) => {
   })
 
   if (repeatTarget.value) {
-    if (result.fits) await moveOn(1, result)
+    if (result.fits) await moveOn(result)
     else await stayOnLine(result)
     return
   }
 
-  if (result.action === 'next' || result.action === 'skip') {
-    const step = result.action === 'skip' ? 2 : 1
-    if (attempts.value === 0) correctCount.value += step
-    await moveOn(step, result)
+  if (result.action === 'next') {
+    const openAhead = openLinesAhead()
+    const ahead = (result.answeredAhead || []).map(offset => openAhead[offset - 1]).filter(index => index !== undefined)
+    answeredLines.value = [...answeredLines.value, ...ahead]
+    if (attempts.value === 0) correctCount.value += 1 + ahead.length
+    await moveOn(result)
     return
   }
 
@@ -347,7 +359,7 @@ const talk = async () => {
     return
   }
   if (!recording) return
-  if (recording.durationMs < MIN_RECORDING_MS) {
+  if (recording.durationMs < MIN_RECORDING_MS || !recording.hasVoice) {
     errorText.value = t('hedgehogDialogue.tooShort')
     return
   }
