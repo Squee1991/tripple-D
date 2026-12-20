@@ -1,0 +1,379 @@
+{
+  "region": "action-prepositions",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about prepositions with the accusative and prepositions of time. You are Mia, a friendly German woman. You talk with the student about small habits, presents, walks, what is near their home, their week and how long they have been learning German; react to their answers and share a little about yourself. Go through what the land taught: für and ohne with the accusative (für dich, für meinen Bruder, ohne Zucker); durch and um (durch den Park, um den See, um die Ecke); gegenüber von and an ... vorbei; time with am, um, im; von ... bis and ab; seit, vor and nach with the dative (seit einem Jahr, vor zwei Jahren, nach der Arbeit). The student also knows all of A1 and the place and direction prepositions. If the student uses the dative after für, ohne, durch or um, or mixes up seit and vor, gently give the right form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wie trinkst du deinen Kaffee oder Tee: mit Zucker oder ohne?",
+      "translation": {
+        "ru": "Привет! Как ты пьёшь кофе или чай: с сахаром или без?",
+        "uk": "Привіт! Як ти п’єш каву чи чай: із цукром чи без?",
+        "en": "Hi! How do you take your coffee or tea: with sugar or without?",
+        "pl": "Cześć! Jak pijesz kawę albo herbatę: z cukrem czy bez?",
+        "es": "¡Hola! ¿Cómo tomas el café o el té: con azúcar o sin?",
+        "fr": "Salut ! Tu prends ton café ou ton thé avec du sucre ou sans ?",
+        "tr": "Merhaba! Kahveni ya da çayını nasıl içersin: şekerli mi şekersiz mi?",
+        "ro": "Salut! Cum îți bei cafeaua sau ceaiul: cu zahăr sau fără?",
+        "uz": "Salom! Qahva yoki choyni qanday ichasan: shakar bilanmi yoki shakarsiz?",
+        "hi": "नमस्ते! तुम कॉफ़ी या चाय कैसे पीते हो: चीनी के साथ या बिना?",
+        "ar": "مرحبًا! كيف تشرب القهوة أو الشاي: بالسكر أم بدونه؟"
+      },
+      "expect": "The student answers with mit or ohne: Ich trinke Kaffee ohne Zucker. / Mit Zucker und Milch. / Ich trinke Tee ohne Zucker.",
+      "example": "Ich trinke Kaffee ohne Zucker.",
+      "exampleTranslation": {
+        "ru": "Я пью кофе без сахара.",
+        "uk": "Я п’ю каву без цукру.",
+        "en": "I drink coffee without sugar.",
+        "pl": "Piję kawę bez cukru.",
+        "es": "Tomo el café sin azúcar.",
+        "fr": "Je bois mon café sans sucre.",
+        "tr": "Kahveyi şekersiz içerim.",
+        "ro": "Beau cafeaua fără zahăr.",
+        "uz": "Qahvani shakarsiz ichaman.",
+        "hi": "मैं बिना चीनी की कॉफ़ी पीता हूँ।",
+        "ar": "أشرب القهوة بدون سكر."
+      }
+    },
+    {
+      "hedgehog": "Ich gehe nie ohne meine Tasche aus dem Haus. Und du?",
+      "translation": {
+        "ru": "Я никогда не выхожу из дома без своей сумки. А ты?",
+        "uk": "Я ніколи не виходжу з дому без своєї сумки. А ти?",
+        "en": "I never leave the house without my bag. And you?",
+        "pl": "Nigdy nie wychodzę z domu bez torebki. A ty?",
+        "es": "Nunca salgo de casa sin mi bolso. ¿Y tú?",
+        "fr": "Je ne sors jamais de la maison sans mon sac. Et toi ?",
+        "tr": "Ben çantam olmadan asla evden çıkmam. Ya sen?",
+        "ro": "Nu ies niciodată din casă fără geanta mea. Și tu?",
+        "uz": "Men hech qachon uydan sumkasiz chiqmayman. Sen-chi?",
+        "hi": "मैं कभी अपने बैग के बिना घर से नहीं निकलती। और तुम?",
+        "ar": "لا أخرج من البيت أبدًا بدون حقيبتي. وأنت؟"
+      },
+      "expect": "The student answers with ohne and the accusative: Ich gehe nie ohne mein Handy aus dem Haus. / Ohne meinen Schlüssel. If they say ohne meinem Handy, correct it to ohne mein Handy.",
+      "example": "Ich gehe nie ohne mein Handy aus dem Haus.",
+      "exampleTranslation": {
+        "ru": "Я никогда не выхожу из дома без телефона.",
+        "uk": "Я ніколи не виходжу з дому без телефону.",
+        "en": "I never leave the house without my phone.",
+        "pl": "Nigdy nie wychodzę z domu bez telefonu.",
+        "es": "Nunca salgo de casa sin mi móvil.",
+        "fr": "Je ne sors jamais sans mon portable.",
+        "tr": "Telefonum olmadan asla evden çıkmam.",
+        "ro": "Nu ies niciodată din casă fără telefon.",
+        "uz": "Hech qachon uydan telefonsiz chiqmayman.",
+        "hi": "मैं कभी अपने फ़ोन के बिना घर से नहीं निकलता।",
+        "ar": "لا أخرج من البيت أبدًا بدون هاتفي."
+      }
+    },
+    {
+      "hedgehog": "Kaufst du gern Geschenke für deine Freunde?",
+      "translation": {
+        "ru": "Ты любишь покупать подарки для своих друзей?",
+        "uk": "Ти любиш купувати подарунки для своїх друзів?",
+        "en": "Do you like buying presents for your friends?",
+        "pl": "Lubisz kupować prezenty dla przyjaciół?",
+        "es": "¿Te gusta comprar regalos para tus amigos?",
+        "fr": "Tu aimes acheter des cadeaux pour tes amis ?",
+        "tr": "Arkadaşların için hediye almayı sever misin?",
+        "ro": "Îți place să cumperi cadouri pentru prietenii tăi?",
+        "uz": "Do‘stlaring uchun sovg‘a olishni yoqtirasanmi?",
+        "hi": "क्या तुम्हें अपने दोस्तों के लिए तोहफ़े ख़रीदना पसंद है?",
+        "ar": "هل تحب شراء الهدايا لأصدقائك؟"
+      },
+      "expect": "The student answers with für and the accusative: Ja, ich kaufe gern Bücher für meine Freunde. / Ja, für meinen Bruder kaufe ich oft Geschenke. / Nein, nicht so gern. If they say für meinem Bruder, correct it to für meinen Bruder.",
+      "example": "Ja, ich kaufe gern Bücher für meine Freunde.",
+      "exampleTranslation": {
+        "ru": "Да, я люблю покупать книги для своих друзей.",
+        "uk": "Так, я люблю купувати книжки для своїх друзів.",
+        "en": "Yes, I like buying books for my friends.",
+        "pl": "Tak, lubię kupować książki dla przyjaciół.",
+        "es": "Sí, me gusta comprar libros para mis amigos.",
+        "fr": "Oui, j’aime acheter des livres pour mes amis.",
+        "tr": "Evet, arkadaşlarım için kitap almayı severim.",
+        "ro": "Da, îmi place să cumpăr cărți pentru prietenii mei.",
+        "uz": "Ha, do‘stlarim uchun kitob olishni yoqtiraman.",
+        "hi": "हाँ, मुझे अपने दोस्तों के लिए किताबें ख़रीदना पसंद है।",
+        "ar": "نعم، أحب شراء الكتب لأصدقائي."
+      }
+    },
+    {
+      "hedgehog": "Wo gehst du gern spazieren?",
+      "translation": {
+        "ru": "Где ты любишь гулять?",
+        "uk": "Де ти любиш гуляти?",
+        "en": "Where do you like to go for a walk?",
+        "pl": "Gdzie lubisz spacerować?",
+        "es": "¿Dónde te gusta pasear?",
+        "fr": "Où tu aimes te promener ?",
+        "tr": "Nerede yürüyüş yapmayı seversin?",
+        "ro": "Unde îți place să te plimbi?",
+        "uz": "Qayerda sayr qilishni yoqtirasan?",
+        "hi": "तुम्हें कहाँ टहलना पसंद है?",
+        "ar": "أين تحب أن تتمشى؟"
+      },
+      "expect": "The student answers with durch or um and the accusative: Ich gehe gern durch den Park. / Um den See. / Durch die Stadt. If they say durch dem Park, correct it to durch den Park.",
+      "example": "Ich gehe gern durch den Park.",
+      "exampleTranslation": {
+        "ru": "Я люблю гулять по парку.",
+        "uk": "Я люблю гуляти парком.",
+        "en": "I like walking through the park.",
+        "pl": "Lubię spacerować po parku.",
+        "es": "Me gusta pasear por el parque.",
+        "fr": "J’aime me promener dans le parc.",
+        "tr": "Parkta yürümeyi severim.",
+        "ro": "Îmi place să mă plimb prin parc.",
+        "uz": "Park bo‘ylab sayr qilishni yoqtiraman.",
+        "hi": "मुझे पार्क में टहलना पसंद है।",
+        "ar": "أحب التمشي في الحديقة."
+      }
+    },
+    {
+      "hedgehog": "Was ist gegenüber von deinem Haus?",
+      "translation": {
+        "ru": "Что находится напротив твоего дома?",
+        "uk": "Що знаходиться навпроти твого будинку?",
+        "en": "What is opposite your house?",
+        "pl": "Co jest naprzeciwko twojego domu?",
+        "es": "¿Qué hay enfrente de tu casa?",
+        "fr": "Qu’est-ce qu’il y a en face de ta maison ?",
+        "tr": "Evinin karşısında ne var?",
+        "ro": "Ce e vizavi de casa ta?",
+        "uz": "Uyingning qarshisida nima bor?",
+        "hi": "तुम्हारे घर के सामने वाली तरफ़ क्या है?",
+        "ar": "ماذا يوجد مقابل بيتك؟"
+      },
+      "expect": "The student answers with gegenüber von and the dative: Gegenüber von meinem Haus ist eine Bäckerei. / Ein Park. / Eine Schule.",
+      "example": "Gegenüber von meinem Haus ist eine Bäckerei.",
+      "exampleTranslation": {
+        "ru": "Напротив моего дома пекарня.",
+        "uk": "Навпроти мого будинку пекарня.",
+        "en": "Opposite my house there is a bakery.",
+        "pl": "Naprzeciwko mojego domu jest piekarnia.",
+        "es": "Enfrente de mi casa hay una panadería.",
+        "fr": "En face de ma maison, il y a une boulangerie.",
+        "tr": "Evimin karşısında bir fırın var.",
+        "ro": "Vizavi de casa mea e o brutărie.",
+        "uz": "Uyim qarshisida novvoyxona bor.",
+        "hi": "मेरे घर के सामने एक बेकरी है।",
+        "ar": "مقابل بيتي مخبز."
+      }
+    },
+    {
+      "hedgehog": "Und was ist bei dir um die Ecke?",
+      "translation": {
+        "ru": "А что у тебя за углом?",
+        "uk": "А що в тебе за рогом?",
+        "en": "And what is around the corner from you?",
+        "pl": "A co masz za rogiem?",
+        "es": "¿Y qué tienes a la vuelta de la esquina?",
+        "fr": "Et qu’est-ce qu’il y a au coin de ta rue ?",
+        "tr": "Peki senin oralarda köşede ne var?",
+        "ro": "Și ce ai după colț?",
+        "uz": "Senda burchakda nima bor?",
+        "hi": "और तुम्हारे यहाँ नुक्कड़ पर क्या है?",
+        "ar": "وماذا يوجد عند الزاوية قربك؟"
+      },
+      "expect": "The student answers with um die Ecke: Um die Ecke ist ein Supermarkt. / Eine Apotheke ist um die Ecke. If they say um der Ecke, correct it to um die Ecke.",
+      "example": "Um die Ecke ist ein Supermarkt.",
+      "exampleTranslation": {
+        "ru": "За углом супермаркет.",
+        "uk": "За рогом супермаркет.",
+        "en": "There is a supermarket around the corner.",
+        "pl": "Za rogiem jest supermarket.",
+        "es": "A la vuelta de la esquina hay un supermercado.",
+        "fr": "Au coin, il y a un supermarché.",
+        "tr": "Köşede bir süpermarket var.",
+        "ro": "După colț e un supermarket.",
+        "uz": "Burchakda supermarket bor.",
+        "hi": "नुक्कड़ पर एक सुपरमार्केट है।",
+        "ar": "عند الزاوية سوبرماركت."
+      }
+    },
+    {
+      "hedgehog": "Von wann bis wann arbeitest oder lernst du?",
+      "translation": {
+        "ru": "С какого и до какого времени ты работаешь или учишься?",
+        "uk": "З котрої до котрої ти працюєш чи навчаєшся?",
+        "en": "From when to when do you work or study?",
+        "pl": "Od której do której pracujesz albo się uczysz?",
+        "es": "¿De qué hora a qué hora trabajas o estudias?",
+        "fr": "Tu travailles ou tu étudies de quelle heure à quelle heure ?",
+        "tr": "Saat kaçtan kaça kadar çalışıyor ya da okuyorsun?",
+        "ro": "De la ce oră până la ce oră lucrezi sau înveți?",
+        "uz": "Soat nechadan nechagacha ishlaysan yoki o‘qiysan?",
+        "hi": "तुम कब से कब तक काम करते हो या पढ़ते हो?",
+        "ar": "من متى إلى متى تعمل أو تدرس؟"
+      },
+      "expect": "The student answers with von ... bis: Ich arbeite von neun bis fünf. / Von Montag bis Freitag. / Ich bin Student, ich lerne von acht bis zwei. If they say von neun zu fünf, correct it to von neun bis fünf.",
+      "example": "Ich arbeite von Montag bis Freitag, von neun bis fünf.",
+      "exampleTranslation": {
+        "ru": "Я работаю с понедельника по пятницу, с девяти до пяти.",
+        "uk": "Я працюю з понеділка по п’ятницю, з дев’ятої до п’ятої.",
+        "en": "I work Monday to Friday, from nine to five.",
+        "pl": "Pracuję od poniedziałku do piątku, od dziewiątej do piątej.",
+        "es": "Trabajo de lunes a viernes, de nueve a cinco.",
+        "fr": "Je travaille du lundi au vendredi, de neuf heures à cinq heures.",
+        "tr": "Pazartesiden cumaya, dokuzdan beşe kadar çalışıyorum.",
+        "ro": "Lucrez de luni până vineri, de la nouă la cinci.",
+        "uz": "Dushanbadan jumagacha, to‘qqizdan beshgacha ishlayman.",
+        "hi": "मैं सोमवार से शुक्रवार, नौ से पाँच बजे तक काम करता हूँ।",
+        "ar": "أعمل من الاثنين إلى الجمعة، من التاسعة إلى الخامسة."
+      }
+    },
+    {
+      "hedgehog": "Und was machst du nach der Arbeit?",
+      "translation": {
+        "ru": "А что ты делаешь после работы?",
+        "uk": "А що ти робиш після роботи?",
+        "en": "And what do you do after work?",
+        "pl": "A co robisz po pracy?",
+        "es": "¿Y qué haces después del trabajo?",
+        "fr": "Et qu’est-ce que tu fais après le travail ?",
+        "tr": "Peki işten sonra ne yaparsın?",
+        "ro": "Și ce faci după serviciu?",
+        "uz": "Ishdan keyin nima qilasan?",
+        "hi": "और तुम काम के बाद क्या करते हो?",
+        "ar": "وماذا تفعل بعد العمل؟"
+      },
+      "expect": "The student answers with nach der Arbeit or nach dem Kurs and the verb second: Nach der Arbeit gehe ich spazieren. / Nach dem Kurs koche ich. If they say nach der Arbeit ich gehe, correct the word order.",
+      "example": "Nach der Arbeit gehe ich spazieren.",
+      "exampleTranslation": {
+        "ru": "После работы я иду гулять.",
+        "uk": "Після роботи я йду гуляти.",
+        "en": "After work I go for a walk.",
+        "pl": "Po pracy idę na spacer.",
+        "es": "Después del trabajo salgo a pasear.",
+        "fr": "Après le travail, je vais me promener.",
+        "tr": "İşten sonra yürüyüşe çıkarım.",
+        "ro": "După serviciu mă duc la plimbare.",
+        "uz": "Ishdan keyin sayrga chiqaman.",
+        "hi": "काम के बाद मैं टहलने जाता हूँ।",
+        "ar": "بعد العمل أذهب للتمشي."
+      }
+    },
+    {
+      "hedgehog": "Und wann hast du wieder frei?",
+      "translation": {
+        "ru": "А когда у тебя снова выходной?",
+        "uk": "А коли в тебе знову вихідний?",
+        "en": "And when are you off again?",
+        "pl": "A kiedy znowu masz wolne?",
+        "es": "¿Y cuándo vuelves a tener libre?",
+        "fr": "Et quand est-ce que tu es de nouveau libre ?",
+        "tr": "Peki ne zaman yine boşsun?",
+        "ro": "Și când ești din nou liber?",
+        "uz": "Yana qachon dam olasan?",
+        "hi": "और तुम्हारी फिर से छुट्टी कब है?",
+        "ar": "ومتى يكون عندك يوم عطلة مرة أخرى؟"
+      },
+      "expect": "The student answers with am, ab or im: Am Samstag habe ich frei. / Ab Freitag. / Im August habe ich Urlaub.",
+      "example": "Ab Freitag habe ich frei.",
+      "exampleTranslation": {
+        "ru": "С пятницы я свободен.",
+        "uk": "З п’ятниці я вільний.",
+        "en": "I am off from Friday.",
+        "pl": "Od piątku mam wolne.",
+        "es": "A partir del viernes tengo libre.",
+        "fr": "À partir de vendredi, je suis libre.",
+        "tr": "Cumadan itibaren boşum.",
+        "ro": "De vineri sunt liber.",
+        "uz": "Jumadan boshlab dam olaman.",
+        "hi": "शुक्रवार से मेरी छुट्टी है।",
+        "ar": "من يوم الجمعة أنا في عطلة."
+      }
+    },
+    {
+      "hedgehog": "Ich lerne seit zwei Jahren Spanisch. Seit wann lernst du Deutsch?",
+      "translation": {
+        "ru": "Я учу испанский уже два года. А ты давно учишь немецкий?",
+        "uk": "Я вчу іспанську вже два роки. А ти давно вчиш німецьку?",
+        "en": "I have been learning Spanish for two years. How long have you been learning German?",
+        "pl": "Uczę się hiszpańskiego od dwóch lat. Od kiedy uczysz się niemieckiego?",
+        "es": "Estudio español desde hace dos años. ¿Desde cuándo estudias alemán?",
+        "fr": "J’apprends l’espagnol depuis deux ans. Depuis quand tu apprends l’allemand ?",
+        "tr": "İki yıldır İspanyolca öğreniyorum. Sen ne zamandan beri Almanca öğreniyorsun?",
+        "ro": "Învăț spaniolă de doi ani. De când înveți germana?",
+        "uz": "Men ikki yildan beri ispan tilini o‘rganaman. Sen qachondan beri nemis tilini o‘rganasan?",
+        "hi": "मैं दो साल से स्पेनिश सीख रही हूँ। तुम कब से जर्मन सीख रहे हो?",
+        "ar": "أتعلم الإسبانية منذ سنتين. منذ متى تتعلم الألمانية؟"
+      },
+      "expect": "The student answers with seit and the dative: Ich lerne seit einem Jahr Deutsch. / Seit drei Monaten. / Seit Mai. If they say vor einem Jahr here, correct it to seit einem Jahr.",
+      "example": "Ich lerne seit einem Jahr Deutsch.",
+      "exampleTranslation": {
+        "ru": "Я учу немецкий уже год.",
+        "uk": "Я вчу німецьку вже рік.",
+        "en": "I have been learning German for a year.",
+        "pl": "Uczę się niemieckiego od roku.",
+        "es": "Estudio alemán desde hace un año.",
+        "fr": "J’apprends l’allemand depuis un an.",
+        "tr": "Bir yıldır Almanca öğreniyorum.",
+        "ro": "Învăț germana de un an.",
+        "uz": "Bir yildan beri nemis tilini o‘rganaman.",
+        "hi": "मैं एक साल से जर्मन सीख रहा हूँ।",
+        "ar": "أتعلم الألمانية منذ سنة."
+      }
+    },
+    {
+      "hedgehog": "Und wann hattest du Urlaub?",
+      "translation": {
+        "ru": "А когда у тебя был отпуск?",
+        "uk": "А коли в тебе була відпустка?",
+        "en": "And when did you have your holiday?",
+        "pl": "A kiedy miałeś urlop?",
+        "es": "¿Y cuándo tuviste vacaciones?",
+        "fr": "Et quand est-ce que tu as eu des vacances ?",
+        "tr": "Peki en son ne zaman tatil yaptın?",
+        "ro": "Și când ai avut concediu?",
+        "uz": "Ta’tiling qachon bo‘lgan edi?",
+        "hi": "और तुम्हारी छुट्टी कब थी?",
+        "ar": "ومتى كانت إجازتك؟"
+      },
+      "expect": "The student answers with vor and the dative: Vor zwei Monaten. / Vor einem Jahr hatte ich Urlaub. / Im Sommer. If they say seit zwei Monaten here, correct it to vor zwei Monaten.",
+      "example": "Vor zwei Monaten hatte ich Urlaub.",
+      "exampleTranslation": {
+        "ru": "Два месяца назад у меня был отпуск.",
+        "uk": "Два місяці тому в мене була відпустка.",
+        "en": "I had a holiday two months ago.",
+        "pl": "Dwa miesiące temu miałem urlop.",
+        "es": "Tuve vacaciones hace dos meses.",
+        "fr": "J’ai eu des vacances il y a deux mois.",
+        "tr": "İki ay önce tatildeydim.",
+        "ro": "Acum două luni am avut concediu.",
+        "uz": "Ikki oy oldin ta’tilim bo‘lgan edi.",
+        "hi": "दो महीने पहले मेरी छुट्टी थी।",
+        "ar": "كانت عندي إجازة قبل شهرين."
+      }
+    },
+    {
+      "hedgehog": "Schön! Dann bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! Тогда до скорого, пока!",
+        "uk": "Чудово! Тоді до зустрічі, бувай!",
+        "en": "Nice! See you soon then, bye!",
+        "pl": "Świetnie! To do zobaczenia, cześć!",
+        "es": "¡Qué bien! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! À bientôt alors, salut !",
+        "tr": "Güzel! O zaman görüşürüz, hoşça kal!",
+        "ro": "Frumos! Atunci pe curând, pa!",
+        "uz": "Ajoyib! Unda ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! तो जल्द मिलते हैं, अलविदा!",
+        "ar": "جميل! أراك قريبًا إذن، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

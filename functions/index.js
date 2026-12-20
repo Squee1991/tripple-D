@@ -7,7 +7,6 @@ if (admin.apps.length === 0) admin.initializeApp();
 
 const { Resend} = require("resend");
 const cors = require("cors")({origin: true});
-const crypto = require("crypto");
 const db = admin.firestore();
 
 const CYCLE_MS = 24 * 60 * 60 * 1000;
@@ -603,123 +602,66 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 });
 
 const DIALOGUE_DAILY_LIMIT = 300;
-const DIALOGUE_ACTIONS = ["next", "retry", "longer", "stay"];
+const DIALOGUE_ACTIONS = ["next", "longer", "retry", "stay"];
 const DIALOGUE_LOOK_AHEAD = 2;
-
-const normalizeSentence = (text) => text.toLowerCase().replace(/[^a-zäöüß ]/g, "").replace(/\s+/g, " ").trim();
-
-const removeRepeatedQuestion = (say, nextQuestion) => {
-	const plannedText = normalizeSentence(nextQuestion);
-	const sentences = say.match(/[^.!?]+[.!?]*/g) || [];
-	return sentences
-		.map(sentence => sentence.trim())
-		.filter(sentence => sentence && !sentence.endsWith("?"))
-		.filter(sentence => !plannedText.includes(normalizeSentence(sentence)))
-		.join(" ");
+const DIALOGUE_PRAISE = {
+	schoen: "Schön!",
+	toll: "Toll!",
+	gut: "Gut!",
+	interessant: "Interessant!",
+	wieSchoen: "Oh, wie schön!",
+	ichAuch: "Ich auch!",
+	schade: "Oh, schade!",
+	danke: "Danke!",
+	freutMich: "Freut mich!",
+	gern: "Gern!"
 };
-const DIALOGUE_LEVEL_RULES = {
-	A1: "only very simple, frequent words, present tense, short main clauses, no subordinate clauses.",
-	A2: "simple everyday words, present and Perfekt, short sentences, simple connectors like und, aber, weil.",
-	B1: "everyday words, all common tenses, natural sentences with subordinate clauses, still clear and not too long."
-};
-const VOICE_DAILY_LIMIT = 400;
-const HEDGEHOG_VOICE = "Leda";
-const HEDGEHOG_VOICE_MODEL = "gemini-3.8-flash-lite-tts";
-const HEDGEHOG_VOICE_STYLE = "young woman, native speaker from Germany, standard German pronunciation, never an English accent, friendly, speaking slowly and clearly for a beginner";
-
-const findAudioData = (node) => {
-	if (!node || typeof node !== 'object') return null;
-	if (node.type === 'audio' && typeof node.data === 'string') return node.data;
-	const children = Array.isArray(node) ? node : Object.values(node);
-	let found = null;
-	for (const child of children) {
-		const data = findAudioData(child);
-		if (data) found = data;
-	}
-	return found;
+const DIALOGUE_ANSWERS = {
+	mirGehtEsGut: "Mir geht es gut, danke!",
+	ichHeisse: "Ich heiße Mia.",
+	ichKomme: "Ich komme aus Hamburg."
 };
 
-exports.hedgehogVoice = onCall({
-	secrets: [GEMINI_API_KEY],
-	memory: "256Mi",
-	timeoutSeconds: 60,
-	cors: true
-}, async (request) => {
-	if (!request.auth || !request.auth.uid) {
-		return { error: "UNAUTHORIZED" };
-	}
-
-	const text = String((request.data || {}).text || "").trim().slice(0, 200);
-	if (!text) return { error: "NO_TEXT" };
-
-	const cacheKey = crypto
-		.createHash("sha1")
-		.update(`${HEDGEHOG_VOICE_MODEL}|${HEDGEHOG_VOICE}|${HEDGEHOG_VOICE_STYLE}|${text}`)
-		.digest("hex");
-	const cacheRef = db.collection("voiceCache").doc(cacheKey);
-
-	try {
-		const cached = await cacheRef.get();
-		if (cached.exists) return { audio: cached.data().audio, mimeType: "audio/wav" };
-
-		const today = new Date().toISOString().split('T')[0];
-		const usageRef = db.collection("users").doc(request.auth.uid).collection("usage").doc(today);
-		const usageSnap = await usageRef.get();
-		const voicesToday = usageSnap.exists ? (usageSnap.data().voiceCount || 0) : 0;
-		if (voicesToday >= VOICE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
-
-		const response = await fetch("https://generativelanguage.googleapis.com/v1beta/interactions", {
-			method: 'POST',
-			headers: {
-				'Content-Type': 'application/json',
-				'x-goog-api-key': GEMINI_API_KEY.value()
-			},
-			body: JSON.stringify({
-				model: HEDGEHOG_VOICE_MODEL,
-				input: [{
-					type: "user_input",
-					content: [{
-						type: "text",
-						text,
-						annotations: [{ type: "speech_metadata", style: HEDGEHOG_VOICE_STYLE }]
-					}]
-				}],
-				response_format: { type: "audio", mime_type: "audio/wav" },
-				generation_config: { speech_config: [{ voice: HEDGEHOG_VOICE }] }
-			})
-		});
-
-		const resText = await response.text();
-		if (!response.ok) {
-			console.error("VOICE ERROR:", response.status, resText);
-			return { error: `Gemini error: ${response.status}` };
+const listReactions = (reactions) => Object.entries(reactions).map(([key, text]) => `${key} = "${text}"`).join(", ");
+const pickKey = (key, reactions, fallback) => Object.hasOwn(reactions, key) ? key : fallback;
+const STUDENT_QUESTIONS = [
+	{ answer: "mirGehtEsGut", asked: /wie geht('?s| es dir| es ihnen)/i, topic: /wie geht/i },
+	{ answer: "ichHeisse", asked: /wie hei(ß|ss)t du|wie ist dein name/i, topic: /hei(ß|ss)t du|dein name/i },
+	{ answer: "ichKomme", asked: /woher kommst du/i, topic: /woher kommst du/i }
+];
+const spokenWords = (text) => text.toLowerCase().replace(/ß/g, "ss").replace(/[^a-zäöü0-9\s]/g, "").replace(/e\b/g, "").split(/\s+/).filter(Boolean).join(" ");
+const editDistance = (first, second) => {
+	let previous = Array.from({ length: second.length + 1 }, (_, index) => index);
+	for (let row = 1; row <= first.length; row++) {
+		const current = [row];
+		for (let column = 1; column <= second.length; column++) {
+			const cost = first[row - 1] === second[column - 1] ? 0 : 1;
+			current[column] = Math.min(previous[column] + 1, current[column - 1] + 1, previous[column - 1] + cost);
 		}
-
-		const audio = findAudioData(JSON.parse(resText));
-		if (!audio) {
-			console.error("VOICE EMPTY:", resText.slice(0, 500));
-			return { error: "EMPTY" };
-		}
-
-		await Promise.all([
-			cacheRef.set({ audio, text, createdAt: admin.firestore.FieldValue.serverTimestamp() }),
-			usageRef.set({
-				voiceCount: admin.firestore.FieldValue.increment(1),
-				updatedAt: admin.firestore.FieldValue.serverTimestamp()
-			}, { merge: true })
-		]);
-
-		return { audio, mimeType: "audio/wav" };
-	} catch (err) {
-		console.error("VOICE ERROR:", err);
-		return { error: String(err.message || err) };
+		previous = current;
 	}
-});
+	return previous[second.length];
+};
+const nounPositions = (text) => text.trim().split(/\s+/).map((word, index) => index > 0 && /^[A-ZÄÖÜ]/.test(word));
+const isRecognitionSlip = (expectedWord, heardWord, isNoun) => expectedWord === heardWord || (isNoun && expectedWord.length >= 4 && editDistance(expectedWord, heardWord) <= 2);
+const sameSpokenWords = (first, second) => {
+	if (!first) return true;
+	const expectedWords = spokenWords(first).split(" ");
+	const heardWords = spokenWords(second).split(" ");
+	const nouns = nounPositions(first);
+	return expectedWords.length === heardWords.length && expectedWords.every((word, index) => isRecognitionSlip(word, heardWords[index], nouns[index]));
+};
+const findStudentQuestion = (heard, question) => {
+	const askedDirectly = STUDENT_QUESTIONS.find(item => item.asked.test(heard));
+	if (askedDirectly) return askedDirectly.answer;
+	if (!/\bund (du|dir)\b/i.test(heard)) return "";
+	return STUDENT_QUESTIONS.find(item => item.topic.test(question))?.answer || "";
+};
 
 exports.hedgehogDialogue = onCall({
 	secrets: [GEMINI_API_KEY],
-	memory: "512Mi",
-	timeoutSeconds: 60,
+	memory: "256Mi",
+	timeoutSeconds: 30,
 	cors: true
 }, async (request) => {
 	if (!request.auth || !request.auth.uid) {
@@ -727,8 +669,10 @@ exports.hedgehogDialogue = onCall({
 	}
 
 	const dataIn = request.data || {};
-	const rawAudio = String(dataIn.audioBase64 || "");
-	const mimeType = String(dataIn.mimeType || "audio/webm").split(';')[0].trim();
+	const transcripts = (Array.isArray(dataIn.transcripts) ? dataIn.transcripts : [])
+		.map(transcript => String(transcript || "").trim().slice(0, 300))
+		.filter(Boolean)
+		.slice(0, 5);
 	const question = String(dataIn.question || "").slice(0, 300);
 	const expect = String(dataIn.expect || "").slice(0, 400);
 	const nextLines = (Array.isArray(dataIn.nextLines) ? dataIn.nextLines : [])
@@ -738,16 +682,15 @@ exports.hedgehogDialogue = onCall({
 			expect: String(line?.expect || "").slice(0, 400)
 		}))
 		.filter(line => line.question);
-	const repeatTarget = String(dataIn.repeatTarget || "").slice(0, 300);
 	const level = String(dataIn.level || "A1").slice(0, 2).toUpperCase();
 	const context = String(dataIn.context || "").slice(0, 1000);
+	const recentReactions = (Array.isArray(dataIn.recentReactions) ? dataIn.recentReactions : [])
+		.filter(key => Object.hasOwn(DIALOGUE_PRAISE, key))
+		.slice(-3);
 	const userLocale = String(dataIn.userLocale || 'ru').split('-')[0].trim();
 	const feedbackLanguage = getExamLanguageName(userLocale, 'Russian');
-	if (!rawAudio) return { error: "NO_AUDIO" };
+	if (!transcripts.length) return { error: "NO_TEXT" };
 	if (!question) return { error: "NO_QUESTION" };
-
-	const audioBase64 = rawAudio.includes('base64,') ? rawAudio.split('base64,')[1] : rawAudio;
-	if (audioBase64.length > 5 * 1024 * 1024) return { error: "TOO_LARGE" };
 
 	const today = new Date().toISOString().split('T')[0];
 	const usageRef = db.collection("users").doc(request.auth.uid).collection("usage").doc(today);
@@ -757,81 +700,57 @@ exports.hedgehogDialogue = onCall({
 		const turnsToday = usageSnap.exists ? (usageSnap.data().dialogueCount || 0) : 0;
 		if (turnsToday >= DIALOGUE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
 
-		const levelRules = DIALOGUE_LEVEL_RULES[level] || DIALOGUE_LEVEL_RULES.A1;
 		const plannedAhead = nextLines.length
 			? nextLines.map((line, index) => `${index + 1}. "${line.question}" expects: ${line.expect}`).join("\n")
 			: "(none, this is the last one)";
-		const answerFormat = `Respond ONLY with valid JSON:
-{
-  "heard": "exact transcript of everything the student said, word for word, including greetings and questions, without correcting or shortening anything, or an empty string",
-  "studentQuestion": "the question the student asked you in this answer (for example \"Wie geht's?\" or \"Und du?\"), or an empty string",
-  "fits": true or false,
-  "correct": true or false,
-  "correction": "string",
-  "feedback": "string",
-  "action": "next" | "retry" | "longer" | "stay",
-  "answeredAhead": [numbers of the next planned questions the student already answered],
-  "say": "string",
-  "sayTranslation": "string"
-}`;
-		const commonRules = `- "heard" contains only words that are really audible in the recording. If the recording is silent, too short, only noise or unclear, "heard" is an empty string and "fits" is false. Never invent an answer, never take words or names from these instructions.
-- "say" is spoken German. Language level ${level}: ${levelRules} Stay strictly inside the topic of the dialogue. Never use words that are also English, like "Super", "OK", "Cool" or "Nice". At most 12 words.
-- "sayTranslation": the translation of "say" into ${feedbackLanguage}, empty when "say" is empty.
-- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}.
-- Never use the dash characters "—" or "–" anywhere.`;
+		const heardVariants = transcripts.map((transcript, index) => `${index + 1}. ${transcript}`).join("\n");
 
-		const prompt = repeatTarget
-			? `You check a student of German (level ${level}) who repeats a corrected sentence.
-The student must say: "${repeatTarget}"
-
-Listen to the audio. ${answerFormat}
-
-RULES:
-- "fits" is true when the student said the target sentence, small pronunciation differences are fine. Otherwise false.
-- "correct" equals "fits". "correction" is "${repeatTarget}" when "fits" is false, otherwise empty.
-- "action" is "next" when "fits" is true, otherwise "stay".
-- "say": when "fits" is true, 1 to 3 words of praise (for example "Genau!", "Sehr gut!", "Richtig!"). When false, a very short kind request to say the sentence once more.
-- "feedback": praise when correct, otherwise name what is still different.
-${commonRules}`
-			: `You lead a short spoken dialogue with a student of German (level ${level}). The questions come from a fixed plan, your job is to react to what the student really said.
-You are the person described in the topic and have your own name from there. The student's name is never your name. When the student asks your name or says "und du?" after telling their name, answer with your own name, for example "Ich heiße Mia.".
+		const prompt = `You check the spoken answer of a student of German (level ${level}) in a short dialogue. The questions come from a fixed plan.
 Topic of the dialogue: ${context}
-Your current question: "${question}"
+Current question: "${question}"
 What we expect from the student: ${expect}
 Next questions in the plan:
 ${plannedAhead}
 
-Listen to the audio with the student's answer. ${answerFormat}
+The phone's speech recognition heard these variants of the student's answer, the most likely first:
+${heardVariants}
+
+Respond ONLY with valid JSON:
+{
+  "heard": "the variant that makes the most sense as an answer, copied exactly",
+  "german": true or false,
+  "fits": true or false,
+  "correct": true or false,
+  "correction": "string",
+  "feedback": "string",
+  "action": "next" | "longer" | "retry" | "stay",
+  "answeredAhead": [numbers],
+  "reaction": "key",
+  "answer": "key or empty string"
+}
 
 RULES:
-- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. It is false when there is no speech, the speech is not German, or the answer has nothing to do with the question.
-- "correct" is true when the answer is correct German for level ${level}. Do not be pedantic: missing greetings and punctuation are fine. Ignore capitalization.
-- "correction": when "correct" is false, a short natural German version of what the student wanted to say. Otherwise an empty string.
-- Choose "action":
-  - "stay": "fits" is false. "say" asks the current question again in other, simpler words, or kindly brings the student back to the question.
-  - "longer": "fits" is true, but the student only said one or two words where the expectation needs a sentence. "say" asks for a whole sentence and gives its start, for example "Sag bitte einen ganzen Satz: Ich wohne in ...".
-  - "retry": "fits" is true but "correct" is false. "say" is a very short kind request to say the corrected sentence once more, for example "Fast! Sag es noch einmal.". Do not repeat the correction in "say".
-  - "next": "fits" and "correct" are true.
-- "answeredAhead": only when "action" is "next", the numbers of the next planned questions (1 or 2) that the student already clearly answered in this answer, for example [1] or [2] or [1, 2]. Only count a question when its expectation is really fulfilled. Otherwise an empty array.
-- For "next", "say" is a short natural reaction to what the student actually said (for example "Schön!", "Aus Polen, toll!", using the name or detail the student really said). If "studentQuestion" is not empty, "say" must start with a short answer to it in German (for example "Mir geht es gut, danke!"), then the reaction. It must not contain a question, because the next open question from the plan follows right after it. If that question already starts with a reaction like "Freut mich!" or "Danke, gut!", do not repeat a similar reaction.
-- "feedback": if correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what kind of answer is expected.
-${commonRules}`;
+- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. Any sensible true answer also fits, even when it differs from the examples, for example "Nein, ich arbeite." to "Bist du Student?". It is false when the answer is not German or has nothing to do with the question.
+- "correct" is true when the answer is correct spoken German. Level ${level} is the minimum, not a limit: words, phrases and grammar above the level are welcome and never a mistake. Only real grammar mistakes make it false, for example wrong word order, a wrong verb form or a wrong article. Never the content. This is speech, so never judge spelling, capitalization, punctuation, apostrophes or ß and ss. Extra correct words like schon, auch, sehr, ja, also, noch are fine. Colloquial spoken forms like alleine, gerne, nee, ne are correct. A word that looks cut or misspelled is a speech recognition slip: assume the student said the right word and never correct it. Names of people, cities and countries are the student's free choice: any name is fine, even an unusual or made-up one like Mutter or Mutte, never correct or comment on it. Answering more than asked or asking back (Und du?, Wie geht's?) is never a mistake. Missing greetings are fine. Speech recognition can drop small words, so do not mark an answer wrong only because of that.
+- "german": false only when the student did not speak German at all.
+- "correction": only when "fits" is true and "correct" is false, a short natural German version of exactly what the student said, keeping the student's meaning, facts and extra words, changing only the grammar mistake. Never invent an answer the student did not give and never shorten it. Otherwise an empty string.
+- "action": "stay" when "fits" is false; "longer" when the answer fits but is only one or two words where the expectation needs a sentence; "retry" when it fits but "correct" is false; "next" when "fits" and "correct" are true.
+- "answeredAhead": only with "next", the numbers (1 or 2) of the next planned questions the student already clearly answered, and of the next planned questions that make no sense anymore after what the student said, for example a question about their mother after they said they live alone or have no family. Otherwise an empty array.
+- "reaction": with "next", you are a friend in a conversation, not a teacher: never praise or grade the answer, the grading is shown separately. Choose a reaction only when a real person would react to the content of what the student said: ${listReactions(DIALOGUE_PRAISE)}. For greetings, names, simple facts and short answers that need no reaction, use an empty string; an empty string is the most common choice. ${recentReactions.length ? `Do not repeat these recent reactions: ${recentReactions.join(", ")}.` : ""} Otherwise an empty string.
+- "answer": when the student asked you something, also only with "Und du?" or "Und dir?", pick the answer to it: ${listReactions(DIALOGUE_ANSWERS)}. "Und du?" after the student told their name asks your name, so it is ichHeisse; after "Wie geht's?" it is mirGehtEsGut; after telling where they come from it is ichKomme. Your name is Mia. Otherwise an empty string.
+- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}, talking to the student informally (like du, ты, ти, tu). If correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what the question asks, without giving the answer. Never use the dash characters "—" or "–".`;
 
 		const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
 		const response = await fetch(url, {
 			method: 'POST',
 			headers: { 'Content-Type': 'application/json' },
 			body: JSON.stringify({
-				contents: [{
-					role: 'user',
-					parts: [
-						{ text: prompt },
-						{ inline_data: { mime_type: mimeType, data: audioBase64 } }
-					]
-				}],
+				contents: [{ role: 'user', parts: [{ text: prompt }] }],
 				generationConfig: {
 					temperature: 0.2,
-					response_mime_type: "application/json"
+					maxOutputTokens: 400,
+					response_mime_type: "application/json",
+					thinkingConfig: { thinkingLevel: "MINIMAL" }
 				}
 			})
 		});
@@ -852,28 +771,30 @@ ${commonRules}`;
 			updatedAt: admin.firestore.FieldValue.serverTimestamp()
 		}, { merge: true });
 
-		const heard = String(answer.heard || "").trim();
-		const fits = answer.fits === true && heard.length > 0;
+		const heard = String(answer.heard || "").trim() || transcripts[0];
+		const fits = answer.fits === true;
 		const correct = fits && answer.correct === true;
-		const chosenAction = DIALOGUE_ACTIONS.includes(answer.action) ? answer.action : (fits ? "next" : "stay");
+		const chosenAction = DIALOGUE_ACTIONS.includes(answer.action) ? answer.action : (correct ? "next" : "retry");
 		const action = fits ? chosenAction : "stay";
-		const rawSay = String(answer.say || "").trim();
-		const isMovingOn = !repeatTarget && action === "next";
-		const answeredAhead = isMovingOn && correct && Array.isArray(answer.answeredAhead)
+		const suggested = fits && !correct ? String(answer.correction || "").trim() : "";
+		const correction = sameSpokenWords(suggested, heard) ? "" : suggested;
+		const answeredAhead = action === "next" && Array.isArray(answer.answeredAhead)
 			? [...new Set(answer.answeredAhead.map(Number))].filter(offset => offset >= 1 && offset <= nextLines.length)
 			: [];
-		const say = isMovingOn ? removeRepeatedQuestion(rawSay, nextLines.map(line => line.question).join(" ")) : rawSay;
-		const sayTranslation = say && say === rawSay ? String(answer.sayTranslation || "").trim() : "";
+		const reaction = action === "next"
+			? pickKey(answer.reaction, DIALOGUE_PRAISE, "")
+			: action === "stay" ? (answer.german === false ? "deutsch" : "nochmalZuhoeren") : "";
+		const studentAnswer = findStudentQuestion(heard, question) || (Object.hasOwn(DIALOGUE_ANSWERS, answer.answer) ? answer.answer : "");
 		return {
 			heard,
 			fits,
 			correct,
-			correction: correct ? "" : String(answer.correction || "").trim(),
+			correction,
 			feedback: String(answer.feedback || "").trim(),
-			action,
+			action: action === "retry" && !correction ? "next" : action,
 			answeredAhead,
-			say: say || (fits ? "" : "Wie bitte?"),
-			sayTranslation
+			reaction: action === "retry" && !correction ? "" : reaction,
+			answer: studentAnswer
 		};
 	} catch (err) {
 		console.error("DIALOGUE ERROR:", err);

@@ -7,6 +7,7 @@
 <!--    <VHedgehogIntroModal v-if="showHedgehogModal" @close="showHedgehogModal = false"/>-->
     <VNetwork/>
     <VMarathonModal v-model="showMarathonEventModal"/>
+    <VLanguageSwitch/>
   </NuxtLayout>
 </template>
 
@@ -39,6 +40,7 @@ import { scheduleReminders, updateReviewReminders } from "./utils/reminders.js";
 import { saveUserLocale } from "./utils/saveUserLocale.js";
 import { getReviewForecast } from '~/utils/wordReview.js';
 import VMarathonModal from "~/src/components/overlays/V-marathonModal.vue";
+import VLanguageSwitch from "~/src/components/overlays/V-languageSwitch.vue";
 const chainStore = userChainStore()
 const { locale, t } = useI18n()
 const billingStore = useBillingStore()

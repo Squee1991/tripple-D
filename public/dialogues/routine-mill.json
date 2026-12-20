@@ -1,0 +1,317 @@
+{
+  "region": "routine-mill",
+  "level": "A1",
+  "context": "Speaking practice at the end of the ninth land of the course. You are Mia, a friendly German woman. You ask the student about their daily routine and go through what the land taught: separable verbs with the prefix at the end of the sentence: aufstehen, aufwachen (der Wecker klingelt); einkaufen, aufräumen; anrufen with an accusative person, fernsehen; abfahren, ankommen, mitkommen (er fährt ab); anfangen (es fängt an), aufmachen, zumachen, einschlafen; questions with the prefix at the end and nicht before the prefix, zurückkommen, Doch; a normal day (zuerst, das Büro, die Pause); weekend plans with vorhaben, einladen (du lädst), abholen, der Ausflug; später, jetzt; früh, spät, langweilig, interessant. The student also knows the first eight lands, including am, um, im with times. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Um wie viel Uhr stehst du auf?",
+      "translation": {
+        "ru": "Привет! Во сколько ты встаёшь?",
+        "uk": "Привіт! О котрій ти встаєш?",
+        "en": "Hi! What time do you get up?",
+        "pl": "Cześć! O której wstajesz?",
+        "es": "¡Hola! ¿A qué hora te levantas?",
+        "fr": "Salut ! À quelle heure tu te lèves ?",
+        "tr": "Merhaba! Saat kaçta kalkarsın?",
+        "ro": "Salut! La ce oră te trezești?",
+        "uz": "Salom! Soat nechada turasan?",
+        "hi": "नमस्ते! तुम कितने बजे उठते हो?",
+        "ar": "مرحبًا! في أي ساعة تستيقظ؟"
+      },
+      "expect": "The student answers with the prefix auf at the end: Ich stehe um sieben Uhr auf. / Um sechs Uhr. / Ich stehe früh auf. If they say ich aufstehe, correct it to ich stehe ... auf.",
+      "example": "Ich stehe um sieben Uhr auf.",
+      "exampleTranslation": {
+        "ru": "Я встаю в семь часов.",
+        "uk": "Я встаю о сьомій.",
+        "en": "I get up at seven o’clock.",
+        "pl": "Wstaję o siódmej.",
+        "es": "Me levanto a las siete.",
+        "fr": "Je me lève à sept heures.",
+        "tr": "Saat yedide kalkarım.",
+        "ro": "Mă trezesc la ora șapte.",
+        "uz": "Men soat yettida turaman.",
+        "hi": "मैं सात बजे उठता हूँ।",
+        "ar": "أستيقظ في الساعة السابعة."
+      }
+    },
+    {
+      "hedgehog": "Klingelt dein Wecker früh?",
+      "translation": {
+        "ru": "Твой будильник звонит рано?",
+        "uk": "Твій будильник дзвонить рано?",
+        "en": "Does your alarm ring early?",
+        "pl": "Twój budzik dzwoni wcześnie?",
+        "es": "¿Tu despertador suena temprano?",
+        "fr": "Ton réveil sonne tôt ?",
+        "tr": "Çalar saatin erken mi çalıyor?",
+        "ro": "Ceasul tău deșteptător sună devreme?",
+        "uz": "Budilniging erta jiringlaydimi?",
+        "hi": "क्या तुम्हारा अलार्म जल्दी बजता है?",
+        "ar": "هل يرن منبهك مبكرًا؟"
+      },
+      "expect": "The student answers about the alarm: Ja, der Wecker klingelt um sechs Uhr. / Nein, er klingelt um acht Uhr. / Ja, sehr früh. Morgens bin ich müde.",
+      "example": "Ja, der Wecker klingelt um sechs Uhr.",
+      "exampleTranslation": {
+        "ru": "Да, будильник звонит в шесть часов.",
+        "uk": "Так, будильник дзвонить о шостій.",
+        "en": "Yes, the alarm rings at six o’clock.",
+        "pl": "Tak, budzik dzwoni o szóstej.",
+        "es": "Sí, el despertador suena a las seis.",
+        "fr": "Oui, le réveil sonne à six heures.",
+        "tr": "Evet, çalar saat altıda çalıyor.",
+        "ro": "Da, ceasul sună la ora șase.",
+        "uz": "Ha, budilnik soat oltida jiringlaydi.",
+        "hi": "हाँ, अलार्म छह बजे बजता है।",
+        "ar": "نعم، يرن المنبه في الساعة السادسة."
+      }
+    },
+    {
+      "hedgehog": "Was machst du morgens zuerst?",
+      "translation": {
+        "ru": "Что ты делаешь утром первым делом?",
+        "uk": "Що ти робиш уранці насамперед?",
+        "en": "What do you do first in the morning?",
+        "pl": "Co robisz rano najpierw?",
+        "es": "¿Qué haces primero por la mañana?",
+        "fr": "Que fais-tu d’abord le matin ?",
+        "tr": "Sabahları önce ne yaparsın?",
+        "ro": "Ce faci mai întâi dimineața?",
+        "uz": "Ertalab birinchi navbatda nima qilasan?",
+        "hi": "तुम सुबह सबसे पहले क्या करते हो?",
+        "ar": "ماذا تفعل أولًا في الصباح؟"
+      },
+      "expect": "The student answers with zuerst and the verb second: Zuerst trinke ich Kaffee. / Zuerst stehe ich auf, dann trinke ich Tee. / Zuerst räume ich auf.",
+      "example": "Zuerst trinke ich Kaffee.",
+      "exampleTranslation": {
+        "ru": "Сначала я пью кофе.",
+        "uk": "Спочатку я п’ю каву.",
+        "en": "First I drink coffee.",
+        "pl": "Najpierw piję kawę.",
+        "es": "Primero tomo café.",
+        "fr": "D’abord, je bois un café.",
+        "tr": "Önce kahve içerim.",
+        "ro": "Mai întâi beau cafea.",
+        "uz": "Avval qahva ichaman.",
+        "hi": "पहले मैं कॉफ़ी पीता हूँ।",
+        "ar": "أولًا أشرب القهوة."
+      }
+    },
+    {
+      "hedgehog": "Wann kaufst du ein?",
+      "translation": {
+        "ru": "Когда ты ходишь за покупками?",
+        "uk": "Коли ти ходиш по покупки?",
+        "en": "When do you go shopping?",
+        "pl": "Kiedy robisz zakupy?",
+        "es": "¿Cuándo haces la compra?",
+        "fr": "Quand fais-tu les courses ?",
+        "tr": "Ne zaman alışveriş yaparsın?",
+        "ro": "Când faci cumpărături?",
+        "uz": "Qachon xarid qilasan?",
+        "hi": "तुम खरीदारी कब करते हो?",
+        "ar": "متى تتسوق؟"
+      },
+      "expect": "The student answers with ein at the end: Am Samstag kaufe ich ein. / Ich kaufe am Nachmittag ein. / Am Montag.",
+      "example": "Am Samstag kaufe ich ein.",
+      "exampleTranslation": {
+        "ru": "В субботу я хожу за покупками.",
+        "uk": "У суботу я ходжу по покупки.",
+        "en": "On Saturday I go shopping.",
+        "pl": "W sobotę robię zakupy.",
+        "es": "El sábado hago la compra.",
+        "fr": "Le samedi, je fais les courses.",
+        "tr": "Cumartesi alışveriş yaparım.",
+        "ro": "Sâmbăta fac cumpărături.",
+        "uz": "Shanba kuni xarid qilaman.",
+        "hi": "शनिवार को मैं खरीदारी करता हूँ।",
+        "ar": "يوم السبت أتسوق."
+      }
+    },
+    {
+      "hedgehog": "Räumst du dein Zimmer oft auf?",
+      "translation": {
+        "ru": "Ты часто убираешь свою комнату?",
+        "uk": "Ти часто прибираєш свою кімнату?",
+        "en": "Do you often tidy your room?",
+        "pl": "Często sprzątasz swój pokój?",
+        "es": "¿Ordenas a menudo tu habitación?",
+        "fr": "Tu ranges souvent ta chambre ?",
+        "tr": "Odanı sık sık toplar mısın?",
+        "ro": "Îți faci des ordine în cameră?",
+        "uz": "Xonangni tez-tez yig‘ishtirasanmi?",
+        "hi": "क्या तुम अक्सर अपना कमरा साफ़ करते हो?",
+        "ar": "هل ترتب غرفتك كثيرًا؟"
+      },
+      "expect": "The student answers with auf at the end, nicht before auf for no: Ja, ich räume oft auf. / Am Samstag räume ich mein Zimmer auf. / Nein, ich räume nicht oft auf.",
+      "example": "Am Samstag räume ich mein Zimmer auf.",
+      "exampleTranslation": {
+        "ru": "В субботу я убираю свою комнату.",
+        "uk": "У суботу я прибираю свою кімнату.",
+        "en": "On Saturday I tidy my room.",
+        "pl": "W sobotę sprzątam swój pokój.",
+        "es": "El sábado ordeno mi habitación.",
+        "fr": "Le samedi, je range ma chambre.",
+        "tr": "Cumartesi odamı toplarım.",
+        "ro": "Sâmbăta îmi fac ordine în cameră.",
+        "uz": "Shanba kuni xonamni yig‘ishtiraman.",
+        "hi": "शनिवार को मैं अपना कमरा साफ़ करता हूँ।",
+        "ar": "يوم السبت أرتب غرفتي."
+      }
+    },
+    {
+      "hedgehog": "Wen rufst du oft an?",
+      "translation": {
+        "ru": "Кому ты часто звонишь?",
+        "uk": "Кому ти часто телефонуєш?",
+        "en": "Who do you often call?",
+        "pl": "Do kogo często dzwonisz?",
+        "es": "¿A quién llamas a menudo?",
+        "fr": "Qui appelles-tu souvent ?",
+        "tr": "Sık sık kimi ararsın?",
+        "ro": "Pe cine suni des?",
+        "uz": "Kimga tez-tez qo‘ng‘iroq qilasan?",
+        "hi": "तुम अक्सर किसे फ़ोन करते हो?",
+        "ar": "بمن تتصل كثيرًا؟"
+      },
+      "expect": "The student names a person in the accusative, an at the end: Ich rufe meine Mutter an. / Ich rufe oft meinen Bruder an. / Meinen Freund. If they say mein Bruder as the object, correct it to meinen Bruder.",
+      "example": "Ich rufe oft meine Mutter an.",
+      "exampleTranslation": {
+        "ru": "Я часто звоню маме.",
+        "uk": "Я часто телефоную мамі.",
+        "en": "I often call my mother.",
+        "pl": "Często dzwonię do mamy.",
+        "es": "Llamo a menudo a mi madre.",
+        "fr": "J’appelle souvent ma mère.",
+        "tr": "Annemi sık sık ararım.",
+        "ro": "O sun des pe mama.",
+        "uz": "Onamga tez-tez qo‘ng‘iroq qilaman.",
+        "hi": "मैं अक्सर अपनी माँ को फ़ोन करता हूँ।",
+        "ar": "أتصل بأمي كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Siehst du abends fern?",
+      "translation": {
+        "ru": "Ты смотришь телевизор по вечерам?",
+        "uk": "Ти дивишся телевізор увечері?",
+        "en": "Do you watch TV in the evening?",
+        "pl": "Oglądasz telewizję wieczorem?",
+        "es": "¿Ves la tele por la tarde?",
+        "fr": "Tu regardes la télé le soir ?",
+        "tr": "Akşamları televizyon izler misin?",
+        "ro": "Te uiți la televizor seara?",
+        "uz": "Kechqurun televizor ko‘rasanmi?",
+        "hi": "क्या तुम शाम को टीवी देखते हो?",
+        "ar": "هل تشاهد التلفاز في المساء؟"
+      },
+      "expect": "The student answers with fern at the end: Ja, abends sehe ich fern. / Nein, ich sehe nicht fern. / Ja, ich sehe die Nachrichten.",
+      "example": "Ja, abends sehe ich fern.",
+      "exampleTranslation": {
+        "ru": "Да, по вечерам я смотрю телевизор.",
+        "uk": "Так, увечері я дивлюся телевізор.",
+        "en": "Yes, in the evening I watch TV.",
+        "pl": "Tak, wieczorem oglądam telewizję.",
+        "es": "Sí, por la tarde veo la tele.",
+        "fr": "Oui, le soir je regarde la télé.",
+        "tr": "Evet, akşamları televizyon izlerim.",
+        "ro": "Da, seara mă uit la televizor.",
+        "uz": "Ha, kechqurun televizor ko‘raman.",
+        "hi": "हाँ, शाम को मैं टीवी देखता हूँ।",
+        "ar": "نعم، في المساء أشاهد التلفاز."
+      }
+    },
+    {
+      "hedgehog": "Schläfst du spät ein?",
+      "translation": {
+        "ru": "Ты поздно засыпаешь?",
+        "uk": "Ти пізно засинаєш?",
+        "en": "Do you fall asleep late?",
+        "pl": "Późno zasypiasz?",
+        "es": "¿Te duermes tarde?",
+        "fr": "Tu t’endors tard ?",
+        "tr": "Geç mi uyursun?",
+        "ro": "Adormi târziu?",
+        "uz": "Kech uxlab qolasanmi?",
+        "hi": "क्या तुम देर से सोते हो?",
+        "ar": "هل تنام متأخرًا؟"
+      },
+      "expect": "The student answers with ein at the end: Ja, ich schlafe spät ein. / Nein, ich schlafe früh ein. / Ja, morgens bin ich müde.",
+      "example": "Ja, ich schlafe spät ein. Morgens bin ich müde.",
+      "exampleTranslation": {
+        "ru": "Да, я поздно засыпаю. По утрам я уставший.",
+        "uk": "Так, я пізно засинаю. Уранці я втомлений.",
+        "en": "Yes, I fall asleep late. In the morning I am tired.",
+        "pl": "Tak, późno zasypiam. Rano jestem zmęczony.",
+        "es": "Sí, me duermo tarde. Por la mañana estoy cansado.",
+        "fr": "Oui, je m’endors tard. Le matin, je suis fatigué.",
+        "tr": "Evet, geç uyurum. Sabahları yorgunum.",
+        "ro": "Da, adorm târziu. Dimineața sunt obosit.",
+        "uz": "Ha, kech uxlayman. Ertalab charchagan bo‘laman.",
+        "hi": "हाँ, मैं देर से सोता हूँ। सुबह मैं थका रहता हूँ।",
+        "ar": "نعم، أنام متأخرًا. في الصباح أكون متعبًا."
+      }
+    },
+    {
+      "hedgehog": "Was hast du am Samstag vor?",
+      "translation": {
+        "ru": "Что ты планируешь на субботу?",
+        "uk": "Що ти плануєш на суботу?",
+        "en": "What are your plans for Saturday?",
+        "pl": "Co planujesz na sobotę?",
+        "es": "¿Qué planes tienes para el sábado?",
+        "fr": "Qu’est-ce que tu prévois samedi ?",
+        "tr": "Cumartesi ne planlıyorsun?",
+        "ro": "Ce planuri ai pentru sâmbătă?",
+        "uz": "Shanbaga nima rejalashtirgansan?",
+        "hi": "शनिवार को तुम्हारा क्या प्लान है?",
+        "ar": "ما خططك يوم السبت؟"
+      },
+      "expect": "The student tells a plan, separable verbs welcome: Ich lade meine Freunde ein. / Ich hole meine Oma ab. / Wir machen einen Ausflug.",
+      "example": "Wir machen einen Ausflug.",
+      "exampleTranslation": {
+        "ru": "Мы едем на экскурсию.",
+        "uk": "Ми їдемо на екскурсію.",
+        "en": "We are going on a trip.",
+        "pl": "Jedziemy na wycieczkę.",
+        "es": "Hacemos una excursión.",
+        "fr": "Nous faisons une excursion.",
+        "tr": "Bir geziye çıkıyoruz.",
+        "ro": "Facem o excursie.",
+        "uz": "Biz sayohatga boramiz.",
+        "hi": "हम एक सैर पर जा रहे हैं।",
+        "ar": "نقوم برحلة."
+      }
+    },
+    {
+      "hedgehog": "Ich kaufe jetzt ein. Tschüss!",
+      "translation": {
+        "ru": "Я сейчас иду за покупками. Пока!",
+        "uk": "Я зараз іду по покупки. Бувай!",
+        "en": "I am going shopping now. Bye!",
+        "pl": "Idę teraz na zakupy. Cześć!",
+        "es": "Ahora me voy de compras. ¡Adiós!",
+        "fr": "Je vais faire les courses maintenant. Salut !",
+        "tr": "Şimdi alışverişe gidiyorum. Hoşça kal!",
+        "ro": "Acum merg la cumpărături. Pa!",
+        "uz": "Hozir xarid qilishga ketyapman. Xayr!",
+        "hi": "मैं अब ख़रीदारी करने जा रही हूँ। अलविदा!",
+        "ar": "أذهب للتسوق الآن. مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis später! / Bis bald!",
+      "example": "Tschüss! Bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока! До скорого!",
+        "uk": "Бувай! До зустрічі!",
+        "en": "Bye! See you soon!",
+        "pl": "Cześć! Do zobaczenia!",
+        "es": "¡Adiós! ¡Hasta pronto!",
+        "fr": "Salut ! À bientôt !",
+        "tr": "Hoşça kal! Görüşürüz!",
+        "ro": "Pa! Pe curând!",
+        "uz": "Xayr! Ko‘rishguncha!",
+        "hi": "अलविदा! फिर मिलेंगे!",
+        "ar": "وداعًا! إلى اللقاء قريبًا!"
+      }
+    }
+  ]
+}

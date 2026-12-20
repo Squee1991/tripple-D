@@ -1,0 +1,379 @@
+{
+  "region": "requests-land",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about requests and the imperative. You are Mia, a friendly German woman. You ask the student for advice, talk about what parents and doctors often say, ask for small help, and then play a short café scene where you are the waitress and the student is the guest; after the scene you are Mia again. React to their answers. Go through what the land taught: the du-imperative (Komm! Hilf mir! Nimm ...! Sprich langsamer! Lies!), the ihr-imperative (Kommt! Esst! Hört zu!), the Sie-imperative (Warten Sie! Kommen Sie herein! Nehmen Sie ...!), separable verbs in the imperative (Mach die Tür auf! Ruf mich an!), Kannst du ...? Können Sie ...? Könnten Sie ...? Könntest du ...?, Ich möchte ... and Ich hätte gern ... in a café or a shop. The student also knows all of A1 and the earlier A2 lands. If the student says Sprechst!, Nehmst! or Aufmach die Tür!, gently give the right imperative. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich lerne jetzt Spanisch. Was soll ich machen? Hilf mir!",
+      "translation": {
+        "ru": "Привет! Я сейчас учу испанский. Что мне делать? Помоги мне!",
+        "uk": "Привіт! Я зараз вчу іспанську. Що мені робити? Допоможи мені!",
+        "en": "Hi! I am learning Spanish now. What should I do? Help me!",
+        "pl": "Cześć! Uczę się teraz hiszpańskiego. Co mam robić? Pomóż mi!",
+        "es": "¡Hola! Ahora estudio español. ¿Qué hago? ¡Ayúdame!",
+        "fr": "Salut ! J’apprends l’espagnol en ce moment. Qu’est-ce que je dois faire ? Aide-moi !",
+        "tr": "Merhaba! Şimdi İspanyolca öğreniyorum. Ne yapmalıyım? Bana yardım et!",
+        "ro": "Salut! Acum învăț spaniolă. Ce să fac? Ajută-mă!",
+        "uz": "Salom! Hozir ispan tilini o‘rganyapman. Nima qilay? Menga yordam ber!",
+        "hi": "नमस्ते! मैं अभी स्पेनिश सीख रही हूँ। मुझे क्या करना चाहिए? मेरी मदद करो!",
+        "ar": "مرحبًا! أتعلم الإسبانية الآن. ماذا أفعل؟ ساعدني!"
+      },
+      "expect": "The student gives advice with the du-imperative: Sprich jeden Tag! / Lies viel! / Hör Musik auf Spanisch! / Lern die Wörter! If they say Sprechst!, correct it to Sprich!",
+      "example": "Sprich jeden Tag und lies viel!",
+      "exampleTranslation": {
+        "ru": "Говори каждый день и много читай!",
+        "uk": "Говори щодня і багато читай!",
+        "en": "Speak every day and read a lot!",
+        "pl": "Mów codziennie i dużo czytaj!",
+        "es": "¡Habla todos los días y lee mucho!",
+        "fr": "Parle tous les jours et lis beaucoup !",
+        "tr": "Her gün konuş ve çok oku!",
+        "ro": "Vorbește în fiecare zi și citește mult!",
+        "uz": "Har kuni gapir va ko‘p o‘qi!",
+        "hi": "हर दिन बोलो और बहुत पढ़ो!",
+        "ar": "تكلّم كل يوم واقرأ كثيرًا!"
+      }
+    },
+    {
+      "hedgehog": "Danke! Morgen habe ich eine Prüfung. Was soll ich heute machen?",
+      "translation": {
+        "ru": "Спасибо! Завтра у меня экзамен. Что мне сегодня делать?",
+        "uk": "Дякую! Завтра в мене іспит. Що мені сьогодні робити?",
+        "en": "Thanks! Tomorrow I have an exam. What should I do today?",
+        "pl": "Dzięki! Jutro mam egzamin. Co mam dziś robić?",
+        "es": "¡Gracias! Mañana tengo un examen. ¿Qué hago hoy?",
+        "fr": "Merci ! Demain, j’ai un examen. Qu’est-ce que je dois faire aujourd’hui ?",
+        "tr": "Teşekkürler! Yarın sınavım var. Bugün ne yapmalıyım?",
+        "ro": "Mulțumesc! Mâine am un examen. Ce să fac azi?",
+        "uz": "Rahmat! Ertaga imtihonim bor. Bugun nima qilay?",
+        "hi": "धन्यवाद! कल मेरी परीक्षा है। आज मुझे क्या करना चाहिए?",
+        "ar": "شكرًا! غدًا عندي امتحان. ماذا أفعل اليوم؟"
+      },
+      "expect": "The student gives advice with the du-imperative: Mach eine Pause! / Lern nicht zu viel! / Iss gut und schlaf früh! / Bleib ruhig!",
+      "example": "Mach eine Pause und iss gut!",
+      "exampleTranslation": {
+        "ru": "Сделай перерыв и хорошо поешь!",
+        "uk": "Зроби перерву і добре поїж!",
+        "en": "Take a break and eat well!",
+        "pl": "Zrób przerwę i dobrze zjedz!",
+        "es": "¡Haz una pausa y come bien!",
+        "fr": "Fais une pause et mange bien !",
+        "tr": "Mola ver ve iyi beslen!",
+        "ro": "Fă o pauză și mănâncă bine!",
+        "uz": "Tanaffus qil va yaxshi ovqatlan!",
+        "hi": "थोड़ा आराम करो और अच्छा खाना खाओ!",
+        "ar": "خذ استراحة وكُل جيدًا!"
+      }
+    },
+    {
+      "hedgehog": "Was sagen Eltern oft zu ihren Kindern?",
+      "translation": {
+        "ru": "Что родители часто говорят своим детям?",
+        "uk": "Що батьки часто кажуть своїм дітям?",
+        "en": "What do parents often say to their children?",
+        "pl": "Co rodzice często mówią swoim dzieciom?",
+        "es": "¿Qué dicen a menudo los padres a sus hijos?",
+        "fr": "Qu’est-ce que les parents disent souvent à leurs enfants ?",
+        "tr": "Ebeveynler çocuklarına sık sık ne der?",
+        "ro": "Ce le spun des părinții copiilor?",
+        "uz": "Ota-onalar bolalariga ko‘pincha nima deydi?",
+        "hi": "माता-पिता अक्सर अपने बच्चों से क्या कहते हैं?",
+        "ar": "ماذا يقول الآباء لأطفالهم كثيرًا؟"
+      },
+      "expect": "The student answers with the ihr-imperative: Esst das Gemüse! / Macht die Hausaufgaben! / Geht ins Bett! / Hört zu! If they say Esst ihr!, accept it but give the short form Esst!",
+      "example": "Esst das Gemüse und geht ins Bett!",
+      "exampleTranslation": {
+        "ru": "Ешьте овощи и идите спать!",
+        "uk": "Їжте овочі та йдіть спати!",
+        "en": "Eat your vegetables and go to bed!",
+        "pl": "Jedzcie warzywa i idźcie spać!",
+        "es": "¡Comed la verdura y id a la cama!",
+        "fr": "Mangez vos légumes et allez au lit !",
+        "tr": "Sebzelerinizi yiyin ve yatağa gidin!",
+        "ro": "Mâncați legumele și mergeți la culcare!",
+        "uz": "Sabzavotlarni yenglar va uxlashga boringlar!",
+        "hi": "सब्ज़ियाँ खाओ और सोने जाओ!",
+        "ar": "كلوا الخضار واذهبوا إلى السرير!"
+      }
+    },
+    {
+      "hedgehog": "Und was sagt ein Arzt oft?",
+      "translation": {
+        "ru": "А что часто говорит врач?",
+        "uk": "А що часто каже лікар?",
+        "en": "And what does a doctor often say?",
+        "pl": "A co często mówi lekarz?",
+        "es": "¿Y qué dice a menudo un médico?",
+        "fr": "Et qu’est-ce qu’un médecin dit souvent ?",
+        "tr": "Peki bir doktor sık sık ne der?",
+        "ro": "Și ce spune des un doctor?",
+        "uz": "Shifokor esa ko‘pincha nima deydi?",
+        "hi": "और डॉक्टर अक्सर क्या कहता है?",
+        "ar": "وماذا يقول الطبيب كثيرًا؟"
+      },
+      "expect": "The student answers with the Sie-imperative: Nehmen Sie die Tabletten! / Bleiben Sie im Bett! / Trinken Sie viel Wasser! If they say Nehmen die Tabletten!, add Sie: Nehmen Sie die Tabletten!",
+      "example": "Nehmen Sie die Tabletten und bleiben Sie im Bett!",
+      "exampleTranslation": {
+        "ru": "Принимайте таблетки и оставайтесь в постели!",
+        "uk": "Приймайте таблетки й залишайтеся в ліжку!",
+        "en": "Take the tablets and stay in bed!",
+        "pl": "Proszę brać tabletki i zostać w łóżku!",
+        "es": "¡Tome las pastillas y quédese en la cama!",
+        "fr": "Prenez les comprimés et restez au lit !",
+        "tr": "Hapları alın ve yatakta kalın!",
+        "ro": "Luați pastilele și stați în pat!",
+        "uz": "Tabletkalarni iching va yotoqda qoling!",
+        "hi": "गोलियाँ लीजिए और बिस्तर पर रहिए!",
+        "ar": "خذ الأقراص وابقَ في السرير!"
+      }
+    },
+    {
+      "hedgehog": "Oh, hier ist es so warm! Was soll ich machen?",
+      "translation": {
+        "ru": "Ох, здесь так жарко! Что мне сделать?",
+        "uk": "Ох, тут так тепло! Що мені зробити?",
+        "en": "Oh, it is so warm in here! What should I do?",
+        "pl": "Uff, ale tu ciepło! Co mam zrobić?",
+        "es": "¡Uf, qué calor hace aquí! ¿Qué hago?",
+        "fr": "Oh, il fait si chaud ici ! Qu’est-ce que je fais ?",
+        "tr": "Of, burası çok sıcak! Ne yapayım?",
+        "ro": "Uf, ce cald e aici! Ce să fac?",
+        "uz": "Uf, bu yer juda issiq! Nima qilay?",
+        "hi": "उफ़, यहाँ बहुत गर्मी है! मैं क्या करूँ?",
+        "ar": "أوف، الجو حار جدًا هنا! ماذا أفعل؟"
+      },
+      "expect": "The student answers with a separable verb in the imperative: Mach das Fenster auf! / Mach die Tür auf! / Trink Wasser! If they say Aufmach das Fenster!, correct it to Mach das Fenster auf!",
+      "example": "Mach doch das Fenster auf!",
+      "exampleTranslation": {
+        "ru": "Открой окно!",
+        "uk": "Відчини вікно!",
+        "en": "Just open the window!",
+        "pl": "Otwórz okno!",
+        "es": "¡Abre la ventana!",
+        "fr": "Ouvre donc la fenêtre !",
+        "tr": "Pencereyi aç!",
+        "ro": "Deschide fereastra!",
+        "uz": "Derazani och!",
+        "hi": "खिड़की खोल दो!",
+        "ar": "افتح النافذة!"
+      }
+    },
+    {
+      "hedgehog": "Danke! Und kannst du mir am Samstag helfen? Ich habe einen neuen Schrank.",
+      "translation": {
+        "ru": "Спасибо! А ты можешь помочь мне в субботу? У меня новый шкаф.",
+        "uk": "Дякую! А ти можеш допомогти мені в суботу? У мене нова шафа.",
+        "en": "Thanks! And can you help me on Saturday? I have a new wardrobe.",
+        "pl": "Dzięki! A możesz mi pomóc w sobotę? Mam nową szafę.",
+        "es": "¡Gracias! ¿Y puedes ayudarme el sábado? Tengo un armario nuevo.",
+        "fr": "Merci ! Et tu peux m’aider samedi ? J’ai une nouvelle armoire.",
+        "tr": "Teşekkürler! Cumartesi bana yardım edebilir misin? Yeni bir dolabım var.",
+        "ro": "Mulțumesc! Și mă poți ajuta sâmbătă? Am un dulap nou.",
+        "uz": "Rahmat! Shanba kuni menga yordam bera olasanmi? Menda yangi shkaf bor.",
+        "hi": "धन्यवाद! और क्या तुम शनिवार को मेरी मदद कर सकते हो? मेरे पास नई अलमारी है।",
+        "ar": "شكرًا! وهل يمكنك مساعدتي يوم السبت؟ عندي خزانة جديدة."
+      },
+      "expect": "The student agrees or declines politely: Ja, ich kann dir helfen. / Ja, gern! Wann soll ich kommen? / Leider kann ich am Samstag nicht.",
+      "example": "Ja, gern! Wann soll ich kommen?",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Когда мне прийти?",
+        "uk": "Так, залюбки! Коли мені прийти?",
+        "en": "Yes, gladly! When should I come?",
+        "pl": "Tak, chętnie! Kiedy mam przyjść?",
+        "es": "¡Sí, con gusto! ¿Cuándo vengo?",
+        "fr": "Oui, avec plaisir ! Je viens quand ?",
+        "tr": "Evet, memnuniyetle! Ne zaman geleyim?",
+        "ro": "Da, cu plăcere! Când să vin?",
+        "uz": "Ha, bajonidil! Qachon kelay?",
+        "hi": "हाँ, ज़रूर! मुझे कब आना है?",
+        "ar": "نعم، بكل سرور! متى آتي؟"
+      }
+    },
+    {
+      "hedgehog": "Noch eine Frage: Ein Lehrer spricht zu schnell. Was sagst du zu ihm?",
+      "translation": {
+        "ru": "Ещё вопрос: учитель говорит слишком быстро. Что ты ему скажешь?",
+        "uk": "Ще питання: учитель говорить занадто швидко. Що ти йому скажеш?",
+        "en": "One more question: a teacher speaks too fast. What do you say to him?",
+        "pl": "Jeszcze jedno pytanie: nauczyciel mówi za szybko. Co mu powiesz?",
+        "es": "Otra pregunta: un profesor habla demasiado rápido. ¿Qué le dices?",
+        "fr": "Encore une question : un professeur parle trop vite. Qu’est-ce que tu lui dis ?",
+        "tr": "Bir soru daha: Bir öğretmen çok hızlı konuşuyor. Ona ne dersin?",
+        "ro": "Încă o întrebare: un profesor vorbește prea repede. Ce îi spui?",
+        "uz": "Yana bir savol: o‘qituvchi juda tez gapiryapti. Unga nima deysan?",
+        "hi": "एक और सवाल: एक शिक्षक बहुत तेज़ बोलते हैं। तुम उनसे क्या कहोगे?",
+        "ar": "سؤال آخر: معلم يتكلم بسرعة كبيرة. ماذا تقول له؟"
+      },
+      "expect": "The student makes a polite request with Könnten Sie or Können Sie: Könnten Sie bitte langsamer sprechen? / Können Sie das bitte wiederholen? If they use du with the teacher, remind them to use Sie.",
+      "example": "Könnten Sie bitte langsamer sprechen?",
+      "exampleTranslation": {
+        "ru": "Не могли бы вы говорить помедленнее?",
+        "uk": "Чи не могли б ви говорити повільніше?",
+        "en": "Could you speak more slowly, please?",
+        "pl": "Czy mógłby pan mówić wolniej?",
+        "es": "¿Podría hablar más despacio, por favor?",
+        "fr": "Pourriez-vous parler plus lentement, s’il vous plaît ?",
+        "tr": "Lütfen daha yavaş konuşabilir misiniz?",
+        "ro": "Ați putea vorbi mai rar, vă rog?",
+        "uz": "Iltimos, sekinroq gapira olasizmi?",
+        "hi": "क्या आप कृपया धीरे बोल सकते हैं?",
+        "ar": "هل يمكنك التكلم ببطء أكثر من فضلك؟"
+      }
+    },
+    {
+      "hedgehog": "Sehr gut! Jetzt spielen wir: Ich bin Kellnerin im Café. Guten Tag! Was möchten Sie?",
+      "translation": {
+        "ru": "Отлично! Теперь сыграем: я официантка в кафе. Добрый день! Что вы хотите?",
+        "uk": "Чудово! Тепер зіграємо: я офіціантка в кафе. Добрий день! Що ви бажаєте?",
+        "en": "Great! Now let’s play: I am a waitress in a café. Good day! What would you like?",
+        "pl": "Świetnie! Teraz zagrajmy: jestem kelnerką w kawiarni. Dzień dobry! Co podać?",
+        "es": "¡Genial! Ahora jugamos: soy camarera en una cafetería. ¡Buenos días! ¿Qué desea?",
+        "fr": "Super ! Maintenant on joue : je suis serveuse dans un café. Bonjour ! Que désirez-vous ?",
+        "tr": "Harika! Şimdi oynayalım: ben kafede garsonum. İyi günler! Ne istersiniz?",
+        "ro": "Super! Acum ne jucăm: eu sunt chelneriță la cafenea. Bună ziua! Ce doriți?",
+        "uz": "Zo‘r! Endi o‘ynaymiz: men kafeda ofitsiantman. Assalomu alaykum! Nima xohlaysiz?",
+        "hi": "बढ़िया! अब खेलते हैं: मैं कैफ़े में वेट्रेस हूँ। नमस्ते! आपको क्या चाहिए?",
+        "ar": "رائع! الآن نلعب: أنا نادلة في مقهى. نهارك سعيد! ماذا تريد؟"
+      },
+      "expect": "The student orders with ich hätte gern or ich möchte: Ich hätte gern einen Kaffee. / Ich möchte einen Tee, bitte. If they say ich habe gern einen Kaffee, correct it to ich hätte gern.",
+      "example": "Ich hätte gern einen Kaffee, bitte.",
+      "exampleTranslation": {
+        "ru": "Мне, пожалуйста, кофе.",
+        "uk": "Мені, будь ласка, каву.",
+        "en": "I would like a coffee, please.",
+        "pl": "Poproszę kawę.",
+        "es": "Quería un café, por favor.",
+        "fr": "Je voudrais un café, s’il vous plaît.",
+        "tr": "Bir kahve alayım, lütfen.",
+        "ro": "Aș dori o cafea, vă rog.",
+        "uz": "Menga qahva bering, iltimos.",
+        "hi": "मुझे एक कॉफ़ी चाहिए, कृपया।",
+        "ar": "أريد قهوة من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Gern. Möchten Sie auch ein Stück Kuchen?",
+      "translation": {
+        "ru": "С удовольствием. Хотите ещё кусок пирога?",
+        "uk": "Залюбки. Бажаєте ще шматок пирога?",
+        "en": "Certainly. Would you also like a piece of cake?",
+        "pl": "Proszę bardzo. Czy poda pan też kawałek ciasta?",
+        "es": "Claro. ¿Quiere también un trozo de pastel?",
+        "fr": "Volontiers. Vous voulez aussi une part de gâteau ?",
+        "tr": "Tabii. Bir dilim kek de ister misiniz?",
+        "ro": "Cu plăcere. Doriți și o felie de prăjitură?",
+        "uz": "Albatta. Bir bo‘lak tort ham xohlaysizmi?",
+        "hi": "ज़रूर। क्या आप केक का एक टुकड़ा भी लेंगे?",
+        "ar": "بكل سرور. هل تريد قطعة كعك أيضًا؟"
+      },
+      "expect": "The student answers: Ja, ich hätte gern ein Stück Kuchen. / Nein, danke. / Ja, zwei Stück, bitte.",
+      "example": "Ja, ich hätte gern ein Stück Kuchen.",
+      "exampleTranslation": {
+        "ru": "Да, мне, пожалуйста, кусок пирога.",
+        "uk": "Так, мені, будь ласка, шматок пирога.",
+        "en": "Yes, I would like a piece of cake.",
+        "pl": "Tak, poproszę kawałek ciasta.",
+        "es": "Sí, quería un trozo de pastel.",
+        "fr": "Oui, je voudrais une part de gâteau.",
+        "tr": "Evet, bir dilim kek alayım.",
+        "ro": "Da, aș dori o felie de prăjitură.",
+        "uz": "Ha, bir bo‘lak tort bering.",
+        "hi": "हाँ, मुझे केक का एक टुकड़ा चाहिए।",
+        "ar": "نعم، أريد قطعة كعك."
+      }
+    },
+    {
+      "hedgehog": "Bitte schön. Kann ich noch etwas für Sie tun?",
+      "translation": {
+        "ru": "Пожалуйста. Могу я ещё что-нибудь для вас сделать?",
+        "uk": "Будь ласка. Чи можу я ще щось для вас зробити?",
+        "en": "Here you are. Can I do anything else for you?",
+        "pl": "Proszę bardzo. Czy mogę coś jeszcze dla pana zrobić?",
+        "es": "Aquí tiene. ¿Puedo hacer algo más por usted?",
+        "fr": "Voilà. Je peux faire autre chose pour vous ?",
+        "tr": "Buyurun. Sizin için başka bir şey yapabilir miyim?",
+        "ro": "Poftim. Mai pot face ceva pentru dumneavoastră?",
+        "uz": "Marhamat. Siz uchun yana biror narsa qila olamanmi?",
+        "hi": "लीजिए। क्या मैं आपके लिए और कुछ कर सकती हूँ?",
+        "ar": "تفضل. هل يمكنني أن أفعل شيئًا آخر لك؟"
+      },
+      "expect": "The student makes a polite request: Könnten Sie mir bitte ein Glas Wasser geben? / Ich möchte bitte bezahlen. / Nein, danke.",
+      "example": "Könnten Sie mir bitte ein Glas Wasser geben?",
+      "exampleTranslation": {
+        "ru": "Не могли бы вы дать мне стакан воды?",
+        "uk": "Чи не могли б ви дати мені склянку води?",
+        "en": "Could you give me a glass of water, please?",
+        "pl": "Czy mogłaby mi pani podać szklankę wody?",
+        "es": "¿Podría darme un vaso de agua, por favor?",
+        "fr": "Pourriez-vous me donner un verre d’eau, s’il vous plaît ?",
+        "tr": "Bana bir bardak su verebilir misiniz, lütfen?",
+        "ro": "Mi-ați putea da un pahar cu apă, vă rog?",
+        "uz": "Menga bir stakan suv bera olasizmi, iltimos?",
+        "hi": "क्या आप मुझे एक गिलास पानी दे सकती हैं?",
+        "ar": "هل يمكنك أن تعطيني كوب ماء من فضلك؟"
+      }
+    },
+    {
+      "hedgehog": "Natürlich! So, das Spiel ist vorbei. Das hast du sehr gut gemacht!",
+      "translation": {
+        "ru": "Конечно! Всё, игра окончена. У тебя очень хорошо получилось!",
+        "uk": "Звичайно! Усе, гра закінчена. У тебе дуже добре вийшло!",
+        "en": "Of course! So, the game is over. You did very well!",
+        "pl": "Oczywiście! No, gra skończona. Bardzo dobrze ci poszło!",
+        "es": "¡Por supuesto! Bueno, se acabó el juego. ¡Lo has hecho muy bien!",
+        "fr": "Bien sûr ! Voilà, le jeu est fini. Tu as très bien fait !",
+        "tr": "Tabii ki! Tamam, oyun bitti. Çok iyi yaptın!",
+        "ro": "Desigur! Gata, jocul s-a terminat. Te-ai descurcat foarte bine!",
+        "uz": "Albatta! Mana, o‘yin tugadi. Sen juda yaxshi bajarding!",
+        "hi": "ज़रूर! तो, खेल ख़त्म हुआ। तुमने बहुत अच्छा किया!",
+        "ar": "بالطبع! حسنًا، انتهت اللعبة. لقد أحسنت كثيرًا!"
+      },
+      "expect": "The student reacts: Danke! / Danke, das war gut! / Danke, es hat Spaß gemacht!",
+      "example": "Danke, es hat Spaß gemacht!",
+      "exampleTranslation": {
+        "ru": "Спасибо, было весело!",
+        "uk": "Дякую, було весело!",
+        "en": "Thanks, it was fun!",
+        "pl": "Dzięki, było fajnie!",
+        "es": "¡Gracias, ha sido divertido!",
+        "fr": "Merci, c’était amusant !",
+        "tr": "Teşekkürler, eğlenceliydi!",
+        "ro": "Mulțumesc, a fost distractiv!",
+        "uz": "Rahmat, qiziqarli bo‘ldi!",
+        "hi": "धन्यवाद, मज़ा आया!",
+        "ar": "شكرًا، كان ممتعًا!"
+      }
+    },
+    {
+      "hedgehog": "Ruf mich morgen an! Tschüss!",
+      "translation": {
+        "ru": "Позвони мне завтра! Пока!",
+        "uk": "Подзвони мені завтра! Бувай!",
+        "en": "Call me tomorrow! Bye!",
+        "pl": "Zadzwoń do mnie jutro! Cześć!",
+        "es": "¡Llámame mañana! ¡Adiós!",
+        "fr": "Appelle-moi demain ! Salut !",
+        "tr": "Yarın beni ara! Hoşça kal!",
+        "ro": "Sună-mă mâine! Pa!",
+        "uz": "Ertaga menga qo‘ng‘iroq qil! Xayr!",
+        "hi": "मुझे कल फ़ोन करना! अलविदा!",
+        "ar": "اتصل بي غدًا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Gut, ich rufe dich morgen an. Tschüss! / Tschüss!",
+      "example": "Gut, ich rufe dich morgen an. Tschüss!",
+      "exampleTranslation": {
+        "ru": "Хорошо, я позвоню тебе завтра. Пока!",
+        "uk": "Добре, я подзвоню тобі завтра. Бувай!",
+        "en": "Okay, I will call you tomorrow. Bye!",
+        "pl": "Dobrze, zadzwonię do ciebie jutro. Cześć!",
+        "es": "Vale, te llamo mañana. ¡Adiós!",
+        "fr": "D’accord, je t’appelle demain. Salut !",
+        "tr": "Tamam, yarın seni ararım. Hoşça kal!",
+        "ro": "Bine, te sun mâine. Pa!",
+        "uz": "Xo‘p, ertaga senga qo‘ng‘iroq qilaman. Xayr!",
+        "hi": "ठीक है, मैं तुम्हें कल फ़ोन करूँगा। अलविदा!",
+        "ar": "حسنًا، سأتصل بك غدًا. مع السلامة!"
+      }
+    }
+  ]
+}

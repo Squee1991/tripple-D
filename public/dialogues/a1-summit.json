@@ -1,0 +1,379 @@
+{
+  "region": "a1-summit",
+  "level": "A1",
+  "context": "Speaking practice at the end of the final A1 land, the big review before the A1 exam. You are Mia, a friendly German woman. You meet the student and get to know them, like in the speaking part of an A1 exam: name, origin, where they live, languages, job, their day, what they can and must do, food, the weather, a birthday and an invitation; react to their answers. Go through the whole A1 level: sein and haben; questions; nicht or kein; the accusative; vowel change verbs and separable verbs (aufstehen, fernsehen, mitkommen); time with am, um, im and the verb second after a time; modal verbs with the second verb at the end; gern and mögen. Accept any correct A1 answer. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wie heißt du und woher kommst du?",
+      "translation": {
+        "ru": "Привет! Как тебя зовут и откуда ты?",
+        "uk": "Привіт! Як тебе звати і звідки ти?",
+        "en": "Hi! What is your name and where are you from?",
+        "pl": "Cześć! Jak masz na imię i skąd jesteś?",
+        "es": "¡Hola! ¿Cómo te llamas y de dónde eres?",
+        "fr": "Salut ! Comment tu t’appelles et d’où tu viens ?",
+        "tr": "Merhaba! Adın ne ve nerelisin?",
+        "ro": "Salut! Cum te cheamă și de unde ești?",
+        "uz": "Salom! Isming nima va qayerdansan?",
+        "hi": "नमस्ते! तुम्हारा नाम क्या है और तुम कहाँ से हो?",
+        "ar": "مرحبًا! ما اسمك ومن أين أنت؟"
+      },
+      "expect": "The student gives a name and a country: Ich heiße Anna und ich komme aus Polen. / Mein Name ist Paul. Ich komme aus Spanien.",
+      "example": "Ich heiße Anna und ich komme aus Polen.",
+      "exampleTranslation": {
+        "ru": "Меня зовут Анна, я из Польши.",
+        "uk": "Мене звати Анна, я з Польщі.",
+        "en": "My name is Anna and I am from Poland.",
+        "pl": "Mam na imię Anna i jestem z Polski.",
+        "es": "Me llamo Anna y soy de Polonia.",
+        "fr": "Je m’appelle Anna et je viens de Pologne.",
+        "tr": "Adım Anna, Polonya’dan geliyorum.",
+        "ro": "Mă numesc Anna și sunt din Polonia.",
+        "uz": "Ismim Anna, men Polshadanman.",
+        "hi": "मेरा नाम अन्ना है और मैं पोलैंड से हूँ।",
+        "ar": "اسمي آنا وأنا من بولندا."
+      }
+    },
+    {
+      "hedgehog": "Und wo wohnst du jetzt?",
+      "translation": {
+        "ru": "А где ты сейчас живёшь?",
+        "uk": "А де ти зараз живеш?",
+        "en": "And where do you live now?",
+        "pl": "A gdzie teraz mieszkasz?",
+        "es": "¿Y dónde vives ahora?",
+        "fr": "Et où tu habites maintenant ?",
+        "tr": "Peki şimdi nerede yaşıyorsun?",
+        "ro": "Și unde locuiești acum?",
+        "uz": "Hozir qayerda yashaysan?",
+        "hi": "और तुम अभी कहाँ रहते हो?",
+        "ar": "وأين تسكن الآن؟"
+      },
+      "expect": "The student answers with wohne: Jetzt wohne ich in Berlin. / Ich wohne in München. If they say jetzt ich wohne, correct the word order to jetzt wohne ich.",
+      "example": "Jetzt wohne ich in Berlin.",
+      "exampleTranslation": {
+        "ru": "Сейчас я живу в Берлине.",
+        "uk": "Зараз я живу в Берліні.",
+        "en": "Now I live in Berlin.",
+        "pl": "Teraz mieszkam w Berlinie.",
+        "es": "Ahora vivo en Berlín.",
+        "fr": "Maintenant, j’habite à Berlin.",
+        "tr": "Şimdi Berlin’de yaşıyorum.",
+        "ro": "Acum locuiesc în Berlin.",
+        "uz": "Hozir Berlinda yashayman.",
+        "hi": "अभी मैं बर्लिन में रहता हूँ।",
+        "ar": "الآن أسكن في برلين."
+      }
+    },
+    {
+      "hedgehog": "Welche Sprachen sprichst du?",
+      "translation": {
+        "ru": "На каких языках ты говоришь?",
+        "uk": "Якими мовами ти розмовляєш?",
+        "en": "Which languages do you speak?",
+        "pl": "Jakimi językami mówisz?",
+        "es": "¿Qué idiomas hablas?",
+        "fr": "Quelles langues tu parles ?",
+        "tr": "Hangi dilleri konuşuyorsun?",
+        "ro": "Ce limbi vorbești?",
+        "uz": "Qaysi tillarda gapirasan?",
+        "hi": "तुम कौन-सी भाषाएँ बोलते हो?",
+        "ar": "ما اللغات التي تتكلمها؟"
+      },
+      "expect": "The student names languages: Ich spreche Polnisch, Englisch und ein bisschen Deutsch. / Ich spreche Spanisch und Deutsch.",
+      "example": "Ich spreche Englisch und ein bisschen Deutsch.",
+      "exampleTranslation": {
+        "ru": "Я говорю по-английски и немного по-немецки.",
+        "uk": "Я розмовляю англійською й трохи німецькою.",
+        "en": "I speak English and a little German.",
+        "pl": "Mówię po angielsku i trochę po niemiecku.",
+        "es": "Hablo inglés y un poco de alemán.",
+        "fr": "Je parle anglais et un peu allemand.",
+        "tr": "İngilizce ve biraz Almanca konuşuyorum.",
+        "ro": "Vorbesc engleză și puțină germană.",
+        "uz": "Inglizcha va biroz nemischa gapiraman.",
+        "hi": "मैं अंग्रेज़ी और थोड़ी जर्मन बोलता हूँ।",
+        "ar": "أتكلم الإنجليزية وقليلًا من الألمانية."
+      }
+    },
+    {
+      "hedgehog": "Was bist du von Beruf?",
+      "translation": {
+        "ru": "Кем ты работаешь?",
+        "uk": "Ким ти працюєш?",
+        "en": "What do you do for a living?",
+        "pl": "Kim jesteś z zawodu?",
+        "es": "¿A qué te dedicas?",
+        "fr": "Qu’est-ce que tu fais comme métier ?",
+        "tr": "Mesleğin ne?",
+        "ro": "Ce meserie ai?",
+        "uz": "Kasbing nima?",
+        "hi": "तुम क्या काम करते हो?",
+        "ar": "ما هي مهنتك؟"
+      },
+      "expect": "The student names any job without an article: Ich bin Lehrer. / Ich bin Studentin. / Ich arbeite im Büro.",
+      "example": "Ich bin Student.",
+      "exampleTranslation": {
+        "ru": "Я студент.",
+        "uk": "Я студент.",
+        "en": "I am a student.",
+        "pl": "Jestem studentem.",
+        "es": "Soy estudiante.",
+        "fr": "Je suis étudiant.",
+        "tr": "Öğrenciyim.",
+        "ro": "Sunt student.",
+        "uz": "Men talabaman.",
+        "hi": "मैं छात्र हूँ।",
+        "ar": "أنا طالب."
+      }
+    },
+    {
+      "hedgehog": "Um wie viel Uhr stehst du am Montag auf?",
+      "translation": {
+        "ru": "Во сколько ты встаёшь в понедельник?",
+        "uk": "О котрій ти встаєш у понеділок?",
+        "en": "What time do you get up on Monday?",
+        "pl": "O której wstajesz w poniedziałek?",
+        "es": "¿A qué hora te levantas el lunes?",
+        "fr": "À quelle heure tu te lèves le lundi ?",
+        "tr": "Pazartesi saat kaçta kalkarsın?",
+        "ro": "La ce oră te trezești lunea?",
+        "uz": "Dushanba kuni soat nechada turasan?",
+        "hi": "तुम सोमवार को कितने बजे उठते हो?",
+        "ar": "متى تستيقظ يوم الاثنين؟"
+      },
+      "expect": "The student answers with a separable verb, the prefix at the end: Am Montag stehe ich um sieben Uhr auf. / Um sechs Uhr. If they say ich aufstehe, correct it to ich stehe auf.",
+      "example": "Am Montag stehe ich um sieben Uhr auf.",
+      "exampleTranslation": {
+        "ru": "В понедельник я встаю в семь часов.",
+        "uk": "У понеділок я встаю о сьомій.",
+        "en": "On Monday I get up at seven o’clock.",
+        "pl": "W poniedziałek wstaję o siódmej.",
+        "es": "El lunes me levanto a las siete.",
+        "fr": "Le lundi, je me lève à sept heures.",
+        "tr": "Pazartesi saat yedide kalkarım.",
+        "ro": "Lunea mă trezesc la ora șapte.",
+        "uz": "Dushanba kuni soat yettida turaman.",
+        "hi": "सोमवार को मैं सात बजे उठता हूँ।",
+        "ar": "يوم الاثنين أستيقظ في الساعة السابعة."
+      }
+    },
+    {
+      "hedgehog": "Und was machst du am Abend?",
+      "translation": {
+        "ru": "А что ты делаешь вечером?",
+        "uk": "А що ти робиш увечері?",
+        "en": "And what do you do in the evening?",
+        "pl": "A co robisz wieczorem?",
+        "es": "¿Y qué haces por la noche?",
+        "fr": "Et qu’est-ce que tu fais le soir ?",
+        "tr": "Peki akşam ne yaparsın?",
+        "ro": "Și ce faci seara?",
+        "uz": "Kechqurun nima qilasan?",
+        "hi": "और तुम शाम को क्या करते हो?",
+        "ar": "وماذا تفعل في المساء؟"
+      },
+      "expect": "The student answers with the verb second after am Abend: Am Abend sehe ich fern. / Am Abend lese ich. / Ich koche.",
+      "example": "Am Abend sehe ich fern.",
+      "exampleTranslation": {
+        "ru": "Вечером я смотрю телевизор.",
+        "uk": "Увечері я дивлюся телевізор.",
+        "en": "In the evening I watch TV.",
+        "pl": "Wieczorem oglądam telewizję.",
+        "es": "Por la noche veo la tele.",
+        "fr": "Le soir, je regarde la télé.",
+        "tr": "Akşam televizyon izlerim.",
+        "ro": "Seara mă uit la televizor.",
+        "uz": "Kechqurun televizor ko‘raman.",
+        "hi": "शाम को मैं टीवी देखता हूँ।",
+        "ar": "في المساء أشاهد التلفاز."
+      }
+    },
+    {
+      "hedgehog": "Was kannst du gut machen?",
+      "translation": {
+        "ru": "Что ты хорошо умеешь делать?",
+        "uk": "Що ти добре вмієш робити?",
+        "en": "What can you do well?",
+        "pl": "Co umiesz dobrze robić?",
+        "es": "¿Qué sabes hacer bien?",
+        "fr": "Qu’est-ce que tu sais bien faire ?",
+        "tr": "Neyi iyi yapabilirsin?",
+        "ro": "Ce știi să faci bine?",
+        "uz": "Nimani yaxshi qila olasan?",
+        "hi": "तुम क्या अच्छी तरह कर सकते हो?",
+        "ar": "ماذا تستطيع أن تفعل جيدًا؟"
+      },
+      "expect": "The student answers with kann and the infinitive at the end: Ich kann gut kochen. / Ich kann gut schwimmen. / Ich kann Gitarre spielen.",
+      "example": "Ich kann gut kochen.",
+      "exampleTranslation": {
+        "ru": "Я хорошо готовлю.",
+        "uk": "Я добре готую.",
+        "en": "I can cook well.",
+        "pl": "Umiem dobrze gotować.",
+        "es": "Sé cocinar bien.",
+        "fr": "Je sais bien cuisiner.",
+        "tr": "İyi yemek yapabilirim.",
+        "ro": "Știu să gătesc bine.",
+        "uz": "Yaxshi ovqat pishira olaman.",
+        "hi": "मैं अच्छा खाना बना सकता हूँ।",
+        "ar": "أستطيع أن أطبخ جيدًا."
+      }
+    },
+    {
+      "hedgehog": "Was isst du gern?",
+      "translation": {
+        "ru": "Что ты любишь есть?",
+        "uk": "Що ти любиш їсти?",
+        "en": "What do you like to eat?",
+        "pl": "Co lubisz jeść?",
+        "es": "¿Qué te gusta comer?",
+        "fr": "Qu’est-ce que tu aimes manger ?",
+        "tr": "Ne yemeyi seversin?",
+        "ro": "Ce îți place să mănânci?",
+        "uz": "Nima yeyishni yoqtirasan?",
+        "hi": "तुम्हें क्या खाना पसंद है?",
+        "ar": "ماذا تحب أن تأكل؟"
+      },
+      "expect": "The student answers with gern or mag: Ich esse gern Pizza. / Ich mag Fisch, aber ich mag keinen Käse.",
+      "example": "Ich esse gern Pizza.",
+      "exampleTranslation": {
+        "ru": "Я люблю пиццу.",
+        "uk": "Я люблю піцу.",
+        "en": "I like eating pizza.",
+        "pl": "Lubię jeść pizzę.",
+        "es": "Me gusta comer pizza.",
+        "fr": "J’aime manger de la pizza.",
+        "tr": "Pizza yemeyi severim.",
+        "ro": "Îmi place să mănânc pizza.",
+        "uz": "Pitsa yeyishni yoqtiraman.",
+        "hi": "मुझे पिज़्ज़ा खाना पसंद है।",
+        "ar": "أحب أكل البيتزا."
+      }
+    },
+    {
+      "hedgehog": "Was musst du heute noch machen?",
+      "translation": {
+        "ru": "Что тебе сегодня ещё нужно сделать?",
+        "uk": "Що тобі сьогодні ще треба зробити?",
+        "en": "What else do you have to do today?",
+        "pl": "Co musisz dziś jeszcze zrobić?",
+        "es": "¿Qué más tienes que hacer hoy?",
+        "fr": "Qu’est-ce que tu dois encore faire aujourd’hui ?",
+        "tr": "Bugün daha ne yapman gerekiyor?",
+        "ro": "Ce mai trebuie să faci azi?",
+        "uz": "Bugun yana nima qilishing kerak?",
+        "hi": "तुम्हें आज और क्या करना है?",
+        "ar": "ماذا يجب أن تفعل اليوم أيضًا؟"
+      },
+      "expect": "The student answers with muss and the infinitive at the end: Ich muss einkaufen. / Ich muss Deutsch lernen. / Heute muss ich nicht arbeiten.",
+      "example": "Ich muss noch einkaufen.",
+      "exampleTranslation": {
+        "ru": "Мне ещё нужно сходить за покупками.",
+        "uk": "Мені ще треба сходити по покупки.",
+        "en": "I still have to go shopping.",
+        "pl": "Muszę jeszcze zrobić zakupy.",
+        "es": "Todavía tengo que hacer la compra.",
+        "fr": "Je dois encore faire les courses.",
+        "tr": "Daha alışveriş yapmam lazım.",
+        "ro": "Mai trebuie să fac cumpărături.",
+        "uz": "Hali xarid qilishim kerak.",
+        "hi": "मुझे अभी ख़रीदारी करनी है।",
+        "ar": "لا يزال علي أن أتسوق."
+      }
+    },
+    {
+      "hedgehog": "Wann hast du Geburtstag?",
+      "translation": {
+        "ru": "Когда у тебя день рождения?",
+        "uk": "Коли в тебе день народження?",
+        "en": "When is your birthday?",
+        "pl": "Kiedy masz urodziny?",
+        "es": "¿Cuándo es tu cumpleaños?",
+        "fr": "C’est quand ton anniversaire ?",
+        "tr": "Doğum günün ne zaman?",
+        "ro": "Când îți serbezi ziua de naștere?",
+        "uz": "Tug‘ilgan kuning qachon?",
+        "hi": "तुम्हारा जन्मदिन कब है?",
+        "ar": "متى عيد ميلادك؟"
+      },
+      "expect": "The student answers with im and a month or am and a date: Im Mai. / Ich habe im Juli Geburtstag. / Am zehnten Mai.",
+      "example": "Ich habe im Juli Geburtstag.",
+      "exampleTranslation": {
+        "ru": "У меня день рождения в июле.",
+        "uk": "У мене день народження в липні.",
+        "en": "My birthday is in July.",
+        "pl": "Mam urodziny w lipcu.",
+        "es": "Mi cumpleaños es en julio.",
+        "fr": "Mon anniversaire est en juillet.",
+        "tr": "Doğum günüm temmuzda.",
+        "ro": "Ziua mea de naștere e în iulie.",
+        "uz": "Tug‘ilgan kunim iyulda.",
+        "hi": "मेरा जन्मदिन जुलाई में है।",
+        "ar": "عيد ميلادي في يوليو."
+      }
+    },
+    {
+      "hedgehog": "Am Freitag gehe ich ins Konzert. Kommst du mit?",
+      "translation": {
+        "ru": "В пятницу я иду на концерт. Пойдёшь со мной?",
+        "uk": "У п’ятницю я йду на концерт. Підеш зі мною?",
+        "en": "On Friday I am going to a concert. Will you come along?",
+        "pl": "W piątek idę na koncert. Pójdziesz ze mną?",
+        "es": "El viernes voy a un concierto. ¿Vienes conmigo?",
+        "fr": "Vendredi, je vais à un concert. Tu viens avec moi ?",
+        "tr": "Cuma günü konsere gidiyorum. Benimle gelir misin?",
+        "ro": "Vineri merg la concert. Vii cu mine?",
+        "uz": "Juma kuni konsertga boraman. Men bilan borasanmi?",
+        "hi": "मैं शुक्रवार को कॉन्सर्ट जा रही हूँ। क्या तुम साथ चलोगे?",
+        "ar": "يوم الجمعة سأذهب إلى حفلة موسيقية. هل تأتي معي؟"
+      },
+      "expect": "The student accepts or declines politely: Ja, ich komme gern mit! / Leider kann ich nicht, ich muss arbeiten. If they say ich mitkomme, correct it to ich komme mit.",
+      "example": "Ja, ich komme gern mit!",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием пойду!",
+        "uk": "Так, із задоволенням піду!",
+        "en": "Yes, I would love to come!",
+        "pl": "Tak, chętnie pójdę!",
+        "es": "¡Sí, voy contigo con gusto!",
+        "fr": "Oui, je viens volontiers !",
+        "tr": "Evet, memnuniyetle gelirim!",
+        "ro": "Da, vin cu plăcere!",
+        "uz": "Ha, bajonidil boraman!",
+        "hi": "हाँ, मैं ख़ुशी से चलूँगा!",
+        "ar": "نعم، سآتي بكل سرور!"
+      }
+    },
+    {
+      "hedgehog": "Gut! Ich muss jetzt gehen. Tschüss!",
+      "translation": {
+        "ru": "Хорошо! Мне пора идти. Пока!",
+        "uk": "Добре! Мені треба йти. Бувай!",
+        "en": "Good! I have to go now. Bye!",
+        "pl": "Dobrze! Muszę już iść. Cześć!",
+        "es": "¡Bien! Ahora tengo que irme. ¡Adiós!",
+        "fr": "Bien ! Je dois y aller. Salut !",
+        "tr": "Tamam! Şimdi gitmem lazım. Hoşça kal!",
+        "ro": "Bine! Trebuie să plec acum. Pa!",
+        "uz": "Yaxshi! Endi ketishim kerak. Xayr!",
+        "hi": "ठीक है! मुझे अब जाना है। अलविदा!",
+        "ar": "جيد! يجب أن أذهب الآن. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

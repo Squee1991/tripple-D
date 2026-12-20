@@ -1,0 +1,379 @@
+{
+  "region": "advice-garden",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about advice, wishes and suggestions. You are Mia, a friendly German woman. First you ask the student for advice about small problems of yours (tired, too much coffee, a loud neighbour, a sick friend, sport), then you talk about their wishes and dreams, and you suggest cooking together; react to their answers. Go through what the land taught: sollte for advice (Du solltest mehr schlafen; Sie sollte im Bett bleiben); An deiner Stelle würde ich ...; würde gern + infinitive (Ich würde gern reisen); wäre gern (Ich wäre jetzt gern am Meer); hätte gern (Ich hätte gern einen Hund); suggestions (Hättest du Zeit? Wie wäre es mit ...? Gute Idee!). The student also knows all of A1 and the earlier A2 lands. If the student says du musst instead of du solltest for advice, accept it but show du solltest; if they say ich würde gern am Meer sein, show the short form ich wäre gern am Meer. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich bin jeden Tag so müde. Was soll ich machen?",
+      "translation": {
+        "ru": "Привет! Я каждый день такая уставшая. Что мне делать?",
+        "uk": "Привіт! Я щодня така втомлена. Що мені робити?",
+        "en": "Hi! I am so tired every day. What should I do?",
+        "pl": "Cześć! Codziennie jestem taka zmęczona. Co mam robić?",
+        "es": "¡Hola! Estoy muy cansada todos los días. ¿Qué hago?",
+        "fr": "Salut ! Je suis tellement fatiguée tous les jours. Qu’est-ce que je dois faire ?",
+        "tr": "Merhaba! Her gün çok yorgunum. Ne yapmalıyım?",
+        "ro": "Salut! Sunt atât de obosită în fiecare zi. Ce să fac?",
+        "uz": "Salom! Men har kuni juda charchayman. Nima qilay?",
+        "hi": "नमस्ते! मैं हर दिन बहुत थकी रहती हूँ। मुझे क्या करना चाहिए?",
+        "ar": "مرحبًا! أنا متعبة جدًا كل يوم. ماذا أفعل؟"
+      },
+      "expect": "The student gives advice with solltest: Du solltest mehr schlafen. / Du solltest früh ins Bett gehen. / Du solltest eine Pause machen. If they say du sollst, accept it and show du solltest.",
+      "example": "Du solltest mehr schlafen.",
+      "exampleTranslation": {
+        "ru": "Тебе стоит больше спать.",
+        "uk": "Тобі варто більше спати.",
+        "en": "You should sleep more.",
+        "pl": "Powinnaś więcej spać.",
+        "es": "Deberías dormir más.",
+        "fr": "Tu devrais dormir plus.",
+        "tr": "Daha çok uyumalısın.",
+        "ro": "Ar trebui să dormi mai mult.",
+        "uz": "Ko‘proq uxlashing kerak.",
+        "hi": "तुम्हें ज़्यादा सोना चाहिए।",
+        "ar": "يجب أن تنامي أكثر."
+      }
+    },
+    {
+      "hedgehog": "Und ich trinke jeden Tag vier Tassen Kaffee. Ist das zu viel?",
+      "translation": {
+        "ru": "А ещё я пью каждый день четыре чашки кофе. Это слишком много?",
+        "uk": "А ще я п’ю щодня чотири чашки кави. Це забагато?",
+        "en": "And I drink four cups of coffee every day. Is that too much?",
+        "pl": "A codziennie piję cztery filiżanki kawy. To za dużo?",
+        "es": "Y tomo cuatro tazas de café al día. ¿Es demasiado?",
+        "fr": "Et je bois quatre tasses de café par jour. C’est trop ?",
+        "tr": "Bir de her gün dört fincan kahve içiyorum. Bu çok mu?",
+        "ro": "Și beau patru cești de cafea pe zi. E prea mult?",
+        "uz": "Yana har kuni to‘rt piyola qahva ichaman. Bu ko‘pmi?",
+        "hi": "और मैं हर दिन चार कप कॉफ़ी पीती हूँ। क्या यह बहुत ज़्यादा है?",
+        "ar": "وأشرب أربعة فناجين قهوة كل يوم. هل هذا كثير؟"
+      },
+      "expect": "The student answers with solltest and weniger or mehr: Ja, du solltest weniger Kaffee trinken. / Du solltest mehr Tee trinken. / Nein, das ist okay.",
+      "example": "Ja, du solltest weniger Kaffee trinken.",
+      "exampleTranslation": {
+        "ru": "Да, тебе стоит пить меньше кофе.",
+        "uk": "Так, тобі варто пити менше кави.",
+        "en": "Yes, you should drink less coffee.",
+        "pl": "Tak, powinnaś pić mniej kawy.",
+        "es": "Sí, deberías tomar menos café.",
+        "fr": "Oui, tu devrais boire moins de café.",
+        "tr": "Evet, daha az kahve içmelisin.",
+        "ro": "Da, ar trebui să bei mai puțină cafea.",
+        "uz": "Ha, kamroq qahva ichishing kerak.",
+        "hi": "हाँ, तुम्हें कम कॉफ़ी पीनी चाहिए।",
+        "ar": "نعم، يجب أن تشربي قهوة أقل."
+      }
+    },
+    {
+      "hedgehog": "Noch ein Problem: Mein Nachbar ist am Abend immer zu laut. Was würdest du an meiner Stelle machen?",
+      "translation": {
+        "ru": "Ещё одна проблема: мой сосед вечером всегда слишком шумный. Что бы ты сделал на моём месте?",
+        "uk": "Ще одна проблема: мій сусід увечері завжди надто гучний. Що б ти зробив на моєму місці?",
+        "en": "One more problem: my neighbour is always too loud in the evening. What would you do in my place?",
+        "pl": "Jeszcze jeden problem: mój sąsiad wieczorem jest zawsze za głośny. Co byś zrobił na moim miejscu?",
+        "es": "Otro problema: mi vecino siempre hace demasiado ruido por la noche. ¿Qué harías tú en mi lugar?",
+        "fr": "Encore un problème : mon voisin est toujours trop bruyant le soir. Qu’est-ce que tu ferais à ma place ?",
+        "tr": "Bir sorun daha: komşum akşamları hep çok gürültülü. Benim yerimde olsan ne yapardın?",
+        "ro": "Încă o problemă: vecinul meu e mereu prea gălăgios seara. Ce ai face în locul meu?",
+        "uz": "Yana bir muammo: qo‘shnim kechqurun doim juda shovqin qiladi. Mening o‘rnimda nima qilarding?",
+        "hi": "एक और समस्या: मेरा पड़ोसी शाम को हमेशा बहुत शोर करता है। मेरी जगह तुम क्या करते?",
+        "ar": "مشكلة أخرى: جاري دائمًا مزعج جدًا في المساء. ماذا كنت ستفعل مكاني؟"
+      },
+      "expect": "The student answers with an deiner Stelle würde ich: An deiner Stelle würde ich mit ihm sprechen. / Du solltest mit ihm sprechen. If they say an deiner Stelle ich würde, show the word order: an deiner Stelle würde ich.",
+      "example": "An deiner Stelle würde ich mit ihm sprechen.",
+      "exampleTranslation": {
+        "ru": "На твоём месте я бы с ним поговорил.",
+        "uk": "На твоєму місці я б із ним поговорив.",
+        "en": "In your place I would talk to him.",
+        "pl": "Na twoim miejscu porozmawiałbym z nim.",
+        "es": "En tu lugar, yo hablaría con él.",
+        "fr": "À ta place, je lui parlerais.",
+        "tr": "Senin yerinde olsam onunla konuşurdum.",
+        "ro": "În locul tău, aș vorbi cu el.",
+        "uz": "Sening o‘rningda u bilan gaplashardim.",
+        "hi": "तुम्हारी जगह मैं उससे बात करता।",
+        "ar": "لو كنت مكانك لتحدثت معه."
+      }
+    },
+    {
+      "hedgehog": "Gut, das mache ich. Meine Freundin hat Fieber. Was sollte sie machen?",
+      "translation": {
+        "ru": "Хорошо, так и сделаю. У моей подруги температура. Что ей стоит делать?",
+        "uk": "Добре, так і зроблю. У моєї подруги температура. Що їй варто робити?",
+        "en": "Okay, I will do that. My friend has a fever. What should she do?",
+        "pl": "Dobrze, tak zrobię. Moja przyjaciółka ma gorączkę. Co powinna robić?",
+        "es": "Vale, lo haré. Mi amiga tiene fiebre. ¿Qué debería hacer?",
+        "fr": "D’accord, je vais faire ça. Mon amie a de la fièvre. Qu’est-ce qu’elle devrait faire ?",
+        "tr": "Tamam, öyle yapacağım. Arkadaşımın ateşi var. Ne yapmalı?",
+        "ro": "Bine, așa fac. Prietena mea are febră. Ce ar trebui să facă?",
+        "uz": "Yaxshi, shunday qilaman. Dugonamning isitmasi bor. U nima qilishi kerak?",
+        "hi": "ठीक है, मैं ऐसा करूँगी। मेरी सहेली को बुख़ार है। उसे क्या करना चाहिए?",
+        "ar": "حسنًا، سأفعل ذلك. صديقتي عندها حمى. ماذا يجب أن تفعل؟"
+      },
+      "expect": "The student answers with sollte for she: Sie sollte im Bett bleiben. / Sie sollte viel Tee trinken. / Sie sollte zum Arzt gehen. If they say sie solltest, correct it to sie sollte.",
+      "example": "Sie sollte im Bett bleiben und viel Tee trinken.",
+      "exampleTranslation": {
+        "ru": "Ей стоит лежать в постели и пить много чая.",
+        "uk": "Їй варто лежати в ліжку й пити багато чаю.",
+        "en": "She should stay in bed and drink a lot of tea.",
+        "pl": "Powinna zostać w łóżku i pić dużo herbaty.",
+        "es": "Debería quedarse en la cama y tomar mucho té.",
+        "fr": "Elle devrait rester au lit et boire beaucoup de thé.",
+        "tr": "Yatakta kalmalı ve bol çay içmeli.",
+        "ro": "Ar trebui să stea în pat și să bea mult ceai.",
+        "uz": "U yotoqda qolishi va ko‘p choy ichishi kerak.",
+        "hi": "उसे बिस्तर पर रहना चाहिए और बहुत चाय पीनी चाहिए।",
+        "ar": "يجب أن تبقى في السرير وتشرب الكثير من الشاي."
+      }
+    },
+    {
+      "hedgehog": "Danke! Und ich möchte mehr Sport machen. Was sollte ich machen?",
+      "translation": {
+        "ru": "Спасибо! А ещё я хочу больше заниматься спортом. Что мне стоит делать?",
+        "uk": "Дякую! А ще я хочу більше займатися спортом. Що мені варто робити?",
+        "en": "Thanks! And I want to do more sport. What should I do?",
+        "pl": "Dzięki! Chcę też więcej ćwiczyć. Co powinnam robić?",
+        "es": "¡Gracias! Y quiero hacer más deporte. ¿Qué debería hacer?",
+        "fr": "Merci ! Et je veux faire plus de sport. Qu’est-ce que je devrais faire ?",
+        "tr": "Teşekkürler! Bir de daha çok spor yapmak istiyorum. Ne yapmalıyım?",
+        "ro": "Mulțumesc! Și vreau să fac mai mult sport. Ce ar trebui să fac?",
+        "uz": "Rahmat! Yana ko‘proq sport bilan shug‘ullanmoqchiman. Nima qilishim kerak?",
+        "hi": "धन्यवाद! और मैं ज़्यादा खेल-कूद करना चाहती हूँ। मुझे क्या करना चाहिए?",
+        "ar": "شكرًا! وأريد ممارسة الرياضة أكثر. ماذا يجب أن أفعل؟"
+      },
+      "expect": "The student suggests a sport with solltest: Du solltest schwimmen gehen. / Du solltest joggen. / Fußball spielen.",
+      "example": "Du solltest schwimmen gehen.",
+      "exampleTranslation": {
+        "ru": "Тебе стоит ходить плавать.",
+        "uk": "Тобі варто ходити плавати.",
+        "en": "You should go swimming.",
+        "pl": "Powinnaś chodzić na basen.",
+        "es": "Deberías ir a nadar.",
+        "fr": "Tu devrais aller nager.",
+        "tr": "Yüzmeye gitmelisin.",
+        "ro": "Ar trebui să mergi la înot.",
+        "uz": "Suzishga borishing kerak.",
+        "hi": "तुम्हें तैराकी करने जाना चाहिए।",
+        "ar": "يجب أن تذهبي للسباحة."
+      }
+    },
+    {
+      "hedgehog": "Gute Idee! Jetzt zu dir: Wo wärst du jetzt gern?",
+      "translation": {
+        "ru": "Хорошая идея! Теперь о тебе: где бы ты хотел сейчас быть?",
+        "uk": "Гарна ідея! Тепер про тебе: де б ти хотів зараз бути?",
+        "en": "Good idea! Now about you: where would you like to be right now?",
+        "pl": "Dobry pomysł! Teraz o tobie: gdzie chciałbyś teraz być?",
+        "es": "¡Buena idea! Ahora tú: ¿dónde te gustaría estar ahora?",
+        "fr": "Bonne idée ! Maintenant, toi : où est-ce que tu aimerais être en ce moment ?",
+        "tr": "İyi fikir! Şimdi sen: şu an nerede olmak isterdin?",
+        "ro": "Bună idee! Acum despre tine: unde ai vrea să fii acum?",
+        "uz": "Yaxshi fikr! Endi sen haqingda: hozir qayerda bo‘lishni xohlarding?",
+        "hi": "अच्छा विचार! अब तुम्हारे बारे में: तुम अभी कहाँ होना चाहोगे?",
+        "ar": "فكرة جيدة! والآن عنك: أين تحب أن تكون الآن؟"
+      },
+      "expect": "The student answers with wäre gern: Ich wäre jetzt gern am Meer. / Ich wäre gern in Italien. / Ich wäre gern zu Hause im Bett. If they say ich würde gern am Meer sein, show the short form ich wäre gern am Meer.",
+      "example": "Ich wäre jetzt gern am Meer.",
+      "exampleTranslation": {
+        "ru": "Я бы хотел сейчас быть на море.",
+        "uk": "Я б хотів зараз бути на морі.",
+        "en": "I would like to be at the sea right now.",
+        "pl": "Chciałbym teraz być nad morzem.",
+        "es": "Ahora me gustaría estar en el mar.",
+        "fr": "J’aimerais être à la mer en ce moment.",
+        "tr": "Şu an denizde olmak isterdim.",
+        "ro": "Aș vrea să fiu acum la mare.",
+        "uz": "Hozir dengizda bo‘lishni xohlardim.",
+        "hi": "मैं अभी समुद्र किनारे होना चाहूँगा।",
+        "ar": "أحب أن أكون الآن على البحر."
+      }
+    },
+    {
+      "hedgehog": "Und was würdest du gern einmal machen?",
+      "translation": {
+        "ru": "А что бы ты хотел однажды сделать?",
+        "uk": "А що б ти хотів колись зробити?",
+        "en": "And what would you like to do one day?",
+        "pl": "A co chciałbyś kiedyś zrobić?",
+        "es": "¿Y qué te gustaría hacer algún día?",
+        "fr": "Et qu’est-ce que tu aimerais faire un jour ?",
+        "tr": "Peki bir gün ne yapmak isterdin?",
+        "ro": "Și ce ai vrea să faci odată?",
+        "uz": "Bir kun nima qilishni xohlarding?",
+        "hi": "और तुम कभी क्या करना चाहोगे?",
+        "ar": "وماذا تحب أن تفعل يومًا ما؟"
+      },
+      "expect": "The student answers with würde gern and the infinitive at the end: Ich würde gern einmal nach Spanien fliegen. / Ich würde gern ein Haus kaufen. If they put the infinitive in the middle, show it at the end.",
+      "example": "Ich würde gern einmal nach Spanien fliegen.",
+      "exampleTranslation": {
+        "ru": "Я бы хотел однажды полететь в Испанию.",
+        "uk": "Я б хотів колись полетіти до Іспанії.",
+        "en": "I would like to fly to Spain one day.",
+        "pl": "Chciałbym kiedyś polecieć do Hiszpanii.",
+        "es": "Me gustaría volar algún día a España.",
+        "fr": "J’aimerais aller un jour en Espagne en avion.",
+        "tr": "Bir gün İspanya’ya uçmak isterdim.",
+        "ro": "Aș vrea să zbor odată în Spania.",
+        "uz": "Bir kun Ispaniyaga uchishni xohlardim.",
+        "hi": "मैं कभी स्पेन जाना चाहूँगा।",
+        "ar": "أحب أن أسافر يومًا ما إلى إسبانيا."
+      }
+    },
+    {
+      "hedgehog": "Hättest du gern ein Tier, einen Hund oder eine Katze?",
+      "translation": {
+        "ru": "Хотел бы ты животное, собаку или кошку?",
+        "uk": "Хотів би ти тварину, собаку чи кішку?",
+        "en": "Would you like a pet, a dog or a cat?",
+        "pl": "Chciałbyś mieć zwierzę, psa albo kota?",
+        "es": "¿Te gustaría tener un animal, un perro o un gato?",
+        "fr": "Tu aimerais avoir un animal, un chien ou un chat ?",
+        "tr": "Bir hayvanın olsun ister miydin, köpek ya da kedi?",
+        "ro": "Ai vrea un animal, un câine sau o pisică?",
+        "uz": "Hayvon, it yoki mushuk bo‘lishini xohlarmiding?",
+        "hi": "क्या तुम कोई जानवर रखना चाहोगे, कुत्ता या बिल्ली?",
+        "ar": "هل تحب أن يكون عندك حيوان، كلب أو قطة؟"
+      },
+      "expect": "The student answers with hätte gern and the accusative: Ja, ich hätte gern einen Hund. / Ich habe schon eine Katze. / Nein, ich hätte gern kein Tier.",
+      "example": "Ja, ich hätte gern einen Hund.",
+      "exampleTranslation": {
+        "ru": "Да, я бы хотел собаку.",
+        "uk": "Так, я б хотів собаку.",
+        "en": "Yes, I would like a dog.",
+        "pl": "Tak, chciałbym mieć psa.",
+        "es": "Sí, me gustaría tener un perro.",
+        "fr": "Oui, j’aimerais avoir un chien.",
+        "tr": "Evet, bir köpeğim olsun isterdim.",
+        "ro": "Da, aș vrea un câine.",
+        "uz": "Ha, it bo‘lishini xohlardim.",
+        "hi": "हाँ, मैं एक कुत्ता रखना चाहूँगा।",
+        "ar": "نعم، أحب أن يكون عندي كلب."
+      }
+    },
+    {
+      "hedgehog": "Und was hättest du lieber: mehr Zeit oder mehr Geld?",
+      "translation": {
+        "ru": "А чего бы ты хотел больше: больше времени или больше денег?",
+        "uk": "А чого б ти хотів більше: більше часу чи більше грошей?",
+        "en": "And what would you rather have: more time or more money?",
+        "pl": "A co wolałbyś: więcej czasu czy więcej pieniędzy?",
+        "es": "¿Y qué preferirías: más tiempo o más dinero?",
+        "fr": "Et qu’est-ce que tu préférerais : plus de temps ou plus d’argent ?",
+        "tr": "Peki hangisini tercih ederdin: daha çok zaman mı daha çok para mı?",
+        "ro": "Și ce ai prefera: mai mult timp sau mai mulți bani?",
+        "uz": "Nimani afzal ko‘rarding: ko‘proq vaqtnimi yoki ko‘proq pulnimi?",
+        "hi": "और तुम क्या ज़्यादा चाहोगे: ज़्यादा समय या ज़्यादा पैसे?",
+        "ar": "وماذا تفضل: وقتًا أكثر أم مالًا أكثر؟"
+      },
+      "expect": "The student answers with hätte gern or hätte lieber: Ich hätte lieber mehr Zeit. / Ich hätte gern mehr Geld. / Beides!",
+      "example": "Ich hätte lieber mehr Zeit.",
+      "exampleTranslation": {
+        "ru": "Я бы предпочёл больше времени.",
+        "uk": "Я б волів більше часу.",
+        "en": "I would rather have more time.",
+        "pl": "Wolałbym więcej czasu.",
+        "es": "Preferiría más tiempo.",
+        "fr": "Je préférerais plus de temps.",
+        "tr": "Daha çok zamanım olmasını tercih ederdim.",
+        "ro": "Aș prefera mai mult timp.",
+        "uz": "Ko‘proq vaqtni afzal ko‘rardim.",
+        "hi": "मैं ज़्यादा समय चाहूँगा।",
+        "ar": "أفضل وقتًا أكثر."
+      }
+    },
+    {
+      "hedgehog": "Hättest du am Samstag Zeit? Wie wäre es mit Pizza bei mir?",
+      "translation": {
+        "ru": "У тебя было бы время в субботу? Как насчёт пиццы у меня?",
+        "uk": "У тебе був би час у суботу? Як щодо піци в мене?",
+        "en": "Would you have time on Saturday? How about pizza at my place?",
+        "pl": "Miałbyś czas w sobotę? Może pizza u mnie?",
+        "es": "¿Tendrías tiempo el sábado? ¿Qué tal una pizza en mi casa?",
+        "fr": "Tu aurais du temps samedi ? Que dirais-tu d’une pizza chez moi ?",
+        "tr": "Cumartesi vaktin olur mu? Bende pizzaya ne dersin?",
+        "ro": "Ai avea timp sâmbătă? Ce zici de o pizza la mine?",
+        "uz": "Shanba kuni vaqting bo‘larmidi? Menikida pitsa yesak-chi?",
+        "hi": "क्या शनिवार को तुम्हारे पास समय होगा? मेरे यहाँ पिज़्ज़ा कैसा रहेगा?",
+        "ar": "هل عندك وقت يوم السبت؟ ما رأيك ببيتزا عندي؟"
+      },
+      "expect": "The student accepts or declines: Ja, gute Idee! / Ja, gern, ich bringe einen Salat mit. / Leider habe ich am Samstag keine Zeit.",
+      "example": "Ja, gute Idee! Ich bringe einen Salat mit.",
+      "exampleTranslation": {
+        "ru": "Да, хорошая идея! Я принесу салат.",
+        "uk": "Так, гарна ідея! Я принесу салат.",
+        "en": "Yes, good idea! I will bring a salad.",
+        "pl": "Tak, dobry pomysł! Przyniosę sałatkę.",
+        "es": "¡Sí, buena idea! Llevo una ensalada.",
+        "fr": "Oui, bonne idée ! J’apporte une salade.",
+        "tr": "Evet, iyi fikir! Ben salata getiririm.",
+        "ro": "Da, bună idee! Aduc o salată.",
+        "uz": "Ha, yaxshi fikr! Men salat olib kelaman.",
+        "hi": "हाँ, अच्छा विचार! मैं सलाद लाऊँगा।",
+        "ar": "نعم، فكرة جيدة! سأحضر سلطة."
+      }
+    },
+    {
+      "hedgehog": "Danke für deine Hilfe heute!",
+      "translation": {
+        "ru": "Спасибо за твою помощь сегодня!",
+        "uk": "Дякую за твою допомогу сьогодні!",
+        "en": "Thanks for your help today!",
+        "pl": "Dzięki za twoją pomoc dzisiaj!",
+        "es": "¡Gracias por tu ayuda hoy!",
+        "fr": "Merci pour ton aide aujourd’hui !",
+        "tr": "Bugünkü yardımın için teşekkürler!",
+        "ro": "Mulțumesc pentru ajutorul de azi!",
+        "uz": "Bugungi yordaming uchun rahmat!",
+        "hi": "आज तुम्हारी मदद के लिए धन्यवाद!",
+        "ar": "شكرًا لمساعدتك اليوم!"
+      },
+      "expect": "The student answers, maybe with one more piece of advice: Gern! Du solltest jetzt schlafen gehen! / Kein Problem!",
+      "example": "Gern! Und du solltest jetzt schlafen gehen!",
+      "exampleTranslation": {
+        "ru": "Не за что! А тебе стоит сейчас пойти спать!",
+        "uk": "Нема за що! А тобі варто зараз піти спати!",
+        "en": "You are welcome! And you should go to sleep now!",
+        "pl": "Nie ma za co! A teraz powinnaś iść spać!",
+        "es": "¡De nada! ¡Y ahora deberías irte a dormir!",
+        "fr": "De rien ! Et maintenant, tu devrais aller dormir !",
+        "tr": "Rica ederim! Şimdi de uyumaya gitmelisin!",
+        "ro": "Cu plăcere! Și acum ar trebui să te culci!",
+        "uz": "Arzimaydi! Endi uxlashga borishing kerak!",
+        "hi": "कोई बात नहीं! और अब तुम्हें सोने जाना चाहिए!",
+        "ar": "عفوًا! والآن يجب أن تذهبي للنوم!"
+      }
+    },
+    {
+      "hedgehog": "Schön! Bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! До скорого, пока!",
+        "uk": "Чудово! До зустрічі, бувай!",
+        "en": "Nice! See you soon, bye!",
+        "pl": "Świetnie! Do zobaczenia, cześć!",
+        "es": "¡Qué bien! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! À bientôt, salut !",
+        "tr": "Güzel! Görüşürüz, hoşça kal!",
+        "ro": "Frumos! Pe curând, pa!",
+        "uz": "Ajoyib! Ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! जल्द मिलेंगे, अलविदा!",
+        "ar": "جميل! أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss, bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

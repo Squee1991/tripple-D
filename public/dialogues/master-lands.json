@@ -1,0 +1,379 @@
+{
+  "region": "master-lands",
+  "level": "A1",
+  "context": "Speaking practice at the end of the seventeenth land of the course. You are Mia, a friendly German woman. You meet the student and ask about their own work, like a normal conversation between two people: their job, where they work, colleagues and the boss, working hours, the break, being on time, what they need for work, whether it is hard, tasks, the contract, holiday, what they do when they are ill, whether they like their job. The student may have any job, take their answers as true and react to them. Use only what the land taught: der Beruf, arbeiten, die Arbeit, Arbeit suchen, im Büro, zu Hause, der Kollege, der Chef, das Team, zusammen, allein, beschäftigt, beginnen, die Pause, Feierabend machen, pünktlich, zu spät, die Aufgabe, dringend, fertig, brauchen plus accusative, schwer, heben, der Urlaub, bekommen, zum Arzt, sich krankmelden, die Krankschreibung, das Wochenende. The student also knows the first sixteen lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was bist du von Beruf?",
+      "translation": {
+        "ru": "Привет! Кем ты работаешь?",
+        "uk": "Привіт! Ким ти працюєш?",
+        "en": "Hi! What do you do for a living?",
+        "pl": "Cześć! Kim jesteś z zawodu?",
+        "es": "¡Hola! ¿A qué te dedicas?",
+        "fr": "Salut ! Qu’est-ce que tu fais comme métier ?",
+        "tr": "Merhaba! Mesleğin ne?",
+        "ro": "Salut! Ce meserie ai?",
+        "uz": "Salom! Kasbing nima?",
+        "hi": "नमस्ते! तुम क्या काम करते हो?",
+        "ar": "مرحبًا! ما هي مهنتك؟"
+      },
+      "expect": "The student names any job, without an article: Ich bin Arzt. / Ich bin Lehrerin. / Ich arbeite im Lager. / Ich suche Arbeit. Any job fits. If they say ich bin ein Arzt, gently say that German drops the article here: ich bin Arzt.",
+      "example": "Ich bin Lehrer.",
+      "exampleTranslation": {
+        "ru": "Я учитель.",
+        "uk": "Я вчитель.",
+        "en": "I am a teacher.",
+        "pl": "Jestem nauczycielem.",
+        "es": "Soy profesor.",
+        "fr": "Je suis professeur.",
+        "tr": "Öğretmenim.",
+        "ro": "Sunt profesor.",
+        "uz": "Men o‘qituvchiman.",
+        "hi": "मैं शिक्षक हूँ।",
+        "ar": "أنا معلم."
+      }
+    },
+    {
+      "hedgehog": "Arbeitest du im Büro oder zu Hause?",
+      "translation": {
+        "ru": "Ты работаешь в офисе или дома?",
+        "uk": "Ти працюєш в офісі чи вдома?",
+        "en": "Do you work at the office or at home?",
+        "pl": "Pracujesz w biurze czy w domu?",
+        "es": "¿Trabajas en la oficina o en casa?",
+        "fr": "Tu travailles au bureau ou à la maison ?",
+        "tr": "Ofiste mi çalışıyorsun, evde mi?",
+        "ro": "Lucrezi la birou sau acasă?",
+        "uz": "Ofisda ishlaysanmi yoki uyda?",
+        "hi": "तुम ऑफ़िस में काम करते हो या घर पर?",
+        "ar": "هل تعمل في المكتب أم في البيت؟"
+      },
+      "expect": "The student answers with im Büro, zu Hause or another place: Ich arbeite im Büro. / Ich arbeite zu Hause. / Ich arbeite im Lager. / Im Krankenhaus.",
+      "example": "Ich arbeite im Büro.",
+      "exampleTranslation": {
+        "ru": "Я работаю в офисе.",
+        "uk": "Я працюю в офісі.",
+        "en": "I work at the office.",
+        "pl": "Pracuję w biurze.",
+        "es": "Trabajo en la oficina.",
+        "fr": "Je travaille au bureau.",
+        "tr": "Ofiste çalışıyorum.",
+        "ro": "Lucrez la birou.",
+        "uz": "Ofisda ishlayman.",
+        "hi": "मैं ऑफ़िस में काम करता हूँ।",
+        "ar": "أعمل في المكتب."
+      }
+    },
+    {
+      "hedgehog": "Arbeitest du allein oder im Team?",
+      "translation": {
+        "ru": "Ты работаешь один или в команде?",
+        "uk": "Ти працюєш сам чи в команді?",
+        "en": "Do you work alone or in a team?",
+        "pl": "Pracujesz sam czy w zespole?",
+        "es": "¿Trabajas solo o en equipo?",
+        "fr": "Tu travailles seul ou en équipe ?",
+        "tr": "Yalnız mı çalışıyorsun, ekipte mi?",
+        "ro": "Lucrezi singur sau în echipă?",
+        "uz": "Yolg‘iz ishlaysanmi yoki jamoada?",
+        "hi": "तुम अकेले काम करते हो या टीम में?",
+        "ar": "هل تعمل وحدك أم في فريق؟"
+      },
+      "expect": "The student answers: Ich arbeite im Team. / Ich arbeite allein. / Wir arbeiten zusammen.",
+      "example": "Ich arbeite im Team.",
+      "exampleTranslation": {
+        "ru": "Я работаю в команде.",
+        "uk": "Я працюю в команді.",
+        "en": "I work in a team.",
+        "pl": "Pracuję w zespole.",
+        "es": "Trabajo en equipo.",
+        "fr": "Je travaille en équipe.",
+        "tr": "Ekipte çalışıyorum.",
+        "ro": "Lucrez în echipă.",
+        "uz": "Jamoada ishlayman.",
+        "hi": "मैं टीम में काम करता हूँ।",
+        "ar": "أعمل في فريق."
+      }
+    },
+    {
+      "hedgehog": "Ist dein Chef nett?",
+      "translation": {
+        "ru": "Твой начальник милый?",
+        "uk": "Твій начальник приємний?",
+        "en": "Is your boss nice?",
+        "pl": "Twój szef jest miły?",
+        "es": "¿Tu jefe es simpático?",
+        "fr": "Ton chef est sympa ?",
+        "tr": "Patronun iyi mi?",
+        "ro": "Șeful tău e drăguț?",
+        "uz": "Boshlig‘ing yoqimlimi?",
+        "hi": "क्या तुम्हारा बॉस अच्छा है?",
+        "ar": "هل مديرك لطيف؟"
+      },
+      "expect": "The student answers about the boss or the team: Ja, mein Chef ist nett. / Ja, aber er ist oft beschäftigt. / Ich habe keinen Chef.",
+      "example": "Ja, mein Chef ist sehr nett.",
+      "exampleTranslation": {
+        "ru": "Да, мой начальник очень милый.",
+        "uk": "Так, мій начальник дуже приємний.",
+        "en": "Yes, my boss is very nice.",
+        "pl": "Tak, mój szef jest bardzo miły.",
+        "es": "Sí, mi jefe es muy simpático.",
+        "fr": "Oui, mon chef est très sympa.",
+        "tr": "Evet, patronum çok iyi.",
+        "ro": "Da, șeful meu e foarte drăguț.",
+        "uz": "Ha, boshlig‘im juda yoqimli.",
+        "hi": "हाँ, मेरा बॉस बहुत अच्छा है।",
+        "ar": "نعم، مديري لطيف جدًا."
+      }
+    },
+    {
+      "hedgehog": "Um wie viel Uhr beginnt deine Arbeit?",
+      "translation": {
+        "ru": "Во сколько начинается твоя работа?",
+        "uk": "О котрій починається твоя робота?",
+        "en": "What time does your work start?",
+        "pl": "O której zaczynasz pracę?",
+        "es": "¿A qué hora empieza tu trabajo?",
+        "fr": "À quelle heure commence ton travail ?",
+        "tr": "İşin saat kaçta başlıyor?",
+        "ro": "La ce oră începe munca ta?",
+        "uz": "Ishing soat nechada boshlanadi?",
+        "hi": "तुम्हारा काम कितने बजे शुरू होता है?",
+        "ar": "متى يبدأ عملك؟"
+      },
+      "expect": "The student answers with um and a time: Meine Arbeit beginnt um acht Uhr. / Um neun Uhr. / Ich beginne um sieben Uhr.",
+      "example": "Meine Arbeit beginnt um acht Uhr.",
+      "exampleTranslation": {
+        "ru": "Моя работа начинается в восемь часов.",
+        "uk": "Моя робота починається о восьмій.",
+        "en": "My work starts at eight o’clock.",
+        "pl": "Moja praca zaczyna się o ósmej.",
+        "es": "Mi trabajo empieza a las ocho.",
+        "fr": "Mon travail commence à huit heures.",
+        "tr": "İşim saat sekizde başlıyor.",
+        "ro": "Munca mea începe la ora opt.",
+        "uz": "Ishim soat sakkizda boshlanadi.",
+        "hi": "मेरा काम आठ बजे शुरू होता है।",
+        "ar": "يبدأ عملي في الساعة الثامنة."
+      }
+    },
+    {
+      "hedgehog": "Und wann machst du Feierabend?",
+      "translation": {
+        "ru": "А когда ты заканчиваешь работу?",
+        "uk": "А коли ти закінчуєш роботу?",
+        "en": "And when do you finish work?",
+        "pl": "A kiedy kończysz pracę?",
+        "es": "¿Y cuándo terminas de trabajar?",
+        "fr": "Et quand est-ce que tu finis le travail ?",
+        "tr": "Peki ne zaman paydos ediyorsun?",
+        "ro": "Și când termini lucrul?",
+        "uz": "Ishni qachon tugatasan?",
+        "hi": "और तुम काम कब ख़त्म करते हो?",
+        "ar": "ومتى تنهي العمل؟"
+      },
+      "expect": "The student answers with Feierabend and a time, the verb second: Ich mache um siebzehn Uhr Feierabend. / Um sechzehn Uhr. If they say ich Feierabend mache, correct the word order.",
+      "example": "Ich mache um siebzehn Uhr Feierabend.",
+      "exampleTranslation": {
+        "ru": "Я заканчиваю работу в семнадцать часов.",
+        "uk": "Я закінчую роботу о сімнадцятій.",
+        "en": "I finish work at five p.m.",
+        "pl": "Kończę pracę o siedemnastej.",
+        "es": "Termino de trabajar a las cinco de la tarde.",
+        "fr": "Je finis le travail à dix-sept heures.",
+        "tr": "Saat on yedide paydos ediyorum.",
+        "ro": "Termin lucrul la ora șaptesprezece.",
+        "uz": "Ishni soat o‘n yettida tugataman.",
+        "hi": "मैं पाँच बजे काम ख़त्म करता हूँ।",
+        "ar": "أنهي العمل في الساعة الخامسة مساءً."
+      }
+    },
+    {
+      "hedgehog": "Was brauchst du für deine Arbeit?",
+      "translation": {
+        "ru": "Что тебе нужно для работы?",
+        "uk": "Що тобі потрібно для роботи?",
+        "en": "What do you need for your work?",
+        "pl": "Czego potrzebujesz do pracy?",
+        "es": "¿Qué necesitas para tu trabajo?",
+        "fr": "De quoi tu as besoin pour ton travail ?",
+        "tr": "İşin için neye ihtiyacın var?",
+        "ro": "De ce ai nevoie pentru munca ta?",
+        "uz": "Ishing uchun nima kerak?",
+        "hi": "तुम्हें अपने काम के लिए क्या चाहिए?",
+        "ar": "ماذا تحتاج لعملك؟"
+      },
+      "expect": "The student answers with brauche and the accusative: Ich brauche einen Computer. / Ich brauche einen Hammer und eine Leiter. / Ich brauche das Werkzeug. If they say ich brauche ein Hammer, correct it to einen Hammer.",
+      "example": "Ich brauche einen Computer.",
+      "exampleTranslation": {
+        "ru": "Мне нужен компьютер.",
+        "uk": "Мені потрібен комп’ютер.",
+        "en": "I need a computer.",
+        "pl": "Potrzebuję komputera.",
+        "es": "Necesito un ordenador.",
+        "fr": "J’ai besoin d’un ordinateur.",
+        "tr": "Bir bilgisayara ihtiyacım var.",
+        "ro": "Am nevoie de un calculator.",
+        "uz": "Menga kompyuter kerak.",
+        "hi": "मुझे कंप्यूटर चाहिए।",
+        "ar": "أحتاج إلى حاسوب."
+      }
+    },
+    {
+      "hedgehog": "Ist deine Arbeit schwer?",
+      "translation": {
+        "ru": "Твоя работа тяжёлая?",
+        "uk": "Твоя робота важка?",
+        "en": "Is your work hard?",
+        "pl": "Twoja praca jest ciężka?",
+        "es": "¿Tu trabajo es duro?",
+        "fr": "Ton travail est dur ?",
+        "tr": "İşin zor mu?",
+        "ro": "Munca ta e grea?",
+        "uz": "Ishing og‘irmi?",
+        "hi": "क्या तुम्हारा काम मुश्किल है?",
+        "ar": "هل عملك صعب؟"
+      },
+      "expect": "The student answers: Nein, meine Arbeit ist nicht schwer. / Ja, ich muss viel heben. / Ja, die Kisten sind oft schwer.",
+      "example": "Ja, ich muss viel heben.",
+      "exampleTranslation": {
+        "ru": "Да, мне приходится много поднимать.",
+        "uk": "Так, мені доводиться багато піднімати.",
+        "en": "Yes, I have to lift a lot.",
+        "pl": "Tak, muszę dużo dźwigać.",
+        "es": "Sí, tengo que levantar mucho.",
+        "fr": "Oui, je dois porter beaucoup.",
+        "tr": "Evet, çok kaldırmam gerekiyor.",
+        "ro": "Da, trebuie să ridic mult.",
+        "uz": "Ha, ko‘p yuk ko‘tarishim kerak.",
+        "hi": "हाँ, मुझे बहुत उठाना पड़ता है।",
+        "ar": "نعم، يجب أن أرفع الكثير."
+      }
+    },
+    {
+      "hedgehog": "Wie viel Urlaub hast du?",
+      "translation": {
+        "ru": "Сколько у тебя отпуска?",
+        "uk": "Скільки в тебе відпустки?",
+        "en": "How much holiday do you have?",
+        "pl": "Ile masz urlopu?",
+        "es": "¿Cuántas vacaciones tienes?",
+        "fr": "Combien de congés tu as ?",
+        "tr": "Ne kadar iznin var?",
+        "ro": "Cât concediu ai?",
+        "uz": "Qancha ta’tiling bor?",
+        "hi": "तुम्हारे पास कितनी छुट्टी है?",
+        "ar": "كم لديك من الإجازة؟"
+      },
+      "expect": "The student answers with a number of days: Ich habe dreißig Tage Urlaub. / Ich bekomme zwanzig Tage Urlaub. / Zwanzig Tage.",
+      "example": "Ich habe dreißig Tage Urlaub.",
+      "exampleTranslation": {
+        "ru": "У меня тридцать дней отпуска.",
+        "uk": "У мене тридцять днів відпустки.",
+        "en": "I have thirty days of holiday.",
+        "pl": "Mam trzydzieści dni urlopu.",
+        "es": "Tengo treinta días de vacaciones.",
+        "fr": "J’ai trente jours de congé.",
+        "tr": "Otuz gün iznim var.",
+        "ro": "Am treizeci de zile de concediu.",
+        "uz": "O‘ttiz kun ta’tilim bor.",
+        "hi": "मेरे पास तीस दिन की छुट्टी है।",
+        "ar": "لدي ثلاثون يومًا من الإجازة."
+      }
+    },
+    {
+      "hedgehog": "Und krank? Gehst du zum Arzt oder kommst du zur Arbeit?",
+      "translation": {
+        "ru": "А если заболел? Ты идёшь к врачу или приходишь на работу?",
+        "uk": "А якщо захворів? Ти йдеш до лікаря чи приходиш на роботу?",
+        "en": "And when you are ill? Do you go to the doctor or come to work?",
+        "pl": "A jak jesteś chory? Idziesz do lekarza czy przychodzisz do pracy?",
+        "es": "¿Y si estás enfermo? ¿Vas al médico o vas al trabajo?",
+        "fr": "Et quand tu es malade ? Tu vas chez le médecin ou tu viens au travail ?",
+        "tr": "Peki hastayken? Doktora mı gidiyorsun, işe mi geliyorsun?",
+        "ro": "Și când ești bolnav? Mergi la doctor sau vii la muncă?",
+        "uz": "Kasal bo‘lsang-chi? Shifokorga borasanmi yoki ishga kelasanmi?",
+        "hi": "और बीमार होने पर? तुम डॉक्टर के पास जाते हो या काम पर आते हो?",
+        "ar": "وعندما تمرض؟ هل تذهب إلى الطبيب أم تأتي إلى العمل؟"
+      },
+      "expect": "The student answers: Ich gehe zum Arzt. / Ich melde mich krank. / Ich gehe zum Arzt und bekomme eine Krankschreibung.",
+      "example": "Ich gehe zum Arzt und melde mich krank.",
+      "exampleTranslation": {
+        "ru": "Я иду к врачу и беру больничный.",
+        "uk": "Я йду до лікаря і беру лікарняний.",
+        "en": "I go to the doctor and call in sick.",
+        "pl": "Idę do lekarza i biorę zwolnienie.",
+        "es": "Voy al médico y pido la baja.",
+        "fr": "Je vais chez le médecin et je me mets en arrêt maladie.",
+        "tr": "Doktora gidiyorum ve hastalık izni alıyorum.",
+        "ro": "Merg la doctor și îmi iau concediu medical.",
+        "uz": "Shifokorga boraman va kasallik varaqasini olaman.",
+        "hi": "मैं डॉक्टर के पास जाता हूँ और बीमारी की छुट्टी लेता हूँ।",
+        "ar": "أذهب إلى الطبيب وآخذ إجازة مرضية."
+      }
+    },
+    {
+      "hedgehog": "Magst du deine Arbeit?",
+      "translation": {
+        "ru": "Тебе нравится твоя работа?",
+        "uk": "Тобі подобається твоя робота?",
+        "en": "Do you like your work?",
+        "pl": "Lubisz swoją pracę?",
+        "es": "¿Te gusta tu trabajo?",
+        "fr": "Tu aimes ton travail ?",
+        "tr": "İşini seviyor musun?",
+        "ro": "Îți place munca ta?",
+        "uz": "Ishingni yoqtirasanmi?",
+        "hi": "क्या तुम्हें अपना काम पसंद है?",
+        "ar": "هل تحب عملك؟"
+      },
+      "expect": "The student answers: Ja, ich mag meine Arbeit. / Ja, aber ich habe wenig Zeit. / Nein, ich suche eine neue Arbeit.",
+      "example": "Ja, ich mag meine Arbeit.",
+      "exampleTranslation": {
+        "ru": "Да, мне нравится моя работа.",
+        "uk": "Так, мені подобається моя робота.",
+        "en": "Yes, I like my work.",
+        "pl": "Tak, lubię swoją pracę.",
+        "es": "Sí, me gusta mi trabajo.",
+        "fr": "Oui, j’aime mon travail.",
+        "tr": "Evet, işimi seviyorum.",
+        "ro": "Da, îmi place munca mea.",
+        "uz": "Ha, ishimni yoqtiraman.",
+        "hi": "हाँ, मुझे अपना काम पसंद है।",
+        "ar": "نعم، أحب عملي."
+      }
+    },
+    {
+      "hedgehog": "Schön! Ich muss jetzt gehen. Schönes Wochenende!",
+      "translation": {
+        "ru": "Здорово! Мне пора идти. Хороших выходных!",
+        "uk": "Чудово! Мені треба йти. Гарних вихідних!",
+        "en": "Nice! I have to go now. Have a nice weekend!",
+        "pl": "Fajnie! Muszę już iść. Miłego weekendu!",
+        "es": "¡Qué bien! Ahora tengo que irme. ¡Buen fin de semana!",
+        "fr": "Super ! Je dois y aller. Bon week-end !",
+        "tr": "Güzel! Şimdi gitmem lazım. İyi hafta sonları!",
+        "ro": "Frumos! Trebuie să plec acum. Weekend plăcut!",
+        "uz": "Zo‘r! Endi ketishim kerak. Dam olish kunlaring yaxshi o‘tsin!",
+        "hi": "बढ़िया! मुझे अब जाना है। सप्ताहांत शुभ हो!",
+        "ar": "جميل! يجب أن أذهب الآن. عطلة سعيدة!"
+      },
+      "expect": "The student says goodbye: Danke, schönes Wochenende! / Tschüss! / Bis bald!",
+      "example": "Danke, schönes Wochenende!",
+      "exampleTranslation": {
+        "ru": "Спасибо, хороших выходных!",
+        "uk": "Дякую, гарних вихідних!",
+        "en": "Thanks, have a nice weekend!",
+        "pl": "Dzięki, miłego weekendu!",
+        "es": "¡Gracias, buen fin de semana!",
+        "fr": "Merci, bon week-end !",
+        "tr": "Teşekkürler, iyi hafta sonları!",
+        "ro": "Mulțumesc, weekend plăcut!",
+        "uz": "Rahmat, dam olish kunlaring yaxshi o‘tsin!",
+        "hi": "धन्यवाद, सप्ताहांत शुभ हो!",
+        "ar": "شكرًا، عطلة سعيدة!"
+      }
+    }
+  ]
+}

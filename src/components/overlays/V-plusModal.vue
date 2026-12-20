@@ -1,6 +1,6 @@
 <template>
   <transition name="fade">
-    <div v-if="isOpen && !isCooldownActive" class="overlay" @click.self="closeModal">
+    <div v-if="isOpen && (onDemand || !isCooldownActive)" class="overlay" @click.self="closeModal">
       <button class="close-btn" @click="closeModal" aria-label="Закрыть">×</button>
       <transition name="scale" mode="out-in">
         <div v-if="step === 1" key="intro" class="intro-container">
@@ -66,6 +66,10 @@ const isOpen = defineModel({
   default: false
 });
 
+const props = defineProps({
+  onDemand: { type: Boolean, default: false }
+});
+
 const STORAGE_DISMISS_COUNT = 'plus_modal_dismiss_count';
 const STORAGE_COOLDOWN_UNTIL = 'plus_modal_cooldown_until';
 
@@ -124,6 +128,10 @@ const buttonText = computed(() => {
 });
 
 const closeModal = () => {
+  if (props.onDemand) {
+    isOpen.value = false;
+    return;
+  }
   const currentCount = Number(localStorage.getItem(STORAGE_DISMISS_COUNT) || 0) + 1;
   localStorage.setItem(STORAGE_DISMISS_COUNT, String(currentCount));
   let days = 3;
@@ -312,7 +320,7 @@ onMounted(async () => {
   font-size: 17px !important;
   padding: 15px 24px !important;
   width: 100% !important;
-  max-width: 280px !important;
+  max-width: 300px !important;
   margin-top: 6px;
 }
 
@@ -426,8 +434,7 @@ onMounted(async () => {
   border: 4px solid transparent;
   padding: 12px 10px;
   font-size: 15px;
-  min-width: 256px;
-  max-width: 270px;
+  min-width: 300px;
   bottom: 8px;
   font-weight: 800;
   text-transform: uppercase;

@@ -1,0 +1,379 @@
+{
+  "region": "calendar-valley",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about ordinal numbers, dates and clock times. You are Mia, a friendly German woman. You talk with the student about today’s date, their birthday, the time, their morning, the floor they live on, a short scene where you play the doctor’s office and the student makes an appointment, trains, holidays and an important date; react to their answers. Go through what the land taught: ordinal numbers (im dritten Stock); dates (Heute ist der dritte Mai; Der Wievielte ist heute?; am vierten April; vom ersten bis zum fünfzehnten August); clock times (Wie spät ist es? halb vier, Viertel nach zwei, Viertel vor acht, um zehn Uhr dreißig); an appointment (einen Termin, Haben Sie am Mittwoch Zeit?); Verspätung. The student also knows all of A1 and the earlier A2 lands. If the student says der drei Mai or am vier April, gently give the ordinal form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Sag mal, der Wievielte ist heute?",
+      "translation": {
+        "ru": "Привет! Скажи, какое сегодня число?",
+        "uk": "Привіт! Скажи, яке сьогодні число?",
+        "en": "Hi! Tell me, what is the date today?",
+        "pl": "Cześć! Powiedz, którego dziś mamy?",
+        "es": "¡Hola! Dime, ¿a qué día estamos hoy?",
+        "fr": "Salut ! Dis-moi, on est le combien aujourd’hui ?",
+        "tr": "Merhaba! Söylesene, bugün ayın kaçı?",
+        "ro": "Salut! Spune-mi, în ce dată suntem azi?",
+        "uz": "Salom! Ayt-chi, bugun nechanchi sana?",
+        "hi": "नमस्ते! बताओ, आज कौन-सी तारीख़ है?",
+        "ar": "مرحبًا! قل لي، ما تاريخ اليوم؟"
+      },
+      "expect": "The student says the date with an ordinal number: Heute ist der dritte Mai. / Heute ist der zwanzigste Juni. If they say der drei Mai, correct it to der dritte Mai.",
+      "example": "Heute ist der dritte Mai.",
+      "exampleTranslation": {
+        "ru": "Сегодня третье мая.",
+        "uk": "Сьогодні третє травня.",
+        "en": "Today is the third of May.",
+        "pl": "Dziś jest trzeci maja.",
+        "es": "Hoy es tres de mayo.",
+        "fr": "Aujourd’hui, c’est le trois mai.",
+        "tr": "Bugün üç mayıs.",
+        "ro": "Azi e trei mai.",
+        "uz": "Bugun uchinchi may.",
+        "hi": "आज तीन मई है।",
+        "ar": "اليوم هو الثالث من مايو."
+      }
+    },
+    {
+      "hedgehog": "Und wann hast du Geburtstag?",
+      "translation": {
+        "ru": "А когда у тебя день рождения?",
+        "uk": "А коли в тебе день народження?",
+        "en": "And when is your birthday?",
+        "pl": "A kiedy masz urodziny?",
+        "es": "¿Y cuándo es tu cumpleaños?",
+        "fr": "Et c’est quand ton anniversaire ?",
+        "tr": "Peki doğum günün ne zaman?",
+        "ro": "Și când e ziua ta?",
+        "uz": "Tug‘ilgan kuning qachon?",
+        "hi": "और तुम्हारा जन्मदिन कब है?",
+        "ar": "ومتى عيد ميلادك؟"
+      },
+      "expect": "The student answers with am and an ordinal number: Am vierten April. / Ich habe am zwanzigsten Juli Geburtstag. If they say am vier April, correct it to am vierten April.",
+      "example": "Ich habe am vierten April Geburtstag.",
+      "exampleTranslation": {
+        "ru": "У меня день рождения четвёртого апреля.",
+        "uk": "У мене день народження четвертого квітня.",
+        "en": "My birthday is on the fourth of April.",
+        "pl": "Mam urodziny czwartego kwietnia.",
+        "es": "Mi cumpleaños es el cuatro de abril.",
+        "fr": "Mon anniversaire est le quatre avril.",
+        "tr": "Doğum günüm dört nisanda.",
+        "ro": "Ziua mea e pe patru aprilie.",
+        "uz": "Tug‘ilgan kunim to‘rtinchi aprelda.",
+        "hi": "मेरा जन्मदिन चार अप्रैल को है।",
+        "ar": "عيد ميلادي في الرابع من أبريل."
+      }
+    },
+    {
+      "hedgehog": "Wie spät ist es jetzt bei dir?",
+      "translation": {
+        "ru": "Который сейчас у тебя час?",
+        "uk": "Котра зараз у тебе година?",
+        "en": "What time is it where you are now?",
+        "pl": "Która jest teraz u ciebie godzina?",
+        "es": "¿Qué hora es ahora donde estás?",
+        "fr": "Il est quelle heure chez toi maintenant ?",
+        "tr": "Şu an senin orada saat kaç?",
+        "ro": "Cât e ceasul acum la tine?",
+        "uz": "Hozir senda soat necha?",
+        "hi": "तुम्हारे यहाँ अभी कितने बजे हैं?",
+        "ar": "كم الساعة الآن عندك؟"
+      },
+      "expect": "The student says the time, maybe with halb or Viertel: Es ist halb vier. / Es ist Viertel nach zwei. / Es ist zehn Uhr. If they say halb vier for 4:30, explain that halb vier is 3:30.",
+      "example": "Es ist Viertel nach zwei.",
+      "exampleTranslation": {
+        "ru": "Сейчас четверть третьего.",
+        "uk": "Зараз чверть на третю.",
+        "en": "It is quarter past two.",
+        "pl": "Jest kwadrans po drugiej.",
+        "es": "Son las dos y cuarto.",
+        "fr": "Il est deux heures et quart.",
+        "tr": "Saat ikiyi çeyrek geçiyor.",
+        "ro": "E două și un sfert.",
+        "uz": "Soat ikkidan chorak o‘tdi.",
+        "hi": "सवा दो बजे हैं।",
+        "ar": "الساعة الثانية والربع."
+      }
+    },
+    {
+      "hedgehog": "Um wie viel Uhr stehst du am Morgen auf?",
+      "translation": {
+        "ru": "Во сколько ты встаёшь утром?",
+        "uk": "О котрій ти встаєш уранці?",
+        "en": "What time do you get up in the morning?",
+        "pl": "O której wstajesz rano?",
+        "es": "¿A qué hora te levantas por la mañana?",
+        "fr": "À quelle heure tu te lèves le matin ?",
+        "tr": "Sabah saat kaçta kalkarsın?",
+        "ro": "La ce oră te trezești dimineața?",
+        "uz": "Ertalab soat nechada turasan?",
+        "hi": "तुम सुबह कितने बजे उठते हो?",
+        "ar": "في أي ساعة تستيقظ صباحًا؟"
+      },
+      "expect": "The student answers with um and a time: Um halb sieben. / Um Viertel vor sieben. / Ich stehe um sieben Uhr auf.",
+      "example": "Ich stehe um halb sieben auf.",
+      "exampleTranslation": {
+        "ru": "Я встаю в половине седьмого.",
+        "uk": "Я встаю о пів на сьому.",
+        "en": "I get up at half past six.",
+        "pl": "Wstaję o wpół do siódmej.",
+        "es": "Me levanto a las seis y media.",
+        "fr": "Je me lève à six heures et demie.",
+        "tr": "Altı buçukta kalkarım.",
+        "ro": "Mă trezesc la șase și jumătate.",
+        "uz": "Soat olti yarimda turaman.",
+        "hi": "मैं साढ़े छह बजे उठता हूँ।",
+        "ar": "أستيقظ في السادسة والنصف."
+      }
+    },
+    {
+      "hedgehog": "Ich wohne im vierten Stock. Und du? In welchem Stock wohnst du?",
+      "translation": {
+        "ru": "Я живу на четвёртом этаже. А ты? На каком этаже ты живёшь?",
+        "uk": "Я живу на четвертому поверсі. А ти? На якому поверсі ти живеш?",
+        "en": "I live on the fourth floor. And you? Which floor do you live on?",
+        "pl": "Mieszkam na czwartym piętrze. A ty? Na którym piętrze mieszkasz?",
+        "es": "Vivo en el cuarto piso. ¿Y tú? ¿En qué piso vives?",
+        "fr": "J’habite au quatrième étage. Et toi ? Tu habites à quel étage ?",
+        "tr": "Ben dördüncü katta oturuyorum. Ya sen? Kaçıncı katta oturuyorsun?",
+        "ro": "Eu locuiesc la etajul patru. Și tu? La ce etaj locuiești?",
+        "uz": "Men to‘rtinchi qavatda yashayman. Sen-chi? Nechanchi qavatda yashaysan?",
+        "hi": "मैं चौथी मंज़िल पर रहती हूँ। और तुम? तुम किस मंज़िल पर रहते हो?",
+        "ar": "أسكن في الطابق الرابع. وأنت؟ في أي طابق تسكن؟"
+      },
+      "expect": "The student answers with im and an ordinal number: Im dritten Stock. / Im ersten Stock. / Ich wohne in einem Haus. If they say im drei Stock, correct it to im dritten Stock.",
+      "example": "Ich wohne im dritten Stock.",
+      "exampleTranslation": {
+        "ru": "Я живу на третьем этаже.",
+        "uk": "Я живу на третьому поверсі.",
+        "en": "I live on the third floor.",
+        "pl": "Mieszkam na trzecim piętrze.",
+        "es": "Vivo en el tercer piso.",
+        "fr": "J’habite au troisième étage.",
+        "tr": "Üçüncü katta oturuyorum.",
+        "ro": "Locuiesc la etajul trei.",
+        "uz": "Uchinchi qavatda yashayman.",
+        "hi": "मैं तीसरी मंज़िल पर रहता हूँ।",
+        "ar": "أسكن في الطابق الثالث."
+      }
+    },
+    {
+      "hedgehog": "Jetzt spielen wir: Ich bin in der Praxis, du rufst an. Guten Tag! Was kann ich für Sie tun?",
+      "translation": {
+        "ru": "Теперь сыграем: я в кабинете врача, ты звонишь. Добрый день! Чем могу помочь?",
+        "uk": "Тепер зіграємо: я в кабінеті лікаря, ти телефонуєш. Добрий день! Чим можу допомогти?",
+        "en": "Now let’s play: I am at the doctor’s office, you call. Good day! What can I do for you?",
+        "pl": "Teraz zagrajmy: jestem w przychodni, ty dzwonisz. Dzień dobry! W czym mogę pomóc?",
+        "es": "Ahora jugamos: yo estoy en la consulta y tú llamas. ¡Buenos días! ¿En qué puedo ayudarle?",
+        "fr": "Maintenant on joue : je suis au cabinet médical, tu appelles. Bonjour ! Que puis-je faire pour vous ?",
+        "tr": "Şimdi oynayalım: ben muayenehanedeyim, sen arıyorsun. İyi günler! Size nasıl yardımcı olabilirim?",
+        "ro": "Acum ne jucăm: eu sunt la cabinet, tu suni. Bună ziua! Cu ce vă pot ajuta?",
+        "uz": "Endi o‘ynaymiz: men shifoxonadaman, sen qo‘ng‘iroq qilasan. Assalomu alaykum! Sizga qanday yordam bera olaman?",
+        "hi": "अब खेलते हैं: मैं क्लिनिक में हूँ, तुम फ़ोन करते हो। नमस्ते! मैं आपके लिए क्या कर सकती हूँ?",
+        "ar": "الآن نلعب: أنا في العيادة وأنت تتصل. نهارك سعيد! كيف يمكنني مساعدتك؟"
+      },
+      "expect": "The student asks for an appointment with a day and a time: Ich brauche einen Termin. Haben Sie am Mittwoch um halb zehn Zeit? / Kann ich am Montag einen Termin haben?",
+      "example": "Ich brauche einen Termin. Haben Sie am Mittwoch Zeit?",
+      "exampleTranslation": {
+        "ru": "Мне нужна запись. У вас есть время в среду?",
+        "uk": "Мені потрібен запис. У вас є час у середу?",
+        "en": "I need an appointment. Do you have time on Wednesday?",
+        "pl": "Potrzebuję wizyty. Czy ma pani czas w środę?",
+        "es": "Necesito una cita. ¿Tiene hueco el miércoles?",
+        "fr": "J’ai besoin d’un rendez-vous. Vous avez du temps mercredi ?",
+        "tr": "Randevuya ihtiyacım var. Çarşamba vaktiniz var mı?",
+        "ro": "Am nevoie de o programare. Aveți timp miercuri?",
+        "uz": "Menga qabul kerak. Chorshanba kuni vaqtingiz bormi?",
+        "hi": "मुझे अपॉइंटमेंट चाहिए। क्या आपके पास बुधवार को समय है?",
+        "ar": "أحتاج إلى موعد. هل عندكم وقت يوم الأربعاء؟"
+      }
+    },
+    {
+      "hedgehog": "Am Donnerstag um Viertel nach zehn geht es. Passt das?",
+      "translation": {
+        "ru": "В четверг в четверть одиннадцатого можно. Вам подходит?",
+        "uk": "У четвер о чверть на одинадцяту можна. Вам підходить?",
+        "en": "Thursday at quarter past ten is possible. Does that suit you?",
+        "pl": "W czwartek kwadrans po dziesiątej jest wolne. Pasuje?",
+        "es": "El jueves a las diez y cuarto es posible. ¿Le va bien?",
+        "fr": "Jeudi à dix heures et quart, c’est possible. Ça vous va ?",
+        "tr": "Perşembe onu çeyrek geçe olur. Uygun mu?",
+        "ro": "Joi la zece și un sfert se poate. Vă convine?",
+        "uz": "Payshanba kuni o‘ndan chorak o‘tganda bo‘ladi. Sizga to‘g‘ri keladimi?",
+        "hi": "गुरुवार को सवा दस बजे हो सकता है। क्या यह ठीक है?",
+        "ar": "يوم الخميس في العاشرة والربع ممكن. هل يناسبك؟"
+      },
+      "expect": "The student agrees or asks for another time: Ja, das passt gut. / Nein, leider nicht. Geht es um halb elf? / Haben Sie auch am Freitag Zeit?",
+      "example": "Ja, das passt gut. Danke!",
+      "exampleTranslation": {
+        "ru": "Да, мне подходит. Спасибо!",
+        "uk": "Так, мені підходить. Дякую!",
+        "en": "Yes, that suits me. Thank you!",
+        "pl": "Tak, pasuje. Dziękuję!",
+        "es": "Sí, me va bien. ¡Gracias!",
+        "fr": "Oui, ça me va. Merci !",
+        "tr": "Evet, uygun. Teşekkürler!",
+        "ro": "Da, îmi convine. Mulțumesc!",
+        "uz": "Ha, to‘g‘ri keladi. Rahmat!",
+        "hi": "हाँ, यह ठीक है। धन्यवाद!",
+        "ar": "نعم، يناسبني. شكرًا!"
+      }
+    },
+    {
+      "hedgehog": "Gut, das Spiel ist vorbei. Und jetzt: Fährst du oft mit dem Zug?",
+      "translation": {
+        "ru": "Хорошо, игра окончена. А теперь: ты часто ездишь на поезде?",
+        "uk": "Добре, гра закінчена. А тепер: ти часто їздиш потягом?",
+        "en": "Good, the game is over. And now: do you often take the train?",
+        "pl": "Dobrze, gra skończona. A teraz: często jeździsz pociągiem?",
+        "es": "Bien, se acabó el juego. Y ahora: ¿viajas a menudo en tren?",
+        "fr": "Bien, le jeu est fini. Et maintenant : tu prends souvent le train ?",
+        "tr": "Tamam, oyun bitti. Şimdi: sık sık trenle gider misin?",
+        "ro": "Bine, jocul s-a terminat. Și acum: mergi des cu trenul?",
+        "uz": "Yaxshi, o‘yin tugadi. Endi: tez-tez poyezdda yurasanmi?",
+        "hi": "ठीक है, खेल ख़त्म। अब बताओ: क्या तुम अक्सर ट्रेन से जाते हो?",
+        "ar": "حسنًا، انتهت اللعبة. والآن: هل تسافر بالقطار كثيرًا؟"
+      },
+      "expect": "The student answers: Ja, jeden Tag. / Nein, nicht oft. Ich fahre mit dem Auto. / Manchmal, am Wochenende.",
+      "example": "Nein, nicht oft. Ich fahre mit dem Auto.",
+      "exampleTranslation": {
+        "ru": "Нет, нечасто. Я езжу на машине.",
+        "uk": "Ні, нечасто. Я їжджу машиною.",
+        "en": "No, not often. I go by car.",
+        "pl": "Nie, nieczęsto. Jeżdżę samochodem.",
+        "es": "No, no a menudo. Voy en coche.",
+        "fr": "Non, pas souvent. Je prends la voiture.",
+        "tr": "Hayır, sık değil. Arabayla giderim.",
+        "ro": "Nu, nu des. Merg cu mașina.",
+        "uz": "Yo‘q, tez-tez emas. Mashinada yuraman.",
+        "hi": "नहीं, अक्सर नहीं। मैं कार से जाता हूँ।",
+        "ar": "لا، ليس كثيرًا. أسافر بالسيارة."
+      }
+    },
+    {
+      "hedgehog": "Mein Zug hatte gestern eine Stunde Verspätung! Hattest du schon einmal so eine Verspätung?",
+      "translation": {
+        "ru": "Мой поезд вчера опоздал на час! У тебя уже бывало такое опоздание?",
+        "uk": "Мій потяг учора запізнився на годину! У тебе вже бувало таке запізнення?",
+        "en": "My train was an hour late yesterday! Have you ever had a delay like that?",
+        "pl": "Mój pociąg wczoraj miał godzinę opóźnienia! Miałeś już kiedyś takie opóźnienie?",
+        "es": "¡Mi tren tuvo ayer una hora de retraso! ¿Te ha pasado alguna vez?",
+        "fr": "Mon train a eu une heure de retard hier ! Tu as déjà eu un tel retard ?",
+        "tr": "Trenim dün bir saat rötar yaptı! Senin de hiç böyle bir rötarın oldu mu?",
+        "ro": "Trenul meu a avut ieri o oră întârziere! Ai avut vreodată o asemenea întârziere?",
+        "uz": "Kecha poyezdim bir soat kechikdi! Senda ham shunday kechikish bo‘lganmi?",
+        "hi": "कल मेरी ट्रेन एक घंटा लेट थी! क्या तुम्हारे साथ भी कभी ऐसा हुआ है?",
+        "ar": "تأخر قطاري أمس ساعة كاملة! هل حدث لك تأخير كهذا من قبل؟"
+      },
+      "expect": "The student answers: Ja, mein Zug hatte zwanzig Minuten Verspätung. / Ja, der Bus hatte eine Stunde Verspätung. / Nein, noch nie.",
+      "example": "Ja, mein Bus hatte einmal zwanzig Minuten Verspätung.",
+      "exampleTranslation": {
+        "ru": "Да, мой автобус однажды опоздал на двадцать минут.",
+        "uk": "Так, мій автобус якось запізнився на двадцять хвилин.",
+        "en": "Yes, my bus was once twenty minutes late.",
+        "pl": "Tak, mój autobus raz miał dwadzieścia minut opóźnienia.",
+        "es": "Sí, mi autobús llegó una vez veinte minutos tarde.",
+        "fr": "Oui, mon bus a eu une fois vingt minutes de retard.",
+        "tr": "Evet, otobüsüm bir kez yirmi dakika gecikmişti.",
+        "ro": "Da, autobuzul meu a întârziat o dată douăzeci de minute.",
+        "uz": "Ha, avtobusim bir marta yigirma daqiqa kechikkan.",
+        "hi": "हाँ, एक बार मेरी बस बीस मिनट लेट थी।",
+        "ar": "نعم، تأخرت حافلتي مرة عشرين دقيقة."
+      }
+    },
+    {
+      "hedgehog": "Und wann hast du Urlaub?",
+      "translation": {
+        "ru": "А когда у тебя отпуск?",
+        "uk": "А коли в тебе відпустка?",
+        "en": "And when is your holiday?",
+        "pl": "A kiedy masz urlop?",
+        "es": "¿Y cuándo tienes vacaciones?",
+        "fr": "Et tu as des vacances quand ?",
+        "tr": "Peki ne zaman tatilin var?",
+        "ro": "Și când ai concediu?",
+        "uz": "Ta’tiling qachon?",
+        "hi": "और तुम्हारी छुट्टी कब है?",
+        "ar": "ومتى إجازتك؟"
+      },
+      "expect": "The student answers with vom ... bis zum and ordinal numbers, or a month: Vom ersten bis zum fünfzehnten August. / Im Juli. / Ich weiß es noch nicht.",
+      "example": "Vom ersten bis zum fünfzehnten August.",
+      "exampleTranslation": {
+        "ru": "С первого по пятнадцатое августа.",
+        "uk": "З першого по п’ятнадцяте серпня.",
+        "en": "From the first to the fifteenth of August.",
+        "pl": "Od pierwszego do piętnastego sierpnia.",
+        "es": "Del uno al quince de agosto.",
+        "fr": "Du premier au quinze août.",
+        "tr": "Bir ağustostan on beş ağustosa kadar.",
+        "ro": "De la unu până la cincisprezece august.",
+        "uz": "Birinchi avgustdan o‘n beshinchi avgustgacha.",
+        "hi": "एक से पंद्रह अगस्त तक।",
+        "ar": "من الأول إلى الخامس عشر من أغسطس."
+      }
+    },
+    {
+      "hedgehog": "Welches Datum ist für dich wichtig?",
+      "translation": {
+        "ru": "Какая дата для тебя важна?",
+        "uk": "Яка дата для тебе важлива?",
+        "en": "Which date is important to you?",
+        "pl": "Która data jest dla ciebie ważna?",
+        "es": "¿Qué fecha es importante para ti?",
+        "fr": "Quelle date est importante pour toi ?",
+        "tr": "Senin için hangi tarih önemli?",
+        "ro": "Ce dată e importantă pentru tine?",
+        "uz": "Sen uchun qaysi sana muhim?",
+        "hi": "तुम्हारे लिए कौन-सी तारीख़ ज़रूरी है?",
+        "ar": "ما التاريخ المهم بالنسبة لك؟"
+      },
+      "expect": "The student names a date and maybe why: Der dritte Mai, weil meine Mutter Geburtstag hat. / Der erste Januar. / Der vierundzwanzigste Dezember.",
+      "example": "Der dritte Mai, weil meine Mutter Geburtstag hat.",
+      "exampleTranslation": {
+        "ru": "Третье мая, потому что у мамы день рождения.",
+        "uk": "Третє травня, бо в мами день народження.",
+        "en": "The third of May, because it is my mother’s birthday.",
+        "pl": "Trzeci maja, bo moja mama ma urodziny.",
+        "es": "El tres de mayo, porque es el cumpleaños de mi madre.",
+        "fr": "Le trois mai, parce que c’est l’anniversaire de ma mère.",
+        "tr": "Üç mayıs, çünkü annemin doğum günü.",
+        "ro": "Trei mai, pentru că e ziua mamei mele.",
+        "uz": "Uchinchi may, chunki onamning tug‘ilgan kuni.",
+        "hi": "तीन मई, क्योंकि मेरी माँ का जन्मदिन है।",
+        "ar": "الثالث من مايو، لأنه عيد ميلاد أمي."
+      }
+    },
+    {
+      "hedgehog": "Schön! Dann bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! Тогда до скорого, пока!",
+        "uk": "Чудово! Тоді до зустрічі, бувай!",
+        "en": "Nice! See you soon then, bye!",
+        "pl": "Świetnie! To do zobaczenia, cześć!",
+        "es": "¡Qué bien! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! À bientôt alors, salut !",
+        "tr": "Güzel! O zaman görüşürüz, hoşça kal!",
+        "ro": "Frumos! Atunci pe curând, pa!",
+        "uz": "Ajoyib! Unda ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! तो जल्द मिलते हैं, अलविदा!",
+        "ar": "جميل! أراك قريبًا إذن، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

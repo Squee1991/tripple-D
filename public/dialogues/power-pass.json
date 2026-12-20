@@ -1,0 +1,317 @@
+{
+  "region": "power-pass",
+  "level": "A1",
+  "context": "Speaking practice at the end of the tenth land of the course. You are Mia, a friendly German woman. You ask the student what they can, must, want and may do and go through what the land taught: können (ich kann, du kannst) with the second verb at the end; können in questions and polite requests, nicht before the main verb, wiederholen, verstehen, langsam; müssen (ich muss) and muss nicht as no need; wollen (ich will) and will versus möchte; dürfen (darf ich?, darf nicht as not allowed: rauchen, parken, benutzen); with a modal the separable verb stays whole at the end (Ich muss früh aufstehen, Kannst du mitkommen?); choosing the right modal by meaning (krank, Zeit, Geld, Arzt, Bett); making plans (Wollen wir ...? Ich kann leider nicht, ich muss arbeiten, mitbringen, einladen); bleiben, warten, helfen, bestellen, draußen. The student also knows the first nine lands, including separable verbs and times. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Kannst du schwimmen?",
+      "translation": {
+        "ru": "Привет! Ты умеешь плавать?",
+        "uk": "Привіт! Ти вмієш плавати?",
+        "en": "Hi! Can you swim?",
+        "pl": "Cześć! Umiesz pływać?",
+        "es": "¡Hola! ¿Sabes nadar?",
+        "fr": "Salut ! Tu sais nager ?",
+        "tr": "Merhaba! Yüzebiliyor musun?",
+        "ro": "Salut! Știi să înoți?",
+        "uz": "Salom! Suzishni bilasanmi?",
+        "hi": "नमस्ते! क्या तुम तैर सकते हो?",
+        "ar": "مرحبًا! هل تستطيع السباحة؟"
+      },
+      "expect": "The student answers with kann and the second verb at the end: Ja, ich kann schwimmen. / Nein, ich kann nicht schwimmen. / Ja! If they say ich kann schwimme, correct it to ich kann schwimmen.",
+      "example": "Ja, ich kann schwimmen.",
+      "exampleTranslation": {
+        "ru": "Да, я умею плавать.",
+        "uk": "Так, я вмію плавати.",
+        "en": "Yes, I can swim.",
+        "pl": "Tak, umiem pływać.",
+        "es": "Sí, sé nadar.",
+        "fr": "Oui, je sais nager.",
+        "tr": "Evet, yüzebiliyorum.",
+        "ro": "Da, știu să înot.",
+        "uz": "Ha, suzishni bilaman.",
+        "hi": "हाँ, मैं तैर सकता हूँ।",
+        "ar": "نعم، أستطيع السباحة."
+      }
+    },
+    {
+      "hedgehog": "Kannst du Gitarre spielen?",
+      "translation": {
+        "ru": "Ты умеешь играть на гитаре?",
+        "uk": "Ти вмієш грати на гітарі?",
+        "en": "Can you play the guitar?",
+        "pl": "Umiesz grać na gitarze?",
+        "es": "¿Sabes tocar la guitarra?",
+        "fr": "Tu sais jouer de la guitare ?",
+        "tr": "Gitar çalabiliyor musun?",
+        "ro": "Știi să cânți la chitară?",
+        "uz": "Gitara chalishni bilasanmi?",
+        "hi": "क्या तुम गिटार बजा सकते हो?",
+        "ar": "هل تستطيع العزف على الغيتار؟"
+      },
+      "expect": "The student answers with kann ... spielen and may add something else they can do: Ja, ich kann Gitarre spielen. / Nein, aber ich kann singen. / Nein, ich kann nicht Gitarre spielen.",
+      "example": "Nein, aber ich kann singen.",
+      "exampleTranslation": {
+        "ru": "Нет, но я умею петь.",
+        "uk": "Ні, але я вмію співати.",
+        "en": "No, but I can sing.",
+        "pl": "Nie, ale umiem śpiewać.",
+        "es": "No, pero sé cantar.",
+        "fr": "Non, mais je sais chanter.",
+        "tr": "Hayır, ama şarkı söyleyebilirim.",
+        "ro": "Nu, dar știu să cânt.",
+        "uz": "Yo‘q, lekin qo‘shiq aytishni bilaman.",
+        "hi": "नहीं, लेकिन मैं गा सकता हूँ।",
+        "ar": "لا، لكني أستطيع الغناء."
+      }
+    },
+    {
+      "hedgehog": "Kannst du schon gut Deutsch verstehen?",
+      "translation": {
+        "ru": "Ты уже хорошо понимаешь по-немецки?",
+        "uk": "Ти вже добре розумієш німецьку?",
+        "en": "Can you already understand German well?",
+        "pl": "Rozumiesz już dobrze po niemiecku?",
+        "es": "¿Ya entiendes bien el alemán?",
+        "fr": "Tu comprends déjà bien l’allemand ?",
+        "tr": "Almancayı artık iyi anlayabiliyor musun?",
+        "ro": "Înțelegi deja bine germana?",
+        "uz": "Nemis tilini yaxshi tushuna olasanmi?",
+        "hi": "क्या तुम अब जर्मन अच्छी तरह समझ सकते हो?",
+        "ar": "هل تستطيع فهم الألمانية جيدًا الآن؟"
+      },
+      "expect": "The student answers with kann and the infinitive at the end: Ja, ich kann viel verstehen. / Nein, leider kann ich nicht alles verstehen. / Ein bisschen.",
+      "example": "Nein, leider kann ich nicht alles verstehen.",
+      "exampleTranslation": {
+        "ru": "Нет, к сожалению, я не могу всё понять.",
+        "uk": "Ні, на жаль, я не можу все зрозуміти.",
+        "en": "No, unfortunately I cannot understand everything.",
+        "pl": "Nie, niestety nie rozumiem wszystkiego.",
+        "es": "No, por desgracia no lo entiendo todo.",
+        "fr": "Non, malheureusement je ne comprends pas tout.",
+        "tr": "Hayır, maalesef her şeyi anlayamıyorum.",
+        "ro": "Nu, din păcate nu pot înțelege tot.",
+        "uz": "Yo‘q, afsuski hammasini tushuna olmayman.",
+        "hi": "नहीं, अफ़सोस, मैं सब नहीं समझ सकता।",
+        "ar": "لا، للأسف لا أستطيع أن أفهم كل شيء."
+      }
+    },
+    {
+      "hedgehog": "Was musst du heute machen?",
+      "translation": {
+        "ru": "Что тебе нужно сделать сегодня?",
+        "uk": "Що тобі треба зробити сьогодні?",
+        "en": "What do you have to do today?",
+        "pl": "Co musisz dziś zrobić?",
+        "es": "¿Qué tienes que hacer hoy?",
+        "fr": "Qu’est-ce que tu dois faire aujourd’hui ?",
+        "tr": "Bugün ne yapman gerekiyor?",
+        "ro": "Ce trebuie să faci azi?",
+        "uz": "Bugun nima qilishing kerak?",
+        "hi": "आज तुम्हें क्या करना है?",
+        "ar": "ماذا يجب أن تفعل اليوم؟"
+      },
+      "expect": "The student answers with muss and the verb at the end: Heute muss ich arbeiten. / Ich muss lernen. / Ich muss mein Zimmer aufräumen.",
+      "example": "Heute muss ich arbeiten.",
+      "exampleTranslation": {
+        "ru": "Сегодня мне нужно работать.",
+        "uk": "Сьогодні мені треба працювати.",
+        "en": "Today I have to work.",
+        "pl": "Dziś muszę pracować.",
+        "es": "Hoy tengo que trabajar.",
+        "fr": "Aujourd’hui, je dois travailler.",
+        "tr": "Bugün çalışmam gerekiyor.",
+        "ro": "Azi trebuie să lucrez.",
+        "uz": "Bugun ishlashim kerak.",
+        "hi": "आज मुझे काम करना है।",
+        "ar": "اليوم يجب أن أعمل."
+      }
+    },
+    {
+      "hedgehog": "Musst du am Sonntag arbeiten?",
+      "translation": {
+        "ru": "Тебе нужно работать в воскресенье?",
+        "uk": "Тобі треба працювати в неділю?",
+        "en": "Do you have to work on Sunday?",
+        "pl": "Musisz pracować w niedzielę?",
+        "es": "¿Tienes que trabajar el domingo?",
+        "fr": "Tu dois travailler le dimanche ?",
+        "tr": "Pazar günü çalışman gerekiyor mu?",
+        "ro": "Trebuie să lucrezi duminică?",
+        "uz": "Yakshanba kuni ishlashing kerakmi?",
+        "hi": "क्या तुम्हें रविवार को काम करना पड़ता है?",
+        "ar": "هل يجب أن تعمل يوم الأحد؟"
+      },
+      "expect": "The student answers; muss nicht means there is no need: Nein, am Sonntag muss ich nicht arbeiten. / Ja, ich muss arbeiten. / Nein.",
+      "example": "Nein, am Sonntag muss ich nicht arbeiten.",
+      "exampleTranslation": {
+        "ru": "Нет, в воскресенье мне не нужно работать.",
+        "uk": "Ні, у неділю мені не треба працювати.",
+        "en": "No, on Sunday I do not have to work.",
+        "pl": "Nie, w niedzielę nie muszę pracować.",
+        "es": "No, el domingo no tengo que trabajar.",
+        "fr": "Non, le dimanche je n’ai pas besoin de travailler.",
+        "tr": "Hayır, pazar günü çalışmam gerekmiyor.",
+        "ro": "Nu, duminică nu trebuie să lucrez.",
+        "uz": "Yo‘q, yakshanba kuni ishlashim shart emas.",
+        "hi": "नहीं, रविवार को मुझे काम नहीं करना पड़ता।",
+        "ar": "لا، يوم الأحد لا يجب أن أعمل."
+      }
+    },
+    {
+      "hedgehog": "Was willst du am Wochenende machen?",
+      "translation": {
+        "ru": "Что ты хочешь делать на выходных?",
+        "uk": "Що ти хочеш робити на вихідних?",
+        "en": "What do you want to do at the weekend?",
+        "pl": "Co chcesz robić w weekend?",
+        "es": "¿Qué quieres hacer el fin de semana?",
+        "fr": "Qu’est-ce que tu veux faire le week-end ?",
+        "tr": "Hafta sonu ne yapmak istiyorsun?",
+        "ro": "Ce vrei să faci în weekend?",
+        "uz": "Dam olish kunlari nima qilmoqchisan?",
+        "hi": "सप्ताहांत में तुम क्या करना चाहते हो?",
+        "ar": "ماذا تريد أن تفعل في عطلة نهاية الأسبوع؟"
+      },
+      "expect": "The student answers with will and the verb at the end: Ich will Sport machen. / Ich will lange schlafen. / Am Samstag will ich tanzen.",
+      "example": "Ich will Sport machen.",
+      "exampleTranslation": {
+        "ru": "Я хочу заниматься спортом.",
+        "uk": "Я хочу займатися спортом.",
+        "en": "I want to do sport.",
+        "pl": "Chcę uprawiać sport.",
+        "es": "Quiero hacer deporte.",
+        "fr": "Je veux faire du sport.",
+        "tr": "Spor yapmak istiyorum.",
+        "ro": "Vreau să fac sport.",
+        "uz": "Sport bilan shug‘ullanmoqchiman.",
+        "hi": "मैं खेल करना चाहता हूँ।",
+        "ar": "أريد أن أمارس الرياضة."
+      }
+    },
+    {
+      "hedgehog": "Willst du im Sommer reisen?",
+      "translation": {
+        "ru": "Ты хочешь летом путешествовать?",
+        "uk": "Ти хочеш улітку подорожувати?",
+        "en": "Do you want to travel in summer?",
+        "pl": "Chcesz latem podróżować?",
+        "es": "¿Quieres viajar en verano?",
+        "fr": "Tu veux voyager cet été ?",
+        "tr": "Yazın seyahat etmek istiyor musun?",
+        "ro": "Vrei să călătorești vara?",
+        "uz": "Yozda sayohat qilmoqchimisan?",
+        "hi": "क्या तुम गर्मियों में यात्रा करना चाहते हो?",
+        "ar": "هل تريد السفر في الصيف؟"
+      },
+      "expect": "The student answers with will ... reisen: Ja, ich will nach Wien reisen. / Ja, ich will ans Meer. / Nein, ich will zu Hause bleiben.",
+      "example": "Ja, ich will nach Wien reisen.",
+      "exampleTranslation": {
+        "ru": "Да, я хочу поехать в Вену.",
+        "uk": "Так, я хочу поїхати до Відня.",
+        "en": "Yes, I want to travel to Vienna.",
+        "pl": "Tak, chcę pojechać do Wiednia.",
+        "es": "Sí, quiero viajar a Viena.",
+        "fr": "Oui, je veux voyager à Vienne.",
+        "tr": "Evet, Viyana’ya gitmek istiyorum.",
+        "ro": "Da, vreau să călătoresc la Viena.",
+        "uz": "Ha, Venaga sayohat qilmoqchiman.",
+        "hi": "हाँ, मैं वियना जाना चाहता हूँ।",
+        "ar": "نعم، أريد السفر إلى فيينا."
+      }
+    },
+    {
+      "hedgehog": "Darf ich dich etwas fragen?",
+      "translation": {
+        "ru": "Можно тебя кое о чём спросить?",
+        "uk": "Можна тебе дещо запитати?",
+        "en": "May I ask you something?",
+        "pl": "Mogę cię o coś zapytać?",
+        "es": "¿Puedo preguntarte algo?",
+        "fr": "Je peux te demander quelque chose ?",
+        "tr": "Sana bir şey sorabilir miyim?",
+        "ro": "Pot să te întreb ceva?",
+        "uz": "Senga bir narsa so‘rasam bo‘ladimi?",
+        "hi": "क्या मैं तुमसे कुछ पूछ सकती हूँ?",
+        "ar": "هل يمكنني أن أسألك شيئًا؟"
+      },
+      "expect": "The student agrees: Ja, natürlich! / Ja, klar. / Ja, bitte.",
+      "example": "Ja, natürlich!",
+      "exampleTranslation": {
+        "ru": "Да, конечно!",
+        "uk": "Так, звичайно!",
+        "en": "Yes, of course!",
+        "pl": "Tak, oczywiście!",
+        "es": "¡Sí, claro!",
+        "fr": "Oui, bien sûr !",
+        "tr": "Evet, tabii ki!",
+        "ro": "Da, sigur!",
+        "uz": "Ha, albatta!",
+        "hi": "हाँ, ज़रूर!",
+        "ar": "نعم، بالطبع!"
+      }
+    },
+    {
+      "hedgehog": "Wollen wir am Samstag einen Film sehen?",
+      "translation": {
+        "ru": "Посмотрим в субботу фильм?",
+        "uk": "Подивимося в суботу фільм?",
+        "en": "Shall we watch a film on Saturday?",
+        "pl": "Obejrzymy w sobotę film?",
+        "es": "¿Vemos una película el sábado?",
+        "fr": "On regarde un film samedi ?",
+        "tr": "Cumartesi film izleyelim mi?",
+        "ro": "Ne uităm sâmbătă la un film?",
+        "uz": "Shanba kuni film ko‘ramizmi?",
+        "hi": "क्या हम शनिवार को फ़िल्म देखें?",
+        "ar": "هل نشاهد فيلمًا يوم السبت؟"
+      },
+      "expect": "The student accepts or declines and may offer something: Ja, gern! Ich kann einen Kuchen mitbringen. / Ich kann leider nicht, ich muss arbeiten. / Ja, um wie viel Uhr?",
+      "example": "Ja, gern! Ich kann einen Kuchen mitbringen.",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Я могу принести пирог.",
+        "uk": "Так, із задоволенням! Я можу принести пиріг.",
+        "en": "Yes, gladly! I can bring a cake.",
+        "pl": "Tak, chętnie! Mogę przynieść ciasto.",
+        "es": "¡Sí, con gusto! Puedo traer un pastel.",
+        "fr": "Oui, volontiers ! Je peux apporter un gâteau.",
+        "tr": "Evet, memnuniyetle! Bir kek getirebilirim.",
+        "ro": "Da, cu plăcere! Pot aduce o prăjitură.",
+        "uz": "Ha, bajonidil! Men pirog olib kela olaman.",
+        "hi": "हाँ, ज़रूर! मैं एक केक ला सकता हूँ।",
+        "ar": "نعم، بكل سرور! يمكنني إحضار كعكة."
+      }
+    },
+    {
+      "hedgehog": "Gut! Ich muss jetzt gehen. Tschüss!",
+      "translation": {
+        "ru": "Хорошо! Мне пора идти. Пока!",
+        "uk": "Добре! Мені час іти. Бувай!",
+        "en": "Good! I have to go now. Bye!",
+        "pl": "Dobrze! Muszę już iść. Cześć!",
+        "es": "¡Bien! Ahora tengo que irme. ¡Adiós!",
+        "fr": "Bien ! Je dois y aller. Salut !",
+        "tr": "Tamam! Şimdi gitmem lazım. Hoşça kal!",
+        "ro": "Bine! Acum trebuie să plec. Pa!",
+        "uz": "Yaxshi! Endi ketishim kerak. Xayr!",
+        "hi": "ठीक है! अब मुझे जाना है। अलविदा!",
+        "ar": "حسنًا! يجب أن أذهب الآن. مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss! Bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока! До скорого!",
+        "uk": "Бувай! До зустрічі!",
+        "en": "Bye! See you soon!",
+        "pl": "Cześć! Do zobaczenia!",
+        "es": "¡Adiós! ¡Hasta pronto!",
+        "fr": "Salut ! À bientôt !",
+        "tr": "Hoşça kal! Görüşürüz!",
+        "ro": "Pa! Pe curând!",
+        "uz": "Xayr! Ko‘rishguncha!",
+        "hi": "अलविदा! जल्द मिलेंगे!",
+        "ar": "مع السلامة! أراك قريبًا!"
+      }
+    }
+  ]
+}

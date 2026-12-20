@@ -1,0 +1,379 @@
+{
+  "region": "order-valley",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about subordinate clauses, es gibt and reflexive verbs. You are Mia, a friendly German woman. You talk with the student about why they learn German, what there is in their town, their free time, their morning, being late, the weather tomorrow, TV and a cinema plan; react to their answers and share a little about yourself. Go through what the land taught: weil, dass, wenn, ob with the verb at the end (Ich lerne, weil es wichtig ist; Ich weiß nicht, ob es regnet; Wenn ich Zeit habe, lese ich); Schade, dass ...; es gibt with the accusative (Es gibt einen Park, Es gibt keinen Strand); reflexive verbs (sich waschen, sich die Zähne putzen, sich ausruhen, sich freuen, sich verspäten, sich etwas ansehen). The student also knows all of A1 and the earlier A2 lands. If the student puts the verb second after weil, dass, wenn or ob, gently show the verb at the end. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Sag mal, warum lernst du Deutsch?",
+      "translation": {
+        "ru": "Привет! Скажи, почему ты учишь немецкий?",
+        "uk": "Привіт! Скажи, чому ти вчиш німецьку?",
+        "en": "Hi! Tell me, why are you learning German?",
+        "pl": "Cześć! Powiedz, dlaczego uczysz się niemieckiego?",
+        "es": "¡Hola! Dime, ¿por qué estudias alemán?",
+        "fr": "Salut ! Dis-moi, pourquoi tu apprends l’allemand ?",
+        "tr": "Merhaba! Söylesene, neden Almanca öğreniyorsun?",
+        "ro": "Salut! Spune-mi, de ce înveți germana?",
+        "uz": "Salom! Ayt-chi, nega nemis tilini o‘rganyapsan?",
+        "hi": "नमस्ते! बताओ, तुम जर्मन क्यों सीख रहे हो?",
+        "ar": "مرحبًا! قل لي، لماذا تتعلم الألمانية؟"
+      },
+      "expect": "The student answers with weil and the verb at the end: Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte. / Weil meine Familie hier wohnt. / Weil es mir Spaß macht. If they say weil ich möchte arbeiten, show the verb order: weil ich arbeiten möchte.",
+      "example": "Ich lerne Deutsch, weil ich in Deutschland arbeiten möchte.",
+      "exampleTranslation": {
+        "ru": "Я учу немецкий, потому что хочу работать в Германии.",
+        "uk": "Я вчу німецьку, бо хочу працювати в Німеччині.",
+        "en": "I am learning German because I want to work in Germany.",
+        "pl": "Uczę się niemieckiego, bo chcę pracować w Niemczech.",
+        "es": "Estudio alemán porque quiero trabajar en Alemania.",
+        "fr": "J’apprends l’allemand parce que je veux travailler en Allemagne.",
+        "tr": "Almanya’da çalışmak istediğim için Almanca öğreniyorum.",
+        "ro": "Învăț germana pentru că vreau să lucrez în Germania.",
+        "uz": "Nemis tilini o‘rganyapman, chunki Germaniyada ishlamoqchiman.",
+        "hi": "मैं जर्मन सीख रहा हूँ क्योंकि मैं जर्मनी में काम करना चाहता हूँ।",
+        "ar": "أتعلم الألمانية لأنني أريد العمل في ألمانيا."
+      }
+    },
+    {
+      "hedgehog": "Und was gibt es bei dir in der Stadt?",
+      "translation": {
+        "ru": "А что есть у тебя в городе?",
+        "uk": "А що є у твоєму місті?",
+        "en": "And what is there in your town?",
+        "pl": "A co jest w twoim mieście?",
+        "es": "¿Y qué hay en tu ciudad?",
+        "fr": "Et qu’est-ce qu’il y a dans ta ville ?",
+        "tr": "Peki senin şehrinde neler var?",
+        "ro": "Și ce este în orașul tău?",
+        "uz": "Sening shahringda nimalar bor?",
+        "hi": "और तुम्हारे शहर में क्या-क्या है?",
+        "ar": "وماذا يوجد في مدينتك؟"
+      },
+      "expect": "The student answers with es gibt and the accusative: Es gibt einen Park und ein Museum. / Es gibt viele Cafés. If they say es gibt ein Park, correct it to einen Park.",
+      "example": "Es gibt einen Park und ein Museum.",
+      "exampleTranslation": {
+        "ru": "Там есть парк и музей.",
+        "uk": "Там є парк і музей.",
+        "en": "There is a park and a museum.",
+        "pl": "Jest park i muzeum.",
+        "es": "Hay un parque y un museo.",
+        "fr": "Il y a un parc et un musée.",
+        "tr": "Bir park ve bir müze var.",
+        "ro": "Există un parc și un muzeu.",
+        "uz": "Park va muzey bor.",
+        "hi": "एक पार्क और एक संग्रहालय है।",
+        "ar": "توجد حديقة ومتحف."
+      }
+    },
+    {
+      "hedgehog": "Gibt es dort auch einen Strand?",
+      "translation": {
+        "ru": "А пляж там тоже есть?",
+        "uk": "А пляж там теж є?",
+        "en": "Is there a beach there too?",
+        "pl": "A plaża też tam jest?",
+        "es": "¿Hay también una playa?",
+        "fr": "Il y a aussi une plage ?",
+        "tr": "Orada plaj da var mı?",
+        "ro": "Există și o plajă acolo?",
+        "uz": "U yerda plyaj ham bormi?",
+        "hi": "क्या वहाँ समुद्र तट भी है?",
+        "ar": "هل يوجد شاطئ هناك أيضًا؟"
+      },
+      "expect": "The student answers with es gibt or es gibt keinen, maybe with schade, dass: Ja, es gibt einen Strand. / Nein, leider gibt es keinen Strand. / Schade, dass es keinen Strand gibt. If they say es gibt kein Strand, correct it to keinen Strand.",
+      "example": "Nein, leider gibt es keinen Strand.",
+      "exampleTranslation": {
+        "ru": "Нет, к сожалению, пляжа нет.",
+        "uk": "Ні, на жаль, пляжу немає.",
+        "en": "No, unfortunately there is no beach.",
+        "pl": "Nie, niestety nie ma plaży.",
+        "es": "No, por desgracia no hay playa.",
+        "fr": "Non, malheureusement il n’y a pas de plage.",
+        "tr": "Hayır, maalesef plaj yok.",
+        "ro": "Nu, din păcate nu e plajă.",
+        "uz": "Yo‘q, afsuski plyaj yo‘q.",
+        "hi": "नहीं, दुर्भाग्य से कोई समुद्र तट नहीं है।",
+        "ar": "لا، للأسف لا يوجد شاطئ."
+      }
+    },
+    {
+      "hedgehog": "Was machst du, wenn du Zeit hast?",
+      "translation": {
+        "ru": "Что ты делаешь, когда у тебя есть время?",
+        "uk": "Що ти робиш, коли маєш час?",
+        "en": "What do you do when you have time?",
+        "pl": "Co robisz, kiedy masz czas?",
+        "es": "¿Qué haces cuando tienes tiempo?",
+        "fr": "Qu’est-ce que tu fais quand tu as du temps ?",
+        "tr": "Vaktin olduğunda ne yaparsın?",
+        "ro": "Ce faci când ai timp?",
+        "uz": "Vaqting bo‘lganda nima qilasan?",
+        "hi": "जब तुम्हारे पास समय होता है तो तुम क्या करते हो?",
+        "ar": "ماذا تفعل عندما يكون عندك وقت؟"
+      },
+      "expect": "The student answers with wenn, and the verb first in the main clause: Wenn ich Zeit habe, lese ich. / Wenn ich Zeit habe, ruhe ich mich aus. / Ich gehe spazieren. If they say wenn ich habe Zeit, show the order: wenn ich Zeit habe.",
+      "example": "Wenn ich Zeit habe, ruhe ich mich aus.",
+      "exampleTranslation": {
+        "ru": "Когда у меня есть время, я отдыхаю.",
+        "uk": "Коли маю час, я відпочиваю.",
+        "en": "When I have time, I relax.",
+        "pl": "Kiedy mam czas, odpoczywam.",
+        "es": "Cuando tengo tiempo, descanso.",
+        "fr": "Quand j’ai du temps, je me repose.",
+        "tr": "Vaktim olduğunda dinlenirim.",
+        "ro": "Când am timp, mă odihnesc.",
+        "uz": "Vaqtim bo‘lganda dam olaman.",
+        "hi": "जब मेरे पास समय होता है, मैं आराम करता हूँ।",
+        "ar": "عندما يكون عندي وقت، أرتاح."
+      }
+    },
+    {
+      "hedgehog": "Ich freue mich, dass ich am Wochenende frei habe. Worüber freust du dich?",
+      "translation": {
+        "ru": "Я радуюсь, что на выходных свободна. А чему радуешься ты?",
+        "uk": "Я радію, що на вихідних вільна. А чому радієш ти?",
+        "en": "I am happy that I am free at the weekend. What are you happy about?",
+        "pl": "Cieszę się, że mam wolny weekend. A ty z czego się cieszysz?",
+        "es": "Me alegro de tener libre el fin de semana. ¿Y tú de qué te alegras?",
+        "fr": "Je suis contente d’être libre ce week-end. Et toi, de quoi tu te réjouis ?",
+        "tr": "Hafta sonu boş olduğum için seviniyorum. Sen neye seviniyorsun?",
+        "ro": "Mă bucur că sunt liberă în weekend. Tu de ce te bucuri?",
+        "uz": "Dam olish kunlari bo‘sh ekanimdan xursandman. Sen nimadan xursandsan?",
+        "hi": "मुझे ख़ुशी है कि सप्ताहांत में मेरी छुट्टी है। तुम किस बात से ख़ुश हो?",
+        "ar": "أنا سعيدة لأنني متفرغة في عطلة نهاية الأسبوع. وبماذا تفرح أنت؟"
+      },
+      "expect": "The student answers with sich freuen and dass: Ich freue mich, dass ich heute frei habe. / Ich freue mich, dass bald Urlaub ist. If they forget mich, give the full form: ich freue mich.",
+      "example": "Ich freue mich, dass bald Urlaub ist.",
+      "exampleTranslation": {
+        "ru": "Я радуюсь, что скоро отпуск.",
+        "uk": "Я радію, що скоро відпустка.",
+        "en": "I am happy that the holiday is coming soon.",
+        "pl": "Cieszę się, że niedługo urlop.",
+        "es": "Me alegro de que pronto haya vacaciones.",
+        "fr": "Je suis content que les vacances arrivent bientôt.",
+        "tr": "Yakında tatil olduğu için seviniyorum.",
+        "ro": "Mă bucur că în curând e concediu.",
+        "uz": "Tez orada ta’til bo‘lishidan xursandman.",
+        "hi": "मुझे ख़ुशी है कि जल्द ही छुट्टी है।",
+        "ar": "أنا سعيد لأن الإجازة قريبة."
+      }
+    },
+    {
+      "hedgehog": "Was machst du am Morgen zuerst?",
+      "translation": {
+        "ru": "Что ты делаешь утром в первую очередь?",
+        "uk": "Що ти робиш уранці насамперед?",
+        "en": "What do you do first in the morning?",
+        "pl": "Co robisz rano najpierw?",
+        "es": "¿Qué es lo primero que haces por la mañana?",
+        "fr": "Qu’est-ce que tu fais d’abord le matin ?",
+        "tr": "Sabah ilk önce ne yaparsın?",
+        "ro": "Ce faci mai întâi dimineața?",
+        "uz": "Ertalab birinchi navbatda nima qilasan?",
+        "hi": "तुम सुबह सबसे पहले क्या करते हो?",
+        "ar": "ماذا تفعل أولًا في الصباح؟"
+      },
+      "expect": "The student answers with a reflexive verb: Zuerst wasche ich mich. / Ich putze mir die Zähne. / Zuerst trinke ich Kaffee. If they say ich putze mich die Zähne, correct it to ich putze mir die Zähne.",
+      "example": "Zuerst wasche ich mich, dann putze ich mir die Zähne.",
+      "exampleTranslation": {
+        "ru": "Сначала я умываюсь, потом чищу зубы.",
+        "uk": "Спочатку я вмиваюся, потім чищу зуби.",
+        "en": "First I wash, then I brush my teeth.",
+        "pl": "Najpierw się myję, potem myję zęby.",
+        "es": "Primero me lavo y luego me cepillo los dientes.",
+        "fr": "D’abord je me lave, puis je me brosse les dents.",
+        "tr": "Önce yıkanırım, sonra dişlerimi fırçalarım.",
+        "ro": "Mai întâi mă spăl, apoi mă spăl pe dinți.",
+        "uz": "Avval yuvinaman, keyin tishlarimni tozalayman.",
+        "hi": "पहले मैं नहाता हूँ, फिर दाँत साफ़ करता हूँ।",
+        "ar": "أولًا أغتسل، ثم أنظف أسناني."
+      }
+    },
+    {
+      "hedgehog": "Kommst du oft zu spät?",
+      "translation": {
+        "ru": "Ты часто опаздываешь?",
+        "uk": "Ти часто запізнюєшся?",
+        "en": "Are you often late?",
+        "pl": "Często się spóźniasz?",
+        "es": "¿Llegas tarde a menudo?",
+        "fr": "Tu es souvent en retard ?",
+        "tr": "Sık sık geç kalır mısın?",
+        "ro": "Întârzii des?",
+        "uz": "Tez-tez kechikasanmi?",
+        "hi": "क्या तुम अक्सर देर से आते हो?",
+        "ar": "هل تتأخر كثيرًا؟"
+      },
+      "expect": "The student answers, maybe with weil: Nein, ich komme nie zu spät. / Ja, manchmal, weil der Bus spät kommt. / Ich verspäte mich manchmal.",
+      "example": "Ja, manchmal, weil der Bus spät kommt.",
+      "exampleTranslation": {
+        "ru": "Да, иногда, потому что автобус приходит поздно.",
+        "uk": "Так, іноді, бо автобус приходить пізно.",
+        "en": "Yes, sometimes, because the bus comes late.",
+        "pl": "Tak, czasem, bo autobus przyjeżdża późno.",
+        "es": "Sí, a veces, porque el autobús llega tarde.",
+        "fr": "Oui, parfois, parce que le bus arrive en retard.",
+        "tr": "Evet, bazen, çünkü otobüs geç geliyor.",
+        "ro": "Da, uneori, pentru că autobuzul vine târziu.",
+        "uz": "Ha, ba’zan, chunki avtobus kech keladi.",
+        "hi": "हाँ, कभी-कभी, क्योंकि बस देर से आती है।",
+        "ar": "نعم، أحيانًا، لأن الحافلة تأتي متأخرة."
+      }
+    },
+    {
+      "hedgehog": "Weißt du, ob es morgen regnet?",
+      "translation": {
+        "ru": "Ты не знаешь, будет ли завтра дождь?",
+        "uk": "Ти не знаєш, чи буде завтра дощ?",
+        "en": "Do you know if it will rain tomorrow?",
+        "pl": "Wiesz, czy jutro będzie padać?",
+        "es": "¿Sabes si mañana va a llover?",
+        "fr": "Tu sais s’il va pleuvoir demain ?",
+        "tr": "Yarın yağmur yağacak mı, biliyor musun?",
+        "ro": "Știi dacă mâine plouă?",
+        "uz": "Ertaga yomg‘ir yog‘ishini bilasanmi?",
+        "hi": "क्या तुम्हें पता है कि कल बारिश होगी या नहीं?",
+        "ar": "هل تعرف إن كانت ستمطر غدًا؟"
+      },
+      "expect": "The student answers with ob or dass and the verb at the end: Ich weiß nicht, ob es morgen regnet. / Ich glaube, dass es morgen regnet. / Ja, es regnet morgen.",
+      "example": "Ich weiß nicht, ob es morgen regnet.",
+      "exampleTranslation": {
+        "ru": "Я не знаю, будет ли завтра дождь.",
+        "uk": "Я не знаю, чи буде завтра дощ.",
+        "en": "I do not know if it will rain tomorrow.",
+        "pl": "Nie wiem, czy jutro będzie padać.",
+        "es": "No sé si mañana va a llover.",
+        "fr": "Je ne sais pas s’il va pleuvoir demain.",
+        "tr": "Yarın yağmur yağacak mı, bilmiyorum.",
+        "ro": "Nu știu dacă mâine plouă.",
+        "uz": "Ertaga yomg‘ir yog‘ishini bilmayman.",
+        "hi": "मुझे नहीं पता कि कल बारिश होगी या नहीं।",
+        "ar": "لا أعرف إن كانت ستمطر غدًا."
+      }
+    },
+    {
+      "hedgehog": "Was siehst du dir gern im Fernsehen an?",
+      "translation": {
+        "ru": "Что ты любишь смотреть по телевизору?",
+        "uk": "Що ти любиш дивитися по телевізору?",
+        "en": "What do you like watching on TV?",
+        "pl": "Co lubisz oglądać w telewizji?",
+        "es": "¿Qué te gusta ver en la tele?",
+        "fr": "Qu’est-ce que tu aimes regarder à la télé ?",
+        "tr": "Televizyonda ne izlemeyi seversin?",
+        "ro": "Ce îți place să te uiți la televizor?",
+        "uz": "Televizorda nimani ko‘rishni yoqtirasan?",
+        "hi": "तुम्हें टीवी पर क्या देखना पसंद है?",
+        "ar": "ماذا تحب أن تشاهد على التلفاز؟"
+      },
+      "expect": "The student answers with sich etwas ansehen: Ich sehe mir gern Fußball an. / Ich sehe mir gern Filme an. / Ich sehe nicht fern. If they forget mir or an, give the full form.",
+      "example": "Ich sehe mir gern Fußball an.",
+      "exampleTranslation": {
+        "ru": "Я люблю смотреть футбол.",
+        "uk": "Я люблю дивитися футбол.",
+        "en": "I like watching football.",
+        "pl": "Lubię oglądać piłkę nożną.",
+        "es": "Me gusta ver el fútbol.",
+        "fr": "J’aime regarder le foot.",
+        "tr": "Futbol izlemeyi severim.",
+        "ro": "Îmi place să mă uit la fotbal.",
+        "uz": "Futbol ko‘rishni yoqtiraman.",
+        "hi": "मुझे फ़ुटबॉल देखना पसंद है।",
+        "ar": "أحب مشاهدة كرة القدم."
+      }
+    },
+    {
+      "hedgehog": "Ich gehe morgen ins Kino. Kommst du mit?",
+      "translation": {
+        "ru": "Я завтра иду в кино. Пойдёшь со мной?",
+        "uk": "Я завтра йду в кіно. Підеш зі мною?",
+        "en": "I am going to the cinema tomorrow. Will you come along?",
+        "pl": "Jutro idę do kina. Pójdziesz ze mną?",
+        "es": "Mañana voy al cine. ¿Vienes?",
+        "fr": "Demain, je vais au cinéma. Tu viens ?",
+        "tr": "Yarın sinemaya gidiyorum. Gelir misin?",
+        "ro": "Mâine merg la cinema. Vii și tu?",
+        "uz": "Ertaga kinoga boraman. Birga borasanmi?",
+        "hi": "मैं कल सिनेमा जा रही हूँ। क्या तुम साथ चलोगे?",
+        "ar": "سأذهب غدًا إلى السينما. هل تأتي معي؟"
+      },
+      "expect": "The student accepts or declines, maybe with schade, dass or weil: Ja, gern! / Schade, dass ich morgen keine Zeit habe. / Ich kann nicht, weil ich arbeiten muss.",
+      "example": "Schade, dass ich morgen keine Zeit habe.",
+      "exampleTranslation": {
+        "ru": "Жаль, что у меня завтра нет времени.",
+        "uk": "Шкода, що в мене завтра немає часу.",
+        "en": "Too bad I have no time tomorrow.",
+        "pl": "Szkoda, że jutro nie mam czasu.",
+        "es": "Qué pena que mañana no tenga tiempo.",
+        "fr": "Dommage que je n’aie pas le temps demain.",
+        "tr": "Ne yazık ki yarın vaktim yok.",
+        "ro": "Păcat că mâine nu am timp.",
+        "uz": "Afsuski ertaga vaqtim yo‘q.",
+        "hi": "अफ़सोस कि कल मेरे पास समय नहीं है।",
+        "ar": "للأسف ليس عندي وقت غدًا."
+      }
+    },
+    {
+      "hedgehog": "Weißt du was? Ich glaube, dass du schon sehr gut Deutsch sprichst!",
+      "translation": {
+        "ru": "Знаешь что? Я думаю, что ты уже очень хорошо говоришь по-немецки!",
+        "uk": "Знаєш що? Я думаю, що ти вже дуже добре говориш німецькою!",
+        "en": "You know what? I think you already speak German very well!",
+        "pl": "Wiesz co? Myślę, że już bardzo dobrze mówisz po niemiecku!",
+        "es": "¿Sabes qué? ¡Creo que ya hablas muy bien alemán!",
+        "fr": "Tu sais quoi ? Je trouve que tu parles déjà très bien allemand !",
+        "tr": "Biliyor musun? Bence artık çok iyi Almanca konuşuyorsun!",
+        "ro": "Știi ceva? Cred că deja vorbești foarte bine germana!",
+        "uz": "Bilasanmi? Menimcha, sen allaqachon nemischa juda yaxshi gapirasan!",
+        "hi": "पता है? मुझे लगता है कि तुम अब बहुत अच्छी जर्मन बोलते हो!",
+        "ar": "أتعرف؟ أظن أنك تتكلم الألمانية جيدًا جدًا!"
+      },
+      "expect": "The student reacts with sich freuen and dass: Danke! Ich freue mich, dass du das sagst. / Danke, das ist nett!",
+      "example": "Danke! Ich freue mich, dass du das sagst.",
+      "exampleTranslation": {
+        "ru": "Спасибо! Мне приятно, что ты так говоришь.",
+        "uk": "Дякую! Мені приємно, що ти так кажеш.",
+        "en": "Thanks! I am glad you say that.",
+        "pl": "Dzięki! Cieszę się, że tak mówisz.",
+        "es": "¡Gracias! Me alegra que lo digas.",
+        "fr": "Merci ! Ça me fait plaisir que tu dises ça.",
+        "tr": "Teşekkürler! Bunu söylemene sevindim.",
+        "ro": "Mulțumesc! Mă bucur că spui asta.",
+        "uz": "Rahmat! Shunday deganingdan xursandman.",
+        "hi": "धन्यवाद! मुझे ख़ुशी है कि तुम ऐसा कहती हो।",
+        "ar": "شكرًا! يسعدني أنك تقول ذلك."
+      }
+    },
+    {
+      "hedgehog": "Gern! Bis bald, tschüss!",
+      "translation": {
+        "ru": "Не за что! До скорого, пока!",
+        "uk": "Нема за що! До зустрічі, бувай!",
+        "en": "You are welcome! See you soon, bye!",
+        "pl": "Nie ma za co! Do zobaczenia, cześć!",
+        "es": "¡De nada! Hasta pronto, ¡adiós!",
+        "fr": "De rien ! À bientôt, salut !",
+        "tr": "Rica ederim! Görüşürüz, hoşça kal!",
+        "ro": "Cu plăcere! Pe curând, pa!",
+        "uz": "Arzimaydi! Ko‘rishguncha, xayr!",
+        "hi": "कोई बात नहीं! जल्द मिलेंगे, अलविदा!",
+        "ar": "عفوًا! أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

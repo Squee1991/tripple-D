@@ -37,7 +37,8 @@
       </svg>
       <h2 class="intro__land">{{ region ? t(region.name) : '' }}</h2>
       <p class="intro__text">{{ t('hedgehogDialogue.intro') }}</p>
-      <button type="button" class="dialogue__primary" :disabled="!script" @click="startDialogue">
+      <p v-if="isLimitReached" class="dialogue__error">{{ t('hedgehogDialogue.dailyLimit') }}</p>
+      <button type="button" class="dialogue__primary" :disabled="!script || isLimitReached" @click="startDialogue">
         {{ t('hedgehogDialogue.start') }}
       </button>
     </div>
@@ -54,7 +55,8 @@
         {{ t('hedgehogDialogue.finishScore', { correct: correctCount, total: script.lines.length }) }}
       </p>
       <button type="button" class="dialogue__primary" @click="backToLand">{{ t('hedgehogDialogue.backToLand') }}</button>
-      <button type="button" class="dialogue__secondary" @click="startDialogue">{{ t('hedgehogDialogue.again') }}</button>
+      <p v-if="isLimitReached" class="dialogue__error">{{ t('hedgehogDialogue.dailyLimit') }}</p>
+      <button v-else type="button" class="dialogue__secondary" @click="startDialogue">{{ t('hedgehogDialogue.again') }}</button>
     </div>
 
     <template v-else>
@@ -98,6 +100,12 @@
             </template>
           </div>
 
+          <div v-if="isPartnerTyping" key="partner-typing" class="message message--partner">
+            <div class="bubble bubble--partner bubble--typing" aria-hidden="true">
+              <span v-for="dot in 3" :key="dot" class="typing__dot typing__dot--partner"/>
+            </div>
+          </div>
+
           <div v-if="phase === 'thinking'" key="thinking" class="message message--me">
             <div class="bubble bubble--me bubble--typing" aria-hidden="true">
               <span v-for="dot in 3" :key="dot" class="typing__dot"/>
@@ -107,6 +115,7 @@
       </div>
 
       <div v-if="isHintOpen && currentLine" class="hint">
+        <span v-if="!repeatTarget" class="hint__label">{{ t('hedgehogDialogue.hintExample') }}</span>
         <span class="hint__de">{{ repeatTarget || currentLine.example }}</span>
         <span v-if="!repeatTarget" class="hint__tr">{{ currentLine.exampleTranslation[language] }}</span>
       </div>
@@ -130,7 +139,7 @@
         <button
             type="button"
             class="controls__mic"
-            :class="{ 'controls__mic--recording': recorder.isRecording.value }"
+            :class="{ 'controls__mic--recording': recognition.isListening.value }"
             :disabled="phase !== 'user'"
             :aria-label="t('hedgehogDialogue.tapToTalk')"
             @click="talk"
@@ -147,10 +156,13 @@
 import { ref, computed, nextTick, onMounted, onBeforeUnmount } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { getFunctions, httpsCallable } from 'firebase/functions'
-import { useSpeechRecorder } from '~/composables/useSpeechRecorder.js'
+import { useSpeechRecognition } from '~/composables/useSpeechRecognition.js'
 import { useHedgehogVoice } from '~/composables/useHedgehogVoice.js'
 import { useDialogueStore } from '~/store/dialogueStore.js'
+import { userAuthStore } from '~/store/authStore.js'
 import { regions } from '~/utils/regions.js'
+import { compareSpokenPhrase } from '~/utils/speechMatch.js'
+import { DIALOGUE_REACTIONS } from '~/utils/dialogueReactions.js'
 import { vibrateTap, vibrateError } from '~/utils/haptics.js'
 import Microphone from '~/assets/images/microphone.svg'
 
@@ -160,7 +172,8 @@ const { t, locale } = useI18n()
 const route = useRoute()
 const router = useRouter()
 const dialogueStore = useDialogueStore()
-const recorder = useSpeechRecorder()
+const authStore = userAuthStore()
+const recognition = useSpeechRecognition()
 const voice = useHedgehogVoice()
 
 const script = ref(null)
@@ -174,11 +187,14 @@ const correctCount = ref(0)
 const answeredLines = ref([])
 const isHintOpen = ref(false)
 const errorText = ref('')
+const isLimitReached = ref(false)
+const isPartnerTyping = ref(false)
+const recentReactions = ref([])
 let messageId = 0
 
 const MAX_ATTEMPTS = 3
 const LOOK_AHEAD = 2
-const MIN_RECORDING_MS = 800
+const OPENING_REACTION_WORDS = 3
 
 const regionId = computed(() => String(route.query.region || ''))
 const region = computed(() => Object.values(regions).flat().find(item => item.id === regionId.value))
@@ -201,7 +217,7 @@ const stars = computed(() => {
 })
 
 const statusText = computed(() => {
-  if (recorder.isRecording.value) return t('hedgehogDialogue.listening')
+  if (recognition.isListening.value) return t('hedgehogDialogue.listening')
   if (phase.value === 'thinking') return t('hedgehogDialogue.thinking')
   if (voice.isSpeaking.value) return t('hedgehogDialogue.speaking')
   if (phase.value === 'user') return t('hedgehogDialogue.tapToTalk')
@@ -219,38 +235,52 @@ const addMessage = (message) => {
   scrollDown()
 }
 
-const partnerSays = async ({ say = '', sayTranslation = '', withQuestion = true } = {}) => {
+const partnerSays = async ({ reactions = [], withQuestion = true } = {}) => {
   phase.value = 'partner'
   isHintOpen.value = false
   const line = currentLine.value
-  const text = [say, withQuestion ? line.hedgehog : ''].filter(Boolean).join(' ')
-  const translation = [sayTranslation, withQuestion ? line.translation[language.value] : ''].filter(Boolean).join(' ')
-  addMessage({ from: 'partner', text, translation })
-  await voice.speak(text)
+  const spokenReactions = reactions.map(key => DIALOGUE_REACTIONS[key]).filter(Boolean)
+  const speech = [...spokenReactions.map(reaction => reaction.german), withQuestion ? line.hedgehog : ''].filter(Boolean)
+  const translation = [
+    ...spokenReactions.map(reaction => reaction.translation[language.value]),
+    withQuestion ? line.translation[language.value] : ''
+  ].filter(Boolean).join(' ')
+  isPartnerTyping.value = true
+  scrollDown()
+  await voice.speak(speech, () => {
+    isPartnerTyping.value = false
+    addMessage({ from: 'partner', text: speech.join(' '), translation, speech })
+  })
   phase.value = 'user'
 }
 
 const replay = () => {
   if (phase.value !== 'user' || voice.isSpeaking.value) return
   const last = messages.value.find(message => message.id === lastPartnerId.value)
-  if (last) voice.speak(last.text)
+  if (last) voice.speak(last.speech)
 }
 
 const startDialogue = async () => {
+  if (!dialogueStore.hasDialoguesLeft()) {
+    isLimitReached.value = true
+    return
+  }
   vibrateTap()
-  await voice.ensureContext()
+  dialogueStore.countDialogue()
   messages.value = []
   lineIndex.value = 0
   attempts.value = 0
   repeatTarget.value = ''
   correctCount.value = 0
   answeredLines.value = []
+  recentReactions.value = []
   errorText.value = ''
   await partnerSays()
 }
 
 const finishDialogue = async () => {
   phase.value = 'finished'
+  isLimitReached.value = !dialogueStore.hasDialoguesLeft()
   correctCount.value = Math.min(correctCount.value, script.value.lines.length)
   await dialogueStore.saveResult(regionId.value, correctCount.value, script.value.lines.length)
 }
@@ -259,28 +289,37 @@ const openLinesAhead = () => [...script.value.lines.keys()]
   .filter(index => index > lineIndex.value && !answeredLines.value.includes(index))
   .slice(0, LOOK_AHEAD)
 
-const checkAnswer = async (recording) => {
+const checkAnswer = async (transcripts) => {
   const hedgehogDialogue = httpsCallable(getFunctions(undefined, 'us-central1'), 'hedgehogDialogue')
   const nextLines = openLinesAhead().map(index => ({
     question: script.value.lines[index].hedgehog,
     expect: script.value.lines[index].expect
   }))
   const response = await hedgehogDialogue({
-    audioBase64: recording.audioBase64,
-    mimeType: recording.mimeType,
+    transcripts,
     question: currentLine.value.hedgehog,
     expect: currentLine.value.expect,
     nextLines,
-    repeatTarget: repeatTarget.value,
     level: script.value.level,
     context: script.value.context,
+    recentReactions: recentReactions.value,
     userLocale: language.value
   })
   if (response.data?.error) throw new Error(response.data.error)
   return response.data
 }
 
-const moveOn = async (result) => {
+const checkRepeat = (transcripts) => {
+  const comparison = compareSpokenPhrase(repeatTarget.value, transcripts)
+  return {
+    heard: comparison.transcript,
+    correct: comparison.isCorrect,
+    correction: comparison.isCorrect ? '' : repeatTarget.value,
+    feedback: ''
+  }
+}
+
+const moveOn = async (reactions, answers = []) => {
   attempts.value = 0
   repeatTarget.value = ''
   let nextIndex = lineIndex.value + 1
@@ -290,20 +329,56 @@ const moveOn = async (result) => {
     return
   }
   lineIndex.value = nextIndex
-  await partnerSays({ say: result.say, sayTranslation: result.sayTranslation })
+  const line = currentLine.value.hedgehog
+  const openingReactions = startsWithReaction(line) ? [] : reactions
+  const openAnswers = answers.filter(key => !DIALOGUE_REACTIONS[key]?.coveredBy?.test(line))
+  await partnerSays({ reactions: [...openAnswers, ...openingReactions] })
 }
 
-const stayOnLine = async (result) => {
+const startsWithReaction = (text) => {
+  const firstSentence = text.match(/^[^.!?]*[.!?]/)?.[0] || ''
+  return firstSentence.endsWith('!') && firstSentence.split(/\s+/).length <= OPENING_REACTION_WORDS
+}
+
+const stayOnLine = async (reactions, withQuestion) => {
   attempts.value += 1
   vibrateError()
   if (attempts.value >= MAX_ATTEMPTS) {
-    await moveOn({ say: '', sayTranslation: '' })
+    await moveOn([])
     return
   }
-  await partnerSays({ say: result.say, sayTranslation: result.sayTranslation, withQuestion: false })
+  await partnerSays({ reactions, withQuestion })
+}
+
+const handleRepeat = async (result) => {
+  if (result.correct) await moveOn(['richtig'])
+  else await stayOnLine(['nochEinmal'], false)
 }
 
 const handleAnswer = async (result) => {
+  if (result.action === 'next') {
+    const openAhead = openLinesAhead()
+    const ahead = (result.answeredAhead || []).map(offset => openAhead[offset - 1]).filter(index => index !== undefined)
+    answeredLines.value = [...answeredLines.value, ...ahead]
+    if (attempts.value === 0) correctCount.value += 1 + ahead.length
+    if (result.reaction) recentReactions.value = [...recentReactions.value, result.reaction].slice(-3)
+    await moveOn([result.reaction].filter(Boolean), [result.answer].filter(Boolean))
+    return
+  }
+  if (result.action === 'retry') {
+    repeatTarget.value = result.correction
+    await stayOnLine(['fast'], false)
+    return
+  }
+  if (result.action === 'longer') {
+    await stayOnLine(['ganzerSatz'], false)
+    isHintOpen.value = phase.value === 'user'
+    return
+  }
+  await stayOnLine([result.reaction], true)
+}
+
+const showAnswer = (result) => {
   addMessage({
     from: 'me',
     heard: result.heard || '…',
@@ -311,63 +386,47 @@ const handleAnswer = async (result) => {
     feedback: result.feedback,
     correct: result.correct
   })
+}
 
-  if (repeatTarget.value) {
-    if (result.fits) await moveOn(result)
-    else await stayOnLine(result)
-    return
+const listenToStudent = async () => {
+  if (!await recognition.isSupported()) {
+    errorText.value = t('questSpeaking.unavailable')
+    return []
   }
-
-  if (result.action === 'next') {
-    const openAhead = openLinesAhead()
-    const ahead = (result.answeredAhead || []).map(offset => openAhead[offset - 1]).filter(index => index !== undefined)
-    answeredLines.value = [...answeredLines.value, ...ahead]
-    if (attempts.value === 0) correctCount.value += 1 + ahead.length
-    await moveOn(result)
-    return
+  if (!await recognition.askPermission()) {
+    errorText.value = t('questSpeaking.permission')
+    return []
   }
-
-  if (result.action === 'retry' && result.correction) {
-    repeatTarget.value = result.correction
-    attempts.value += 1
-    await partnerSays({ say: result.say, sayTranslation: result.sayTranslation, withQuestion: false })
-    return
-  }
-
-  await stayOnLine(result)
+  const transcripts = await recognition.listen()
+  if (!transcripts.length) errorText.value = t('hedgehogDialogue.tooShort')
+  return transcripts
 }
 
 const talk = async () => {
-  if (recorder.isRecording.value) {
-    recorder.stop()
-    return
-  }
-  if (!recorder.isSupported()) {
-    errorText.value = t('examSession.micUnsupported')
+  if (recognition.isListening.value) {
+    await recognition.stop()
     return
   }
   errorText.value = ''
   isHintOpen.value = false
   vibrateTap()
 
-  let recording = null
-  try {
-    recording = await recorder.start()
-  } catch (error) {
-    console.error(error)
-    errorText.value = t('examSession.micDenied')
-    return
-  }
-  if (!recording) return
-  if (recording.durationMs < MIN_RECORDING_MS || !recording.hasVoice) {
-    errorText.value = t('hedgehogDialogue.tooShort')
+  const transcripts = await listenToStudent()
+  if (!transcripts.length) return
+
+  if (repeatTarget.value) {
+    const result = checkRepeat(transcripts)
+    showAnswer(result)
+    await handleRepeat(result)
     return
   }
 
   phase.value = 'thinking'
   scrollDown()
   try {
-    await handleAnswer(await checkAnswer(recording))
+    const result = await checkAnswer(transcripts)
+    showAnswer(result)
+    await handleAnswer(result)
   } catch (error) {
     console.error(error)
     errorText.value = t('hedgehogDialogue.error')
@@ -381,6 +440,12 @@ const backToLand = () => {
 
 onMounted(async () => {
   if (!dialogueStore.hasDialogue(regionId.value)) return
+  if (!dialogueStore.isDialogueAllowed(regionId.value, authStore.isPremium)) {
+    router.replace(region.value ? `/location/${region.value.pathTo}` : '/')
+    return
+  }
+  await dialogueStore.loadUserProgress()
+  isLimitReached.value = !dialogueStore.hasDialoguesLeft()
   try {
     const response = await fetch(`/dialogues/${regionId.value}.json`)
     script.value = await response.json()
@@ -390,7 +455,7 @@ onMounted(async () => {
 })
 
 onBeforeUnmount(() => {
-  recorder.cancel()
+  recognition.stop()
   voice.stop()
 })
 </script>
@@ -663,6 +728,10 @@ onBeforeUnmount(() => {
   animation: typing 1s ease-in-out infinite;
 }
 
+.typing__dot--partner {
+  background: #6c5ce7;
+}
+
 .typing__dot:nth-child(2) {
   animation-delay: 0.15s;
 }
@@ -730,6 +799,12 @@ onBeforeUnmount(() => {
   background: #fff8e1;
   border: 2px dashed #ffc800;
   color: #6b3a17;
+}
+
+.hint__label {
+  font-size: 11px;
+  font-weight: 800;
+  opacity: 0.6;
 }
 
 .hint__de {
@@ -817,9 +892,8 @@ onBeforeUnmount(() => {
 }
 
 .controls__mic-icon {
-  width: 26px;
-  height: 26px;
-  filter: brightness(0) invert(1);
+  width: 40px;
+  height: 40px;
 }
 
 .controls__status {

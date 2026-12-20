@@ -1,0 +1,379 @@
+{
+  "region": "time-road",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about time expressions: vor, seit, für, in, nach, ab, bis and the order of actions. You are Mia, a friendly German woman. You talk with the student about how long they have lived in their flat, moving, old friends, when they started German, their evening, their next holiday, shop hours and plans for next year; react to their answers and share a little about yourself. Go through what the land taught: vor + dative for the past (vor zwei Jahren); seit + dative for something that still goes on (seit drei Jahren, seit Mai); für + accusative for a planned time (für zwei Wochen); in + dative for the future (in einer Stunde, in zwei Wochen); vor dem / nach dem (vor dem Schlafen, nach der Arbeit); von ... bis; zuerst, danach. The student also knows all of A1 and the earlier A2 lands. If the student mixes up vor, seit and in, gently give the right word. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wie lange wohnst du schon in dieser Wohnung?",
+      "translation": {
+        "ru": "Привет! Как давно ты живёшь в этой квартире?",
+        "uk": "Привіт! Як давно ти живеш у цій квартирі?",
+        "en": "Hi! How long have you lived in this flat?",
+        "pl": "Cześć! Jak długo mieszkasz już w swoim mieszkaniu?",
+        "es": "¡Hola! ¿Cuánto tiempo llevas viviendo en tu piso?",
+        "fr": "Salut ! Depuis combien de temps tu habites dans ton appartement ?",
+        "tr": "Merhaba! Ne zamandır evinde oturuyorsun?",
+        "ro": "Salut! De cât timp locuiești în apartamentul tău?",
+        "uz": "Salom! Kvartirangda qancha vaqtdan beri yashaysan?",
+        "hi": "नमस्ते! तुम कितने समय से अपने फ़्लैट में रह रहे हो?",
+        "ar": "مرحبًا! منذ متى تسكن في شقتك؟"
+      },
+      "expect": "The student answers with seit and the dative: Seit drei Jahren. / Ich wohne seit einem Jahr hier. / Seit Mai. If they say vor drei Jahren here, correct it to seit drei Jahren.",
+      "example": "Ich wohne seit drei Jahren hier.",
+      "exampleTranslation": {
+        "ru": "Я живу здесь уже три года.",
+        "uk": "Я живу тут уже три роки.",
+        "en": "I have lived here for three years.",
+        "pl": "Mieszkam tu od trzech lat.",
+        "es": "Vivo aquí desde hace tres años.",
+        "fr": "J’habite ici depuis trois ans.",
+        "tr": "Üç yıldır burada oturuyorum.",
+        "ro": "Locuiesc aici de trei ani.",
+        "uz": "Bu yerda uch yildan beri yashayman.",
+        "hi": "मैं यहाँ तीन साल से रह रहा हूँ।",
+        "ar": "أسكن هنا منذ ثلاث سنوات."
+      }
+    },
+    {
+      "hedgehog": "Ich bin vor zwei Monaten umgezogen. Bist du schon einmal umgezogen?",
+      "translation": {
+        "ru": "Я переехала два месяца назад. А ты когда-нибудь переезжал?",
+        "uk": "Я переїхала два місяці тому. А ти колись переїжджав?",
+        "en": "I moved two months ago. Have you ever moved?",
+        "pl": "Przeprowadziłam się dwa miesiące temu. A ty kiedyś się przeprowadzałeś?",
+        "es": "Me mudé hace dos meses. ¿Te has mudado alguna vez?",
+        "fr": "J’ai déménagé il y a deux mois. Tu as déjà déménagé ?",
+        "tr": "İki ay önce taşındım. Sen hiç taşındın mı?",
+        "ro": "M-am mutat acum două luni. Tu te-ai mutat vreodată?",
+        "uz": "Men ikki oy oldin ko‘chib o‘tdim. Sen hech ko‘chganmisan?",
+        "hi": "मैं दो महीने पहले घर बदलकर आई हूँ। क्या तुमने कभी घर बदला है?",
+        "ar": "انتقلت قبل شهرين. هل انتقلت من بيتك من قبل؟"
+      },
+      "expect": "The student answers with vor and the dative: Ja, vor einem Jahr. / Ja, ich bin vor fünf Jahren nach Berlin umgezogen. / Nein, noch nie.",
+      "example": "Ja, ich bin vor einem Jahr umgezogen.",
+      "exampleTranslation": {
+        "ru": "Да, я переехал год назад.",
+        "uk": "Так, я переїхав рік тому.",
+        "en": "Yes, I moved a year ago.",
+        "pl": "Tak, przeprowadziłem się rok temu.",
+        "es": "Sí, me mudé hace un año.",
+        "fr": "Oui, j’ai déménagé il y a un an.",
+        "tr": "Evet, bir yıl önce taşındım.",
+        "ro": "Da, m-am mutat acum un an.",
+        "uz": "Ha, bir yil oldin ko‘chib o‘tdim.",
+        "hi": "हाँ, मैंने एक साल पहले घर बदला।",
+        "ar": "نعم، انتقلت قبل سنة."
+      }
+    },
+    {
+      "hedgehog": "Hast du einen guten Freund oder eine gute Freundin? Seit wann kennt ihr euch?",
+      "translation": {
+        "ru": "У тебя есть хороший друг или хорошая подруга? Как давно вы знакомы?",
+        "uk": "У тебе є добрий друг чи добра подруга? Як давно ви знайомі?",
+        "en": "Do you have a good friend? How long have you known each other?",
+        "pl": "Masz dobrego przyjaciela albo dobrą przyjaciółkę? Od kiedy się znacie?",
+        "es": "¿Tienes un buen amigo o una buena amiga? ¿Desde cuándo os conocéis?",
+        "fr": "Tu as un bon ami ou une bonne amie ? Vous vous connaissez depuis quand ?",
+        "tr": "İyi bir arkadaşın var mı? Ne zamandan beri tanışıyorsunuz?",
+        "ro": "Ai un prieten bun sau o prietenă bună? De când vă cunoașteți?",
+        "uz": "Yaxshi do‘sting bormi? Qachondan beri tanishsizlar?",
+        "hi": "क्या तुम्हारा कोई अच्छा दोस्त या अच्छी सहेली है? तुम एक-दूसरे को कब से जानते हो?",
+        "ar": "هل عندك صديق جيد أو صديقة جيدة؟ منذ متى تعرفان بعضكما؟"
+      },
+      "expect": "The student answers with seit: Ja, wir kennen uns seit zehn Jahren. / Seit der Schule. / Nein, meine Freunde sind neu.",
+      "example": "Ja, wir kennen uns seit zehn Jahren.",
+      "exampleTranslation": {
+        "ru": "Да, мы знакомы уже десять лет.",
+        "uk": "Так, ми знайомі вже десять років.",
+        "en": "Yes, we have known each other for ten years.",
+        "pl": "Tak, znamy się od dziesięciu lat.",
+        "es": "Sí, nos conocemos desde hace diez años.",
+        "fr": "Oui, on se connaît depuis dix ans.",
+        "tr": "Evet, on yıldır tanışıyoruz.",
+        "ro": "Da, ne cunoaștem de zece ani.",
+        "uz": "Ha, o‘n yildan beri tanishmiz.",
+        "hi": "हाँ, हम दस साल से एक-दूसरे को जानते हैं।",
+        "ar": "نعم، نعرف بعضنا منذ عشر سنوات."
+      }
+    },
+    {
+      "hedgehog": "Und wann hast du mit Deutsch angefangen?",
+      "translation": {
+        "ru": "А когда ты начал учить немецкий?",
+        "uk": "А коли ти почав вивчати німецьку?",
+        "en": "And when did you start German?",
+        "pl": "A kiedy zacząłeś uczyć się niemieckiego?",
+        "es": "¿Y cuándo empezaste con el alemán?",
+        "fr": "Et quand est-ce que tu as commencé l’allemand ?",
+        "tr": "Peki Almancaya ne zaman başladın?",
+        "ro": "Și când ai început germana?",
+        "uz": "Nemis tilini qachon boshlagansan?",
+        "hi": "और तुमने जर्मन कब शुरू की?",
+        "ar": "ومتى بدأت تعلم الألمانية؟"
+      },
+      "expect": "The student answers with vor and the dative, because it is a point in the past: Vor einem Jahr. / Ich habe vor drei Monaten angefangen. / Im Mai. If they say seit einem Jahr angefangen, correct it to vor einem Jahr.",
+      "example": "Ich habe vor drei Monaten angefangen.",
+      "exampleTranslation": {
+        "ru": "Я начал три месяца назад.",
+        "uk": "Я почав три місяці тому.",
+        "en": "I started three months ago.",
+        "pl": "Zacząłem trzy miesiące temu.",
+        "es": "Empecé hace tres meses.",
+        "fr": "J’ai commencé il y a trois mois.",
+        "tr": "Üç ay önce başladım.",
+        "ro": "Am început acum trei luni.",
+        "uz": "Uch oy oldin boshladim.",
+        "hi": "मैंने तीन महीने पहले शुरू की।",
+        "ar": "بدأت قبل ثلاثة أشهر."
+      }
+    },
+    {
+      "hedgehog": "Was machst du zuerst, wenn du am Abend nach Hause kommst?",
+      "translation": {
+        "ru": "Что ты делаешь сначала, когда вечером приходишь домой?",
+        "uk": "Що ти робиш спочатку, коли ввечері приходиш додому?",
+        "en": "What do you do first when you get home in the evening?",
+        "pl": "Co robisz najpierw, kiedy wieczorem wracasz do domu?",
+        "es": "¿Qué haces primero cuando llegas a casa por la noche?",
+        "fr": "Qu’est-ce que tu fais d’abord quand tu rentres le soir ?",
+        "tr": "Akşam eve geldiğinde ilk ne yaparsın?",
+        "ro": "Ce faci mai întâi când ajungi seara acasă?",
+        "uz": "Kechqurun uyga kelganingda avval nima qilasan?",
+        "hi": "शाम को घर आने पर तुम सबसे पहले क्या करते हो?",
+        "ar": "ماذا تفعل أولًا عندما تعود إلى البيت في المساء؟"
+      },
+      "expect": "The student answers with zuerst, dann or danach and the verb second: Zuerst trinke ich Tee, danach koche ich. / Zuerst dusche ich, dann esse ich. If they say zuerst ich trinke, correct the word order.",
+      "example": "Zuerst trinke ich Tee, danach koche ich.",
+      "exampleTranslation": {
+        "ru": "Сначала я пью чай, потом готовлю.",
+        "uk": "Спочатку я п’ю чай, потім готую.",
+        "en": "First I drink tea, then I cook.",
+        "pl": "Najpierw piję herbatę, potem gotuję.",
+        "es": "Primero tomo un té y después cocino.",
+        "fr": "D’abord je bois un thé, ensuite je cuisine.",
+        "tr": "Önce çay içerim, sonra yemek yaparım.",
+        "ro": "Mai întâi beau un ceai, apoi gătesc.",
+        "uz": "Avval choy ichaman, keyin ovqat pishiraman.",
+        "hi": "पहले मैं चाय पीता हूँ, फिर खाना बनाता हूँ।",
+        "ar": "أولًا أشرب الشاي، بعد ذلك أطبخ."
+      }
+    },
+    {
+      "hedgehog": "Und was machst du vor dem Schlafen?",
+      "translation": {
+        "ru": "А что ты делаешь перед сном?",
+        "uk": "А що ти робиш перед сном?",
+        "en": "And what do you do before going to sleep?",
+        "pl": "A co robisz przed snem?",
+        "es": "¿Y qué haces antes de dormir?",
+        "fr": "Et qu’est-ce que tu fais avant de dormir ?",
+        "tr": "Peki uyumadan önce ne yaparsın?",
+        "ro": "Și ce faci înainte de culcare?",
+        "uz": "Uxlashdan oldin nima qilasan?",
+        "hi": "और सोने से पहले तुम क्या करते हो?",
+        "ar": "وماذا تفعل قبل النوم؟"
+      },
+      "expect": "The student answers with vor dem Schlafen and the verb second: Vor dem Schlafen lese ich. / Ich sehe fern. / Vor dem Schlafen höre ich Musik.",
+      "example": "Vor dem Schlafen lese ich ein Buch.",
+      "exampleTranslation": {
+        "ru": "Перед сном я читаю книгу.",
+        "uk": "Перед сном я читаю книжку.",
+        "en": "Before sleeping I read a book.",
+        "pl": "Przed snem czytam książkę.",
+        "es": "Antes de dormir leo un libro.",
+        "fr": "Avant de dormir, je lis un livre.",
+        "tr": "Uyumadan önce kitap okurum.",
+        "ro": "Înainte de culcare citesc o carte.",
+        "uz": "Uxlashdan oldin kitob o‘qiyman.",
+        "hi": "सोने से पहले मैं किताब पढ़ता हूँ।",
+        "ar": "قبل النوم أقرأ كتابًا."
+      }
+    },
+    {
+      "hedgehog": "Wann beginnt dein Urlaub? In einer Woche? In einem Monat?",
+      "translation": {
+        "ru": "Когда начинается твой отпуск? Через неделю? Через месяц?",
+        "uk": "Коли починається твоя відпустка? За тиждень? За місяць?",
+        "en": "When does your holiday start? In a week? In a month?",
+        "pl": "Kiedy zaczyna się twój następny urlop? Za tydzień? Za miesiąc?",
+        "es": "¿Cuándo empiezan tus próximas vacaciones? ¿Dentro de una semana? ¿Dentro de un mes?",
+        "fr": "Quand commencent tes prochaines vacances ? Dans une semaine ? Dans un mois ?",
+        "tr": "Bir sonraki tatilin ne zaman başlıyor? Bir hafta sonra mı? Bir ay sonra mı?",
+        "ro": "Când începe următorul tău concediu? Peste o săptămână? Peste o lună?",
+        "uz": "Keyingi ta’tiling qachon boshlanadi? Bir haftadanmi? Bir oydanmi?",
+        "hi": "तुम्हारी अगली छुट्टी कब शुरू होगी? एक हफ़्ते में? एक महीने में?",
+        "ar": "متى تبدأ إجازتك القادمة؟ بعد أسبوع؟ بعد شهر؟"
+      },
+      "expect": "The student answers with in and the dative: In zwei Wochen. / In einem Monat. / Ich weiß es noch nicht. If they say vor zwei Wochen for the future, correct it to in zwei Wochen.",
+      "example": "Mein Urlaub beginnt in zwei Wochen.",
+      "exampleTranslation": {
+        "ru": "Мой отпуск начинается через две недели.",
+        "uk": "Моя відпустка починається за два тижні.",
+        "en": "My holiday starts in two weeks.",
+        "pl": "Mój urlop zaczyna się za dwa tygodnie.",
+        "es": "Mis vacaciones empiezan dentro de dos semanas.",
+        "fr": "Mes vacances commencent dans deux semaines.",
+        "tr": "Tatilim iki hafta sonra başlıyor.",
+        "ro": "Concediul meu începe peste două săptămâni.",
+        "uz": "Ta’tilim ikki haftadan keyin boshlanadi.",
+        "hi": "मेरी छुट्टी दो हफ़्ते में शुरू होगी।",
+        "ar": "تبدأ إجازتي بعد أسبوعين."
+      }
+    },
+    {
+      "hedgehog": "Fährst du im Urlaub weg? Für wie lange?",
+      "translation": {
+        "ru": "Ты уезжаешь куда-нибудь в отпуск? Надолго?",
+        "uk": "Ти їдеш кудись у відпустку? Надовго?",
+        "en": "Are you going away on holiday? For how long?",
+        "pl": "Wyjeżdżasz gdzieś na urlop? Na jak długo?",
+        "es": "¿Te vas a algún sitio en vacaciones? ¿Por cuánto tiempo?",
+        "fr": "Tu pars en vacances ? Pour combien de temps ?",
+        "tr": "Tatilde bir yere gidiyor musun? Ne kadar süreliğine?",
+        "ro": "Pleci undeva în concediu? Pentru cât timp?",
+        "uz": "Ta’tilda biror joyga ketasanmi? Qancha muddatga?",
+        "hi": "क्या तुम छुट्टी में कहीं जा रहे हो? कितने समय के लिए?",
+        "ar": "هل تسافر في الإجازة؟ لكم من الوقت؟"
+      },
+      "expect": "The student answers with für and the accusative: Ja, für zwei Wochen nach Italien. / Für eine Woche zu meinen Eltern. / Nein, ich bleibe zu Hause.",
+      "example": "Ja, ich fahre für zwei Wochen nach Italien.",
+      "exampleTranslation": {
+        "ru": "Да, я еду в Италию на две недели.",
+        "uk": "Так, я їду до Італії на два тижні.",
+        "en": "Yes, I am going to Italy for two weeks.",
+        "pl": "Tak, jadę do Włoch na dwa tygodnie.",
+        "es": "Sí, me voy a Italia dos semanas.",
+        "fr": "Oui, je pars deux semaines en Italie.",
+        "tr": "Evet, iki haftalığına İtalya’ya gidiyorum.",
+        "ro": "Da, plec în Italia pentru două săptămâni.",
+        "uz": "Ha, ikki haftaga Italiyaga ketaman.",
+        "hi": "हाँ, मैं दो हफ़्ते के लिए इटली जा रहा हूँ।",
+        "ar": "نعم، سأسافر إلى إيطاليا لمدة أسبوعين."
+      }
+    },
+    {
+      "hedgehog": "Mein Supermarkt ist bis zehn Uhr am Abend offen. Und bei dir? Von wann bis wann?",
+      "translation": {
+        "ru": "Мой супермаркет открыт до десяти вечера. А у тебя? С какого до какого времени?",
+        "uk": "Мій супермаркет відкритий до десятої вечора. А в тебе? З котрої до котрої?",
+        "en": "My supermarket is open until ten in the evening. And yours? From when to when?",
+        "pl": "Mój supermarket jest otwarty do dziesiątej wieczorem. A twój? Od której do której?",
+        "es": "Mi supermercado abre hasta las diez de la noche. ¿Y el tuyo? ¿De qué hora a qué hora?",
+        "fr": "Mon supermarché est ouvert jusqu’à dix heures du soir. Et le tien ? De quelle heure à quelle heure ?",
+        "tr": "Benim süpermarketim akşam ona kadar açık. Seninki? Saat kaçtan kaça kadar?",
+        "ro": "Supermarketul meu e deschis până la zece seara. Și al tău? De la ce oră până la ce oră?",
+        "uz": "Mening supermarketim kechki o‘ngacha ochiq. Seniki-chi? Soat nechadan nechagacha?",
+        "hi": "मेरा सुपरमार्केट रात दस बजे तक खुला रहता है। और तुम्हारा? कब से कब तक?",
+        "ar": "السوبرماركت عندي مفتوح حتى العاشرة مساءً. وعندك؟ من متى إلى متى؟"
+      },
+      "expect": "The student answers with von ... bis or bis: Von acht bis zwanzig Uhr. / Bis acht Uhr am Abend. / Ich weiß es nicht genau.",
+      "example": "Mein Supermarkt ist von acht bis zwanzig Uhr offen.",
+      "exampleTranslation": {
+        "ru": "Мой супермаркет открыт с восьми до двадцати часов.",
+        "uk": "Мій супермаркет відкритий з восьмої до двадцятої.",
+        "en": "My supermarket is open from eight to eight.",
+        "pl": "Mój supermarket jest otwarty od ósmej do dwudziestej.",
+        "es": "Mi supermercado abre de ocho a ocho.",
+        "fr": "Mon supermarché est ouvert de huit heures à vingt heures.",
+        "tr": "Süpermarketim sekizden yirmiye kadar açık.",
+        "ro": "Supermarketul meu e deschis de la opt la douăzeci.",
+        "uz": "Supermarketim sakkizdan yigirmagacha ochiq.",
+        "hi": "मेरा सुपरमार्केट आठ से बीस बजे तक खुला है।",
+        "ar": "السوبرماركت عندي مفتوح من الثامنة إلى العشرين."
+      }
+    },
+    {
+      "hedgehog": "Und was möchtest du in einem Jahr machen?",
+      "translation": {
+        "ru": "А что ты хочешь делать через год?",
+        "uk": "А що ти хочеш робити через рік?",
+        "en": "And what would you like to do in a year?",
+        "pl": "A co chciałbyś robić za rok?",
+        "es": "¿Y qué te gustaría hacer dentro de un año?",
+        "fr": "Et qu’est-ce que tu aimerais faire dans un an ?",
+        "tr": "Peki bir yıl sonra ne yapmak istersin?",
+        "ro": "Și ce ai vrea să faci peste un an?",
+        "uz": "Bir yildan keyin nima qilmoqchisan?",
+        "hi": "और तुम एक साल बाद क्या करना चाहोगे?",
+        "ar": "وماذا تريد أن تفعل بعد سنة؟"
+      },
+      "expect": "The student answers with in einem Jahr and the verb second: In einem Jahr möchte ich gut Deutsch sprechen. / In einem Jahr möchte ich in Deutschland arbeiten.",
+      "example": "In einem Jahr möchte ich gut Deutsch sprechen.",
+      "exampleTranslation": {
+        "ru": "Через год я хочу хорошо говорить по-немецки.",
+        "uk": "Через рік я хочу добре говорити німецькою.",
+        "en": "In a year I would like to speak German well.",
+        "pl": "Za rok chciałbym dobrze mówić po niemiecku.",
+        "es": "Dentro de un año quiero hablar bien alemán.",
+        "fr": "Dans un an, j’aimerais bien parler allemand.",
+        "tr": "Bir yıl sonra iyi Almanca konuşmak istiyorum.",
+        "ro": "Peste un an vreau să vorbesc bine germana.",
+        "uz": "Bir yildan keyin nemischa yaxshi gapirmoqchiman.",
+        "hi": "एक साल बाद मैं अच्छी जर्मन बोलना चाहता हूँ।",
+        "ar": "بعد سنة أريد أن أتكلم الألمانية جيدًا."
+      }
+    },
+    {
+      "hedgehog": "Toll! Ich muss jetzt gehen. Ich rufe dich später an, ja?",
+      "translation": {
+        "ru": "Здорово! Мне пора идти. Я позвоню тебе позже, хорошо?",
+        "uk": "Чудово! Мені треба йти. Я подзвоню тобі пізніше, добре?",
+        "en": "Great! I have to go now. I will call you later, okay?",
+        "pl": "Super! Muszę już iść. Zadzwonię do ciebie później, dobrze?",
+        "es": "¡Genial! Tengo que irme. Te llamo más tarde, ¿vale?",
+        "fr": "Super ! Je dois y aller. Je t’appelle plus tard, d’accord ?",
+        "tr": "Harika! Gitmem lazım. Seni sonra ararım, tamam mı?",
+        "ro": "Super! Trebuie să plec. Te sun mai târziu, bine?",
+        "uz": "Zo‘r! Ketishim kerak. Senga keyinroq qo‘ng‘iroq qilaman, xo‘pmi?",
+        "hi": "बढ़िया! मुझे अब जाना है। मैं तुम्हें बाद में फ़ोन करूँगी, ठीक है?",
+        "ar": "رائع! يجب أن أذهب الآن. سأتصل بك لاحقًا، حسنًا؟"
+      },
+      "expect": "The student agrees, maybe with a time: Ja, ruf mich nach der Arbeit an. / Ja, aber erst ab acht Uhr. / Gern, bis später!",
+      "example": "Ja, ruf mich nach der Arbeit an!",
+      "exampleTranslation": {
+        "ru": "Да, позвони мне после работы!",
+        "uk": "Так, подзвони мені після роботи!",
+        "en": "Yes, call me after work!",
+        "pl": "Tak, zadzwoń do mnie po pracy!",
+        "es": "¡Sí, llámame después del trabajo!",
+        "fr": "Oui, appelle-moi après le travail !",
+        "tr": "Evet, işten sonra ara beni!",
+        "ro": "Da, sună-mă după serviciu!",
+        "uz": "Ha, ishdan keyin qo‘ng‘iroq qil!",
+        "hi": "हाँ, काम के बाद मुझे फ़ोन करना!",
+        "ar": "نعم، اتصل بي بعد العمل!"
+      }
+    },
+    {
+      "hedgehog": "Gut, bis später! Tschüss!",
+      "translation": {
+        "ru": "Хорошо, до скорого! Пока!",
+        "uk": "Добре, до зустрічі! Бувай!",
+        "en": "Good, talk later! Bye!",
+        "pl": "Dobrze, do później! Cześć!",
+        "es": "¡Bien, hasta luego! ¡Adiós!",
+        "fr": "D’accord, à plus tard ! Salut !",
+        "tr": "Tamam, sonra görüşürüz! Hoşça kal!",
+        "ro": "Bine, pe mai târziu! Pa!",
+        "uz": "Yaxshi, keyinroq gaplashamiz! Xayr!",
+        "hi": "ठीक है, बाद में बात करते हैं! अलविदा!",
+        "ar": "حسنًا، إلى اللقاء لاحقًا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis später!",
+      "example": "Tschüss, bis später!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, talk later!",
+        "pl": "Cześć, do później!",
+        "es": "¡Adiós, hasta luego!",
+        "fr": "Salut, à plus tard !",
+        "tr": "Hoşça kal, sonra görüşürüz!",
+        "ro": "Pa, pe mai târziu!",
+        "uz": "Xayr, keyinroq!",
+        "hi": "अलविदा, बाद में मिलते हैं!",
+        "ar": "مع السلامة، إلى اللقاء لاحقًا!"
+      }
+    }
+  ]
+}

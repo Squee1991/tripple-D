@@ -1,0 +1,379 @@
+{
+  "region": "nobody-village",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about jemand, niemand, etwas, nichts, alles, viel, wenig, man and pronouns like einen, keinen, meiner. You are Mia, a friendly German woman. You talk with the student about their day, their town and Germany, ask to borrow an umbrella, then play a short lost and found scene where you work at the Fundbüro, and after it you are Mia again; react to their answers. Go through what the land taught: jemand and niemand (Hat mich jemand angerufen? Niemand ist zu Hause); etwas and nichts; alles, viel, wenig, alle; man (Was kann man hier machen? Hier darf man nicht rauchen); einer, eine, eins and keiner, keine, keins (Ja, ich habe einen. Nein, ich habe keinen.); meiner, deiner, Ihrer (Das ist meiner). The student also knows all of A1 and the earlier A2 lands. If the student says nicht jemand or ich habe nicht einen, gently give niemand or keinen. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ist bei dir jetzt jemand zu Hause?",
+      "translation": {
+        "ru": "Привет! У тебя сейчас кто-нибудь есть дома?",
+        "uk": "Привіт! У тебе зараз хтось є вдома?",
+        "en": "Hi! Is anyone at home with you right now?",
+        "pl": "Cześć! Jest teraz ktoś u ciebie w domu?",
+        "es": "¡Hola! ¿Hay alguien en casa contigo ahora?",
+        "fr": "Salut ! Il y a quelqu’un chez toi en ce moment ?",
+        "tr": "Merhaba! Şu an evde senden başka biri var mı?",
+        "ro": "Salut! E cineva acasă la tine acum?",
+        "uz": "Salom! Hozir uyingda kimdir bormi?",
+        "hi": "नमस्ते! क्या अभी तुम्हारे घर पर कोई है?",
+        "ar": "مرحبًا! هل يوجد أحد في البيت معك الآن؟"
+      },
+      "expect": "The student answers with jemand or niemand: Nein, niemand. Ich bin allein. / Ja, meine Familie ist zu Hause. / Ich bin nicht zu Hause. If they say nicht jemand, correct it to niemand.",
+      "example": "Nein, niemand. Ich bin allein.",
+      "exampleTranslation": {
+        "ru": "Нет, никого. Я один.",
+        "uk": "Ні, нікого. Я сам.",
+        "en": "No, nobody. I am alone.",
+        "pl": "Nie, nikogo. Jestem sam.",
+        "es": "No, nadie. Estoy solo.",
+        "fr": "Non, personne. Je suis seul.",
+        "tr": "Hayır, kimse yok. Yalnızım.",
+        "ro": "Nu, nimeni. Sunt singur.",
+        "uz": "Yo‘q, hech kim. Yolg‘izman.",
+        "hi": "नहीं, कोई नहीं। मैं अकेला हूँ।",
+        "ar": "لا، لا أحد. أنا وحدي."
+      }
+    },
+    {
+      "hedgehog": "Hast du heute schon etwas gegessen?",
+      "translation": {
+        "ru": "Ты сегодня уже что-нибудь ел?",
+        "uk": "Ти сьогодні вже щось їв?",
+        "en": "Have you eaten anything today?",
+        "pl": "Jadłeś już dziś coś?",
+        "es": "¿Ya has comido algo hoy?",
+        "fr": "Tu as déjà mangé quelque chose aujourd’hui ?",
+        "tr": "Bugün bir şey yedin mi?",
+        "ro": "Ai mâncat deja ceva azi?",
+        "uz": "Bugun biror narsa yedingmi?",
+        "hi": "क्या तुमने आज कुछ खाया है?",
+        "ar": "هل أكلت شيئًا اليوم؟"
+      },
+      "expect": "The student answers with etwas or nichts: Ja, ich habe etwas gegessen. / Nein, noch nichts. / Ja, ein Brot. If they say nicht etwas, correct it to nichts.",
+      "example": "Nein, ich habe noch nichts gegessen.",
+      "exampleTranslation": {
+        "ru": "Нет, я ещё ничего не ел.",
+        "uk": "Ні, я ще нічого не їв.",
+        "en": "No, I have not eaten anything yet.",
+        "pl": "Nie, jeszcze nic nie jadłem.",
+        "es": "No, todavía no he comido nada.",
+        "fr": "Non, je n’ai encore rien mangé.",
+        "tr": "Hayır, henüz hiçbir şey yemedim.",
+        "ro": "Nu, încă n-am mâncat nimic.",
+        "uz": "Yo‘q, hali hech narsa yemadim.",
+        "hi": "नहीं, मैंने अभी तक कुछ नहीं खाया।",
+        "ar": "لا، لم آكل شيئًا بعد."
+      }
+    },
+    {
+      "hedgehog": "Hat dich heute jemand angerufen?",
+      "translation": {
+        "ru": "Тебе сегодня кто-нибудь звонил?",
+        "uk": "Тобі сьогодні хтось телефонував?",
+        "en": "Has anyone called you today?",
+        "pl": "Dzwonił dziś ktoś do ciebie?",
+        "es": "¿Te ha llamado alguien hoy?",
+        "fr": "Quelqu’un t’a appelé aujourd’hui ?",
+        "tr": "Bugün seni biri aradı mı?",
+        "ro": "Te-a sunat cineva azi?",
+        "uz": "Bugun senga kimdir qo‘ng‘iroq qildimi?",
+        "hi": "क्या आज किसी ने तुम्हें फ़ोन किया?",
+        "ar": "هل اتصل بك أحد اليوم؟"
+      },
+      "expect": "The student answers with jemand or niemand: Ja, meine Mutter hat mich angerufen. / Nein, niemand hat mich angerufen.",
+      "example": "Ja, meine Mutter hat mich angerufen.",
+      "exampleTranslation": {
+        "ru": "Да, мне звонила мама.",
+        "uk": "Так, мені телефонувала мама.",
+        "en": "Yes, my mother called me.",
+        "pl": "Tak, dzwoniła do mnie mama.",
+        "es": "Sí, me ha llamado mi madre.",
+        "fr": "Oui, ma mère m’a appelé.",
+        "tr": "Evet, annem aradı.",
+        "ro": "Da, m-a sunat mama.",
+        "uz": "Ha, onam qo‘ng‘iroq qildi.",
+        "hi": "हाँ, मेरी माँ ने मुझे फ़ोन किया।",
+        "ar": "نعم، اتصلت بي أمي."
+      }
+    },
+    {
+      "hedgehog": "Was kann man bei dir in der Stadt machen?",
+      "translation": {
+        "ru": "Что можно делать у тебя в городе?",
+        "uk": "Що можна робити у твоєму місті?",
+        "en": "What can you do in your town?",
+        "pl": "Co można robić w twoim mieście?",
+        "es": "¿Qué se puede hacer en tu ciudad?",
+        "fr": "Qu’est-ce qu’on peut faire dans ta ville ?",
+        "tr": "Senin şehrinde neler yapılabilir?",
+        "ro": "Ce se poate face în orașul tău?",
+        "uz": "Sening shahringda nima qilish mumkin?",
+        "hi": "तुम्हारे शहर में क्या-क्या किया जा सकता है?",
+        "ar": "ماذا يمكن أن يفعل المرء في مدينتك؟"
+      },
+      "expect": "The student answers with man and the infinitive at the end: Man kann ins Museum gehen. / Man kann im Park spazieren gehen. / Man kann nicht viel machen. If they say man können, correct it to man kann.",
+      "example": "Man kann ins Museum gehen und im Park spazieren.",
+      "exampleTranslation": {
+        "ru": "Можно сходить в музей и погулять в парке.",
+        "uk": "Можна піти в музей і погуляти в парку.",
+        "en": "You can go to the museum and walk in the park.",
+        "pl": "Można pójść do muzeum i pospacerować w parku.",
+        "es": "Se puede ir al museo y pasear por el parque.",
+        "fr": "On peut aller au musée et se promener dans le parc.",
+        "tr": "Müzeye gidilebilir ve parkta yürünebilir.",
+        "ro": "Poți merge la muzeu și te poți plimba în parc.",
+        "uz": "Muzeyga borish va parkda sayr qilish mumkin.",
+        "hi": "संग्रहालय जा सकते हैं और पार्क में टहल सकते हैं।",
+        "ar": "يمكن الذهاب إلى المتحف والتمشي في الحديقة."
+      }
+    },
+    {
+      "hedgehog": "Weißt du viel über Deutschland?",
+      "translation": {
+        "ru": "Ты много знаешь о Германии?",
+        "uk": "Ти багато знаєш про Німеччину?",
+        "en": "Do you know a lot about Germany?",
+        "pl": "Dużo wiesz o Niemczech?",
+        "es": "¿Sabes mucho sobre Alemania?",
+        "fr": "Tu sais beaucoup de choses sur l’Allemagne ?",
+        "tr": "Almanya hakkında çok şey biliyor musun?",
+        "ro": "Știi multe despre Germania?",
+        "uz": "Germaniya haqida ko‘p narsa bilasanmi?",
+        "hi": "क्या तुम जर्मनी के बारे में बहुत कुछ जानते हो?",
+        "ar": "هل تعرف الكثير عن ألمانيا؟"
+      },
+      "expect": "The student answers with viel, wenig or nichts: Ich weiß schon viel über Deutschland. / Nein, ich weiß noch wenig. / Ich weiß fast nichts.",
+      "example": "Nein, ich weiß noch wenig über Deutschland.",
+      "exampleTranslation": {
+        "ru": "Нет, я ещё мало знаю о Германии.",
+        "uk": "Ні, я ще мало знаю про Німеччину.",
+        "en": "No, I still know little about Germany.",
+        "pl": "Nie, wiem jeszcze mało o Niemczech.",
+        "es": "No, todavía sé poco sobre Alemania.",
+        "fr": "Non, je sais encore peu de choses sur l’Allemagne.",
+        "tr": "Hayır, Almanya hakkında henüz az şey biliyorum.",
+        "ro": "Nu, încă știu puțin despre Germania.",
+        "uz": "Yo‘q, Germaniya haqida hali kam bilaman.",
+        "hi": "नहीं, मैं जर्मनी के बारे में अभी कम जानता हूँ।",
+        "ar": "لا، ما زلت أعرف القليل عن ألمانيا."
+      }
+    },
+    {
+      "hedgehog": "Oh, es regnet und ich habe meinen Regenschirm vergessen! Hast du einen?",
+      "translation": {
+        "ru": "Ой, идёт дождь, а я забыла зонт! У тебя есть?",
+        "uk": "Ой, іде дощ, а я забула парасольку! У тебе є?",
+        "en": "Oh, it is raining and I forgot my umbrella! Do you have one?",
+        "pl": "Och, pada deszcz, a zapomniałam parasola! Masz jakiś?",
+        "es": "¡Oh, llueve y he olvidado el paraguas! ¿Tienes uno?",
+        "fr": "Oh, il pleut et j’ai oublié mon parapluie ! Tu en as un ?",
+        "tr": "Aa, yağmur yağıyor ve şemsiyemi unuttum! Sende var mı?",
+        "ro": "Oh, plouă și mi-am uitat umbrela! Ai una?",
+        "uz": "Voy, yomg‘ir yog‘yapti, men esa soyabonimni unutibman! Senda bormi?",
+        "hi": "अरे, बारिश हो रही है और मैं अपना छाता भूल गई! क्या तुम्हारे पास है?",
+        "ar": "أوه، إنها تمطر ونسيت مظلتي! هل عندك واحدة؟"
+      },
+      "expect": "The student answers with einen or keinen: Ja, ich habe einen. / Nein, leider habe ich keinen. If they say ich habe nicht einen, correct it to ich habe keinen.",
+      "example": "Ja, ich habe einen. Hier, bitte!",
+      "exampleTranslation": {
+        "ru": "Да, у меня есть. Вот, пожалуйста!",
+        "uk": "Так, у мене є. Ось, будь ласка!",
+        "en": "Yes, I have one. Here you are!",
+        "pl": "Tak, mam. Proszę!",
+        "es": "Sí, tengo uno. ¡Toma!",
+        "fr": "Oui, j’en ai un. Tiens !",
+        "tr": "Evet, bende var. Buyur!",
+        "ro": "Da, am una. Poftim!",
+        "uz": "Ha, menda bor. Mana, ol!",
+        "hi": "हाँ, मेरे पास है। यह लो!",
+        "ar": "نعم، عندي واحدة. تفضلي!"
+      }
+    },
+    {
+      "hedgehog": "Gut! Jetzt spielen wir: Ich arbeite im Fundbüro. Guten Tag! Was haben Sie verloren?",
+      "translation": {
+        "ru": "Хорошо! Теперь сыграем: я работаю в бюро находок. Добрый день! Что вы потеряли?",
+        "uk": "Добре! Тепер зіграємо: я працюю в бюро знахідок. Добрий день! Що ви загубили?",
+        "en": "Good! Now let’s play: I work at the lost and found office. Good afternoon! What have you lost?",
+        "pl": "Dobrze! Teraz zagramy: pracuję w biurze rzeczy znalezionych. Dzień dobry! Co pan zgubił?",
+        "es": "¡Bien! Ahora jugamos: trabajo en la oficina de objetos perdidos. ¡Buenas tardes! ¿Qué ha perdido?",
+        "fr": "Bien ! Maintenant, on joue : je travaille au bureau des objets trouvés. Bonjour ! Qu’est-ce que vous avez perdu ?",
+        "tr": "Tamam! Şimdi oynayalım: Kayıp eşya bürosunda çalışıyorum. İyi günler! Ne kaybettiniz?",
+        "ro": "Bine! Acum ne jucăm: lucrez la biroul de obiecte pierdute. Bună ziua! Ce ați pierdut?",
+        "uz": "Yaxshi! Endi o‘ynaymiz: men topilmalar byurosida ishlayman. Xayrli kun! Nima yo‘qotdingiz?",
+        "hi": "ठीक है! अब खेलते हैं: मैं खोया-पाया दफ़्तर में काम करती हूँ। नमस्कार! आपका क्या खोया है?",
+        "ar": "حسنًا! الآن نلعب: أعمل في مكتب المفقودات. نهارك سعيد! ماذا فقدت؟"
+      },
+      "expect": "The student says what they lost with the Perfekt: Ich habe meinen Geldbeutel verloren. / Meinen Schlüssel. / Meine Tasche.",
+      "example": "Ich habe meinen Geldbeutel verloren.",
+      "exampleTranslation": {
+        "ru": "Я потерял свой кошелёк.",
+        "uk": "Я загубив свій гаманець.",
+        "en": "I have lost my wallet.",
+        "pl": "Zgubiłem portfel.",
+        "es": "He perdido mi cartera.",
+        "fr": "J’ai perdu mon portefeuille.",
+        "tr": "Cüzdanımı kaybettim.",
+        "ro": "Mi-am pierdut portofelul.",
+        "uz": "Hamyonimni yo‘qotdim.",
+        "hi": "मेरा बटुआ खो गया है।",
+        "ar": "فقدت محفظتي."
+      }
+    },
+    {
+      "hedgehog": "Wir haben hier einen roten und einen schwarzen. Welcher ist Ihrer?",
+      "translation": {
+        "ru": "У нас тут есть красный и чёрный. Какой ваш?",
+        "uk": "У нас тут є червоний і чорний. Який ваш?",
+        "en": "We have a red one and a black one here. Which one is yours?",
+        "pl": "Mamy tu czerwony i czarny. Który jest pana?",
+        "es": "Aquí tenemos una roja y una negra. ¿Cuál es la suya?",
+        "fr": "Nous avons ici un rouge et un noir. Lequel est le vôtre ?",
+        "tr": "Burada bir kırmızı ve bir siyah var. Hangisi sizin?",
+        "ro": "Avem aici unul roșu și unul negru. Care e al dumneavoastră?",
+        "uz": "Bizda qizil va qora bor. Qaysi biri sizniki?",
+        "hi": "हमारे पास एक लाल और एक काला है। आपका कौन-सा है?",
+        "ar": "عندنا هنا واحدة حمراء وواحدة سوداء. أيهما لك؟"
+      },
+      "expect": "The student answers with meiner: Der schwarze ist meiner. / Meiner ist rot. / Keiner, meiner ist braun. If they say das ist mein, correct it to das ist meiner.",
+      "example": "Der schwarze ist meiner.",
+      "exampleTranslation": {
+        "ru": "Чёрный мой.",
+        "uk": "Чорний мій.",
+        "en": "The black one is mine.",
+        "pl": "Czarny jest mój.",
+        "es": "La negra es la mía.",
+        "fr": "Le noir est le mien.",
+        "tr": "Siyah olan benim.",
+        "ro": "Cel negru e al meu.",
+        "uz": "Qorasi meniki.",
+        "hi": "काला वाला मेरा है।",
+        "ar": "السوداء هي لي."
+      }
+    },
+    {
+      "hedgehog": "Bitte schön! Ist jetzt alles in Ordnung?",
+      "translation": {
+        "ru": "Пожалуйста! Теперь всё в порядке?",
+        "uk": "Будь ласка! Тепер усе гаразд?",
+        "en": "Here you are! Is everything all right now?",
+        "pl": "Proszę bardzo! Czy teraz wszystko w porządku?",
+        "es": "¡Aquí tiene! ¿Ahora está todo bien?",
+        "fr": "Voilà ! Maintenant, tout va bien ?",
+        "tr": "Buyurun! Şimdi her şey yolunda mı?",
+        "ro": "Poftim! Acum e totul în regulă?",
+        "uz": "Marhamat! Endi hammasi joyidami?",
+        "hi": "लीजिए! क्या अब सब ठीक है?",
+        "ar": "تفضل! هل كل شيء على ما يرام الآن؟"
+      },
+      "expect": "The student answers with alles: Ja, jetzt ist alles in Ordnung. Vielen Dank! / Ja, alles ist gut.",
+      "example": "Ja, jetzt ist alles in Ordnung. Vielen Dank!",
+      "exampleTranslation": {
+        "ru": "Да, теперь всё в порядке. Большое спасибо!",
+        "uk": "Так, тепер усе гаразд. Щиро дякую!",
+        "en": "Yes, now everything is fine. Thank you very much!",
+        "pl": "Tak, teraz wszystko w porządku. Bardzo dziękuję!",
+        "es": "Sí, ahora está todo bien. ¡Muchas gracias!",
+        "fr": "Oui, maintenant tout va bien. Merci beaucoup !",
+        "tr": "Evet, şimdi her şey yolunda. Çok teşekkürler!",
+        "ro": "Da, acum e totul în regulă. Mulțumesc mult!",
+        "uz": "Ha, endi hammasi joyida. Katta rahmat!",
+        "hi": "हाँ, अब सब ठीक है। बहुत धन्यवाद!",
+        "ar": "نعم، كل شيء على ما يرام الآن. شكرًا جزيلًا!"
+      }
+    },
+    {
+      "hedgehog": "Gut, das Spiel ist vorbei. Hast du schon einmal etwas verloren?",
+      "translation": {
+        "ru": "Хорошо, игра окончена. А ты когда-нибудь что-то терял?",
+        "uk": "Добре, гра закінчена. А ти колись щось губив?",
+        "en": "Okay, the game is over. Have you ever lost something?",
+        "pl": "Dobrze, gra skończona. Zgubiłeś kiedyś coś?",
+        "es": "Bien, se acabó el juego. ¿Has perdido algo alguna vez?",
+        "fr": "Bon, le jeu est fini. Tu as déjà perdu quelque chose ?",
+        "tr": "Tamam, oyun bitti. Hiç bir şey kaybettin mi?",
+        "ro": "Bine, jocul s-a terminat. Ai pierdut vreodată ceva?",
+        "uz": "Yaxshi, o‘yin tugadi. Hech biror narsa yo‘qotganmisan?",
+        "hi": "ठीक है, खेल ख़त्म। क्या तुमने कभी कुछ खोया है?",
+        "ar": "حسنًا، انتهت اللعبة. هل فقدت شيئًا من قبل؟"
+      },
+      "expect": "The student answers with etwas or nichts: Ja, ich habe einmal mein Handy verloren. / Nein, ich habe noch nichts verloren.",
+      "example": "Ja, ich habe einmal mein Handy verloren.",
+      "exampleTranslation": {
+        "ru": "Да, я однажды потерял телефон.",
+        "uk": "Так, я якось загубив телефон.",
+        "en": "Yes, I once lost my phone.",
+        "pl": "Tak, raz zgubiłem telefon.",
+        "es": "Sí, una vez perdí el móvil.",
+        "fr": "Oui, une fois j’ai perdu mon portable.",
+        "tr": "Evet, bir kez telefonumu kaybettim.",
+        "ro": "Da, odată mi-am pierdut telefonul.",
+        "uz": "Ha, bir marta telefonimni yo‘qotganman.",
+        "hi": "हाँ, एक बार मेरा फ़ोन खो गया था।",
+        "ar": "نعم، فقدت هاتفي مرة."
+      }
+    },
+    {
+      "hedgehog": "Brauchst du noch etwas von mir?",
+      "translation": {
+        "ru": "Тебе ещё что-нибудь от меня нужно?",
+        "uk": "Тобі ще щось від мене потрібно?",
+        "en": "Do you need anything else from me?",
+        "pl": "Potrzebujesz jeszcze czegoś ode mnie?",
+        "es": "¿Necesitas algo más de mí?",
+        "fr": "Tu as encore besoin de quelque chose ?",
+        "tr": "Benden başka bir şeye ihtiyacın var mı?",
+        "ro": "Mai ai nevoie de ceva de la mine?",
+        "uz": "Mendan yana biror narsa kerakmi?",
+        "hi": "क्या तुम्हें मुझसे और कुछ चाहिए?",
+        "ar": "هل تحتاج شيئًا آخر مني؟"
+      },
+      "expect": "The student answers with nichts or etwas: Nein danke, ich brauche nichts. / Ja, meinen Regenschirm, bitte! If they say ich brauche nicht etwas, correct it to ich brauche nichts.",
+      "example": "Nein danke, ich brauche nichts.",
+      "exampleTranslation": {
+        "ru": "Нет, спасибо, мне ничего не нужно.",
+        "uk": "Ні, дякую, мені нічого не потрібно.",
+        "en": "No thanks, I do not need anything.",
+        "pl": "Nie, dzięki, niczego nie potrzebuję.",
+        "es": "No, gracias, no necesito nada.",
+        "fr": "Non merci, je n’ai besoin de rien.",
+        "tr": "Hayır teşekkürler, hiçbir şeye ihtiyacım yok.",
+        "ro": "Nu, mulțumesc, nu am nevoie de nimic.",
+        "uz": "Yo‘q, rahmat, menga hech narsa kerak emas.",
+        "hi": "नहीं धन्यवाद, मुझे कुछ नहीं चाहिए।",
+        "ar": "لا شكرًا، لا أحتاج شيئًا."
+      }
+    },
+    {
+      "hedgehog": "Gut! Danke für alles und tschüss!",
+      "translation": {
+        "ru": "Хорошо! Спасибо за всё и пока!",
+        "uk": "Добре! Дякую за все і бувай!",
+        "en": "Good! Thanks for everything and bye!",
+        "pl": "Dobrze! Dzięki za wszystko i cześć!",
+        "es": "¡Bien! ¡Gracias por todo y adiós!",
+        "fr": "Bien ! Merci pour tout et salut !",
+        "tr": "Tamam! Her şey için teşekkürler, hoşça kal!",
+        "ro": "Bine! Mulțumesc pentru tot și pa!",
+        "uz": "Yaxshi! Hamma narsa uchun rahmat va xayr!",
+        "hi": "ठीक है! सब कुछ के लिए धन्यवाद और अलविदा!",
+        "ar": "حسنًا! شكرًا على كل شيء ومع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "region": "comparison-hills",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about comparison. You are Mia, a friendly German woman. You talk with the student about what they like more and most, their siblings, transport, their town, the weather, when they learn best, how hard German is and their best friend; react to their answers and share a little about yourself. Go through what the land taught: the comparative with -er and als (schneller als, älter als, kleiner als, besser als, lieber als, mehr als); so ... wie and nicht so ... wie; the superlative with am -sten (am liebsten, am besten, am kältesten) and der, die, das -ste (der schönste Platz, die größte Stadt, meine beste Freundin); irregular forms (gut, besser, am besten; gern, lieber, am liebsten; groß, größer; alt, älter). The student also knows all of A1 and the earlier A2 lands. If the student says mehr gut, gutter or schöner wie, gently give the right form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was trinkst du lieber, Tee oder Kaffee?",
+      "translation": {
+        "ru": "Привет! Что ты больше любишь пить, чай или кофе?",
+        "uk": "Привіт! Що ти більше любиш пити, чай чи каву?",
+        "en": "Hi! What do you prefer to drink, tea or coffee?",
+        "pl": "Cześć! Co wolisz pić, herbatę czy kawę?",
+        "es": "¡Hola! ¿Qué prefieres beber, té o café?",
+        "fr": "Salut ! Qu’est-ce que tu préfères boire, du thé ou du café ?",
+        "tr": "Merhaba! Neyi daha çok içersin, çay mı kahve mi?",
+        "ro": "Salut! Ce preferi să bei, ceai sau cafea?",
+        "uz": "Salom! Nimani ko‘proq ichasan, choymi yoki qahvami?",
+        "hi": "नमस्ते! तुम क्या पीना ज़्यादा पसंद करते हो, चाय या कॉफ़ी?",
+        "ar": "مرحبًا! ماذا تفضل أن تشرب، الشاي أم القهوة؟"
+      },
+      "expect": "The student answers with lieber ... als: Ich trinke lieber Tee als Kaffee. / Lieber Kaffee. If they say mehr gern, correct it to lieber.",
+      "example": "Ich trinke lieber Tee als Kaffee.",
+      "exampleTranslation": {
+        "ru": "Я больше люблю чай, чем кофе.",
+        "uk": "Я більше люблю чай, ніж каву.",
+        "en": "I prefer tea to coffee.",
+        "pl": "Wolę herbatę niż kawę.",
+        "es": "Prefiero el té al café.",
+        "fr": "Je préfère le thé au café.",
+        "tr": "Çayı kahveden daha çok severim.",
+        "ro": "Prefer ceaiul în loc de cafea.",
+        "uz": "Choyni qahvadan ko‘ra ko‘proq yoqtiraman.",
+        "hi": "मुझे कॉफ़ी से ज़्यादा चाय पसंद है।",
+        "ar": "أفضل الشاي على القهوة."
+      }
+    },
+    {
+      "hedgehog": "Und was isst du am liebsten?",
+      "translation": {
+        "ru": "А что ты больше всего любишь есть?",
+        "uk": "А що ти найбільше любиш їсти?",
+        "en": "And what do you like to eat most?",
+        "pl": "A co najbardziej lubisz jeść?",
+        "es": "¿Y qué es lo que más te gusta comer?",
+        "fr": "Et qu’est-ce que tu préfères manger ?",
+        "tr": "Peki en çok ne yemeyi seversin?",
+        "ro": "Și ce îți place cel mai mult să mănânci?",
+        "uz": "Eng ko‘p nima yeyishni yoqtirasan?",
+        "hi": "और तुम्हें सबसे ज़्यादा क्या खाना पसंद है?",
+        "ar": "وما أكثر ما تحب أن تأكله؟"
+      },
+      "expect": "The student answers with am liebsten and the verb second: Am liebsten esse ich Pizza. / Ich esse am liebsten Fisch.",
+      "example": "Am liebsten esse ich Pizza.",
+      "exampleTranslation": {
+        "ru": "Больше всего я люблю пиццу.",
+        "uk": "Найбільше я люблю піцу.",
+        "en": "Most of all I like eating pizza.",
+        "pl": "Najbardziej lubię pizzę.",
+        "es": "Lo que más me gusta comer es pizza.",
+        "fr": "Ce que je préfère manger, c’est la pizza.",
+        "tr": "En çok pizza yemeyi severim.",
+        "ro": "Cel mai mult îmi place pizza.",
+        "uz": "Eng ko‘p pitsa yeyishni yoqtiraman.",
+        "hi": "मुझे सबसे ज़्यादा पिज़्ज़ा पसंद है।",
+        "ar": "أكثر ما أحب أكله البيتزا."
+      }
+    },
+    {
+      "hedgehog": "Mein Bruder ist zwei Jahre älter als ich. Hast du Geschwister? Sind sie älter oder jünger als du?",
+      "translation": {
+        "ru": "Мой брат на два года старше меня. У тебя есть братья или сёстры? Они старше или младше тебя?",
+        "uk": "Мій брат на два роки старший за мене. У тебе є брати чи сестри? Вони старші чи молодші за тебе?",
+        "en": "My brother is two years older than me. Do you have siblings? Are they older or younger than you?",
+        "pl": "Mój brat jest dwa lata starszy ode mnie. Masz rodzeństwo? Jest starsze czy młodsze od ciebie?",
+        "es": "Mi hermano es dos años mayor que yo. ¿Tienes hermanos? ¿Son mayores o menores que tú?",
+        "fr": "Mon frère a deux ans de plus que moi. Tu as des frères et sœurs ? Ils sont plus âgés ou plus jeunes que toi ?",
+        "tr": "Ağabeyim benden iki yaş büyük. Kardeşlerin var mı? Senden büyük mü küçük mü?",
+        "ro": "Fratele meu e cu doi ani mai mare decât mine. Ai frați? Sunt mai mari sau mai mici decât tine?",
+        "uz": "Akam mendan ikki yosh katta. Aka-uka yoki opa-singillaring bormi? Ular sendan kattami yoki kichikmi?",
+        "hi": "मेरा भाई मुझसे दो साल बड़ा है। क्या तुम्हारे भाई-बहन हैं? वे तुमसे बड़े हैं या छोटे?",
+        "ar": "أخي أكبر مني بسنتين. هل عندك إخوة؟ هل هم أكبر منك أم أصغر؟"
+      },
+      "expect": "The student answers with älter or jünger als: Meine Schwester ist jünger als ich. / Mein Bruder ist älter. / Nein, ich habe keine Geschwister. If they say älter wie ich, correct it to älter als ich.",
+      "example": "Meine Schwester ist drei Jahre jünger als ich.",
+      "exampleTranslation": {
+        "ru": "Моя сестра на три года младше меня.",
+        "uk": "Моя сестра на три роки молодша за мене.",
+        "en": "My sister is three years younger than me.",
+        "pl": "Moja siostra jest trzy lata młodsza ode mnie.",
+        "es": "Mi hermana es tres años menor que yo.",
+        "fr": "Ma sœur a trois ans de moins que moi.",
+        "tr": "Kız kardeşim benden üç yaş küçük.",
+        "ro": "Sora mea e cu trei ani mai mică decât mine.",
+        "uz": "Singlim mendan uch yosh kichik.",
+        "hi": "मेरी बहन मुझसे तीन साल छोटी है।",
+        "ar": "أختي أصغر مني بثلاث سنوات."
+      }
+    },
+    {
+      "hedgehog": "Fährst du lieber mit dem Bus oder mit dem Fahrrad? Was ist bei dir schneller?",
+      "translation": {
+        "ru": "Ты больше любишь ездить на автобусе или на велосипеде? Что у тебя быстрее?",
+        "uk": "Ти більше любиш їздити автобусом чи велосипедом? Що в тебе швидше?",
+        "en": "Do you prefer the bus or the bike? Which is faster for you?",
+        "pl": "Wolisz jeździć autobusem czy rowerem? Co jest u ciebie szybsze?",
+        "es": "¿Prefieres ir en autobús o en bici? ¿Qué es más rápido para ti?",
+        "fr": "Tu préfères le bus ou le vélo ? Qu’est-ce qui est plus rapide chez toi ?",
+        "tr": "Otobüsle mi bisikletle mi gitmeyi tercih edersin? Senin için hangisi daha hızlı?",
+        "ro": "Preferi autobuzul sau bicicleta? Ce e mai rapid la tine?",
+        "uz": "Avtobusdami yoki velosipeddami yurishni afzal ko‘rasan? Senda qaysi biri tezroq?",
+        "hi": "तुम बस से जाना पसंद करते हो या साइकिल से? तुम्हारे लिए क्या ज़्यादा तेज़ है?",
+        "ar": "هل تفضل الحافلة أم الدراجة؟ أيهما أسرع عندك؟"
+      },
+      "expect": "The student answers with lieber and a comparative: Ich fahre lieber mit dem Fahrrad, das ist schneller. / Der Bus ist schneller als das Fahrrad. / Ich fahre mit dem Auto.",
+      "example": "Ich fahre lieber mit dem Fahrrad, das ist schneller.",
+      "exampleTranslation": {
+        "ru": "Я больше люблю ездить на велосипеде, так быстрее.",
+        "uk": "Я більше люблю їздити велосипедом, так швидше.",
+        "en": "I prefer the bike, it is faster.",
+        "pl": "Wolę jeździć rowerem, to szybsze.",
+        "es": "Prefiero la bici, es más rápido.",
+        "fr": "Je préfère le vélo, c’est plus rapide.",
+        "tr": "Bisikleti tercih ederim, daha hızlı.",
+        "ro": "Prefer bicicleta, e mai rapid.",
+        "uz": "Velosipedni afzal ko‘raman, bu tezroq.",
+        "hi": "मुझे साइकिल ज़्यादा पसंद है, वह तेज़ है।",
+        "ar": "أفضل الدراجة، فهي أسرع."
+      }
+    },
+    {
+      "hedgehog": "Ist deine Stadt größer oder kleiner als Berlin?",
+      "translation": {
+        "ru": "Твой город больше или меньше Берлина?",
+        "uk": "Твоє місто більше чи менше за Берлін?",
+        "en": "Is your town bigger or smaller than Berlin?",
+        "pl": "Twoje miasto jest większe czy mniejsze od Berlina?",
+        "es": "¿Tu ciudad es más grande o más pequeña que Berlín?",
+        "fr": "Ta ville est plus grande ou plus petite que Berlin ?",
+        "tr": "Senin şehrin Berlin’den büyük mü küçük mü?",
+        "ro": "Orașul tău e mai mare sau mai mic decât Berlinul?",
+        "uz": "Sening shahring Berlindan kattami yoki kichikmi?",
+        "hi": "क्या तुम्हारा शहर बर्लिन से बड़ा है या छोटा?",
+        "ar": "هل مدينتك أكبر من برلين أم أصغر؟"
+      },
+      "expect": "The student answers with a comparative and als: Meine Stadt ist kleiner als Berlin. / Sie ist größer als Berlin. / Ich wohne in Berlin! If they say mehr klein, correct it to kleiner.",
+      "example": "Meine Stadt ist viel kleiner als Berlin.",
+      "exampleTranslation": {
+        "ru": "Мой город намного меньше Берлина.",
+        "uk": "Моє місто набагато менше за Берлін.",
+        "en": "My town is much smaller than Berlin.",
+        "pl": "Moje miasto jest dużo mniejsze od Berlina.",
+        "es": "Mi ciudad es mucho más pequeña que Berlín.",
+        "fr": "Ma ville est beaucoup plus petite que Berlin.",
+        "tr": "Şehrim Berlin’den çok daha küçük.",
+        "ro": "Orașul meu e mult mai mic decât Berlinul.",
+        "uz": "Shahrim Berlindan ancha kichik.",
+        "hi": "मेरा शहर बर्लिन से बहुत छोटा है।",
+        "ar": "مدينتي أصغر بكثير من برلين."
+      }
+    },
+    {
+      "hedgehog": "Was ist der schönste Platz bei dir in der Stadt?",
+      "translation": {
+        "ru": "Какое самое красивое место у тебя в городе?",
+        "uk": "Яке найгарніше місце у твоєму місті?",
+        "en": "What is the most beautiful place in your town?",
+        "pl": "Jakie jest najpiękniejsze miejsce w twoim mieście?",
+        "es": "¿Cuál es el sitio más bonito de tu ciudad?",
+        "fr": "Quel est le plus bel endroit de ta ville ?",
+        "tr": "Senin şehrindeki en güzel yer neresi?",
+        "ro": "Care e cel mai frumos loc din orașul tău?",
+        "uz": "Shahringdagi eng chiroyli joy qaysi?",
+        "hi": "तुम्हारे शहर में सबसे सुंदर जगह कौन-सी है?",
+        "ar": "ما أجمل مكان في مدينتك؟"
+      },
+      "expect": "The student answers with a superlative: Der Park ist am schönsten. / Der schönste Platz ist der Marktplatz. / Das ist der See.",
+      "example": "Der Park am See ist am schönsten.",
+      "exampleTranslation": {
+        "ru": "Парк у озера красивее всего.",
+        "uk": "Парк біля озера найгарніший.",
+        "en": "The park by the lake is the most beautiful.",
+        "pl": "Park nad jeziorem jest najpiękniejszy.",
+        "es": "El parque junto al lago es lo más bonito.",
+        "fr": "Le parc au bord du lac est le plus beau.",
+        "tr": "Göl kenarındaki park en güzeli.",
+        "ro": "Parcul de lângă lac e cel mai frumos.",
+        "uz": "Ko‘l bo‘yidagi park eng chiroylisi.",
+        "hi": "झील के पास वाला पार्क सबसे सुंदर है।",
+        "ar": "الحديقة عند البحيرة هي الأجمل."
+      }
+    },
+    {
+      "hedgehog": "Ist es heute wärmer oder kälter als gestern?",
+      "translation": {
+        "ru": "Сегодня теплее или холоднее, чем вчера?",
+        "uk": "Сьогодні тепліше чи холодніше, ніж учора?",
+        "en": "Is it warmer or colder today than yesterday?",
+        "pl": "Dziś jest cieplej czy zimniej niż wczoraj?",
+        "es": "¿Hoy hace más calor o más frío que ayer?",
+        "fr": "Il fait plus chaud ou plus froid qu’hier aujourd’hui ?",
+        "tr": "Bugün dünden daha sıcak mı soğuk mu?",
+        "ro": "Azi e mai cald sau mai frig decât ieri?",
+        "uz": "Bugun kechagidan issiqroqmi yoki sovuqroqmi?",
+        "hi": "क्या आज कल से ज़्यादा गर्मी है या ठंड?",
+        "ar": "هل الجو اليوم أدفأ أم أبرد من أمس؟"
+      },
+      "expect": "The student answers with wärmer or kälter als: Heute ist es kälter als gestern. / Es ist wärmer. / Es ist so kalt wie gestern.",
+      "example": "Heute ist es kälter als gestern.",
+      "exampleTranslation": {
+        "ru": "Сегодня холоднее, чем вчера.",
+        "uk": "Сьогодні холодніше, ніж учора.",
+        "en": "Today it is colder than yesterday.",
+        "pl": "Dziś jest zimniej niż wczoraj.",
+        "es": "Hoy hace más frío que ayer.",
+        "fr": "Aujourd’hui, il fait plus froid qu’hier.",
+        "tr": "Bugün dünden daha soğuk.",
+        "ro": "Azi e mai frig decât ieri.",
+        "uz": "Bugun kechagidan sovuqroq.",
+        "hi": "आज कल से ज़्यादा ठंड है।",
+        "ar": "اليوم أبرد من أمس."
+      }
+    },
+    {
+      "hedgehog": "Und wann ist es bei dir am kältesten?",
+      "translation": {
+        "ru": "А когда у тебя холоднее всего?",
+        "uk": "А коли в тебе найхолодніше?",
+        "en": "And when is it coldest where you live?",
+        "pl": "A kiedy jest u ciebie najzimniej?",
+        "es": "¿Y cuándo hace más frío donde vives?",
+        "fr": "Et quand est-ce qu’il fait le plus froid chez toi ?",
+        "tr": "Peki senin orada en soğuk ne zaman?",
+        "ro": "Și când e cel mai frig la tine?",
+        "uz": "Senda qachon eng sovuq bo‘ladi?",
+        "hi": "और तुम्हारे यहाँ सबसे ज़्यादा ठंड कब होती है?",
+        "ar": "ومتى يكون الجو أبرد ما يكون عندك؟"
+      },
+      "expect": "The student answers with am kältesten: Im Januar ist es am kältesten. / Im Februar. If they say am kälteste, correct it to am kältesten.",
+      "example": "Im Januar ist es am kältesten.",
+      "exampleTranslation": {
+        "ru": "Холоднее всего в январе.",
+        "uk": "Найхолодніше в січні.",
+        "en": "It is coldest in January.",
+        "pl": "Najzimniej jest w styczniu.",
+        "es": "Hace más frío en enero.",
+        "fr": "C’est en janvier qu’il fait le plus froid.",
+        "tr": "En soğuk ocakta.",
+        "ro": "Cel mai frig e în ianuarie.",
+        "uz": "Eng sovuq yanvarda.",
+        "hi": "जनवरी में सबसे ज़्यादा ठंड होती है।",
+        "ar": "أبرد شهر هو يناير."
+      }
+    },
+    {
+      "hedgehog": "Wann lernst du am besten: am Morgen oder am Abend?",
+      "translation": {
+        "ru": "Когда тебе лучше всего учиться: утром или вечером?",
+        "uk": "Коли тобі найкраще вчитися: уранці чи ввечері?",
+        "en": "When do you learn best: in the morning or in the evening?",
+        "pl": "Kiedy najlepiej ci się uczy: rano czy wieczorem?",
+        "es": "¿Cuándo estudias mejor: por la mañana o por la noche?",
+        "fr": "Quand est-ce que tu apprends le mieux : le matin ou le soir ?",
+        "tr": "En iyi ne zaman öğrenirsin: sabah mı akşam mı?",
+        "ro": "Când înveți cel mai bine: dimineața sau seara?",
+        "uz": "Qachon eng yaxshi o‘qiysan: ertalabmi yoki kechqurunmi?",
+        "hi": "तुम सबसे अच्छा कब सीखते हो: सुबह या शाम को?",
+        "ar": "متى تتعلم بأفضل شكل: في الصباح أم في المساء؟"
+      },
+      "expect": "The student answers with am besten: Ich lerne am besten am Morgen. / Am Abend lerne ich besser. If they say am gutesten, correct it to am besten.",
+      "example": "Ich lerne am besten am Morgen.",
+      "exampleTranslation": {
+        "ru": "Лучше всего я учусь утром.",
+        "uk": "Найкраще я вчуся вранці.",
+        "en": "I learn best in the morning.",
+        "pl": "Najlepiej uczę się rano.",
+        "es": "Estudio mejor por la mañana.",
+        "fr": "J’apprends le mieux le matin.",
+        "tr": "En iyi sabah öğrenirim.",
+        "ro": "Învăț cel mai bine dimineața.",
+        "uz": "Eng yaxshi ertalab o‘qiyman.",
+        "hi": "मैं सुबह सबसे अच्छा सीखता हूँ।",
+        "ar": "أتعلم بأفضل شكل في الصباح."
+      }
+    },
+    {
+      "hedgehog": "Ist Deutsch für dich so schwer wie Englisch?",
+      "translation": {
+        "ru": "Немецкий для тебя такой же трудный, как английский?",
+        "uk": "Німецька для тебе така ж складна, як англійська?",
+        "en": "Is German as hard for you as English?",
+        "pl": "Czy niemiecki jest dla ciebie tak trudny jak angielski?",
+        "es": "¿El alemán es para ti tan difícil como el inglés?",
+        "fr": "L’allemand est aussi difficile que l’anglais pour toi ?",
+        "tr": "Almanca senin için İngilizce kadar zor mu?",
+        "ro": "Germana e pentru tine la fel de grea ca engleza?",
+        "uz": "Nemis tili sen uchun ingliz tilidek qiyinmi?",
+        "hi": "क्या जर्मन तुम्हारे लिए अंग्रेज़ी जितनी मुश्किल है?",
+        "ar": "هل الألمانية صعبة عليك مثل الإنجليزية؟"
+      },
+      "expect": "The student answers with so ... wie or nicht so ... wie: Nein, Englisch ist nicht so schwer wie Deutsch. / Ja, Deutsch ist so schwer wie Englisch. / Ich spreche kein Englisch. If they say so schwer als, correct it to so schwer wie.",
+      "example": "Nein, Englisch ist nicht so schwer wie Deutsch.",
+      "exampleTranslation": {
+        "ru": "Нет, английский не такой трудный, как немецкий.",
+        "uk": "Ні, англійська не така складна, як німецька.",
+        "en": "No, English is not as hard as German.",
+        "pl": "Nie, angielski nie jest tak trudny jak niemiecki.",
+        "es": "No, el inglés no es tan difícil como el alemán.",
+        "fr": "Non, l’anglais n’est pas aussi difficile que l’allemand.",
+        "tr": "Hayır, İngilizce Almanca kadar zor değil.",
+        "ro": "Nu, engleza nu e la fel de grea ca germana.",
+        "uz": "Yo‘q, ingliz tili nemis tilidek qiyin emas.",
+        "hi": "नहीं, अंग्रेज़ी जर्मन जितनी मुश्किल नहीं है।",
+        "ar": "لا، الإنجليزية ليست صعبة مثل الألمانية."
+      }
+    },
+    {
+      "hedgehog": "Meine beste Freundin heißt Lisa. Hast du auch eine beste Freundin oder einen besten Freund?",
+      "translation": {
+        "ru": "Мою лучшую подругу зовут Лиза. А у тебя есть лучшая подруга или лучший друг?",
+        "uk": "Мою найкращу подругу звати Ліза. А в тебе є найкраща подруга чи найкращий друг?",
+        "en": "My best friend is called Lisa. Do you have a best friend too?",
+        "pl": "Moja najlepsza przyjaciółka ma na imię Lisa. Masz też najlepszą przyjaciółkę albo najlepszego przyjaciela?",
+        "es": "Mi mejor amiga se llama Lisa. ¿Tú también tienes un mejor amigo o una mejor amiga?",
+        "fr": "Ma meilleure amie s’appelle Lisa. Tu as aussi une meilleure amie ou un meilleur ami ?",
+        "tr": "En yakın arkadaşımın adı Lisa. Senin de en yakın bir arkadaşın var mı?",
+        "ro": "Cea mai bună prietenă a mea se numește Lisa. Ai și tu o cea mai bună prietenă sau un cel mai bun prieten?",
+        "uz": "Eng yaqin dugonamning ismi Liza. Sening ham eng yaqin do‘sting bormi?",
+        "hi": "मेरी सबसे अच्छी सहेली का नाम लीज़ा है। क्या तुम्हारा भी कोई सबसे अच्छा दोस्त या सहेली है?",
+        "ar": "أعز صديقاتي اسمها ليزا. هل عندك أيضًا صديق مفضل أو صديقة مفضلة؟"
+      },
+      "expect": "The student answers with beste or besten: Ja, mein bester Freund heißt Tom. / Meine beste Freundin heißt Anna. / Nein, ich habe viele Freunde.",
+      "example": "Ja, meine beste Freundin heißt Anna.",
+      "exampleTranslation": {
+        "ru": "Да, мою лучшую подругу зовут Анна.",
+        "uk": "Так, мою найкращу подругу звати Анна.",
+        "en": "Yes, my best friend is called Anna.",
+        "pl": "Tak, moja najlepsza przyjaciółka ma na imię Anna.",
+        "es": "Sí, mi mejor amiga se llama Anna.",
+        "fr": "Oui, ma meilleure amie s’appelle Anna.",
+        "tr": "Evet, en yakın arkadaşımın adı Anna.",
+        "ro": "Da, cea mai bună prietenă a mea se numește Anna.",
+        "uz": "Ha, eng yaqin dugonamning ismi Anna.",
+        "hi": "हाँ, मेरी सबसे अच्छी सहेली का नाम अन्ना है।",
+        "ar": "نعم، أعز صديقاتي اسمها آنا."
+      }
+    },
+    {
+      "hedgehog": "Schön! Dein Deutsch wird immer besser! Bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! Твой немецкий становится всё лучше! До скорого, пока!",
+        "uk": "Чудово! Твоя німецька стає дедалі кращою! До зустрічі, бувай!",
+        "en": "Nice! Your German keeps getting better! See you soon, bye!",
+        "pl": "Świetnie! Twój niemiecki jest coraz lepszy! Do zobaczenia, cześć!",
+        "es": "¡Qué bien! ¡Tu alemán es cada vez mejor! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! Ton allemand est de mieux en mieux ! À bientôt, salut !",
+        "tr": "Güzel! Almancan gittikçe daha iyi oluyor! Görüşürüz, hoşça kal!",
+        "ro": "Frumos! Germana ta e tot mai bună! Pe curând, pa!",
+        "uz": "Ajoyib! Nemis tiling tobora yaxshilanyapti! Ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! तुम्हारी जर्मन और अच्छी होती जा रही है! जल्द मिलेंगे, अलविदा!",
+        "ar": "جميل! ألمانيتك تتحسن أكثر فأكثر! أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student thanks and says goodbye: Danke! Tschüss! / Danke, bis bald!",
+      "example": "Danke! Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Спасибо! Пока, до скорого!",
+        "uk": "Дякую! Бувай, до зустрічі!",
+        "en": "Thanks! Bye, see you soon!",
+        "pl": "Dzięki! Cześć, do zobaczenia!",
+        "es": "¡Gracias! ¡Adiós, hasta pronto!",
+        "fr": "Merci ! Salut, à bientôt !",
+        "tr": "Teşekkürler! Hoşça kal, görüşürüz!",
+        "ro": "Mulțumesc! Pa, pe curând!",
+        "uz": "Rahmat! Xayr, ko‘rishguncha!",
+        "hi": "धन्यवाद! अलविदा, जल्द मिलेंगे!",
+        "ar": "شكرًا! مع السلامة، أراك قريبًا!"
+      }
+    }
+  ]
+}

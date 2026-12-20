@@ -41,6 +41,8 @@
 -keep class com.getcapacitor.community.tts.TextToSpeech { public *; }
 -keepclassmembers class * implements android.speech.tts.TextToSpeech$OnInitListener { public void onInit(int); }
 -keepclassmembers class * extends android.speech.tts.UtteranceProgressListener { <methods>; }
+-keep class com.getcapacitor.community.speechrecognition.** { *; }
+-keepclassmembers class * implements android.speech.RecognitionListener { <methods>; }
 -keep class com.tchvu3.cancanster.VoiceRecorder { public *; }
 -keep class com.tchvu3.cancanster.models.** { <fields>; }
 

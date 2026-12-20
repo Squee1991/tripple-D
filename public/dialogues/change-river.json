@@ -1,0 +1,317 @@
+{
+  "region": "change-river",
+  "level": "A1",
+  "context": "Speaking practice at the end of the sixth land of the course. You are Mia, a friendly German woman. You talk with the student about their free day, their friends and family and the languages they speak; react to their answers. Go through what the land taught: verbs that change the vowel only with du and er/sie/es: a to ä (fahren, schlafen), e to i (essen, sprechen, treffen), e to ie (lesen, sehen, fernsehen); nehmen (du nimmst); wir and ihr never change; these verbs with an accusative object (einen Film, den Bus). Questions about other people make the student use the er or sie form. Words of the land: Wochenende, lange, Frühstück, Buch, Zeitung, Film, Freund, Park, Fahrrad, Spanisch, Englisch, Französisch, Arabisch, ein bisschen, Bus, Taxi, jetzt. The student also knows the first five lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Schläfst du am Wochenende lange?",
+      "translation": {
+        "ru": "Привет! Ты долго спишь по выходным?",
+        "uk": "Привіт! Ти довго спиш на вихідних?",
+        "en": "Hi! Do you sleep in at the weekend?",
+        "pl": "Cześć! Długo śpisz w weekend?",
+        "es": "¡Hola! ¿Duermes mucho el fin de semana?",
+        "fr": "Salut ! Tu dors longtemps le week-end ?",
+        "tr": "Merhaba! Hafta sonu geç saate kadar uyur musun?",
+        "ro": "Salut! Dormi mult în weekend?",
+        "uz": "Salom! Dam olish kunlari uzoq uxlaysanmi?",
+        "hi": "नमस्ते! क्या तुम सप्ताहांत पर देर तक सोते हो?",
+        "ar": "مرحبًا! هل تنام طويلًا في عطلة نهاية الأسبوع؟"
+      },
+      "expect": "The student answers with schlafe: Ja, am Wochenende schlafe ich lange. / Nein, ich schlafe nicht lange. If they say ich schläfe, correct it to ich schlafe; the vowel only changes with du and er.",
+      "example": "Ja, am Wochenende schlafe ich lange.",
+      "exampleTranslation": {
+        "ru": "Да, по выходным я долго сплю.",
+        "uk": "Так, на вихідних я довго сплю.",
+        "en": "Yes, I sleep in at the weekend.",
+        "pl": "Tak, w weekend długo śpię.",
+        "es": "Sí, el fin de semana duermo mucho.",
+        "fr": "Oui, le week-end, je dors longtemps.",
+        "tr": "Evet, hafta sonu geç saate kadar uyurum.",
+        "ro": "Da, în weekend dorm mult.",
+        "uz": "Ha, dam olish kunlari uzoq uxlayman.",
+        "hi": "हाँ, सप्ताहांत पर मैं देर तक सोता हूँ।",
+        "ar": "نعم، في عطلة نهاية الأسبوع أنام طويلًا."
+      }
+    },
+    {
+      "hedgehog": "Was isst du zum Frühstück?",
+      "translation": {
+        "ru": "Что ты ешь на завтрак?",
+        "uk": "Що ти їси на сніданок?",
+        "en": "What do you eat for breakfast?",
+        "pl": "Co jesz na śniadanie?",
+        "es": "¿Qué desayunas?",
+        "fr": "Qu’est-ce que tu manges au petit-déjeuner ?",
+        "tr": "Kahvaltıda ne yersin?",
+        "ro": "Ce mănânci la micul dejun?",
+        "uz": "Nonushtaga nima yeysan?",
+        "hi": "तुम नाश्ते में क्या खाते हो?",
+        "ar": "ماذا تأكل على الفطور؟"
+      },
+      "expect": "The student answers with esse: Ich esse Brot mit Käse. / Ich esse ein Ei und trinke Tee. If they say ich isse, correct it to ich esse.",
+      "example": "Ich esse Brot mit Käse.",
+      "exampleTranslation": {
+        "ru": "Я ем хлеб с сыром.",
+        "uk": "Я їм хліб із сиром.",
+        "en": "I eat bread with cheese.",
+        "pl": "Jem chleb z serem.",
+        "es": "Como pan con queso.",
+        "fr": "Je mange du pain avec du fromage.",
+        "tr": "Peynirli ekmek yerim.",
+        "ro": "Mănânc pâine cu brânză.",
+        "uz": "Pishloqli non yeyman.",
+        "hi": "मैं पनीर के साथ ब्रेड खाता हूँ।",
+        "ar": "آكل الخبز مع الجبن."
+      }
+    },
+    {
+      "hedgehog": "Liest du gern?",
+      "translation": {
+        "ru": "Ты любишь читать?",
+        "uk": "Ти любиш читати?",
+        "en": "Do you like reading?",
+        "pl": "Lubisz czytać?",
+        "es": "¿Te gusta leer?",
+        "fr": "Tu aimes lire ?",
+        "tr": "Okumayı sever misin?",
+        "ro": "Îți place să citești?",
+        "uz": "O‘qishni yoqtirasanmi?",
+        "hi": "क्या तुम्हें पढ़ना पसंद है?",
+        "ar": "هل تحب القراءة؟"
+      },
+      "expect": "The student answers with lese: Ja, ich lese gern Bücher. / Ich lese die Zeitung. / Nein, ich lese nicht gern. If they say ich liese, correct it to ich lese.",
+      "example": "Ja, ich lese gern Bücher.",
+      "exampleTranslation": {
+        "ru": "Да, я люблю читать книги.",
+        "uk": "Так, я люблю читати книжки.",
+        "en": "Yes, I like reading books.",
+        "pl": "Tak, lubię czytać książki.",
+        "es": "Sí, me gusta leer libros.",
+        "fr": "Oui, j’aime lire des livres.",
+        "tr": "Evet, kitap okumayı severim.",
+        "ro": "Da, îmi place să citesc cărți.",
+        "uz": "Ha, kitob o‘qishni yoqtiraman.",
+        "hi": "हाँ, मुझे किताबें पढ़ना पसंद है।",
+        "ar": "نعم، أحب قراءة الكتب."
+      }
+    },
+    {
+      "hedgehog": "Und siehst du am Abend fern?",
+      "translation": {
+        "ru": "А вечером ты смотришь телевизор?",
+        "uk": "А ввечері ти дивишся телевізор?",
+        "en": "And do you watch TV in the evening?",
+        "pl": "A wieczorem oglądasz telewizję?",
+        "es": "¿Y ves la tele por la noche?",
+        "fr": "Et tu regardes la télé le soir ?",
+        "tr": "Peki akşam televizyon izler misin?",
+        "ro": "Și te uiți seara la televizor?",
+        "uz": "Kechqurun televizor ko‘rasanmi?",
+        "hi": "और क्या तुम शाम को टीवी देखते हो?",
+        "ar": "وهل تشاهد التلفاز في المساء؟"
+      },
+      "expect": "The student answers with sehe fern or a film: Ja, ich sehe am Abend fern. / Ich sehe gern einen Film. / Nein, ich sehe nicht fern.",
+      "example": "Ja, am Abend sehe ich einen Film.",
+      "exampleTranslation": {
+        "ru": "Да, вечером я смотрю фильм.",
+        "uk": "Так, увечері я дивлюся фільм.",
+        "en": "Yes, in the evening I watch a film.",
+        "pl": "Tak, wieczorem oglądam film.",
+        "es": "Sí, por la noche veo una película.",
+        "fr": "Oui, le soir, je regarde un film.",
+        "tr": "Evet, akşam bir film izlerim.",
+        "ro": "Da, seara mă uit la un film.",
+        "uz": "Ha, kechqurun film ko‘raman.",
+        "hi": "हाँ, शाम को मैं फ़िल्म देखता हूँ।",
+        "ar": "نعم، في المساء أشاهد فيلمًا."
+      }
+    },
+    {
+      "hedgehog": "Triffst du am Wochenende Freunde?",
+      "translation": {
+        "ru": "Ты встречаешься с друзьями по выходным?",
+        "uk": "Ти зустрічаєшся з друзями на вихідних?",
+        "en": "Do you meet friends at the weekend?",
+        "pl": "Spotykasz się z przyjaciółmi w weekend?",
+        "es": "¿Quedas con amigos el fin de semana?",
+        "fr": "Tu vois des amis le week-end ?",
+        "tr": "Hafta sonu arkadaşlarınla buluşur musun?",
+        "ro": "Te întâlnești cu prieteni în weekend?",
+        "uz": "Dam olish kunlari do‘stlaring bilan uchrashasanmi?",
+        "hi": "क्या तुम सप्ताहांत पर दोस्तों से मिलते हो?",
+        "ar": "هل تلتقي بأصدقائك في عطلة نهاية الأسبوع؟"
+      },
+      "expect": "The student answers with treffe and the accusative: Ja, ich treffe einen Freund im Park. / Ja, ich treffe oft Freunde. If they say ich triffe, correct it to ich treffe.",
+      "example": "Ja, ich treffe einen Freund im Park.",
+      "exampleTranslation": {
+        "ru": "Да, я встречаюсь с другом в парке.",
+        "uk": "Так, я зустрічаюся з другом у парку.",
+        "en": "Yes, I meet a friend in the park.",
+        "pl": "Tak, spotykam się z przyjacielem w parku.",
+        "es": "Sí, quedo con un amigo en el parque.",
+        "fr": "Oui, je vois un ami au parc.",
+        "tr": "Evet, parkta bir arkadaşımla buluşurum.",
+        "ro": "Da, mă întâlnesc cu un prieten în parc.",
+        "uz": "Ha, bog‘da do‘stim bilan uchrashaman.",
+        "hi": "हाँ, मैं पार्क में एक दोस्त से मिलता हूँ।",
+        "ar": "نعم، ألتقي بصديق في الحديقة."
+      }
+    },
+    {
+      "hedgehog": "Was machst du gern mit Freunden?",
+      "translation": {
+        "ru": "Что ты любишь делать с друзьями?",
+        "uk": "Що ти любиш робити з друзями?",
+        "en": "What do you like doing with friends?",
+        "pl": "Co lubisz robić z przyjaciółmi?",
+        "es": "¿Qué te gusta hacer con tus amigos?",
+        "fr": "Qu’est-ce que tu aimes faire avec des amis ?",
+        "tr": "Arkadaşlarınla ne yapmayı seversin?",
+        "ro": "Ce îți place să faci cu prietenii?",
+        "uz": "Do‘stlar bilan nima qilishni yoqtirasan?",
+        "hi": "तुम्हें दोस्तों के साथ क्या करना पसंद है?",
+        "ar": "ماذا تحب أن تفعل مع أصدقائك؟"
+      },
+      "expect": "The student says what they like doing with friends: Wir fahren gern Fahrrad. / Ich sehe gern Filme mit Freunden. / Wir trinken Kaffee.",
+      "example": "Wir fahren gern Fahrrad.",
+      "exampleTranslation": {
+        "ru": "Мы любим кататься на велосипеде.",
+        "uk": "Ми любимо кататися на велосипеді.",
+        "en": "We like cycling.",
+        "pl": "Lubimy jeździć na rowerze.",
+        "es": "Nos gusta ir en bici.",
+        "fr": "On aime faire du vélo.",
+        "tr": "Bisiklete binmeyi severiz.",
+        "ro": "Ne place să mergem cu bicicleta.",
+        "uz": "Velosiped haydashni yoqtiramiz.",
+        "hi": "हमें साइकिल चलाना पसंद है।",
+        "ar": "نحب ركوب الدراجة."
+      }
+    },
+    {
+      "hedgehog": "Sprichst du Englisch?",
+      "translation": {
+        "ru": "Ты говоришь по-английски?",
+        "uk": "Ти розмовляєш англійською?",
+        "en": "Do you speak English?",
+        "pl": "Mówisz po angielsku?",
+        "es": "¿Hablas inglés?",
+        "fr": "Tu parles anglais ?",
+        "tr": "İngilizce konuşuyor musun?",
+        "ro": "Vorbești engleză?",
+        "uz": "Inglizcha gapirasanmi?",
+        "hi": "क्या तुम अंग्रेज़ी बोलते हो?",
+        "ar": "هل تتكلم الإنجليزية؟"
+      },
+      "expect": "The student answers with spreche: Ja, ich spreche ein bisschen Englisch. / Nein, ich spreche Spanisch. If they say ich spriche, correct it to ich spreche.",
+      "example": "Ja, ein bisschen Englisch.",
+      "exampleTranslation": {
+        "ru": "Да, немного по-английски.",
+        "uk": "Так, трохи англійською.",
+        "en": "Yes, a little English.",
+        "pl": "Tak, trochę po angielsku.",
+        "es": "Sí, un poco de inglés.",
+        "fr": "Oui, un peu anglais.",
+        "tr": "Evet, biraz İngilizce.",
+        "ro": "Da, puțină engleză.",
+        "uz": "Ha, biroz inglizcha.",
+        "hi": "हाँ, थोड़ी अंग्रेज़ी।",
+        "ar": "نعم، قليلًا من الإنجليزية."
+      }
+    },
+    {
+      "hedgehog": "Und deine Mutter? Spricht sie Englisch?",
+      "translation": {
+        "ru": "А твоя мама? Она говорит по-английски?",
+        "uk": "А твоя мама? Вона говорить англійською?",
+        "en": "And your mother? Does she speak English?",
+        "pl": "A twoja mama? Mówi po angielsku?",
+        "es": "¿Y tu madre? ¿Habla inglés?",
+        "fr": "Et ta mère ? Elle parle anglais ?",
+        "tr": "Peki annen? İngilizce konuşuyor mu?",
+        "ro": "Și mama ta? Vorbește engleză?",
+        "uz": "Onang-chi? U inglizcha gapiradimi?",
+        "hi": "और तुम्हारी माँ? क्या वह अंग्रेज़ी बोलती हैं?",
+        "ar": "وأمك؟ هل تتكلم الإنجليزية؟"
+      },
+      "expect": "The student answers in the sie form: Nein, sie spricht Arabisch. / Ja, sie spricht gut Englisch. / Sie spricht nur Spanisch. If they say sie sprecht, correct it to sie spricht.",
+      "example": "Nein, sie spricht nur Spanisch.",
+      "exampleTranslation": {
+        "ru": "Нет, она говорит только по-испански.",
+        "uk": "Ні, вона розмовляє лише іспанською.",
+        "en": "No, she only speaks Spanish.",
+        "pl": "Nie, ona mówi tylko po hiszpańsku.",
+        "es": "No, solo habla español.",
+        "fr": "Non, elle parle seulement espagnol.",
+        "tr": "Hayır, sadece İspanyolca konuşuyor.",
+        "ro": "Nu, vorbește doar spaniolă.",
+        "uz": "Yo‘q, u faqat ispancha gapiradi.",
+        "hi": "नहीं, वह सिर्फ़ स्पेनिश बोलती है।",
+        "ar": "لا، إنها تتكلم الإسبانية فقط."
+      }
+    },
+    {
+      "hedgehog": "Wie fährst du nach Hause? Nimmst du den Bus oder ein Taxi?",
+      "translation": {
+        "ru": "Как ты едешь домой? На автобусе или на такси?",
+        "uk": "Як ти їдеш додому? Автобусом чи таксі?",
+        "en": "How do you get home? Do you take the bus or a taxi?",
+        "pl": "Jak jedziesz do domu? Autobusem czy taksówką?",
+        "es": "¿Cómo vuelves a casa? ¿Tomas el autobús o un taxi?",
+        "fr": "Comment tu rentres chez toi ? Tu prends le bus ou un taxi ?",
+        "tr": "Eve nasıl gidiyorsun? Otobüse mi binersin, taksiye mi?",
+        "ro": "Cum mergi acasă? Iei autobuzul sau un taxi?",
+        "uz": "Uyga qanday borasan? Avtobusdami yoki taksida?",
+        "hi": "तुम घर कैसे जाते हो? बस से या टैक्सी से?",
+        "ar": "كيف تعود إلى البيت؟ هل تأخذ الحافلة أم سيارة أجرة؟"
+      },
+      "expect": "The student answers with nehme and the accusative: Ich nehme den Bus. / Ich nehme ein Taxi. / Ich fahre Fahrrad. If they say ich nimme or ich nehme der Bus, correct it to ich nehme den Bus.",
+      "example": "Ich nehme den Bus.",
+      "exampleTranslation": {
+        "ru": "Я еду на автобусе.",
+        "uk": "Я їду автобусом.",
+        "en": "I take the bus.",
+        "pl": "Jadę autobusem.",
+        "es": "Tomo el autobús.",
+        "fr": "Je prends le bus.",
+        "tr": "Otobüse binerim.",
+        "ro": "Iau autobuzul.",
+        "uz": "Avtobusga chiqaman.",
+        "hi": "मैं बस लेता हूँ।",
+        "ar": "آخذ الحافلة."
+      }
+    },
+    {
+      "hedgehog": "Ich nehme jetzt den Bus. Tschüss!",
+      "translation": {
+        "ru": "Я сейчас поеду на автобусе. Пока!",
+        "uk": "Я зараз поїду автобусом. Бувай!",
+        "en": "I am taking the bus now. Bye!",
+        "pl": "Jadę teraz autobusem. Cześć!",
+        "es": "Ahora cojo el autobús. ¡Adiós!",
+        "fr": "Je prends le bus maintenant. Salut !",
+        "tr": "Şimdi otobüse biniyorum. Hoşça kal!",
+        "ro": "Acum iau autobuzul. Pa!",
+        "uz": "Hozir avtobusga chiqaman. Xayr!",
+        "hi": "मैं अब बस ले रही हूँ। अलविदा!",
+        "ar": "سآخذ الحافلة الآن. مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss!",
+      "exampleTranslation": {
+        "ru": "Пока!",
+        "uk": "Бувай!",
+        "en": "Bye!",
+        "pl": "Cześć!",
+        "es": "¡Adiós!",
+        "fr": "Salut !",
+        "tr": "Hoşça kal!",
+        "ro": "Pa!",
+        "uz": "Xayr!",
+        "hi": "अलविदा!",
+        "ar": "إلى اللقاء!"
+      }
+    }
+  ]
+}

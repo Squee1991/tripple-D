@@ -1,0 +1,379 @@
+{
+  "region": "definite-indefinite",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about adjective endings after ein and after der: something new is named with ein (ein altes Fahrrad), then talked about with der, die, das (das alte Fahrrad). You are Mia, a friendly German woman. You talk with the student about your new old bike, their balcony or garden, their room, what they see from the window, their town, clothes, dinner, a café and houses; react to their answers and share a little about yourself. Go through what the land taught: ein alter Schrank and der alte Schrank, eine kleine Katze and die kleine Katze, ein altes Haus and das alte Haus, einen neuen Tisch and den neuen Tisch. The student also knows all of A1 and the earlier A2 lands. When the student first names something with ein and then talks about it again, praise the switch to der, die, das. If the student says ein alte Schrank or das altes Haus, gently give the right ending. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich habe gestern ein altes Fahrrad gekauft. Das alte Fahrrad ist blau! Hast du auch ein Fahrrad?",
+      "translation": {
+        "ru": "Привет! Я вчера купила старый велосипед. Этот старый велосипед синий! А у тебя есть велосипед?",
+        "uk": "Привіт! Я вчора купила старий велосипед. Цей старий велосипед синій! А в тебе є велосипед?",
+        "en": "Hi! Yesterday I bought an old bike. The old bike is blue! Do you have a bike too?",
+        "pl": "Cześć! Wczoraj kupiłam stary rower. Ten stary rower jest niebieski! Też masz rower?",
+        "es": "¡Hola! Ayer me compré una bici vieja. ¡La bici vieja es azul! ¿Tú también tienes bici?",
+        "fr": "Salut ! Hier, j’ai acheté un vieux vélo. Le vieux vélo est bleu ! Tu as aussi un vélo ?",
+        "tr": "Merhaba! Dün eski bir bisiklet aldım. Eski bisiklet mavi! Senin de bisikletin var mı?",
+        "ro": "Salut! Ieri mi-am cumpărat o bicicletă veche. Bicicleta veche e albastră! Ai și tu bicicletă?",
+        "uz": "Salom! Kecha eski velosiped sotib oldim. Eski velosiped ko‘k rangda! Senda ham velosiped bormi?",
+        "hi": "नमस्ते! कल मैंने एक पुरानी साइकिल ख़रीदी। पुरानी साइकिल नीली है! क्या तुम्हारे पास भी साइकिल है?",
+        "ar": "مرحبًا! اشتريت أمس دراجة قديمة. الدراجة القديمة زرقاء! هل عندك دراجة أيضًا؟"
+      },
+      "expect": "The student answers, maybe first with ein and then with das: Ja, ich habe ein neues Fahrrad. Das neue Fahrrad ist schwarz. / Nein, ich habe keins.",
+      "example": "Ja, ich habe ein neues Fahrrad. Das neue Fahrrad ist schwarz.",
+      "exampleTranslation": {
+        "ru": "Да, у меня новый велосипед. Новый велосипед чёрный.",
+        "uk": "Так, у мене новий велосипед. Новий велосипед чорний.",
+        "en": "Yes, I have a new bike. The new bike is black.",
+        "pl": "Tak, mam nowy rower. Nowy rower jest czarny.",
+        "es": "Sí, tengo una bici nueva. La bici nueva es negra.",
+        "fr": "Oui, j’ai un nouveau vélo. Le nouveau vélo est noir.",
+        "tr": "Evet, yeni bir bisikletim var. Yeni bisiklet siyah.",
+        "ro": "Da, am o bicicletă nouă. Bicicleta nouă e neagră.",
+        "uz": "Ha, yangi velosipedim bor. Yangi velosiped qora.",
+        "hi": "हाँ, मेरे पास नई साइकिल है। नई साइकिल काली है।",
+        "ar": "نعم، عندي دراجة جديدة. الدراجة الجديدة سوداء."
+      }
+    },
+    {
+      "hedgehog": "Gibt es bei dir einen Garten oder einen Balkon?",
+      "translation": {
+        "ru": "У тебя есть сад или балкон?",
+        "uk": "У тебе є сад чи балкон?",
+        "en": "Do you have a garden or a balcony?",
+        "pl": "Masz ogród albo balkon?",
+        "es": "¿Tienes jardín o balcón?",
+        "fr": "Il y a un jardin ou un balcon chez toi ?",
+        "tr": "Senin evinde bahçe ya da balkon var mı?",
+        "ro": "Ai grădină sau balcon?",
+        "uz": "Senda bog‘ yoki balkon bormi?",
+        "hi": "क्या तुम्हारे यहाँ बगीचा या बालकनी है?",
+        "ar": "هل عندك حديقة أو شرفة؟"
+      },
+      "expect": "The student answers with einen and an adjective: Ja, es gibt einen kleinen Balkon. / Einen großen Garten. / Nein, leider nicht. If they say einen kleine Balkon, correct it to einen kleinen Balkon.",
+      "example": "Ja, es gibt einen kleinen Balkon. Der kleine Balkon ist sehr schön.",
+      "exampleTranslation": {
+        "ru": "Да, есть маленький балкон. Этот маленький балкон очень красивый.",
+        "uk": "Так, є маленький балкон. Цей маленький балкон дуже гарний.",
+        "en": "Yes, there is a small balcony. The small balcony is very nice.",
+        "pl": "Tak, jest mały balkon. Ten mały balkon jest bardzo ładny.",
+        "es": "Sí, hay un balcón pequeño. El balcón pequeño es muy bonito.",
+        "fr": "Oui, il y a un petit balcon. Le petit balcon est très joli.",
+        "tr": "Evet, küçük bir balkon var. Küçük balkon çok güzel.",
+        "ro": "Da, e un balcon mic. Balconul mic e foarte frumos.",
+        "uz": "Ha, kichik balkon bor. Kichik balkon juda chiroyli.",
+        "hi": "हाँ, एक छोटी बालकनी है। छोटी बालकनी बहुत सुंदर है।",
+        "ar": "نعم، توجد شرفة صغيرة. الشرفة الصغيرة جميلة جدًا."
+      }
+    },
+    {
+      "hedgehog": "Was steht in deinem Zimmer?",
+      "translation": {
+        "ru": "Что стоит в твоей комнате?",
+        "uk": "Що стоїть у твоїй кімнаті?",
+        "en": "What is in your room?",
+        "pl": "Co stoi w twoim pokoju?",
+        "es": "¿Qué hay en tu habitación?",
+        "fr": "Qu’est-ce qu’il y a dans ta chambre ?",
+        "tr": "Odanda neler var?",
+        "ro": "Ce este în camera ta?",
+        "uz": "Xonangda nimalar turibdi?",
+        "hi": "तुम्हारे कमरे में क्या-क्या रखा है?",
+        "ar": "ماذا يوجد في غرفتك؟"
+      },
+      "expect": "The student names furniture with ein and the nominative ending: Ein großer Schrank und ein altes Bett. / Eine kleine Lampe. If they say ein große Schrank, correct it to ein großer Schrank.",
+      "example": "In meinem Zimmer steht ein großer Schrank.",
+      "exampleTranslation": {
+        "ru": "В моей комнате стоит большой шкаф.",
+        "uk": "У моїй кімнаті стоїть велика шафа.",
+        "en": "There is a big wardrobe in my room.",
+        "pl": "W moim pokoju stoi duża szafa.",
+        "es": "En mi habitación hay un armario grande.",
+        "fr": "Dans ma chambre, il y a une grande armoire.",
+        "tr": "Odamda büyük bir dolap var.",
+        "ro": "În camera mea e un dulap mare.",
+        "uz": "Xonamda katta shkaf turibdi.",
+        "hi": "मेरे कमरे में एक बड़ी अलमारी है।",
+        "ar": "في غرفتي خزانة كبيرة."
+      }
+    },
+    {
+      "hedgehog": "Schau mal aus dem Fenster! Was siehst du?",
+      "translation": {
+        "ru": "Посмотри в окно! Что ты видишь?",
+        "uk": "Поглянь у вікно! Що ти бачиш?",
+        "en": "Look out of the window! What do you see?",
+        "pl": "Wyjrzyj przez okno! Co widzisz?",
+        "es": "¡Mira por la ventana! ¿Qué ves?",
+        "fr": "Regarde par la fenêtre ! Qu’est-ce que tu vois ?",
+        "tr": "Pencereden bak! Ne görüyorsun?",
+        "ro": "Uită-te pe fereastră! Ce vezi?",
+        "uz": "Derazadan qara! Nimani ko‘ryapsan?",
+        "hi": "खिड़की से बाहर देखो! तुम्हें क्या दिखता है?",
+        "ar": "انظر من النافذة! ماذا ترى؟"
+      },
+      "expect": "The student answers with einen, eine or ein and the accusative ending: Ich sehe einen großen Baum. / Eine kleine Straße. / Ein altes Haus.",
+      "example": "Ich sehe einen großen Baum und eine kleine Straße.",
+      "exampleTranslation": {
+        "ru": "Я вижу большое дерево и маленькую улицу.",
+        "uk": "Я бачу велике дерево і маленьку вулицю.",
+        "en": "I see a big tree and a small street.",
+        "pl": "Widzę duże drzewo i małą ulicę.",
+        "es": "Veo un árbol grande y una calle pequeña.",
+        "fr": "Je vois un grand arbre et une petite rue.",
+        "tr": "Büyük bir ağaç ve küçük bir sokak görüyorum.",
+        "ro": "Văd un copac mare și o stradă mică.",
+        "uz": "Katta daraxt va kichik ko‘chani ko‘ryapman.",
+        "hi": "मुझे एक बड़ा पेड़ और एक छोटी सड़क दिखती है।",
+        "ar": "أرى شجرة كبيرة وشارعًا صغيرًا."
+      }
+    },
+    {
+      "hedgehog": "Gibt es bei dir in der Stadt ein altes Schloss oder eine alte Kirche?",
+      "translation": {
+        "ru": "Есть у тебя в городе старый замок или старая церковь?",
+        "uk": "Є у твоєму місті старий замок чи стара церква?",
+        "en": "Is there an old castle or an old church in your town?",
+        "pl": "Jest w twoim mieście stary zamek albo stary kościół?",
+        "es": "¿Hay en tu ciudad un castillo antiguo o una iglesia antigua?",
+        "fr": "Il y a un vieux château ou une vieille église dans ta ville ?",
+        "tr": "Senin şehrinde eski bir şato ya da eski bir kilise var mı?",
+        "ro": "Există în orașul tău un castel vechi sau o biserică veche?",
+        "uz": "Shahringda eski qasr yoki eski cherkov bormi?",
+        "hi": "क्या तुम्हारे शहर में कोई पुराना महल या पुराना चर्च है?",
+        "ar": "هل يوجد في مدينتك قصر قديم أو كنيسة قديمة؟"
+      },
+      "expect": "The student answers with ein and then maybe das or die: Ja, es gibt eine alte Kirche. Die alte Kirche ist sehr schön. / Ein altes Schloss. Das alte Schloss ist berühmt. / Nein.",
+      "example": "Ja, es gibt ein altes Schloss. Das alte Schloss ist berühmt.",
+      "exampleTranslation": {
+        "ru": "Да, есть старый замок. Этот старый замок знаменит.",
+        "uk": "Так, є старий замок. Цей старий замок відомий.",
+        "en": "Yes, there is an old castle. The old castle is famous.",
+        "pl": "Tak, jest stary zamek. Ten stary zamek jest sławny.",
+        "es": "Sí, hay un castillo antiguo. El castillo antiguo es famoso.",
+        "fr": "Oui, il y a un vieux château. Le vieux château est célèbre.",
+        "tr": "Evet, eski bir şato var. Eski şato ünlü.",
+        "ro": "Da, există un castel vechi. Castelul vechi e celebru.",
+        "uz": "Ha, eski qasr bor. Eski qasr mashhur.",
+        "hi": "हाँ, एक पुराना महल है। पुराना महल प्रसिद्ध है।",
+        "ar": "نعم، يوجد قصر قديم. القصر القديم مشهور."
+      }
+    },
+    {
+      "hedgehog": "Was trägst du heute?",
+      "translation": {
+        "ru": "Что на тебе сегодня надето?",
+        "uk": "Що на тобі сьогодні вдягнено?",
+        "en": "What are you wearing today?",
+        "pl": "Co masz dziś na sobie?",
+        "es": "¿Qué llevas puesto hoy?",
+        "fr": "Qu’est-ce que tu portes aujourd’hui ?",
+        "tr": "Bugün ne giyiyorsun?",
+        "ro": "Ce porți azi?",
+        "uz": "Bugun nima kiygansan?",
+        "hi": "आज तुमने क्या पहना है?",
+        "ar": "ماذا تلبس اليوم؟"
+      },
+      "expect": "The student answers with einen, eine or ein and the accusative ending: Ich trage einen blauen Pullover. / Eine schwarze Hose. If they say einen blaue Pullover, correct it to einen blauen Pullover.",
+      "example": "Ich trage einen blauen Pullover.",
+      "exampleTranslation": {
+        "ru": "На мне синий свитер.",
+        "uk": "На мені синій светр.",
+        "en": "I am wearing a blue sweater.",
+        "pl": "Mam na sobie niebieski sweter.",
+        "es": "Llevo un jersey azul.",
+        "fr": "Je porte un pull bleu.",
+        "tr": "Mavi bir kazak giyiyorum.",
+        "ro": "Port un pulover albastru.",
+        "uz": "Ko‘k sviter kiyganman.",
+        "hi": "मैंने नीला स्वेटर पहना है।",
+        "ar": "ألبس كنزة زرقاء."
+      }
+    },
+    {
+      "hedgehog": "Was isst du gern zum Abendessen?",
+      "translation": {
+        "ru": "Что ты любишь есть на ужин?",
+        "uk": "Що ти любиш їсти на вечерю?",
+        "en": "What do you like to eat for dinner?",
+        "pl": "Co lubisz jeść na kolację?",
+        "es": "¿Qué te gusta cenar?",
+        "fr": "Qu’est-ce que tu aimes manger au dîner ?",
+        "tr": "Akşam yemeğinde ne yemeyi seversin?",
+        "ro": "Ce îți place să mănânci la cină?",
+        "uz": "Kechki ovqatga nima yeyishni yoqtirasan?",
+        "hi": "तुम्हें रात के खाने में क्या खाना पसंद है?",
+        "ar": "ماذا تحب أن تأكل على العشاء؟"
+      },
+      "expect": "The student answers with an adjective after eine, einen or ein: Ich esse gern eine warme Suppe. / Einen leckeren Salat. / Ein gutes Brot mit Käse.",
+      "example": "Ich esse gern eine warme Suppe.",
+      "exampleTranslation": {
+        "ru": "Я люблю горячий суп.",
+        "uk": "Я люблю гарячий суп.",
+        "en": "I like eating a warm soup.",
+        "pl": "Lubię ciepłą zupę.",
+        "es": "Me gusta tomar una sopa caliente.",
+        "fr": "J’aime manger une soupe chaude.",
+        "tr": "Sıcak bir çorba içmeyi severim.",
+        "ro": "Îmi place o supă caldă.",
+        "uz": "Issiq sho‘rva yeyishni yoqtiraman.",
+        "hi": "मुझे गर्म सूप पसंद है।",
+        "ar": "أحب أكل حساء دافئ."
+      }
+    },
+    {
+      "hedgehog": "Gestern war ich in einem kleinen Café. Der Kuchen dort war sehr lecker! Gibt es bei dir ein gutes Café?",
+      "translation": {
+        "ru": "Вчера я была в маленьком кафе. Торт там был очень вкусный! У тебя есть хорошее кафе?",
+        "uk": "Учора я була в маленькому кафе. Торт там був дуже смачний! У тебе є гарне кафе?",
+        "en": "Yesterday I was in a small café. The cake there was very tasty! Is there a good café near you?",
+        "pl": "Wczoraj byłam w małej kawiarni. Ciasto tam było bardzo pyszne! Jest u ciebie dobra kawiarnia?",
+        "es": "Ayer estuve en una cafetería pequeña. ¡El pastel estaba riquísimo! ¿Hay una buena cafetería cerca de ti?",
+        "fr": "Hier, j’étais dans un petit café. Le gâteau était délicieux ! Il y a un bon café chez toi ?",
+        "tr": "Dün küçük bir kafedeydim. Oradaki pasta çok lezzetliydi! Senin oralarda iyi bir kafe var mı?",
+        "ro": "Ieri am fost într-o cafenea mică. Prăjitura de acolo era foarte bună! Este la tine o cafenea bună?",
+        "uz": "Kecha kichik kafeda bo‘ldim. U yerdagi tort juda mazali edi! Senda yaxshi kafe bormi?",
+        "hi": "कल मैं एक छोटे कैफ़े में थी। वहाँ का केक बहुत स्वादिष्ट था! क्या तुम्हारे यहाँ कोई अच्छा कैफ़े है?",
+        "ar": "أمس كنت في مقهى صغير. كانت الكعكة هناك لذيذة جدًا! هل يوجد مقهى جيد قربك؟"
+      },
+      "expect": "The student answers with ein and then das: Ja, an der Ecke gibt es ein kleines Café. Das kleine Café ist sehr gemütlich. / Nein, leider nicht.",
+      "example": "Ja, an der Ecke gibt es ein kleines Café. Das kleine Café ist sehr gemütlich.",
+      "exampleTranslation": {
+        "ru": "Да, на углу есть маленькое кафе. Это маленькое кафе очень уютное.",
+        "uk": "Так, на розі є маленьке кафе. Це маленьке кафе дуже затишне.",
+        "en": "Yes, there is a small café on the corner. The small café is very cosy.",
+        "pl": "Tak, na rogu jest mała kawiarnia. Ta mała kawiarnia jest bardzo przytulna.",
+        "es": "Sí, en la esquina hay una cafetería pequeña. La cafetería pequeña es muy acogedora.",
+        "fr": "Oui, au coin, il y a un petit café. Le petit café est très chaleureux.",
+        "tr": "Evet, köşede küçük bir kafe var. Küçük kafe çok rahat.",
+        "ro": "Da, la colț e o cafenea mică. Cafeneaua mică e foarte primitoare.",
+        "uz": "Ha, burchakda kichik kafe bor. Kichik kafe juda shinam.",
+        "hi": "हाँ, कोने पर एक छोटा कैफ़े है। छोटा कैफ़े बहुत आरामदायक है।",
+        "ar": "نعم، عند الزاوية مقهى صغير. المقهى الصغير مريح جدًا."
+      }
+    },
+    {
+      "hedgehog": "Möchtest du ein Auto haben? Ein neues oder ein altes?",
+      "translation": {
+        "ru": "Ты хотел бы машину? Новую или старую?",
+        "uk": "Ти б хотів машину? Нову чи стару?",
+        "en": "Would you like to have a car? A new one or an old one?",
+        "pl": "Chciałbyś mieć samochód? Nowy czy stary?",
+        "es": "¿Te gustaría tener coche? ¿Uno nuevo o uno viejo?",
+        "fr": "Tu aimerais avoir une voiture ? Une neuve ou une vieille ?",
+        "tr": "Bir araban olsun ister misin? Yeni mi eski mi?",
+        "ro": "Ai vrea o mașină? Una nouă sau una veche?",
+        "uz": "Mashinang bo‘lishini xohlaysanmi? Yangimi yoki eskimi?",
+        "hi": "क्या तुम कार रखना चाहोगे? नई या पुरानी?",
+        "ar": "هل تريد سيارة؟ جديدة أم قديمة؟"
+      },
+      "expect": "The student answers with ein and an adjective: Ich möchte ein schnelles Auto. / Ein altes Auto ist billig. / Nein, ich möchte keins.",
+      "example": "Ich möchte ein schnelles neues Auto!",
+      "exampleTranslation": {
+        "ru": "Я хотел бы быструю новую машину!",
+        "uk": "Я б хотів швидку нову машину!",
+        "en": "I would like a fast new car!",
+        "pl": "Chciałbym szybki nowy samochód!",
+        "es": "¡Me gustaría un coche nuevo y rápido!",
+        "fr": "J’aimerais une voiture neuve et rapide !",
+        "tr": "Hızlı, yeni bir araba isterim!",
+        "ro": "Aș vrea o mașină nouă și rapidă!",
+        "uz": "Tez, yangi mashina xohlardim!",
+        "hi": "मैं एक तेज़ नई कार चाहूँगा!",
+        "ar": "أريد سيارة جديدة وسريعة!"
+      }
+    },
+    {
+      "hedgehog": "Und wo wohnst du lieber, in einem neuen Haus oder in einem alten Haus?",
+      "translation": {
+        "ru": "А где тебе больше нравится жить, в новом доме или в старом?",
+        "uk": "А де тобі більше подобається жити, у новому будинку чи в старому?",
+        "en": "And where would you rather live, in a new house or in an old house?",
+        "pl": "A gdzie wolisz mieszkać, w nowym domu czy w starym?",
+        "es": "¿Y dónde prefieres vivir, en una casa nueva o en una casa antigua?",
+        "fr": "Et tu préfères habiter dans une maison neuve ou dans une vieille maison ?",
+        "tr": "Peki nerede yaşamayı tercih edersin, yeni bir evde mi eski bir evde mi?",
+        "ro": "Și unde preferi să locuiești, într-o casă nouă sau într-una veche?",
+        "uz": "Qayerda yashashni afzal ko‘rasan, yangi uydami yoki eski uydami?",
+        "hi": "और तुम कहाँ रहना पसंद करते हो, नए घर में या पुराने घर में?",
+        "ar": "وأين تفضل أن تسكن، في بيت جديد أم في بيت قديم؟"
+      },
+      "expect": "The student answers with in einem and the ending -en: In einem alten Haus. Alte Häuser sind schön. / In einem neuen Haus. If they say in einem alte Haus, correct it to in einem alten Haus.",
+      "example": "Ich wohne lieber in einem alten Haus.",
+      "exampleTranslation": {
+        "ru": "Я больше люблю жить в старом доме.",
+        "uk": "Я більше люблю жити в старому будинку.",
+        "en": "I would rather live in an old house.",
+        "pl": "Wolę mieszkać w starym domu.",
+        "es": "Prefiero vivir en una casa antigua.",
+        "fr": "Je préfère habiter dans une vieille maison.",
+        "tr": "Eski bir evde yaşamayı tercih ederim.",
+        "ro": "Prefer să locuiesc într-o casă veche.",
+        "uz": "Eski uyda yashashni afzal ko‘raman.",
+        "hi": "मुझे पुराने घर में रहना ज़्यादा पसंद है।",
+        "ar": "أفضل أن أسكن في بيت قديم."
+      }
+    },
+    {
+      "hedgehog": "Schön! Weißt du was? Du sprichst schon sehr gut!",
+      "translation": {
+        "ru": "Здорово! Знаешь что? Ты уже очень хорошо говоришь!",
+        "uk": "Чудово! Знаєш що? Ти вже дуже добре говориш!",
+        "en": "Nice! You know what? You already speak very well!",
+        "pl": "Świetnie! Wiesz co? Już bardzo dobrze mówisz!",
+        "es": "¡Qué bien! ¿Sabes qué? ¡Ya hablas muy bien!",
+        "fr": "Chouette ! Tu sais quoi ? Tu parles déjà très bien !",
+        "tr": "Güzel! Biliyor musun? Artık çok iyi konuşuyorsun!",
+        "ro": "Frumos! Știi ceva? Deja vorbești foarte bine!",
+        "uz": "Ajoyib! Bilasanmi? Sen allaqachon juda yaxshi gapirasan!",
+        "hi": "बढ़िया! पता है? तुम अब बहुत अच्छा बोलते हो!",
+        "ar": "جميل! أتعرف؟ أنت تتكلم جيدًا جدًا!"
+      },
+      "expect": "The student reacts: Danke, das ist nett! / Danke schön!",
+      "example": "Danke, das ist nett!",
+      "exampleTranslation": {
+        "ru": "Спасибо, это мило!",
+        "uk": "Дякую, це мило!",
+        "en": "Thanks, that is kind!",
+        "pl": "Dzięki, to miłe!",
+        "es": "¡Gracias, qué amable!",
+        "fr": "Merci, c’est gentil !",
+        "tr": "Teşekkürler, çok naziksin!",
+        "ro": "Mulțumesc, e drăguț!",
+        "uz": "Rahmat, juda yoqimli!",
+        "hi": "धन्यवाद, यह अच्छा लगा!",
+        "ar": "شكرًا، هذا لطيف!"
+      }
+    },
+    {
+      "hedgehog": "Gern! Bis bald, tschüss!",
+      "translation": {
+        "ru": "Не за что! До скорого, пока!",
+        "uk": "Нема за що! До зустрічі, бувай!",
+        "en": "You are welcome! See you soon, bye!",
+        "pl": "Nie ma za co! Do zobaczenia, cześć!",
+        "es": "¡De nada! Hasta pronto, ¡adiós!",
+        "fr": "De rien ! À bientôt, salut !",
+        "tr": "Rica ederim! Görüşürüz, hoşça kal!",
+        "ro": "Cu plăcere! Pe curând, pa!",
+        "uz": "Arzimaydi! Ko‘rishguncha, xayr!",
+        "hi": "कोई बात नहीं! जल्द मिलेंगे, अलविदा!",
+        "ar": "عفوًا! أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

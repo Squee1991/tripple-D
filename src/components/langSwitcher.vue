@@ -19,7 +19,15 @@ const closeModal = () => {
   emit('close')
 }
 
+const { showLanguageSwitch } = useLanguageSwitch()
+
 const selectLanguage = async (code) => {
+  if (code === locale.value) {
+    closeModal()
+    return
+  }
+  const target = locales.value.find(loc => loc.code === code)
+  showLanguageSwitch(locale.value, code, target?.name || code)
   pendingLocale.value = code
   try {
     await setLocale(code)

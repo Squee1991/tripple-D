@@ -1,0 +1,379 @@
+{
+  "region": "action-valley",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about the dative and verbs with prepositions. You are Mia, a friendly German woman. Today is your birthday; you chat with the student about presents, German, who helps them, who they call, what they talk about, wait for, are afraid of and dream of, and you ask them to show you their city; react to their answers. Go through what the land taught: dative pronouns (mir, dir, ihm, ihr) with helfen, gefallen, danken; dative plus accusative (Ich zeige dir die Stadt, Ich schenke meiner Mutter Blumen); verbs with the accusative that look like dative (anrufen, besuchen); in, auf with the accusative for Wohin? and the dative for Wo?; verbs with prepositions (warten auf, sprechen über, Angst haben vor, träumen von); wo- words (worauf, worüber, wovon). The student also knows all of A1 and the A2 prepositions. If the student says ich helfe dich, gently give ich helfe dir. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Heute habe ich Geburtstag!",
+      "translation": {
+        "ru": "Привет! У меня сегодня день рождения!",
+        "uk": "Привіт! У мене сьогодні день народження!",
+        "en": "Hi! Today is my birthday!",
+        "pl": "Cześć! Dziś mam urodziny!",
+        "es": "¡Hola! ¡Hoy es mi cumpleaños!",
+        "fr": "Salut ! Aujourd’hui, c’est mon anniversaire !",
+        "tr": "Merhaba! Bugün doğum günüm!",
+        "ro": "Salut! Azi e ziua mea!",
+        "uz": "Salom! Bugun mening tug‘ilgan kunim!",
+        "hi": "नमस्ते! आज मेरा जन्मदिन है!",
+        "ar": "مرحبًا! اليوم عيد ميلادي!"
+      },
+      "expect": "The student congratulates Mia with gratulieren and the dative: Ich gratuliere dir! Alles Gute zum Geburtstag! If they say ich gratuliere dich, correct it to ich gratuliere dir.",
+      "example": "Ich gratuliere dir! Alles Gute zum Geburtstag!",
+      "exampleTranslation": {
+        "ru": "Поздравляю тебя! С днём рождения!",
+        "uk": "Вітаю тебе! З днем народження!",
+        "en": "Congratulations! Happy birthday!",
+        "pl": "Gratuluję! Wszystkiego najlepszego z okazji urodzin!",
+        "es": "¡Te felicito! ¡Feliz cumpleaños!",
+        "fr": "Je te félicite ! Joyeux anniversaire !",
+        "tr": "Tebrik ederim! Doğum günün kutlu olsun!",
+        "ro": "Te felicit! La mulți ani!",
+        "uz": "Tabriklayman! Tug‘ilgan kuning bilan!",
+        "hi": "तुम्हें बधाई! जन्मदिन मुबारक!",
+        "ar": "أهنئك! عيد ميلاد سعيد!"
+      }
+    },
+    {
+      "hedgehog": "Danke dir! Und was gefällt dir als Geschenk?",
+      "translation": {
+        "ru": "Спасибо тебе! А какие подарки нравятся тебе?",
+        "uk": "Дякую тобі! А які подарунки подобаються тобі?",
+        "en": "Thank you! And what do you like as a present?",
+        "pl": "Dziękuję ci! A jakie prezenty tobie się podobają?",
+        "es": "¡Gracias! ¿Y a ti qué te gusta como regalo?",
+        "fr": "Merci ! Et toi, qu’est-ce qui te plaît comme cadeau ?",
+        "tr": "Teşekkürler! Peki sen hediye olarak neyi seversin?",
+        "ro": "Mulțumesc! Și ție ce îți place să primești cadou?",
+        "uz": "Rahmat! Senga sovg‘a sifatida nima yoqadi?",
+        "hi": "धन्यवाद! और तुम्हें तोहफ़े में क्या पसंद आता है?",
+        "ar": "شكرًا لك! وماذا يعجبك كهدية؟"
+      },
+      "expect": "The student answers with gefallen and mir: Bücher gefallen mir. / Mir gefallen Blumen. / Ein Buch gefällt mir immer. If they say ich gefalle Bücher, correct it to Bücher gefallen mir.",
+      "example": "Bücher gefallen mir sehr.",
+      "exampleTranslation": {
+        "ru": "Мне очень нравятся книги.",
+        "uk": "Мені дуже подобаються книжки.",
+        "en": "I really like books.",
+        "pl": "Bardzo podobają mi się książki.",
+        "es": "Me gustan mucho los libros.",
+        "fr": "Les livres me plaisent beaucoup.",
+        "tr": "Kitapları çok severim.",
+        "ro": "Îmi plac mult cărțile.",
+        "uz": "Menga kitoblar juda yoqadi.",
+        "hi": "मुझे किताबें बहुत पसंद हैं।",
+        "ar": "تعجبني الكتب كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Und wie gefällt dir Deutsch?",
+      "translation": {
+        "ru": "А как тебе нравится немецкий?",
+        "uk": "А як тобі подобається німецька?",
+        "en": "And how do you like German?",
+        "pl": "A jak ci się podoba niemiecki?",
+        "es": "¿Y qué tal te parece el alemán?",
+        "fr": "Et l’allemand, il te plaît ?",
+        "tr": "Peki Almanca hoşuna gidiyor mu?",
+        "ro": "Și cum îți place germana?",
+        "uz": "Nemis tili senga qanchalik yoqadi?",
+        "hi": "और तुम्हें जर्मन कैसी लगती है?",
+        "ar": "وكيف تجد اللغة الألمانية؟"
+      },
+      "expect": "The student answers with gefällt mir: Deutsch gefällt mir gut. / Es macht mir Spaß, aber es ist schwer.",
+      "example": "Deutsch gefällt mir gut, aber es ist schwer.",
+      "exampleTranslation": {
+        "ru": "Немецкий мне нравится, но он трудный.",
+        "uk": "Німецька мені подобається, але вона складна.",
+        "en": "I like German, but it is hard.",
+        "pl": "Niemiecki mi się podoba, ale jest trudny.",
+        "es": "El alemán me gusta, pero es difícil.",
+        "fr": "L’allemand me plaît, mais c’est difficile.",
+        "tr": "Almanca hoşuma gidiyor ama zor.",
+        "ro": "Germana îmi place, dar e grea.",
+        "uz": "Nemis tili menga yoqadi, lekin qiyin.",
+        "hi": "मुझे जर्मन अच्छी लगती है, लेकिन यह मुश्किल है।",
+        "ar": "تعجبني الألمانية، لكنها صعبة."
+      }
+    },
+    {
+      "hedgehog": "Hilft dir jemand beim Lernen?",
+      "translation": {
+        "ru": "Тебе кто-нибудь помогает с учёбой?",
+        "uk": "Тобі хтось допомагає з навчанням?",
+        "en": "Does anyone help you with learning?",
+        "pl": "Czy ktoś ci pomaga w nauce?",
+        "es": "¿Te ayuda alguien a estudiar?",
+        "fr": "Quelqu’un t’aide à apprendre ?",
+        "tr": "Öğrenirken sana yardım eden biri var mı?",
+        "ro": "Te ajută cineva la învățat?",
+        "uz": "O‘qishda senga kimdir yordam beradimi?",
+        "hi": "क्या पढ़ाई में कोई तुम्हारी मदद करता है?",
+        "ar": "هل يساعدك أحد في التعلم؟"
+      },
+      "expect": "The student answers with helfen and the dative: Ja, meine Freundin hilft mir. / Mein Lehrer hilft mir. / Nein, niemand, ich lerne allein. If they say hilft mich, correct it to hilft mir.",
+      "example": "Ja, meine Freundin hilft mir.",
+      "exampleTranslation": {
+        "ru": "Да, мне помогает моя подруга.",
+        "uk": "Так, мені допомагає моя подруга.",
+        "en": "Yes, my friend helps me.",
+        "pl": "Tak, pomaga mi moja przyjaciółka.",
+        "es": "Sí, me ayuda mi amiga.",
+        "fr": "Oui, mon amie m’aide.",
+        "tr": "Evet, kız arkadaşım bana yardım ediyor.",
+        "ro": "Da, mă ajută prietena mea.",
+        "uz": "Ha, dugonam menga yordam beradi.",
+        "hi": "हाँ, मेरी सहेली मेरी मदद करती है।",
+        "ar": "نعم، صديقتي تساعدني."
+      }
+    },
+    {
+      "hedgehog": "Ich rufe jeden Tag meine Oma an. Wen rufst du oft an?",
+      "translation": {
+        "ru": "Я каждый день звоню бабушке. А кому ты часто звонишь?",
+        "uk": "Я щодня телефоную бабусі. А кому ти часто телефонуєш?",
+        "en": "I call my grandma every day. Who do you call often?",
+        "pl": "Codziennie dzwonię do babci. A do kogo ty często dzwonisz?",
+        "es": "Llamo a mi abuela todos los días. ¿A quién llamas tú a menudo?",
+        "fr": "J’appelle ma grand-mère tous les jours. Et toi, qui tu appelles souvent ?",
+        "tr": "Her gün büyükannemi ararım. Sen sık sık kimi ararsın?",
+        "ro": "O sun pe bunica în fiecare zi. Pe cine suni tu des?",
+        "uz": "Men har kuni buvimga qo‘ng‘iroq qilaman. Sen kimga tez-tez qo‘ng‘iroq qilasan?",
+        "hi": "मैं हर दिन अपनी दादी को फ़ोन करती हूँ। तुम अक्सर किसे फ़ोन करते हो?",
+        "ar": "أتصل بجدتي كل يوم. بمن تتصل كثيرًا؟"
+      },
+      "expect": "The student answers with anrufen and the accusative, the prefix at the end: Ich rufe oft meine Mutter an. / Meinen Bruder. If they say ich rufe meiner Mutter an, correct it to meine Mutter, and the prefix an goes to the end.",
+      "example": "Ich rufe oft meine Mutter an.",
+      "exampleTranslation": {
+        "ru": "Я часто звоню маме.",
+        "uk": "Я часто телефоную мамі.",
+        "en": "I often call my mother.",
+        "pl": "Często dzwonię do mamy.",
+        "es": "Llamo a menudo a mi madre.",
+        "fr": "J’appelle souvent ma mère.",
+        "tr": "Annemi sık sık ararım.",
+        "ro": "O sun des pe mama.",
+        "uz": "Onamga tez-tez qo‘ng‘iroq qilaman.",
+        "hi": "मैं अक्सर अपनी माँ को फ़ोन करता हूँ।",
+        "ar": "أتصل بأمي كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Und worüber sprichst du gern mit deinen Freunden?",
+      "translation": {
+        "ru": "А о чём ты любишь говорить с друзьями?",
+        "uk": "А про що ти любиш говорити з друзями?",
+        "en": "And what do you like talking about with your friends?",
+        "pl": "A o czym lubisz rozmawiać z przyjaciółmi?",
+        "es": "¿Y de qué te gusta hablar con tus amigos?",
+        "fr": "Et de quoi tu aimes parler avec tes amis ?",
+        "tr": "Peki arkadaşlarınla ne hakkında konuşmayı seversin?",
+        "ro": "Și despre ce îți place să vorbești cu prietenii?",
+        "uz": "Do‘stlaring bilan nima haqida gaplashishni yoqtirasan?",
+        "hi": "और तुम्हें दोस्तों के साथ किस बारे में बात करना पसंद है?",
+        "ar": "وعن ماذا تحب أن تتحدث مع أصدقائك؟"
+      },
+      "expect": "The student answers with sprechen über and the accusative: Wir sprechen gern über Fußball. / Über die Arbeit. / Über unseren Urlaub. If they say über dem Urlaub, correct it to über den Urlaub.",
+      "example": "Wir sprechen gern über Fußball.",
+      "exampleTranslation": {
+        "ru": "Мы любим говорить о футболе.",
+        "uk": "Ми любимо говорити про футбол.",
+        "en": "We like talking about football.",
+        "pl": "Lubimy rozmawiać o piłce nożnej.",
+        "es": "Nos gusta hablar de fútbol.",
+        "fr": "On aime parler de foot.",
+        "tr": "Futbol hakkında konuşmayı severiz.",
+        "ro": "Ne place să vorbim despre fotbal.",
+        "uz": "Futbol haqida gaplashishni yoqtiramiz.",
+        "hi": "हमें फ़ुटबॉल के बारे में बात करना पसंद है।",
+        "ar": "نحب الحديث عن كرة القدم."
+      }
+    },
+    {
+      "hedgehog": "Ich warte schon auf den Sommer! Worauf wartest du?",
+      "translation": {
+        "ru": "Я уже жду лета! А ты чего ждёшь?",
+        "uk": "Я вже чекаю на літо! А ти чого чекаєш?",
+        "en": "I am already waiting for summer! What are you waiting for?",
+        "pl": "Już czekam na lato! A ty na co czekasz?",
+        "es": "¡Ya estoy esperando el verano! ¿Y tú qué esperas?",
+        "fr": "J’attends déjà l’été ! Et toi, tu attends quoi ?",
+        "tr": "Şimdiden yazı bekliyorum! Sen neyi bekliyorsun?",
+        "ro": "Deja aștept vara! Tu ce aștepți?",
+        "uz": "Men allaqachon yozni kutyapman! Sen nimani kutyapsan?",
+        "hi": "मैं अभी से गर्मियों का इंतज़ार कर रही हूँ! तुम किसका इंतज़ार कर रहे हो?",
+        "ar": "أنا أنتظر الصيف من الآن! وأنت، ماذا تنتظر؟"
+      },
+      "expect": "The student answers with warten auf and the accusative: Ich warte auf den Urlaub. / Auf das Wochenende. / Auf meinen Geburtstag. If they say ich warte den Urlaub, correct it to ich warte auf den Urlaub.",
+      "example": "Ich warte auf den Urlaub.",
+      "exampleTranslation": {
+        "ru": "Я жду отпуска.",
+        "uk": "Я чекаю на відпустку.",
+        "en": "I am waiting for my holiday.",
+        "pl": "Czekam na urlop.",
+        "es": "Espero las vacaciones.",
+        "fr": "J’attends les vacances.",
+        "tr": "Tatili bekliyorum.",
+        "ro": "Aștept concediul.",
+        "uz": "Ta’tilni kutyapman.",
+        "hi": "मैं छुट्टी का इंतज़ार कर रहा हूँ।",
+        "ar": "أنتظر الإجازة."
+      }
+    },
+    {
+      "hedgehog": "Ich habe ein bisschen Angst vor der Dunkelheit. Wovor hast du Angst?",
+      "translation": {
+        "ru": "Я немного боюсь темноты. А ты чего боишься?",
+        "uk": "Я трохи боюся темряви. А ти чого боїшся?",
+        "en": "I am a bit afraid of the dark. What are you afraid of?",
+        "pl": "Trochę boję się ciemności. A ty czego się boisz?",
+        "es": "Me da un poco de miedo la oscuridad. ¿Y a ti qué te da miedo?",
+        "fr": "J’ai un peu peur du noir. Et toi, tu as peur de quoi ?",
+        "tr": "Karanlıktan biraz korkarım. Sen neden korkarsın?",
+        "ro": "Mi-e puțin frică de întuneric. Ție de ce îți e frică?",
+        "uz": "Men qorong‘ilikdan biroz qo‘rqaman. Sen nimadan qo‘rqasan?",
+        "hi": "मुझे अँधेरे से थोड़ा डर लगता है। तुम्हें किससे डर लगता है?",
+        "ar": "أخاف قليلًا من الظلام. ومم تخاف أنت؟"
+      },
+      "expect": "The student answers with Angst vor and the dative, or says they are not afraid: Ich habe Angst vor Hunden. / Vor dem Zahnarzt. / Ich habe keine Angst. If they say vor den Zahnarzt, correct it to vor dem Zahnarzt.",
+      "example": "Ich habe Angst vor dem Zahnarzt.",
+      "exampleTranslation": {
+        "ru": "Я боюсь зубного врача.",
+        "uk": "Я боюся стоматолога.",
+        "en": "I am afraid of the dentist.",
+        "pl": "Boję się dentysty.",
+        "es": "Me da miedo el dentista.",
+        "fr": "J’ai peur du dentiste.",
+        "tr": "Dişçiden korkarım.",
+        "ro": "Mi-e frică de dentist.",
+        "uz": "Tish shifokoridan qo‘rqaman.",
+        "hi": "मुझे दाँतों के डॉक्टर से डर लगता है।",
+        "ar": "أخاف من طبيب الأسنان."
+      }
+    },
+    {
+      "hedgehog": "Und wovon träumst du?",
+      "translation": {
+        "ru": "А о чём ты мечтаешь?",
+        "uk": "А про що ти мрієш?",
+        "en": "And what do you dream of?",
+        "pl": "A o czym marzysz?",
+        "es": "¿Y con qué sueñas?",
+        "fr": "Et de quoi tu rêves ?",
+        "tr": "Peki neyin hayalini kuruyorsun?",
+        "ro": "Și la ce visezi?",
+        "uz": "Sen nima haqida orzu qilasan?",
+        "hi": "और तुम किस चीज़ का सपना देखते हो?",
+        "ar": "وبماذا تحلم؟"
+      },
+      "expect": "The student answers with träumen von and the dative: Ich träume von einer Reise nach Italien. / Von einem Haus am Meer. / Von einer guten Arbeit. If they say von eine Reise, correct it to von einer Reise.",
+      "example": "Ich träume von einer Reise nach Italien.",
+      "exampleTranslation": {
+        "ru": "Я мечтаю о поездке в Италию.",
+        "uk": "Я мрію про подорож до Італії.",
+        "en": "I dream of a trip to Italien.",
+        "pl": "Marzę o podróży do Włoch.",
+        "es": "Sueño con un viaje a Italia.",
+        "fr": "Je rêve d’un voyage en Italie.",
+        "tr": "İtalya’ya bir seyahatin hayalini kuruyorum.",
+        "ro": "Visez la o călătorie în Italia.",
+        "uz": "Italiyaga sayohat haqida orzu qilaman.",
+        "hi": "मैं इटली की यात्रा का सपना देखता हूँ।",
+        "ar": "أحلم برحلة إلى إيطاليا."
+      }
+    },
+    {
+      "hedgehog": "Im Sommer komme ich in deine Stadt. Kannst du mir dann die Stadt zeigen?",
+      "translation": {
+        "ru": "Летом я приеду в твой город. Покажешь мне тогда город?",
+        "uk": "Улітку я приїду до твого міста. Покажеш мені тоді місто?",
+        "en": "In the summer I am coming to your city. Can you show me around then?",
+        "pl": "Latem przyjadę do twojego miasta. Pokażesz mi wtedy miasto?",
+        "es": "En verano voy a tu ciudad. ¿Me enseñas la ciudad entonces?",
+        "fr": "Cet été, je viens dans ta ville. Tu pourras me montrer la ville ?",
+        "tr": "Yazın senin şehrine geliyorum. O zaman bana şehri gösterebilir misin?",
+        "ro": "Vara vin în orașul tău. Îmi poți arăta atunci orașul?",
+        "uz": "Yozda sening shahringga kelaman. Menga shaharni ko‘rsata olasanmi?",
+        "hi": "गर्मियों में मैं तुम्हारे शहर आ रही हूँ। क्या तुम मुझे शहर दिखा सकते हो?",
+        "ar": "في الصيف سآتي إلى مدينتك. هل يمكنك أن تريني المدينة؟"
+      },
+      "expect": "The student answers with the dative person and the accusative thing: Ja, ich zeige dir gern die Stadt. / Ja, ich zeige dir den Park und das Museum. / Leider habe ich im Sommer keine Zeit.",
+      "example": "Ja, ich zeige dir gern die Stadt.",
+      "exampleTranslation": {
+        "ru": "Да, я с удовольствием покажу тебе город.",
+        "uk": "Так, я залюбки покажу тобі місто.",
+        "en": "Yes, I will gladly show you the city.",
+        "pl": "Tak, chętnie pokażę ci miasto.",
+        "es": "Sí, te enseño la ciudad con gusto.",
+        "fr": "Oui, je te montre la ville avec plaisir.",
+        "tr": "Evet, sana şehri seve seve gösteririm.",
+        "ro": "Da, îți arăt orașul cu plăcere.",
+        "uz": "Ha, senga shaharni bajonidil ko‘rsataman.",
+        "hi": "हाँ, मैं तुम्हें ख़ुशी से शहर दिखाऊँगा।",
+        "ar": "نعم، سأريك المدينة بكل سرور."
+      }
+    },
+    {
+      "hedgehog": "Danke dir! Es hat mir Spaß gemacht, mit dir zu reden.",
+      "translation": {
+        "ru": "Спасибо тебе! Мне было приятно с тобой поговорить.",
+        "uk": "Дякую тобі! Мені було приємно з тобою поговорити.",
+        "en": "Thank you! I enjoyed talking to you.",
+        "pl": "Dziękuję ci! Miło mi się z tobą rozmawiało.",
+        "es": "¡Gracias! Me ha gustado hablar contigo.",
+        "fr": "Merci ! Ça m’a fait plaisir de parler avec toi.",
+        "tr": "Teşekkürler! Seninle konuşmak çok keyifliydi.",
+        "ro": "Mulțumesc! Mi-a plăcut să vorbesc cu tine.",
+        "uz": "Rahmat! Sen bilan gaplashish menga yoqdi.",
+        "hi": "धन्यवाद! तुमसे बात करके मज़ा आया।",
+        "ar": "شكرًا لك! استمتعت بالحديث معك."
+      },
+      "expect": "The student answers with the dative: Mir auch! Danke dir! / Ich danke dir auch! If they say ich danke dich, correct it to ich danke dir.",
+      "example": "Mir auch! Ich danke dir!",
+      "exampleTranslation": {
+        "ru": "Мне тоже! Спасибо тебе!",
+        "uk": "Мені теж! Дякую тобі!",
+        "en": "Me too! Thank you!",
+        "pl": "Mnie też! Dziękuję ci!",
+        "es": "¡A mí también! ¡Gracias a ti!",
+        "fr": "Moi aussi ! Merci à toi !",
+        "tr": "Ben de! Teşekkür ederim!",
+        "ro": "Și mie! Îți mulțumesc!",
+        "uz": "Menga ham! Senga rahmat!",
+        "hi": "मुझे भी! धन्यवाद!",
+        "ar": "وأنا أيضًا! شكرًا لك!"
+      }
+    },
+    {
+      "hedgehog": "Dann bis bald, tschüss!",
+      "translation": {
+        "ru": "Тогда до скорого, пока!",
+        "uk": "Тоді до зустрічі, бувай!",
+        "en": "See you soon then, bye!",
+        "pl": "To do zobaczenia, cześć!",
+        "es": "¡Hasta pronto entonces, adiós!",
+        "fr": "À bientôt alors, salut !",
+        "tr": "O zaman görüşürüz, hoşça kal!",
+        "ro": "Atunci pe curând, pa!",
+        "uz": "Unda ko‘rishguncha, xayr!",
+        "hi": "तो जल्द मिलते हैं, अलविदा!",
+        "ar": "أراك قريبًا إذن، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

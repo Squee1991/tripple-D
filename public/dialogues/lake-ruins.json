@@ -1,0 +1,348 @@
+{
+  "region": "lake-ruins",
+  "level": "A1",
+  "context": "Speaking practice at the end of the fourteenth land of the course. You are Mia, a friendly German woman. You talk with the student about the weather and what to wear and go through what the land taught: weather always with es (Heute ist es sonnig, Es regnet, Wie ist das Wetter? sonnig, regnerisch, kalt, warm, windig, bewölkt); seasons and Grad (Im Winter ist es kalt, Es sind zehn Grad, schneien, heiß, der Regenschirm); forecast with wird (Morgen wird es trocken, neblig, kühl, das Gewitter); bad weather and brauchen with the accusative (der Sturm, der Himmel ist grau, die Wolke, Ich brauche einen Regenschirm); Es wird kälter or wärmer, mild, Handschuhe; heat (die Sonnencreme, der Schatten, die Hitze, schwül); changes (wechselhaft, nachts); planning the day and the weekend. The student also knows the first thirteen lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wie ist das Wetter heute?",
+      "translation": {
+        "ru": "Привет! Какая сегодня погода?",
+        "uk": "Привіт! Яка сьогодні погода?",
+        "en": "Hi! What is the weather like today?",
+        "pl": "Cześć! Jaka jest dziś pogoda?",
+        "es": "¡Hola! ¿Qué tiempo hace hoy?",
+        "fr": "Salut ! Quel temps fait-il aujourd’hui ?",
+        "tr": "Merhaba! Bugün hava nasıl?",
+        "ro": "Salut! Cum e vremea azi?",
+        "uz": "Salom! Bugun ob-havo qanday?",
+        "hi": "नमस्ते! आज मौसम कैसा है?",
+        "ar": "مرحبًا! كيف الطقس اليوم؟"
+      },
+      "expect": "The student describes the weather with es: Heute ist es sonnig. / Es regnet. / Es ist windig und kalt. If they say Heute ist sonnig without es, correct it to Heute ist es sonnig.",
+      "example": "Heute ist es sonnig und warm.",
+      "exampleTranslation": {
+        "ru": "Сегодня солнечно и тепло.",
+        "uk": "Сьогодні сонячно й тепло.",
+        "en": "Today it is sunny and warm.",
+        "pl": "Dziś jest słonecznie i ciepło.",
+        "es": "Hoy hace sol y calor.",
+        "fr": "Aujourd’hui, il fait beau et chaud.",
+        "tr": "Bugün hava güneşli ve sıcak.",
+        "ro": "Azi e însorit și cald.",
+        "uz": "Bugun quyoshli va iliq.",
+        "hi": "आज धूप है और गर्मी है।",
+        "ar": "اليوم الجو مشمس ودافئ."
+      }
+    },
+    {
+      "hedgehog": "Ist der Himmel blau oder grau?",
+      "translation": {
+        "ru": "Небо голубое или серое?",
+        "uk": "Небо блакитне чи сіре?",
+        "en": "Is the sky blue or grey?",
+        "pl": "Niebo jest niebieskie czy szare?",
+        "es": "¿El cielo está azul o gris?",
+        "fr": "Le ciel est bleu ou gris ?",
+        "tr": "Gökyüzü mavi mi gri mi?",
+        "ro": "Cerul e albastru sau gri?",
+        "uz": "Osmon moviymi yoki kulrangmi?",
+        "hi": "आसमान नीला है या धूसर?",
+        "ar": "هل السماء زرقاء أم رمادية؟"
+      },
+      "expect": "The student describes the sky: Der Himmel ist blau. / Er ist grau, es ist bewölkt. / Am Himmel sind Wolken.",
+      "example": "Der Himmel ist blau.",
+      "exampleTranslation": {
+        "ru": "Небо голубое.",
+        "uk": "Небо блакитне.",
+        "en": "The sky is blue.",
+        "pl": "Niebo jest niebieskie.",
+        "es": "El cielo está azul.",
+        "fr": "Le ciel est bleu.",
+        "tr": "Gökyüzü mavi.",
+        "ro": "Cerul e albastru.",
+        "uz": "Osmon moviy.",
+        "hi": "आसमान नीला है।",
+        "ar": "السماء زرقاء."
+      }
+    },
+    {
+      "hedgehog": "Wie viel Grad sind es heute?",
+      "translation": {
+        "ru": "Сколько сегодня градусов?",
+        "uk": "Скільки сьогодні градусів?",
+        "en": "How many degrees is it today?",
+        "pl": "Ile jest dziś stopni?",
+        "es": "¿Cuántos grados hace hoy?",
+        "fr": "Il fait combien de degrés aujourd’hui ?",
+        "tr": "Bugün kaç derece?",
+        "ro": "Câte grade sunt azi?",
+        "uz": "Bugun necha daraja?",
+        "hi": "आज कितने डिग्री हैं?",
+        "ar": "كم درجة الحرارة اليوم؟"
+      },
+      "expect": "The student answers with es sind ... Grad: Heute sind es zehn Grad. / Es sind zwanzig Grad. / Nur fünf Grad. If they say es ist zehn Grad, correct it to es sind zehn Grad.",
+      "example": "Heute sind es zehn Grad.",
+      "exampleTranslation": {
+        "ru": "Сегодня десять градусов.",
+        "uk": "Сьогодні десять градусів.",
+        "en": "Today it is ten degrees.",
+        "pl": "Dziś jest dziesięć stopni.",
+        "es": "Hoy hace diez grados.",
+        "fr": "Aujourd’hui, il fait dix degrés.",
+        "tr": "Bugün on derece.",
+        "ro": "Azi sunt zece grade.",
+        "uz": "Bugun o‘n daraja.",
+        "hi": "आज दस डिग्री है।",
+        "ar": "اليوم عشر درجات."
+      }
+    },
+    {
+      "hedgehog": "Wie ist das Wetter im Winter?",
+      "translation": {
+        "ru": "Какая погода зимой?",
+        "uk": "Яка погода взимку?",
+        "en": "What is the weather like in winter?",
+        "pl": "Jaka jest pogoda zimą?",
+        "es": "¿Qué tiempo hace en invierno?",
+        "fr": "Quel temps fait-il en hiver ?",
+        "tr": "Kışın hava nasıl?",
+        "ro": "Cum e vremea iarna?",
+        "uz": "Qishda ob-havo qanday?",
+        "hi": "सर्दियों में मौसम कैसा होता है?",
+        "ar": "كيف الطقس في الشتاء؟"
+      },
+      "expect": "The student describes winter with es: Im Winter ist es kalt. / Im Winter schneit es oft. / Es ist kalt und windig.",
+      "example": "Im Winter ist es kalt und es schneit oft.",
+      "exampleTranslation": {
+        "ru": "Зимой холодно, и часто идёт снег.",
+        "uk": "Узимку холодно, і часто йде сніг.",
+        "en": "In winter it is cold and it often snows.",
+        "pl": "Zimą jest zimno i często pada śnieg.",
+        "es": "En invierno hace frío y nieva a menudo.",
+        "fr": "En hiver, il fait froid et il neige souvent.",
+        "tr": "Kışın hava soğuk ve sık sık kar yağar.",
+        "ro": "Iarna e frig și ninge des.",
+        "uz": "Qishda sovuq va tez-tez qor yog‘adi.",
+        "hi": "सर्दियों में ठंड होती है और अक्सर बर्फ़ गिरती है।",
+        "ar": "في الشتاء الجو بارد ويتساقط الثلج كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Und im Sommer?",
+      "translation": {
+        "ru": "А летом?",
+        "uk": "А влітку?",
+        "en": "And in summer?",
+        "pl": "A latem?",
+        "es": "¿Y en verano?",
+        "fr": "Et en été ?",
+        "tr": "Ya yazın?",
+        "ro": "Și vara?",
+        "uz": "Yozda-chi?",
+        "hi": "और गर्मियों में?",
+        "ar": "وفي الصيف؟"
+      },
+      "expect": "The student describes summer: Im Sommer ist es heiß. / Im Sommer ist es warm und sonnig. / Es ist schwül.",
+      "example": "Im Sommer ist es heiß und sonnig.",
+      "exampleTranslation": {
+        "ru": "Летом жарко и солнечно.",
+        "uk": "Улітку спекотно й сонячно.",
+        "en": "In summer it is hot and sunny.",
+        "pl": "Latem jest gorąco i słonecznie.",
+        "es": "En verano hace calor y sol.",
+        "fr": "En été, il fait chaud et beau.",
+        "tr": "Yazın hava sıcak ve güneşli.",
+        "ro": "Vara e cald și însorit.",
+        "uz": "Yozda issiq va quyoshli.",
+        "hi": "गर्मियों में गर्मी और धूप होती है।",
+        "ar": "في الصيف الجو حار ومشمس."
+      }
+    },
+    {
+      "hedgehog": "Im Herbst regnet es oft. Was brauchst du dann?",
+      "translation": {
+        "ru": "Осенью часто идёт дождь. Что тебе тогда нужно?",
+        "uk": "Восени часто йде дощ. Що тобі тоді потрібно?",
+        "en": "It often rains in autumn. What do you need then?",
+        "pl": "Jesienią często pada. Czego wtedy potrzebujesz?",
+        "es": "En otoño llueve a menudo. ¿Qué necesitas entonces?",
+        "fr": "En automne, il pleut souvent. De quoi tu as besoin alors ?",
+        "tr": "Sonbaharda sık sık yağmur yağar. O zaman neye ihtiyacın olur?",
+        "ro": "Toamna plouă des. De ce ai nevoie atunci?",
+        "uz": "Kuzda tez-tez yomg‘ir yog‘adi. Unda senga nima kerak?",
+        "hi": "पतझड़ में अक्सर बारिश होती है। तब तुम्हें क्या चाहिए?",
+        "ar": "في الخريف تمطر كثيرًا. ماذا تحتاج حينها؟"
+      },
+      "expect": "The student answers with brauche and the accusative: Ich brauche einen Regenschirm. / Ich brauche einen Regenmantel und Stiefel. If they say ein Regenschirm, correct it to einen Regenschirm.",
+      "example": "Ich brauche einen Regenschirm.",
+      "exampleTranslation": {
+        "ru": "Мне нужен зонт.",
+        "uk": "Мені потрібна парасолька.",
+        "en": "I need an umbrella.",
+        "pl": "Potrzebuję parasola.",
+        "es": "Necesito un paraguas.",
+        "fr": "J’ai besoin d’un parapluie.",
+        "tr": "Bir şemsiyeye ihtiyacım var.",
+        "ro": "Am nevoie de o umbrelă.",
+        "uz": "Menga soyabon kerak.",
+        "hi": "मुझे छाता चाहिए।",
+        "ar": "أحتاج مظلة."
+      }
+    },
+    {
+      "hedgehog": "Wie wird das Wetter morgen?",
+      "translation": {
+        "ru": "Какая будет погода завтра?",
+        "uk": "Яка буде погода завтра?",
+        "en": "What will the weather be like tomorrow?",
+        "pl": "Jaka będzie jutro pogoda?",
+        "es": "¿Qué tiempo hará mañana?",
+        "fr": "Quel temps fera-t-il demain ?",
+        "tr": "Yarın hava nasıl olacak?",
+        "ro": "Cum va fi vremea mâine?",
+        "uz": "Ertaga ob-havo qanday bo‘ladi?",
+        "hi": "कल मौसम कैसा होगा?",
+        "ar": "كيف سيكون الطقس غدًا؟"
+      },
+      "expect": "The student answers with wird: Morgen wird es trocken. / Morgen wird es kälter. / Es wird warm und sonnig.",
+      "example": "Morgen wird es trocken und warm.",
+      "exampleTranslation": {
+        "ru": "Завтра будет сухо и тепло.",
+        "uk": "Завтра буде сухо й тепло.",
+        "en": "Tomorrow it will be dry and warm.",
+        "pl": "Jutro będzie sucho i ciepło.",
+        "es": "Mañana hará seco y calor.",
+        "fr": "Demain, il fera sec et chaud.",
+        "tr": "Yarın hava kuru ve sıcak olacak.",
+        "ro": "Mâine va fi uscat și cald.",
+        "uz": "Ertaga quruq va iliq bo‘ladi.",
+        "hi": "कल सूखा और गर्म रहेगा।",
+        "ar": "غدًا سيكون الجو جافًا ودافئًا."
+      }
+    },
+    {
+      "hedgehog": "Magst du Gewitter?",
+      "translation": {
+        "ru": "Ты любишь грозу?",
+        "uk": "Ти любиш грозу?",
+        "en": "Do you like thunderstorms?",
+        "pl": "Lubisz burze?",
+        "es": "¿Te gustan las tormentas?",
+        "fr": "Tu aimes les orages ?",
+        "tr": "Fırtınayı sever misin?",
+        "ro": "Îți plac furtunile?",
+        "uz": "Momaqaldiroqni yoqtirasanmi?",
+        "hi": "क्या तुम्हें आँधी-तूफ़ान पसंद है?",
+        "ar": "هل تحب العواصف الرعدية؟"
+      },
+      "expect": "The student answers and may say what they do then: Nein, dann bleibe ich zu Hause. / Ja, ich mag Gewitter. / Nein, ich mag kein Gewitter.",
+      "example": "Nein, dann bleibe ich zu Hause.",
+      "exampleTranslation": {
+        "ru": "Нет, тогда я остаюсь дома.",
+        "uk": "Ні, тоді я залишаюся вдома.",
+        "en": "No, then I stay at home.",
+        "pl": "Nie, wtedy zostaję w domu.",
+        "es": "No, entonces me quedo en casa.",
+        "fr": "Non, alors je reste à la maison.",
+        "tr": "Hayır, o zaman evde kalırım.",
+        "ro": "Nu, atunci stau acasă.",
+        "uz": "Yo‘q, unda uyda qolaman.",
+        "hi": "नहीं, तब मैं घर पर रहता हूँ।",
+        "ar": "لا، حينها أبقى في البيت."
+      }
+    },
+    {
+      "hedgehog": "Es wird kälter. Was ziehst du an?",
+      "translation": {
+        "ru": "Становится холоднее. Что ты наденешь?",
+        "uk": "Стає холодніше. Що ти вдягнеш?",
+        "en": "It is getting colder. What do you put on?",
+        "pl": "Robi się zimniej. Co zakładasz?",
+        "es": "Hace cada vez más frío. ¿Qué te pones?",
+        "fr": "Il fait plus froid. Qu’est-ce que tu mets ?",
+        "tr": "Hava soğuyor. Ne giyiyorsun?",
+        "ro": "Se face mai frig. Ce îți pui?",
+        "uz": "Havo sovuqlashyapti. Nima kiyasan?",
+        "hi": "ठंड बढ़ रही है। तुम क्या पहनोगे?",
+        "ar": "الجو يزداد برودة. ماذا ستلبس؟"
+      },
+      "expect": "The student names warm clothes: Ich ziehe eine Jacke an. / Ich brauche Handschuhe und eine Mütze. / Ich trage einen Pullover.",
+      "example": "Ich ziehe eine Jacke und eine Mütze an.",
+      "exampleTranslation": {
+        "ru": "Я надену куртку и шапку.",
+        "uk": "Я вдягну куртку й шапку.",
+        "en": "I put on a jacket and a hat.",
+        "pl": "Zakładam kurtkę i czapkę.",
+        "es": "Me pongo una chaqueta y un gorro.",
+        "fr": "Je mets une veste et un bonnet.",
+        "tr": "Bir ceket ve bir bere giyiyorum.",
+        "ro": "Îmi pun o geacă și o căciulă.",
+        "uz": "Kurtka va shapka kiyaman.",
+        "hi": "मैं जैकेट और टोपी पहनूँगा।",
+        "ar": "سألبس سترة وقبعة."
+      }
+    },
+    {
+      "hedgehog": "Im Sommer ist die Hitze groß. Was nimmst du mit?",
+      "translation": {
+        "ru": "Летом сильная жара. Что ты берёшь с собой?",
+        "uk": "Улітку сильна спека. Що ти береш із собою?",
+        "en": "In summer the heat is strong. What do you take with you?",
+        "pl": "Latem jest duży upał. Co bierzesz ze sobą?",
+        "es": "En verano hace mucho calor. ¿Qué llevas contigo?",
+        "fr": "En été, la chaleur est forte. Qu’est-ce que tu prends avec toi ?",
+        "tr": "Yazın sıcak çok fazla. Yanına ne alırsın?",
+        "ro": "Vara e caniculă. Ce iei cu tine?",
+        "uz": "Yozda jazirama kuchli. O‘zing bilan nima olasan?",
+        "hi": "गर्मियों में बहुत गर्मी होती है। तुम साथ में क्या ले जाते हो?",
+        "ar": "في الصيف الحر شديد. ماذا تأخذ معك؟"
+      },
+      "expect": "The student names things for the sun: Ich nehme eine Sonnenbrille und Sonnencreme. / Sonnencreme. / Ich bleibe im Schatten.",
+      "example": "Ich nehme eine Sonnenbrille und Sonnencreme.",
+      "exampleTranslation": {
+        "ru": "Я беру солнцезащитные очки и крем от солнца.",
+        "uk": "Я беру сонцезахисні окуляри й крем від сонця.",
+        "en": "I take sunglasses and sun cream.",
+        "pl": "Biorę okulary przeciwsłoneczne i krem z filtrem.",
+        "es": "Llevo gafas de sol y crema solar.",
+        "fr": "Je prends des lunettes de soleil et de la crème solaire.",
+        "tr": "Güneş gözlüğü ve güneş kremi alırım.",
+        "ro": "Iau ochelari de soare și cremă de soare.",
+        "uz": "Quyosh ko‘zoynagi va quyoshdan himoya kremini olaman.",
+        "hi": "मैं धूप का चश्मा और सनस्क्रीन लेता हूँ।",
+        "ar": "آخذ نظارة شمسية وواقي الشمس."
+      }
+    },
+    {
+      "hedgehog": "Schön! Bis bald!",
+      "translation": {
+        "ru": "Здорово! До скорого!",
+        "uk": "Чудово! До зустрічі!",
+        "en": "Nice! See you soon!",
+        "pl": "Super! Do zobaczenia!",
+        "es": "¡Qué bien! ¡Hasta pronto!",
+        "fr": "Super ! À bientôt !",
+        "tr": "Güzel! Görüşürüz!",
+        "ro": "Frumos! Pe curând!",
+        "uz": "Zo‘r! Ko‘rishguncha!",
+        "hi": "बढ़िया! फिर मिलेंगे!",
+        "ar": "رائع! إلى اللقاء قريبًا!"
+      },
+      "expect": "The student says goodbye: Bis bald! / Tschüss! / Bis bald, tschüss!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, फिर मिलेंगे!",
+        "ar": "وداعًا، إلى اللقاء قريبًا!"
+      }
+    }
+  ]
+}

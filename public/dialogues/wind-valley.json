@@ -1,0 +1,348 @@
+{
+  "region": "wind-valley",
+  "level": "A1",
+  "context": "Speaking practice at the end of the thirteenth land of the course. You are Mia, a friendly German woman, a tourist in the student’s town. You ask the student about places in the town and the way there. Go through what the land taught: places with their article (die Straße, der Park, der Platz, die Brücke); transport (die U-Bahn, der Bus, der Bahnhof, das Ticket); shops (die Bäckerei, die Apotheke, die Bank, der Supermarkt); on the street (die Haltestelle, die Kreuzung, die Ampel, die Karte); das Restaurant, das Café, das Hotel, das Museum; two places with sind, hier, dort; links, rechts, geradeaus, gegenüber, dann; neben, vor, hinter, zwischen with dem and der (neben dem Park, zwischen der Bank und der Bäckerei); die Post, die Schule; Entschuldigung, wo ist ...?. The student also knows the first twelve lands. Accept short answers. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich bin hier neu. Ist die Stadt groß?",
+      "translation": {
+        "ru": "Привет! Я здесь новенькая. Город большой?",
+        "uk": "Привіт! Я тут новенька. Місто велике?",
+        "en": "Hi! I am new here. Is the town big?",
+        "pl": "Cześć! Jestem tu nowa. Czy miasto jest duże?",
+        "es": "¡Hola! Soy nueva aquí. ¿La ciudad es grande?",
+        "fr": "Salut ! Je suis nouvelle ici. La ville est grande ?",
+        "tr": "Merhaba! Burada yeniyim. Şehir büyük mü?",
+        "ro": "Salut! Sunt nouă aici. Orașul e mare?",
+        "uz": "Salom! Men bu yerda yangiman. Shahar kattami?",
+        "hi": "नमस्ते! मैं यहाँ नई हूँ। क्या शहर बड़ा है?",
+        "ar": "مرحبًا! أنا جديدة هنا. هل المدينة كبيرة؟"
+      },
+      "expect": "The student answers about the town: Ja, die Stadt ist groß. / Nein, sie ist klein. / Ja, und sehr schön.",
+      "example": "Nein, die Stadt ist klein, aber schön.",
+      "exampleTranslation": {
+        "ru": "Нет, город маленький, но красивый.",
+        "uk": "Ні, місто маленьке, але гарне.",
+        "en": "No, the town is small but nice.",
+        "pl": "Nie, miasto jest małe, ale ładne.",
+        "es": "No, la ciudad es pequeña, pero bonita.",
+        "fr": "Non, la ville est petite, mais belle.",
+        "tr": "Hayır, şehir küçük ama güzel.",
+        "ro": "Nu, orașul e mic, dar frumos.",
+        "uz": "Yo‘q, shahar kichik, lekin chiroyli.",
+        "hi": "नहीं, शहर छोटा है, लेकिन सुंदर है।",
+        "ar": "لا، المدينة صغيرة لكنها جميلة."
+      }
+    },
+    {
+      "hedgehog": "Gibt es hier einen Park?",
+      "translation": {
+        "ru": "Здесь есть парк?",
+        "uk": "Тут є парк?",
+        "en": "Is there a park here?",
+        "pl": "Czy jest tu park?",
+        "es": "¿Hay un parque aquí?",
+        "fr": "Il y a un parc ici ?",
+        "tr": "Burada park var mı?",
+        "ro": "Există un parc aici?",
+        "uz": "Bu yerda park bormi?",
+        "hi": "क्या यहाँ कोई पार्क है?",
+        "ar": "هل يوجد حديقة هنا؟"
+      },
+      "expect": "The student answers about the park: Ja, der Park ist dort. / Ja, ein großer Park. / Ja, der Park ist rechts.",
+      "example": "Ja, ein großer Park. Er ist dort.",
+      "exampleTranslation": {
+        "ru": "Да, большой парк. Он вон там.",
+        "uk": "Так, великий парк. Він он там.",
+        "en": "Yes, a big park. It is over there.",
+        "pl": "Tak, duży park. Jest tam.",
+        "es": "Sí, un parque grande. Está allí.",
+        "fr": "Oui, un grand parc. Il est là-bas.",
+        "tr": "Evet, büyük bir park. Şurada.",
+        "ro": "Da, un parc mare. E acolo.",
+        "uz": "Ha, katta park. U ana u yerda.",
+        "hi": "हाँ, एक बड़ा पार्क। वह वहाँ है।",
+        "ar": "نعم، حديقة كبيرة. إنها هناك."
+      }
+    },
+    {
+      "hedgehog": "Ich brauche ein Ticket für die U-Bahn. Wo kaufe ich es?",
+      "translation": {
+        "ru": "Мне нужен билет на метро. Где я его куплю?",
+        "uk": "Мені потрібен квиток на метро. Де я його куплю?",
+        "en": "I need a ticket for the underground. Where do I buy it?",
+        "pl": "Potrzebuję biletu na metro. Gdzie go kupię?",
+        "es": "Necesito un billete de metro. ¿Dónde lo compro?",
+        "fr": "J’ai besoin d’un ticket de métro. Où est-ce que je l’achète ?",
+        "tr": "Metro için bilet lazım. Nereden alırım?",
+        "ro": "Am nevoie de un bilet de metrou. De unde îl cumpăr?",
+        "uz": "Menga metro chiptasi kerak. Uni qayerdan olaman?",
+        "hi": "मुझे मेट्रो का टिकट चाहिए। मैं इसे कहाँ से खरीदूँ?",
+        "ar": "أحتاج تذكرة للمترو. من أين أشتريها؟"
+      },
+      "expect": "The student names a place: Am Bahnhof. / Im Bahnhof. / Die U-Bahn ist hinter dem Bahnhof. Any reasonable place fits.",
+      "example": "Am Bahnhof. Die U-Bahn ist hinter dem Bahnhof.",
+      "exampleTranslation": {
+        "ru": "На вокзале. Метро за вокзалом.",
+        "uk": "На вокзалі. Метро за вокзалом.",
+        "en": "At the station. The underground is behind the station.",
+        "pl": "Na dworcu. Metro jest za dworcem.",
+        "es": "En la estación. El metro está detrás de la estación.",
+        "fr": "À la gare. Le métro est derrière la gare.",
+        "tr": "İstasyonda. Metro istasyonun arkasında.",
+        "ro": "La gară. Metroul e în spatele gării.",
+        "uz": "Vokzalda. Metro vokzal orqasida.",
+        "hi": "स्टेशन पर। मेट्रो स्टेशन के पीछे है।",
+        "ar": "في المحطة. المترو خلف المحطة."
+      }
+    },
+    {
+      "hedgehog": "Ich brauche Brot. Wo ist hier eine Bäckerei?",
+      "translation": {
+        "ru": "Мне нужен хлеб. Где здесь пекарня?",
+        "uk": "Мені потрібен хліб. Де тут пекарня?",
+        "en": "I need bread. Where is a bakery here?",
+        "pl": "Potrzebuję chleba. Gdzie tu jest piekarnia?",
+        "es": "Necesito pan. ¿Dónde hay una panadería?",
+        "fr": "J’ai besoin de pain. Où est la boulangerie ici ?",
+        "tr": "Ekmeğe ihtiyacım var. Burada fırın nerede?",
+        "ro": "Am nevoie de pâine. Unde e o brutărie aici?",
+        "uz": "Menga non kerak. Bu yerda novvoyxona qayerda?",
+        "hi": "मुझे ब्रेड चाहिए। यहाँ बेकरी कहाँ है?",
+        "ar": "أحتاج خبزًا. أين يوجد مخبز هنا؟"
+      },
+      "expect": "The student gives a place with a direction or a preposition: Die Bäckerei ist links. / Sie ist neben der Bank. / Dort, gegenüber dem Café.",
+      "example": "Die Bäckerei ist links, neben der Bank.",
+      "exampleTranslation": {
+        "ru": "Пекарня слева, рядом с банком.",
+        "uk": "Пекарня ліворуч, поруч із банком.",
+        "en": "The bakery is on the left, next to the bank.",
+        "pl": "Piekarnia jest po lewej, obok banku.",
+        "es": "La panadería está a la izquierda, al lado del banco.",
+        "fr": "La boulangerie est à gauche, à côté de la banque.",
+        "tr": "Fırın solda, bankanın yanında.",
+        "ro": "Brutăria e la stânga, lângă bancă.",
+        "uz": "Novvoyxona chapda, bank yonida.",
+        "hi": "बेकरी बाईं ओर है, बैंक के पास।",
+        "ar": "المخبز على اليسار، بجانب البنك."
+      }
+    },
+    {
+      "hedgehog": "Wo ist die Haltestelle für den Bus?",
+      "translation": {
+        "ru": "Где автобусная остановка?",
+        "uk": "Де автобусна зупинка?",
+        "en": "Where is the bus stop?",
+        "pl": "Gdzie jest przystanek autobusowy?",
+        "es": "¿Dónde está la parada del autobús?",
+        "fr": "Où est l’arrêt de bus ?",
+        "tr": "Otobüs durağı nerede?",
+        "ro": "Unde e stația de autobuz?",
+        "uz": "Avtobus bekati qayerda?",
+        "hi": "बस स्टॉप कहाँ है?",
+        "ar": "أين موقف الحافلة؟"
+      },
+      "expect": "The student explains the way with geradeaus, links, rechts, dann or a landmark: Geradeaus, dann links. / Die Haltestelle ist an der Kreuzung. / Sie ist rechts.",
+      "example": "Geradeaus, dann rechts. Die Haltestelle ist an der Kreuzung.",
+      "exampleTranslation": {
+        "ru": "Прямо, потом направо. Остановка на перекрёстке.",
+        "uk": "Прямо, потім праворуч. Зупинка на перехресті.",
+        "en": "Straight ahead, then right. The stop is at the crossroads.",
+        "pl": "Prosto, potem w prawo. Przystanek jest na skrzyżowaniu.",
+        "es": "Recto, luego a la derecha. La parada está en el cruce.",
+        "fr": "Tout droit, puis à droite. L’arrêt est au carrefour.",
+        "tr": "Düz, sonra sağa. Durak kavşakta.",
+        "ro": "Drept înainte, apoi la dreapta. Stația e la intersecție.",
+        "uz": "To‘g‘ri, keyin o‘ngga. Bekat chorrahada.",
+        "hi": "सीधे, फिर दाएँ। स्टॉप चौराहे पर है।",
+        "ar": "مباشرة، ثم يمينًا. الموقف عند التقاطع."
+      }
+    },
+    {
+      "hedgehog": "Ich habe Hunger. Gibt es hier ein Café oder ein Restaurant?",
+      "translation": {
+        "ru": "Я голодна. Здесь есть кафе или ресторан?",
+        "uk": "Я голодна. Тут є кафе чи ресторан?",
+        "en": "I am hungry. Is there a café or a restaurant here?",
+        "pl": "Jestem głodna. Czy jest tu kawiarnia albo restauracja?",
+        "es": "Tengo hambre. ¿Hay un café o un restaurante aquí?",
+        "fr": "J’ai faim. Il y a un café ou un restaurant ici ?",
+        "tr": "Acıktım. Burada kafe ya da restoran var mı?",
+        "ro": "Mi-e foame. Există o cafenea sau un restaurant aici?",
+        "uz": "Qornim och. Bu yerda kafe yoki restoran bormi?",
+        "hi": "मुझे भूख लगी है। क्या यहाँ कोई कैफ़े या रेस्टोरेंट है?",
+        "ar": "أنا جائعة. هل يوجد مقهى أو مطعم هنا؟"
+      },
+      "expect": "The student names a place and where it is: Ja, das Café ist gegenüber. / Ein kleines Café ist dort. / Das Restaurant ist neben dem Hotel.",
+      "example": "Ja, hier ist ein kleines Café, und dort ist ein Restaurant.",
+      "exampleTranslation": {
+        "ru": "Да, здесь маленькое кафе, а там ресторан.",
+        "uk": "Так, тут маленьке кафе, а там ресторан.",
+        "en": "Yes, here is a small café, and over there is a restaurant.",
+        "pl": "Tak, tu jest mała kawiarnia, a tam restauracja.",
+        "es": "Sí, aquí hay un café pequeño y allí un restaurante.",
+        "fr": "Oui, ici il y a un petit café, et là-bas un restaurant.",
+        "tr": "Evet, burada küçük bir kafe, şurada da bir restoran var.",
+        "ro": "Da, aici e o cafenea mică, iar acolo un restaurant.",
+        "uz": "Ha, bu yerda kichik kafe, u yerda esa restoran bor.",
+        "hi": "हाँ, यहाँ एक छोटा कैफ़े है, और वहाँ एक रेस्टोरेंट है।",
+        "ar": "نعم، هنا مقهى صغير، وهناك مطعم."
+      }
+    },
+    {
+      "hedgehog": "Wo ist das Museum?",
+      "translation": {
+        "ru": "Где музей?",
+        "uk": "Де музей?",
+        "en": "Where is the museum?",
+        "pl": "Gdzie jest muzeum?",
+        "es": "¿Dónde está el museo?",
+        "fr": "Où est le musée ?",
+        "tr": "Müze nerede?",
+        "ro": "Unde e muzeul?",
+        "uz": "Muzey qayerda?",
+        "hi": "संग्रहालय कहाँ है?",
+        "ar": "أين المتحف؟"
+      },
+      "expect": "The student answers with a preposition and dem or der: Das Museum ist neben dem Park. / Es ist gegenüber dem Hotel. / Hinter der Kirche. If they say neben der Park, correct it to neben dem Park.",
+      "example": "Das Museum ist gegenüber dem Hotel.",
+      "exampleTranslation": {
+        "ru": "Музей напротив отеля.",
+        "uk": "Музей навпроти готелю.",
+        "en": "The museum is opposite the hotel.",
+        "pl": "Muzeum jest naprzeciwko hotelu.",
+        "es": "El museo está enfrente del hotel.",
+        "fr": "Le musée est en face de l’hôtel.",
+        "tr": "Müze otelin karşısında.",
+        "ro": "Muzeul e vizavi de hotel.",
+        "uz": "Muzey mehmonxona qarshisida.",
+        "hi": "संग्रहालय होटल के सामने है।",
+        "ar": "المتحف مقابل الفندق."
+      }
+    },
+    {
+      "hedgehog": "Und wo ist die Apotheke?",
+      "translation": {
+        "ru": "А где аптека?",
+        "uk": "А де аптека?",
+        "en": "And where is the pharmacy?",
+        "pl": "A gdzie jest apteka?",
+        "es": "¿Y dónde está la farmacia?",
+        "fr": "Et où est la pharmacie ?",
+        "tr": "Peki eczane nerede?",
+        "ro": "Și unde e farmacia?",
+        "uz": "Dorixona-chi, qayerda?",
+        "hi": "और दवाखाना कहाँ है?",
+        "ar": "وأين الصيدلية؟"
+      },
+      "expect": "The student answers with zwischen or another preposition and der or dem: Die Apotheke ist zwischen der Bank und der Bäckerei. / Sie ist vor dem Supermarkt. / Rechts.",
+      "example": "Die Apotheke ist zwischen der Bank und der Bäckerei.",
+      "exampleTranslation": {
+        "ru": "Аптека между банком и пекарней.",
+        "uk": "Аптека між банком і пекарнею.",
+        "en": "The pharmacy is between the bank and the bakery.",
+        "pl": "Apteka jest między bankiem a piekarnią.",
+        "es": "La farmacia está entre el banco y la panadería.",
+        "fr": "La pharmacie est entre la banque et la boulangerie.",
+        "tr": "Eczane bankayla fırının arasında.",
+        "ro": "Farmacia e între bancă și brutărie.",
+        "uz": "Dorixona bank va novvoyxona orasida.",
+        "hi": "दवाखाना बैंक और बेकरी के बीच है।",
+        "ar": "الصيدلية بين البنك والمخبز."
+      }
+    },
+    {
+      "hedgehog": "Wo ist die Post?",
+      "translation": {
+        "ru": "Где почта?",
+        "uk": "Де пошта?",
+        "en": "Where is the post office?",
+        "pl": "Gdzie jest poczta?",
+        "es": "¿Dónde está correos?",
+        "fr": "Où est la poste ?",
+        "tr": "Postane nerede?",
+        "ro": "Unde e poșta?",
+        "uz": "Pochta qayerda?",
+        "hi": "डाकघर कहाँ है?",
+        "ar": "أين مكتب البريد؟"
+      },
+      "expect": "The student explains where the post office is: Die Post ist neben der Schule. / Sie ist hinter dem Rathaus. / Geradeaus, dann links.",
+      "example": "Die Post ist neben der Schule.",
+      "exampleTranslation": {
+        "ru": "Почта рядом со школой.",
+        "uk": "Пошта поруч зі школою.",
+        "en": "The post office is next to the school.",
+        "pl": "Poczta jest obok szkoły.",
+        "es": "Correos está al lado de la escuela.",
+        "fr": "La poste est à côté de l’école.",
+        "tr": "Postane okulun yanında.",
+        "ro": "Poșta e lângă școală.",
+        "uz": "Pochta maktab yonida.",
+        "hi": "डाकघर स्कूल के पास है।",
+        "ar": "مكتب البريد بجانب المدرسة."
+      }
+    },
+    {
+      "hedgehog": "Entschuldigung, ich suche den Bahnhof. Ist er weit?",
+      "translation": {
+        "ru": "Извините, я ищу вокзал. Он далеко?",
+        "uk": "Вибачте, я шукаю вокзал. Він далеко?",
+        "en": "Excuse me, I am looking for the station. Is it far?",
+        "pl": "Przepraszam, szukam dworca. Czy to daleko?",
+        "es": "Perdona, busco la estación. ¿Está lejos?",
+        "fr": "Excuse-moi, je cherche la gare. C’est loin ?",
+        "tr": "Pardon, garı arıyorum. Uzak mı?",
+        "ro": "Scuze, caut gara. E departe?",
+        "uz": "Kechirasiz, vokzalni qidiryapman. U uzoqmi?",
+        "hi": "माफ़ कीजिए, मैं स्टेशन ढूँढ रही हूँ। क्या वह दूर है?",
+        "ar": "عذرًا، أبحث عن المحطة. هل هي بعيدة؟"
+      },
+      "expect": "The student gives the way: Nein, der Bahnhof ist nicht weit. Geradeaus, dann links. / Ja, er ist weit. Nimm den Bus.",
+      "example": "Nein, er ist nicht weit. Geradeaus, dann links.",
+      "exampleTranslation": {
+        "ru": "Нет, он недалеко. Прямо, потом налево.",
+        "uk": "Ні, він недалеко. Прямо, потім ліворуч.",
+        "en": "No, it is not far. Straight on, then left.",
+        "pl": "Nie, to niedaleko. Prosto, potem w lewo.",
+        "es": "No, no está lejos. Todo recto y luego a la izquierda.",
+        "fr": "Non, ce n’est pas loin. Tout droit, puis à gauche.",
+        "tr": "Hayır, uzak değil. Düz git, sonra sola.",
+        "ro": "Nu, nu e departe. Drept înainte, apoi la stânga.",
+        "uz": "Yo‘q, uzoq emas. To‘g‘riga, keyin chapga.",
+        "hi": "नहीं, यह दूर नहीं है। सीधे, फिर बाएँ।",
+        "ar": "لا، ليست بعيدة. إلى الأمام ثم إلى اليسار."
+      }
+    },
+    {
+      "hedgehog": "Danke! Die Stadt ist schön. Tschüss!",
+      "translation": {
+        "ru": "Спасибо! Город красивый. Пока!",
+        "uk": "Дякую! Місто гарне. Бувай!",
+        "en": "Thanks! The town is nice. Bye!",
+        "pl": "Dzięki! Miasto jest ładne. Cześć!",
+        "es": "¡Gracias! La ciudad es bonita. ¡Adiós!",
+        "fr": "Merci ! La ville est belle. Salut !",
+        "tr": "Teşekkürler! Şehir güzel. Hoşça kal!",
+        "ro": "Mulțumesc! Orașul e frumos. Pa!",
+        "uz": "Rahmat! Shahar chiroyli. Xayr!",
+        "hi": "धन्यवाद! शहर सुंदर है। अलविदा!",
+        "ar": "شكرًا! المدينة جميلة. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Bitte! Tschüss! / Gern! Bis bald! / Tschüss!",
+      "example": "Bitte! Tschüss!",
+      "exampleTranslation": {
+        "ru": "Пожалуйста! Пока!",
+        "uk": "Будь ласка! Бувай!",
+        "en": "You are welcome! Bye!",
+        "pl": "Proszę! Cześć!",
+        "es": "¡De nada! ¡Adiós!",
+        "fr": "De rien ! Salut !",
+        "tr": "Rica ederim! Hoşça kal!",
+        "ro": "Cu plăcere! Pa!",
+        "uz": "Arzimaydi! Xayr!",
+        "hi": "कोई बात नहीं! अलविदा!",
+        "ar": "عفوًا! إلى اللقاء!"
+      }
+    }
+  ]
+}

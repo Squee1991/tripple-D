@@ -1,0 +1,317 @@
+{
+  "region": "clock-tower",
+  "level": "A1",
+  "context": "Speaking practice at the end of the eighth land of the course. You are Mia, a friendly German woman. You ask the student about their time and week and go through what the land taught: days of the week (der Montag ... der Sonntag, Welcher Tag ist heute?); am with a day and the verb second when time comes first (Am Montag arbeite ich); parts of the day (am Morgen, am Nachmittag, am Abend, in der Nacht, morgens, abends); the clock (Wie spät ist es? Es ist acht Uhr, früh, spät, die Stunde, dauern); um with a time (Um wie viel Uhr? um neun Uhr, beginnen, frühstücken, Unterricht, Termin); months and seasons with im (im Juli, im Sommer, regnen); a weekly plan (mittwochs, Training, frei); making plans (leider, gern, morgen, vielleicht, Konzert); Urlaub, Jahr, oft; Mittag, Feiertag, bald, wieder, Arbeit, Bis bald. The student also knows the first seven lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Welcher Tag ist heute?",
+      "translation": {
+        "ru": "Привет! Какой сегодня день?",
+        "uk": "Привіт! Який сьогодні день?",
+        "en": "Hi! What day is it today?",
+        "pl": "Cześć! Jaki dziś dzień?",
+        "es": "¡Hola! ¿Qué día es hoy?",
+        "fr": "Salut ! Quel jour sommes-nous ?",
+        "tr": "Merhaba! Bugün günlerden ne?",
+        "ro": "Salut! Ce zi e azi?",
+        "uz": "Salom! Bugun qaysi kun?",
+        "hi": "नमस्ते! आज कौन सा दिन है?",
+        "ar": "مرحبًا! أي يوم اليوم؟"
+      },
+      "expect": "The student names the day: Heute ist Montag. / Montag. / Heute ist Freitag. Any day fits.",
+      "example": "Heute ist Montag.",
+      "exampleTranslation": {
+        "ru": "Сегодня понедельник.",
+        "uk": "Сьогодні понеділок.",
+        "en": "Today is Monday.",
+        "pl": "Dziś jest poniedziałek.",
+        "es": "Hoy es lunes.",
+        "fr": "Aujourd’hui, c’est lundi.",
+        "tr": "Bugün pazartesi.",
+        "ro": "Azi e luni.",
+        "uz": "Bugun dushanba.",
+        "hi": "आज सोमवार है।",
+        "ar": "اليوم الاثنين."
+      }
+    },
+    {
+      "hedgehog": "Arbeitest du am Sonntag?",
+      "translation": {
+        "ru": "Ты работаешь в воскресенье?",
+        "uk": "Ти працюєш у неділю?",
+        "en": "Do you work on Sunday?",
+        "pl": "Pracujesz w niedzielę?",
+        "es": "¿Trabajas el domingo?",
+        "fr": "Tu travailles le dimanche ?",
+        "tr": "Pazar günü çalışıyor musun?",
+        "ro": "Lucrezi duminică?",
+        "uz": "Yakshanba kuni ishlaysanmi?",
+        "hi": "क्या तुम रविवार को काम करते हो?",
+        "ar": "هل تعمل يوم الأحد؟"
+      },
+      "expect": "The student answers, putting am Sonntag first is welcome: Nein, am Sonntag arbeite ich nicht. / Ja, ich arbeite am Sonntag. / Nein, am Sonntag schlafe ich lange.",
+      "example": "Nein, am Sonntag arbeite ich nicht.",
+      "exampleTranslation": {
+        "ru": "Нет, в воскресенье я не работаю.",
+        "uk": "Ні, у неділю я не працюю.",
+        "en": "No, I do not work on Sunday.",
+        "pl": "Nie, w niedzielę nie pracuję.",
+        "es": "No, el domingo no trabajo.",
+        "fr": "Non, le dimanche je ne travaille pas.",
+        "tr": "Hayır, pazar günü çalışmıyorum.",
+        "ro": "Nu, duminică nu lucrez.",
+        "uz": "Yo‘q, yakshanba kuni ishlamayman.",
+        "hi": "नहीं, रविवार को मैं काम नहीं करता।",
+        "ar": "لا، لا أعمل يوم الأحد."
+      }
+    },
+    {
+      "hedgehog": "Und was machst du am Abend?",
+      "translation": {
+        "ru": "А что ты делаешь вечером?",
+        "uk": "А що ти робиш увечері?",
+        "en": "And what do you do in the evening?",
+        "pl": "A co robisz wieczorem?",
+        "es": "¿Y qué haces por la tarde?",
+        "fr": "Et que fais-tu le soir ?",
+        "tr": "Peki akşam ne yaparsın?",
+        "ro": "Și ce faci seara?",
+        "uz": "Kechqurun-chi, nima qilasan?",
+        "hi": "और तुम शाम को क्या करते हो?",
+        "ar": "وماذا تفعل في المساء؟"
+      },
+      "expect": "The student says what they do with am Abend or abends, the verb second: Am Abend lese ich. / Abends sehe ich fern. / Ich spiele Fußball.",
+      "example": "Am Abend lese ich.",
+      "exampleTranslation": {
+        "ru": "Вечером я читаю.",
+        "uk": "Увечері я читаю.",
+        "en": "In the evening I read.",
+        "pl": "Wieczorem czytam.",
+        "es": "Por la tarde leo.",
+        "fr": "Le soir, je lis.",
+        "tr": "Akşam kitap okurum.",
+        "ro": "Seara citesc.",
+        "uz": "Kechqurun kitob o‘qiyman.",
+        "hi": "शाम को मैं पढ़ता हूँ।",
+        "ar": "في المساء أقرأ."
+      }
+    },
+    {
+      "hedgehog": "Wie spät ist es jetzt?",
+      "translation": {
+        "ru": "Который сейчас час?",
+        "uk": "Котра зараз година?",
+        "en": "What time is it now?",
+        "pl": "Która jest teraz godzina?",
+        "es": "¿Qué hora es ahora?",
+        "fr": "Quelle heure est-il maintenant ?",
+        "tr": "Şimdi saat kaç?",
+        "ro": "Cât e ceasul acum?",
+        "uz": "Hozir soat necha?",
+        "hi": "अभी कितने बजे हैं?",
+        "ar": "كم الساعة الآن؟"
+      },
+      "expect": "The student tells the time with Es ist ... Uhr: Es ist acht Uhr. / Es ist zehn Uhr. / Acht Uhr. Any time fits.",
+      "example": "Es ist acht Uhr.",
+      "exampleTranslation": {
+        "ru": "Сейчас восемь часов.",
+        "uk": "Зараз восьма година.",
+        "en": "It is eight o’clock.",
+        "pl": "Jest ósma.",
+        "es": "Son las ocho.",
+        "fr": "Il est huit heures.",
+        "tr": "Saat sekiz.",
+        "ro": "Este ora opt.",
+        "uz": "Soat sakkiz.",
+        "hi": "आठ बजे हैं।",
+        "ar": "الساعة الثامنة."
+      }
+    },
+    {
+      "hedgehog": "Wie lange lernst du jeden Tag Deutsch?",
+      "translation": {
+        "ru": "Сколько времени ты каждый день учишь немецкий?",
+        "uk": "Скільки часу ти щодня вчиш німецьку?",
+        "en": "How long do you study German every day?",
+        "pl": "Jak długo codziennie uczysz się niemieckiego?",
+        "es": "¿Cuánto tiempo estudias alemán cada día?",
+        "fr": "Combien de temps tu apprends l’allemand chaque jour ?",
+        "tr": "Her gün ne kadar Almanca çalışıyorsun?",
+        "ro": "Cât timp înveți germana în fiecare zi?",
+        "uz": "Har kuni qancha vaqt nemis tilini o‘rganasan?",
+        "hi": "तुम हर दिन कितनी देर जर्मन सीखते हो?",
+        "ar": "كم من الوقت تتعلم الألمانية كل يوم؟"
+      },
+      "expect": "The student answers with a time span: Ich lerne eine Stunde Deutsch. / Eine halbe Stunde. / Zwanzig Minuten.",
+      "example": "Ich lerne eine Stunde Deutsch.",
+      "exampleTranslation": {
+        "ru": "Я учу немецкий один час.",
+        "uk": "Я вчу німецьку одну годину.",
+        "en": "I study German for an hour.",
+        "pl": "Uczę się niemieckiego godzinę.",
+        "es": "Estudio alemán una hora.",
+        "fr": "J’apprends l’allemand une heure.",
+        "tr": "Bir saat Almanca çalışıyorum.",
+        "ro": "Învăț germana o oră.",
+        "uz": "Bir soat nemis tilini o‘rganaman.",
+        "hi": "मैं एक घंटा जर्मन सीखता हूँ।",
+        "ar": "أتعلم الألمانية ساعة واحدة."
+      }
+    },
+    {
+      "hedgehog": "Um wie viel Uhr beginnt deine Arbeit?",
+      "translation": {
+        "ru": "Во сколько начинается твоя работа?",
+        "uk": "О котрій починається твоя робота?",
+        "en": "What time does your work start?",
+        "pl": "O której zaczyna się twoja praca?",
+        "es": "¿A qué hora empieza tu trabajo?",
+        "fr": "À quelle heure commence ton travail ?",
+        "tr": "İşin saat kaçta başlıyor?",
+        "ro": "La ce oră începe munca ta?",
+        "uz": "Ishing soat nechada boshlanadi?",
+        "hi": "तुम्हारा काम कितने बजे शुरू होता है?",
+        "ar": "متى يبدأ عملك؟"
+      },
+      "expect": "The student answers with um and a time: Meine Arbeit beginnt um neun Uhr. / Um acht Uhr. If the student does not work, accept it: Ich arbeite nicht. / Ich bin Student, mein Kurs beginnt um zehn Uhr.",
+      "example": "Meine Arbeit beginnt um neun Uhr.",
+      "exampleTranslation": {
+        "ru": "Моя работа начинается в девять часов.",
+        "uk": "Моя робота починається о дев’ятій.",
+        "en": "My work starts at nine o’clock.",
+        "pl": "Moja praca zaczyna się o dziewiątej.",
+        "es": "Mi trabajo empieza a las nueve.",
+        "fr": "Mon travail commence à neuf heures.",
+        "tr": "İşim saat dokuzda başlıyor.",
+        "ro": "Munca mea începe la ora nouă.",
+        "uz": "Ishim soat to‘qqizda boshlanadi.",
+        "hi": "मेरा काम नौ बजे शुरू होता है।",
+        "ar": "يبدأ عملي في الساعة التاسعة."
+      }
+    },
+    {
+      "hedgehog": "Wann hast du Geburtstag?",
+      "translation": {
+        "ru": "Когда у тебя день рождения?",
+        "uk": "Коли в тебе день народження?",
+        "en": "When is your birthday?",
+        "pl": "Kiedy masz urodziny?",
+        "es": "¿Cuándo es tu cumpleaños?",
+        "fr": "Quand est ton anniversaire ?",
+        "tr": "Doğum günün ne zaman?",
+        "ro": "Când ai ziua de naștere?",
+        "uz": "Tug‘ilgan kuning qachon?",
+        "hi": "तुम्हारा जन्मदिन कब है?",
+        "ar": "متى عيد ميلادك؟"
+      },
+      "expect": "The student names the month with im: Mein Geburtstag ist im Juli. / Im Dezember. / Im Frühling. If they say am Juli, correct it to im Juli.",
+      "example": "Mein Geburtstag ist im Juli.",
+      "exampleTranslation": {
+        "ru": "Мой день рождения в июле.",
+        "uk": "Мій день народження в липні.",
+        "en": "My birthday is in July.",
+        "pl": "Moje urodziny są w lipcu.",
+        "es": "Mi cumpleaños es en julio.",
+        "fr": "Mon anniversaire est en juillet.",
+        "tr": "Doğum günüm temmuzda.",
+        "ro": "Ziua mea de naștere e în iulie.",
+        "uz": "Tug‘ilgan kunim iyulda.",
+        "hi": "मेरा जन्मदिन जुलाई में है।",
+        "ar": "عيد ميلادي في يوليو."
+      }
+    },
+    {
+      "hedgehog": "Am Freitag ist ein Konzert. Es beginnt um acht Uhr. Hast du Zeit?",
+      "translation": {
+        "ru": "В пятницу концерт. Он начинается в восемь. У тебя есть время?",
+        "uk": "У п’ятницю концерт. Він починається о восьмій. У тебе є час?",
+        "en": "There is a concert on Friday. It starts at eight. Do you have time?",
+        "pl": "W piątek jest koncert. Zaczyna się o ósmej. Masz czas?",
+        "es": "El viernes hay un concierto. Empieza a las ocho. ¿Tienes tiempo?",
+        "fr": "Vendredi, il y a un concert. Il commence à huit heures. Tu as le temps ?",
+        "tr": "Cuma günü bir konser var. Saat sekizde başlıyor. Vaktin var mı?",
+        "ro": "Vineri e un concert. Începe la ora opt. Ai timp?",
+        "uz": "Juma kuni konsert bor. Soat sakkizda boshlanadi. Vaqting bormi?",
+        "hi": "शुक्रवार को एक कॉन्सर्ट है। यह आठ बजे शुरू होता है। क्या तुम्हारे पास समय है?",
+        "ar": "يوم الجمعة هناك حفلة موسيقية. تبدأ في الثامنة. هل لديك وقت؟"
+      },
+      "expect": "The student accepts or declines: Ja, gern! / Nein, leider nicht. Vielleicht am Samstag. / Am Freitag habe ich leider keine Zeit.",
+      "example": "Nein, leider nicht. Vielleicht am Samstag.",
+      "exampleTranslation": {
+        "ru": "Нет, к сожалению. Может быть, в субботу.",
+        "uk": "Ні, на жаль. Може, у суботу.",
+        "en": "No, unfortunately not. Maybe on Saturday.",
+        "pl": "Nie, niestety. Może w sobotę.",
+        "es": "No, lo siento. Quizás el sábado.",
+        "fr": "Non, malheureusement. Peut-être samedi.",
+        "tr": "Hayır, maalesef. Belki cumartesi.",
+        "ro": "Nu, din păcate. Poate sâmbătă.",
+        "uz": "Yo‘q, afsuski. Balki shanba kuni.",
+        "hi": "नहीं, अफ़सोस। शायद शनिवार को।",
+        "ar": "لا، للأسف. ربما يوم السبت."
+      }
+    },
+    {
+      "hedgehog": "Wann hast du Urlaub?",
+      "translation": {
+        "ru": "Когда у тебя отпуск?",
+        "uk": "Коли в тебе відпустка?",
+        "en": "When do you have holidays?",
+        "pl": "Kiedy masz urlop?",
+        "es": "¿Cuándo tienes vacaciones?",
+        "fr": "Quand as-tu des vacances ?",
+        "tr": "Ne zaman tatilin var?",
+        "ro": "Când ai concediu?",
+        "uz": "Ta’tiling qachon?",
+        "hi": "तुम्हारी छुट्टी कब है?",
+        "ar": "متى إجازتك؟"
+      },
+      "expect": "The student answers with im and a month or season, the verb second: Im August habe ich Urlaub. / Im Sommer. / Ich habe im Juni Urlaub.",
+      "example": "Im August habe ich Urlaub.",
+      "exampleTranslation": {
+        "ru": "В августе у меня отпуск.",
+        "uk": "У серпні в мене відпустка.",
+        "en": "In August I have holidays.",
+        "pl": "W sierpniu mam urlop.",
+        "es": "En agosto tengo vacaciones.",
+        "fr": "En août, j’ai des vacances.",
+        "tr": "Ağustosta tatilim var.",
+        "ro": "În august am concediu.",
+        "uz": "Avgustda ta’tilim bor.",
+        "hi": "अगस्त में मेरी छुट्टी है।",
+        "ar": "في أغسطس لدي إجازة."
+      }
+    },
+    {
+      "hedgehog": "Ich habe jetzt einen Termin. Bis bald!",
+      "translation": {
+        "ru": "У меня сейчас встреча. До скорого!",
+        "uk": "У мене зараз зустріч. До зустрічі!",
+        "en": "I have an appointment now. See you soon!",
+        "pl": "Mam teraz spotkanie. Do zobaczenia!",
+        "es": "Ahora tengo una cita. ¡Hasta pronto!",
+        "fr": "J’ai un rendez-vous maintenant. À bientôt !",
+        "tr": "Şimdi bir randevum var. Görüşürüz!",
+        "ro": "Am o programare acum. Pe curând!",
+        "uz": "Hozir uchrashuvim bor. Ko‘rishguncha!",
+        "hi": "मेरी अभी एक मीटिंग है। फिर मिलेंगे!",
+        "ar": "لدي موعد الآن. إلى اللقاء قريبًا!"
+      },
+      "expect": "The student says goodbye: Bis bald! / Tschüss! / Bis bald, tschüss!",
+      "example": "Bis bald! Tschüss!",
+      "exampleTranslation": {
+        "ru": "До скорого! Пока!",
+        "uk": "До зустрічі! Бувай!",
+        "en": "See you soon! Bye!",
+        "pl": "Do zobaczenia! Cześć!",
+        "es": "¡Hasta pronto! ¡Adiós!",
+        "fr": "À bientôt ! Salut !",
+        "tr": "Görüşürüz! Hoşça kal!",
+        "ro": "Pe curând! Pa!",
+        "uz": "Ko‘rishguncha! Xayr!",
+        "hi": "फिर मिलेंगे! अलविदा!",
+        "ar": "إلى اللقاء قريبًا! وداعًا!"
+      }
+    }
+  ]
+}

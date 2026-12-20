@@ -2,13 +2,28 @@ import { defineStore } from 'pinia'
 import { ref } from 'vue'
 import { getAuth } from 'firebase/auth'
 import { getFirestore, doc, getDoc, setDoc } from 'firebase/firestore'
+import { OPEN_DIALOGUES_FOR_TESTING } from '~/utils/testingAccess.js'
 
-export const DIALOGUE_LANDS = ['east-plain', 'meet-meadow', 'stone-reach', 'question-gorge']
+export const DIALOGUE_LANDS = [
+	'east-plain', 'meet-meadow', 'stone-reach', 'question-gorge', 'market-square', 'change-river', 'family-tree',
+	'clock-tower', 'routine-mill', 'power-pass', 'hearty-inn', 'dress-bazaar', 'wind-valley', 'lake-ruins',
+	'north-cliffs', 'storm-coast', 'master-lands', 'wild-lands', 'healer-hut', 'a1-summit',
+	'past-simple', 'past-land', 'place-prepositions', 'direction-prepositions', 'action-prepositions', 'action-valley', 'requests-land', 'order-valley', 'calendar-valley', 'time-road', 'comparison-hills', 'advice-garden', 'choice-crossing', 'nobody-village', 'future-land', 'edge-images', 'secret-lands', 'definite-indefinite', 'time-gate', 'a2-summit'
+]
 export const TALK_NEEDS_LAND = false
+export const DIALOGUE_ENABLED = true
+export const FREE_DIALOGUE_LAND = 'east-plain'
+export const DAILY_DIALOGUE_LIMIT = 3
+
+const todayKey = () => {
+	const today = new Date()
+	return `${today.getFullYear()}-${today.getMonth() + 1}-${today.getDate()}`
+}
 
 export const useDialogueStore = defineStore('dialogueStore', () => {
 	const db = getFirestore()
 	const results = ref({})
+	const daily = ref({ date: '', count: 0 })
 
 	const progressRef = () => {
 		const user = getAuth().currentUser
@@ -20,14 +35,39 @@ export const useDialogueStore = defineStore('dialogueStore', () => {
 		if (!docRef) return
 		try {
 			const snap = await getDoc(docRef)
-			results.value = snap.exists() ? snap.data().results || {} : {}
+			const data = snap.exists() ? snap.data() : {}
+			results.value = data.results || {}
+			daily.value = data.daily || { date: '', count: 0 }
 		} catch (error) {
 			console.error(error)
 		}
 	}
 
 	function hasDialogue(regionId) {
-		return DIALOGUE_LANDS.includes(regionId)
+		return DIALOGUE_ENABLED && DIALOGUE_LANDS.includes(regionId)
+	}
+
+	function isDialogueAllowed(regionId, isPremium) {
+		return OPEN_DIALOGUES_FOR_TESTING || isPremium || regionId === FREE_DIALOGUE_LAND
+	}
+
+	function usedToday() {
+		return daily.value.date === todayKey() ? daily.value.count : 0
+	}
+
+	function hasDialoguesLeft() {
+		return OPEN_DIALOGUES_FOR_TESTING || usedToday() < DAILY_DIALOGUE_LIMIT
+	}
+
+	async function countDialogue() {
+		daily.value = { date: todayKey(), count: usedToday() + 1 }
+		const docRef = progressRef()
+		if (!docRef) return
+		try {
+			await setDoc(docRef, { daily: daily.value }, { merge: true })
+		} catch (error) {
+			console.error(error)
+		}
 	}
 
 	function resultOf(regionId) {
@@ -52,6 +92,9 @@ export const useDialogueStore = defineStore('dialogueStore', () => {
 		results,
 		loadUserProgress,
 		hasDialogue,
+		isDialogueAllowed,
+		hasDialoguesLeft,
+		countDialogue,
 		resultOf,
 		saveResult
 	}

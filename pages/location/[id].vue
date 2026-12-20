@@ -25,14 +25,17 @@
               :quests="processedQuests"
               :region="currentRegion"
               :write-progress="writeProgress"
+              :speaking-results="speakingResults"
               :chest-claimed="chestClaimed"
               :chest-reward="CHEST_REWARD"
               :has-dialogue="dialogueStore.hasDialogue(currentRegion?.id)"
               :dialogue-result="dialogueStore.resultOf(currentRegion?.id)"
+              :dialogue-premium="!dialogueStore.isDialogueAllowed(currentRegion?.id, authStore.isPremium)"
               @talk="handleTalk"
               @start="handleStartQuest"
               @learn="handleLearnWords"
               @write="handleWrite"
+              @speak="handleSpeak"
               @claim-chest="handleClaimChest"
           />
         </VTransition>
@@ -53,6 +56,7 @@
         :cancel-text="t('themeModal.close')"
     />
     <VLandIntro v-if="hasLandIntro" v-model="showLandIntro" :region="currentRegion"/>
+    <VPlusModal v-model="showPremiumModal" on-demand/>
   </div>
 </template>
 
@@ -76,6 +80,8 @@ import {isLandIntroSeen} from "~/utils/landIntro.js";
 import {requestReviewAtPeak} from "~/utils/appReview.js";
 import {useDictationStore} from "~/store/dictationStore.js";
 import {useDialogueStore} from "~/store/dialogueStore.js";
+import {getRegionSpeakingResults} from "~/utils/speakingProgress.js";
+import VPlusModal from "~/src/components/overlays/V-plusModal.vue";
 
 const route = useRoute();
 const router = useRouter();
@@ -91,6 +97,7 @@ const isLoading = ref(true);
 const errorMessage = ref("");
 const showRewardBtn = ref(false);
 const showNoLivesModal = ref(false);
+const showPremiumModal = ref(false);
 const isAdLoading = ref(false);
 const pendingQuest = ref(null);
 const PRICE = 5;
@@ -247,6 +254,16 @@ function handleWrite(quest) {
   });
 }
 
+function handleSpeak(stop) {
+  if (!stop?.isOpen || !currentRegionKey.value) return;
+  router.push({
+    path: '/location/speaking',
+    query: {region: currentRegionKey.value, stop: stop.id, quests: stop.questIds.join(',')}
+  });
+}
+
+const speakingResults = computed(() => getRegionSpeakingResults(currentRegionKey.value));
+
 const dictationParts = ref([]);
 
 const writeProgress = computed(() => {
@@ -262,6 +279,10 @@ const CHEST_REWARD = 10;
 const chestClaimed = computed(() => dictationStore.isChestClaimed(currentRegion.value?.id));
 
 function handleTalk() {
+  if (!dialogueStore.isDialogueAllowed(currentRegion.value?.id, authStore.isPremium)) {
+    showPremiumModal.value = true;
+    return;
+  }
   router.push({path: '/location/dialogue', query: {region: currentRegion.value?.id}});
 }
 

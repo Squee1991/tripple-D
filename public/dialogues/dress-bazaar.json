@@ -1,0 +1,348 @@
+{
+  "region": "dress-bazaar",
+  "level": "A1",
+  "context": "Speaking practice at the end of the twelfth land of the course. You are Mia, a friendly German woman. First you ask the student about their clothes, then you play a shop assistant in a clothes shop and the student is the customer. Go through what the land taught: tragen (du trägst, er trägt) with clothes (Hose, Hemd, Kleid, Rock, Pullover, Jeans); colours after ist without an ending (Welche Farbe hat ...? rot, schwarz, hellblau, dunkelblau, grau); gefällt mir as a fixed phrase (Wie gefällt dir ...? schön, hässlich, modern); in the shop (die Größe, anprobieren, die Kabine, suchen, der Verkäufer); passen and zu with eng, weit, kurz, lang, groß, klein; ihn, sie, es for things (Ich nehme ihn), teuer, billig, kosten, der Preis; anziehen and ausziehen (Mantel, Stiefel, Handschuhe); Jacke, Schal, Mütze, Kann ich Ihnen helfen?; Sonnenbrille, sonnig, windig. The student also knows the first eleven lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was trägst du heute?",
+      "translation": {
+        "ru": "Привет! Что на тебе сегодня надето?",
+        "uk": "Привіт! Що на тобі сьогодні вдягнено?",
+        "en": "Hi! What are you wearing today?",
+        "pl": "Cześć! Co masz dziś na sobie?",
+        "es": "¡Hola! ¿Qué llevas puesto hoy?",
+        "fr": "Salut ! Qu’est-ce que tu portes aujourd’hui ?",
+        "tr": "Merhaba! Bugün ne giyiyorsun?",
+        "ro": "Salut! Ce porți azi?",
+        "uz": "Salom! Bugun nima kiygansan?",
+        "hi": "नमस्ते! आज तुमने क्या पहना है?",
+        "ar": "مرحبًا! ماذا ترتدي اليوم؟"
+      },
+      "expect": "The student names clothes with trage in the accusative: Ich trage eine Jeans und ein T-Shirt. / Ich trage einen Pullover. / Eine Hose und ein Hemd. If they say ich trägst, correct it to ich trage.",
+      "example": "Ich trage eine Jeans und einen Pullover.",
+      "exampleTranslation": {
+        "ru": "На мне джинсы и свитер.",
+        "uk": "На мені джинси й светр.",
+        "en": "I am wearing jeans and a jumper.",
+        "pl": "Mam na sobie dżinsy i sweter.",
+        "es": "Llevo unos vaqueros y un jersey.",
+        "fr": "Je porte un jean et un pull.",
+        "tr": "Bir kot pantolon ve bir kazak giyiyorum.",
+        "ro": "Port blugi și un pulover.",
+        "uz": "Men jinsi shim va sviter kiyganman.",
+        "hi": "मैंने जींस और स्वेटर पहना है।",
+        "ar": "أرتدي بنطال جينز وكنزة."
+      }
+    },
+    {
+      "hedgehog": "Was trägst du im Winter?",
+      "translation": {
+        "ru": "Что ты носишь зимой?",
+        "uk": "Що ти носиш узимку?",
+        "en": "What do you wear in winter?",
+        "pl": "Co nosisz zimą?",
+        "es": "¿Qué llevas en invierno?",
+        "fr": "Qu’est-ce que tu portes en hiver ?",
+        "tr": "Kışın ne giyersin?",
+        "ro": "Ce porți iarna?",
+        "uz": "Qishda nima kiyasan?",
+        "hi": "तुम सर्दियों में क्या पहनते हो?",
+        "ar": "ماذا ترتدي في الشتاء؟"
+      },
+      "expect": "The student names winter clothes, im Winter first with the verb second: Im Winter trage ich einen Mantel und Stiefel. / Ich trage Handschuhe und eine Mütze. / Einen Pullover.",
+      "example": "Im Winter trage ich einen Mantel und Handschuhe.",
+      "exampleTranslation": {
+        "ru": "Зимой я ношу пальто и перчатки.",
+        "uk": "Узимку я ношу пальто й рукавички.",
+        "en": "In winter I wear a coat and gloves.",
+        "pl": "Zimą noszę płaszcz i rękawiczki.",
+        "es": "En invierno llevo un abrigo y guantes.",
+        "fr": "En hiver, je porte un manteau et des gants.",
+        "tr": "Kışın bir palto ve eldiven giyerim.",
+        "ro": "Iarna port un palton și mănuși.",
+        "uz": "Qishda palto va qo‘lqop kiyaman.",
+        "hi": "सर्दियों में मैं कोट और दस्ताने पहनता हूँ।",
+        "ar": "في الشتاء أرتدي معطفًا وقفازات."
+      }
+    },
+    {
+      "hedgehog": "Was trägst du gern?",
+      "translation": {
+        "ru": "Что ты любишь носить?",
+        "uk": "Що ти любиш носити?",
+        "en": "What do you like to wear?",
+        "pl": "Co lubisz nosić?",
+        "es": "¿Qué te gusta llevar?",
+        "fr": "Qu’est-ce que tu aimes porter ?",
+        "tr": "Ne giymeyi seversin?",
+        "ro": "Ce îți place să porți?",
+        "uz": "Nima kiyishni yoqtirasan?",
+        "hi": "तुम्हें क्या पहनना पसंद है?",
+        "ar": "ماذا تحب أن تلبس؟"
+      },
+      "expect": "The student answers with trage gern: Ich trage gern Jeans. / Ich trage gern Kleider. / Ich trage gern einen Pullover.",
+      "example": "Ich trage gern Jeans und T-Shirts.",
+      "exampleTranslation": {
+        "ru": "Я люблю носить джинсы и футболки.",
+        "uk": "Я люблю носити джинси й футболки.",
+        "en": "I like wearing jeans and T-shirts.",
+        "pl": "Lubię nosić dżinsy i koszulki.",
+        "es": "Me gusta llevar vaqueros y camisetas.",
+        "fr": "J’aime porter des jeans et des t-shirts.",
+        "tr": "Kot pantolon ve tişört giymeyi severim.",
+        "ro": "Îmi place să port blugi și tricouri.",
+        "uz": "Jinsi va futbolka kiyishni yoqtiraman.",
+        "hi": "मुझे जींस और टी-शर्ट पहनना पसंद है।",
+        "ar": "أحب ارتداء الجينز والقمصان."
+      }
+    },
+    {
+      "hedgehog": "Jetzt bin ich die Verkäuferin. Guten Tag! Kann ich Ihnen helfen?",
+      "translation": {
+        "ru": "Теперь я продавщица. Добрый день! Могу я вам помочь?",
+        "uk": "Тепер я продавчиня. Добрий день! Можу я вам допомогти?",
+        "en": "Now I am the shop assistant. Good afternoon! Can I help you?",
+        "pl": "Teraz jestem sprzedawczynią. Dzień dobry! Mogę pani pomóc?",
+        "es": "Ahora soy la dependienta. ¡Buenos días! ¿Puedo ayudarle?",
+        "fr": "Maintenant, je suis la vendeuse. Bonjour ! Je peux vous aider ?",
+        "tr": "Şimdi ben satıcıyım. İyi günler! Size yardım edebilir miyim?",
+        "ro": "Acum eu sunt vânzătoarea. Bună ziua! Vă pot ajuta?",
+        "uz": "Endi men sotuvchiman. Assalomu alaykum! Sizga yordam bera olamanmi?",
+        "hi": "अब मैं दुकानदार हूँ। नमस्ते! क्या मैं आपकी मदद कर सकती हूँ?",
+        "ar": "الآن أنا البائعة. مرحبًا! هل يمكنني مساعدتك؟"
+      },
+      "expect": "The student says what they are looking for: Ja, ich suche eine Hose. / Ich suche einen Pullover. / Ja, bitte. Ich suche eine Jacke.",
+      "example": "Ja, ich suche eine Jacke.",
+      "exampleTranslation": {
+        "ru": "Да, я ищу куртку.",
+        "uk": "Так, я шукаю куртку.",
+        "en": "Yes, I am looking for a jacket.",
+        "pl": "Tak, szukam kurtki.",
+        "es": "Sí, busco una chaqueta.",
+        "fr": "Oui, je cherche une veste.",
+        "tr": "Evet, bir ceket arıyorum.",
+        "ro": "Da, caut o geacă.",
+        "uz": "Ha, kurtka qidiryapman.",
+        "hi": "हाँ, मैं एक जैकेट ढूँढ रहा हूँ।",
+        "ar": "نعم، أبحث عن سترة."
+      }
+    },
+    {
+      "hedgehog": "Welche Größe haben Sie?",
+      "translation": {
+        "ru": "Какой у вас размер?",
+        "uk": "Який у вас розмір?",
+        "en": "What size are you?",
+        "pl": "Jaki ma pani rozmiar?",
+        "es": "¿Qué talla tiene?",
+        "fr": "Quelle taille faites-vous ?",
+        "tr": "Bedeniniz kaç?",
+        "ro": "Ce mărime aveți?",
+        "uz": "O‘lchamingiz qanday?",
+        "hi": "आपका साइज़ क्या है?",
+        "ar": "ما مقاسك؟"
+      },
+      "expect": "The student names a size with Größe and a number: Ich habe Größe 38. / Größe 40. / 42.",
+      "example": "Ich habe Größe 38.",
+      "exampleTranslation": {
+        "ru": "У меня 38-й размер.",
+        "uk": "У мене 38-й розмір.",
+        "en": "I am a size 38.",
+        "pl": "Mam rozmiar 38.",
+        "es": "Tengo la talla 38.",
+        "fr": "Je fais du 38.",
+        "tr": "Bedenim 38.",
+        "ro": "Am mărimea 38.",
+        "uz": "Mening o‘lchamim 38.",
+        "hi": "मेरा साइज़ 38 है।",
+        "ar": "مقاسي 38."
+      }
+    },
+    {
+      "hedgehog": "Hier ist die Jacke in Größe 38. Welche Farbe möchten Sie?",
+      "translation": {
+        "ru": "Вот куртка 38-го размера. Какой цвет вы хотите?",
+        "uk": "Ось куртка 38-го розміру. Який колір ви хочете?",
+        "en": "Here is the jacket in size 38. Which colour would you like?",
+        "pl": "Oto kurtka w rozmiarze 38. Jaki kolor pani chce?",
+        "es": "Aquí está la chaqueta en la talla 38. ¿Qué color quiere?",
+        "fr": "Voici la veste en 38. Quelle couleur voulez-vous ?",
+        "tr": "İşte 38 beden ceket. Hangi rengi istersiniz?",
+        "ro": "Iată geaca în mărimea 38. Ce culoare doriți?",
+        "uz": "Mana 38 o‘lchamdagi kurtka. Qaysi rangni xohlaysiz?",
+        "hi": "यह रही 38 साइज़ की जैकेट। आपको कौन सा रंग चाहिए?",
+        "ar": "هذه السترة بمقاس 38. أي لون تريد؟"
+      },
+      "expect": "The student names a colour: Schwarz, bitte. / Haben Sie die Jacke auch in Rot? / Ich möchte die Jacke in Grau.",
+      "example": "Haben Sie die Jacke auch in Schwarz?",
+      "exampleTranslation": {
+        "ru": "У вас есть эта куртка в чёрном?",
+        "uk": "У вас є ця куртка в чорному?",
+        "en": "Do you have the jacket in black too?",
+        "pl": "Czy ma pani tę kurtkę w czarnym?",
+        "es": "¿Tiene la chaqueta también en negro?",
+        "fr": "Vous avez la veste en noir aussi ?",
+        "tr": "Bu ceketin siyahı da var mı?",
+        "ro": "Aveți geaca și în negru?",
+        "uz": "Bu kurtkaning qorasi ham bormi?",
+        "hi": "क्या आपके पास यह जैकेट काले रंग में भी है?",
+        "ar": "هل لديك السترة باللون الأسود أيضًا؟"
+      }
+    },
+    {
+      "hedgehog": "Ja, hier. Möchten Sie die Jacke anprobieren?",
+      "translation": {
+        "ru": "Да, вот. Хотите примерить куртку?",
+        "uk": "Так, ось. Хочете приміряти куртку?",
+        "en": "Yes, here. Would you like to try the jacket on?",
+        "pl": "Tak, proszę. Chce pani przymierzyć kurtkę?",
+        "es": "Sí, aquí tiene. ¿Quiere probarse la chaqueta?",
+        "fr": "Oui, voilà. Vous voulez essayer la veste ?",
+        "tr": "Evet, işte. Ceketi denemek ister misiniz?",
+        "ro": "Da, poftiți. Vreți să probați geaca?",
+        "uz": "Ha, mana. Kurtkani kiyib ko‘rmoqchimisiz?",
+        "hi": "हाँ, यह लीजिए। क्या आप जैकेट पहनकर देखना चाहेंगे?",
+        "ar": "نعم، تفضل. هل تريد تجربة السترة؟"
+      },
+      "expect": "The student says yes and may ask for the fitting room: Ja, gern. Wo ist die Kabine? / Ja, ich probiere sie an. / Ist die Kabine frei?",
+      "example": "Ja, gern. Wo ist die Kabine?",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием. Где примерочная?",
+        "uk": "Так, охоче. Де примірочна?",
+        "en": "Yes, please. Where is the fitting room?",
+        "pl": "Tak, chętnie. Gdzie jest przymierzalnia?",
+        "es": "Sí, con gusto. ¿Dónde está el probador?",
+        "fr": "Oui, volontiers. Où est la cabine ?",
+        "tr": "Evet, memnuniyetle. Kabin nerede?",
+        "ro": "Da, cu plăcere. Unde e cabina de probă?",
+        "uz": "Ha, bajonidil. Kiyinish xonasi qayerda?",
+        "hi": "हाँ, ज़रूर। चेंजिंग रूम कहाँ है?",
+        "ar": "نعم، بكل سرور. أين غرفة القياس؟"
+      }
+    },
+    {
+      "hedgehog": "Und? Passt die Jacke?",
+      "translation": {
+        "ru": "Ну как? Куртка подходит?",
+        "uk": "Ну як? Куртка пасує?",
+        "en": "So? Does the jacket fit?",
+        "pl": "I jak? Kurtka pasuje?",
+        "es": "¿Y bien? ¿Le queda bien la chaqueta?",
+        "fr": "Alors ? La veste vous va ?",
+        "tr": "Nasıl? Ceket oldu mu?",
+        "ro": "Ei? Vă vine geaca?",
+        "uz": "Xo‘sh? Kurtka to‘g‘ri keldimi?",
+        "hi": "तो? क्या जैकेट फ़िट है?",
+        "ar": "إذن؟ هل السترة مناسبة؟"
+      },
+      "expect": "The student answers with passt or zu with a size word: Ja, die Jacke passt gut. / Nein, sie ist zu eng. / Sie ist zu lang.",
+      "example": "Ja, sie passt gut.",
+      "exampleTranslation": {
+        "ru": "Да, она хорошо сидит.",
+        "uk": "Так, вона добре сидить.",
+        "en": "Yes, it fits well.",
+        "pl": "Tak, dobrze pasuje.",
+        "es": "Sí, me queda bien.",
+        "fr": "Oui, elle me va bien.",
+        "tr": "Evet, tam oldu.",
+        "ro": "Da, îmi vine bine.",
+        "uz": "Ha, yaxshi to‘g‘ri keladi.",
+        "hi": "हाँ, यह अच्छी तरह फ़िट है।",
+        "ar": "نعم، إنها مناسبة تمامًا."
+      }
+    },
+    {
+      "hedgehog": "Die Jacke kostet sechzig Euro. Nehmen Sie sie?",
+      "translation": {
+        "ru": "Куртка стоит шестьдесят евро. Вы её берёте?",
+        "uk": "Куртка коштує шістдесят євро. Ви її берете?",
+        "en": "The jacket costs sixty euros. Will you take it?",
+        "pl": "Kurtka kosztuje sześćdziesiąt euro. Bierze ją pani?",
+        "es": "La chaqueta cuesta sesenta euros. ¿Se la lleva?",
+        "fr": "La veste coûte soixante euros. Vous la prenez ?",
+        "tr": "Ceket altmış avro. Alıyor musunuz?",
+        "ro": "Geaca costă șaizeci de euro. O luați?",
+        "uz": "Kurtka oltmish yevro turadi. Olasizmi?",
+        "hi": "जैकेट साठ यूरो की है। क्या आप इसे लेंगे?",
+        "ar": "السترة بستين يورو. هل تأخذها؟"
+      },
+      "expect": "The student answers with sie for die Jacke: Ja, ich nehme sie. / Nein, sie ist zu teuer. Ich nehme sie nicht. If they say ich nehme ihn or es, correct it to ich nehme sie.",
+      "example": "Ja, ich nehme sie.",
+      "exampleTranslation": {
+        "ru": "Да, я её беру.",
+        "uk": "Так, я її беру.",
+        "en": "Yes, I will take it.",
+        "pl": "Tak, biorę ją.",
+        "es": "Sí, me la llevo.",
+        "fr": "Oui, je la prends.",
+        "tr": "Evet, alıyorum.",
+        "ro": "Da, o iau.",
+        "uz": "Ha, olaman.",
+        "hi": "हाँ, मैं इसे लेता हूँ।",
+        "ar": "نعم، سآخذها."
+      }
+    },
+    {
+      "hedgehog": "Zahlen Sie bar oder mit Karte?",
+      "translation": {
+        "ru": "Вы платите наличными или картой?",
+        "uk": "Ви платите готівкою чи карткою?",
+        "en": "Are you paying cash or by card?",
+        "pl": "Płaci pani gotówką czy kartą?",
+        "es": "¿Paga en efectivo o con tarjeta?",
+        "fr": "Vous payez en espèces ou par carte ?",
+        "tr": "Nakit mi ödüyorsunuz, kartla mı?",
+        "ro": "Plătiți cash sau cu cardul?",
+        "uz": "Naqd to‘laysizmi yoki karta bilan?",
+        "hi": "आप नकद देंगे या कार्ड से?",
+        "ar": "هل تدفع نقدًا أم بالبطاقة؟"
+      },
+      "expect": "The student answers: Mit Karte, bitte. / Ich zahle bar. / Kann ich mit Karte bezahlen?",
+      "example": "Mit Karte, bitte.",
+      "exampleTranslation": {
+        "ru": "Картой, пожалуйста.",
+        "uk": "Карткою, будь ласка.",
+        "en": "By card, please.",
+        "pl": "Kartą, proszę.",
+        "es": "Con tarjeta, por favor.",
+        "fr": "Par carte, s’il vous plaît.",
+        "tr": "Kartla, lütfen.",
+        "ro": "Cu cardul, vă rog.",
+        "uz": "Karta bilan, iltimos.",
+        "hi": "कार्ड से, कृपया।",
+        "ar": "بالبطاقة من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Danke und auf Wiedersehen!",
+      "translation": {
+        "ru": "Спасибо и до свидания!",
+        "uk": "Щиро дякую і до побачення!",
+        "en": "Thank you very much and goodbye!",
+        "pl": "Dziękuję bardzo i do widzenia!",
+        "es": "¡Muchas gracias y adiós!",
+        "fr": "Merci beaucoup et au revoir !",
+        "tr": "Çok teşekkürler, hoşça kalın!",
+        "ro": "Mulțumesc mult și la revedere!",
+        "uz": "Katta rahmat va xayr!",
+        "hi": "बहुत धन्यवाद और अलविदा!",
+        "ar": "شكرًا جزيلًا وإلى اللقاء!"
+      },
+      "expect": "The student says goodbye politely: Danke, auf Wiedersehen! / Danke, tschüss! / Auf Wiedersehen!",
+      "example": "Danke, auf Wiedersehen!",
+      "exampleTranslation": {
+        "ru": "Спасибо, до свидания!",
+        "uk": "Дякую, до побачення!",
+        "en": "Thanks, goodbye!",
+        "pl": "Dziękuję, do widzenia!",
+        "es": "¡Gracias, adiós!",
+        "fr": "Merci, au revoir !",
+        "tr": "Teşekkürler, hoşça kalın!",
+        "ro": "Mulțumesc, la revedere!",
+        "uz": "Rahmat, xayr!",
+        "hi": "धन्यवाद, अलविदा!",
+        "ar": "شكرًا، إلى اللقاء!"
+      }
+    }
+  ]
+}

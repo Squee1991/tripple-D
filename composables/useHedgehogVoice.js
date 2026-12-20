@@ -1,87 +1,43 @@
 import { ref } from 'vue'
-import { getFunctions, httpsCallable } from 'firebase/functions'
 import { TextToSpeech } from '@capacitor-community/text-to-speech'
 import { Capacitor } from '@capacitor/core'
+import { getDialogueAudioUrl } from '~/utils/dialogueAudio.js'
 
-const LEVEL_GAIN = 5
-const LEVEL_SMOOTHING = 0.45
+const RECORDING_WAIT_MS = 2000
 
 export function useHedgehogVoice() {
 	const isSpeaking = ref(false)
-	const mouthLevel = ref(null)
-	const clips = new Map()
-	let audioContext = null
-	let analyser = null
-	let currentSource = null
-	let frameId = null
+	let currentRecording = null
 
-	const ensureContext = async () => {
-		if (!audioContext) {
-			audioContext = new (window.AudioContext || window.webkitAudioContext)()
-			analyser = audioContext.createAnalyser()
-			analyser.fftSize = 1024
-			analyser.connect(audioContext.destination)
-		}
-		if (audioContext.state === 'suspended') await audioContext.resume()
-	}
-
-	const base64ToArrayBuffer = (base64) => {
-		const binary = atob(base64)
-		const bytes = new Uint8Array(binary.length)
-		for (let index = 0; index < binary.length; index++) bytes[index] = binary.charCodeAt(index)
-		return bytes.buffer
-	}
-
-	const loadClip = (text) => {
-		if (!clips.has(text)) {
-			const hedgehogVoice = httpsCallable(getFunctions(undefined, 'us-central1'), 'hedgehogVoice')
-			const clip = hedgehogVoice({ text })
-				.then(async response => {
-					if (response.data?.error || !response.data?.audio) throw new Error(response.data?.error || 'NO_AUDIO')
-					await ensureContext()
-					return audioContext.decodeAudioData(base64ToArrayBuffer(response.data.audio))
-				})
-				.catch(error => {
-					clips.delete(text)
-					throw error
-				})
-			clips.set(text, clip)
-		}
-		return clips.get(text)
-	}
-
-	const trackLevel = () => {
-		const samples = new Uint8Array(analyser.fftSize)
-		const measure = () => {
-			analyser.getByteTimeDomainData(samples)
-			let sum = 0
-			for (const sample of samples) {
-				const centered = (sample - 128) / 128
-				sum += centered * centered
+	const prepareRecording = async (text) => {
+		const recording = new Audio(await getDialogueAudioUrl(text))
+		recording.preload = 'auto'
+		return new Promise(resolve => {
+			const timer = setTimeout(() => resolve(recording), RECORDING_WAIT_MS)
+			recording.oncanplaythrough = () => {
+				clearTimeout(timer)
+				resolve(recording)
 			}
-			const loudness = Math.min(1, Math.sqrt(sum / samples.length) * LEVEL_GAIN)
-			mouthLevel.value = (mouthLevel.value || 0) * LEVEL_SMOOTHING + loudness * (1 - LEVEL_SMOOTHING)
-			frameId = requestAnimationFrame(measure)
-		}
-		measure()
+			recording.onerror = () => {
+				clearTimeout(timer)
+				resolve(null)
+			}
+			recording.load()
+		})
 	}
 
-	const playClip = (buffer) => new Promise(resolve => {
-		currentSource = audioContext.createBufferSource()
-		currentSource.buffer = buffer
-		currentSource.connect(analyser)
-		currentSource.onended = () => {
-			cancelAnimationFrame(frameId)
-			mouthLevel.value = 0
-			currentSource = null
-			resolve()
+	const playRecording = (recording) => new Promise(resolve => {
+		const finish = (isPlayed) => {
+			currentRecording = null
+			resolve(isPlayed)
 		}
-		trackLevel()
-		currentSource.start()
+		currentRecording = recording
+		recording.onended = () => finish(true)
+		recording.onerror = () => finish(false)
+		recording.play().catch(() => finish(false))
 	})
 
 	const speakWithDevice = async (text) => {
-		mouthLevel.value = null
 		if (Capacitor.isNativePlatform()) {
 			await TextToSpeech.speak({ text, lang: 'de-DE', rate: 0.9, pitch: 1.1, volume: 1.0 })
 			return
@@ -99,33 +55,48 @@ export function useHedgehogVoice() {
 		})
 	}
 
-	const speak = async (text) => {
+	const speakText = async (text, loadedRecording, announce) => {
+		const recording = await loadedRecording
+		announce()
+		if (recording && await playRecording(recording)) return
+		await speakWithDevice(text)
+	}
+
+	const speak = async (texts, onStart = () => {}) => {
+		let isAnnounced = false
+		const announce = () => {
+			if (isAnnounced) return
+			isAnnounced = true
+			onStart()
+		}
+		const spokenTexts = texts.filter(Boolean)
+		if (!spokenTexts.length) {
+			announce()
+			return
+		}
 		isSpeaking.value = true
 		try {
-			await ensureContext()
-			const buffer = await loadClip(text)
-			await playClip(buffer)
-		} catch (error) {
-			console.error(error)
-			await speakWithDevice(text)
+			const loadedRecordings = spokenTexts.map(prepareRecording)
+			for (const [index, text] of spokenTexts.entries()) {
+				await speakText(text, loadedRecordings[index], announce)
+			}
 		} finally {
+			announce()
 			isSpeaking.value = false
-			mouthLevel.value = 0
 		}
 	}
 
 	const stop = () => {
-		cancelAnimationFrame(frameId)
-		if (currentSource) {
-			currentSource.onended = null
-			currentSource.stop()
-			currentSource = null
+		if (currentRecording) {
+			currentRecording.onended = null
+			currentRecording.onerror = null
+			currentRecording.pause()
+			currentRecording = null
 		}
 		if (Capacitor.isNativePlatform()) TextToSpeech.stop().catch(() => {})
 		else if ('speechSynthesis' in window) window.speechSynthesis.cancel()
 		isSpeaking.value = false
-		mouthLevel.value = 0
 	}
 
-	return { isSpeaking, mouthLevel, ensureContext, speak, stop }
+	return { isSpeaking, speak, stop }
 }

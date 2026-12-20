@@ -1,0 +1,348 @@
+{
+  "region": "north-cliffs",
+  "level": "A1",
+  "context": "Speaking practice at the end of the fifteenth land of the course. You are Mia, a friendly German woman working at a hotel reception; the student is a guest. You speak politely with Sie. Go through what the land taught: booking and check-in (die Reservierung, reservieren, das Zimmer, das Doppelzimmer, das Einzelzimmer, für zwei Nächte, mit Frühstück oder ohne, der Ausweis, möchte with the verb at the end); questions at the reception (Gibt es WLAN? Wann ist Frühstück? von sieben bis zehn Uhr, der Aufzug, die Dusche, mit Karte bezahlen); problems in the room (die Heizung, die Klimaanlage, das Handtuch, das Kissen, ... funktioniert nicht, Es gibt ein Problem); services (der Parkplatz, kostenlos, die Treppe, geöffnet); check-out (das Taxi, das Gepäck, der Flughafen, die Quittung, Kann ich ...?); transport with mit dem Bus, mit der U-Bahn, wohin; the train and the airport. The student also knows the first fourteen lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Jetzt spielen wir: Ich bin im Hotel an der Rezeption, du bist der Gast. Guten Tag! Haben Sie eine Reservierung?",
+      "translation": {
+        "ru": "Теперь сыграем: я на ресепшене в отеле, а ты гость. Добрый день! У вас есть бронь?",
+        "uk": "Тепер зіграємо: я на рецепції в готелі, а ти гість. Добрий день! У вас є бронювання?",
+        "en": "Now let’s play: I am at the hotel reception, you are the guest. Good afternoon! Do you have a reservation?",
+        "pl": "Teraz zagramy: jestem w recepcji hotelu, a ty jesteś gościem. Dzień dobry! Ma pan rezerwację?",
+        "es": "Ahora jugamos: yo estoy en la recepción del hotel y tú eres el huésped. ¡Buenas tardes! ¿Tiene una reserva?",
+        "fr": "Maintenant, on joue : je suis à la réception de l’hôtel, tu es le client. Bonjour ! Vous avez une réservation ?",
+        "tr": "Şimdi oynayalım: Ben otel resepsiyonundayım, sen misafirsin. İyi günler! Rezervasyonunuz var mı?",
+        "ro": "Acum ne jucăm: eu sunt la recepția hotelului, tu ești oaspetele. Bună ziua! Aveți o rezervare?",
+        "uz": "Endi o‘ynaymiz: men mehmonxona qabulxonasidaman, sen mehmonsan. Xayrli kun! Bronningiz bormi?",
+        "hi": "अब खेलते हैं: मैं होटल के रिसेप्शन पर हूँ, तुम मेहमान हो। नमस्कार! क्या आपकी बुकिंग है?",
+        "ar": "الآن نلعب: أنا في استقبال الفندق وأنت الضيف. نهارك سعيد! هل عندك حجز؟"
+      },
+      "expect": "The student answers: Ja, ich habe eine Reservierung. / Nein. Ist ein Zimmer frei? / Ja.",
+      "example": "Ja, ich habe eine Reservierung.",
+      "exampleTranslation": {
+        "ru": "Да, у меня есть бронь.",
+        "uk": "Так, у мене є бронювання.",
+        "en": "Yes, I have a reservation.",
+        "pl": "Tak, mam rezerwację.",
+        "es": "Sí, tengo una reserva.",
+        "fr": "Oui, j’ai une réservation.",
+        "tr": "Evet, rezervasyonum var.",
+        "ro": "Da, am o rezervare.",
+        "uz": "Ha, bandim bor.",
+        "hi": "हाँ, मेरी बुकिंग है।",
+        "ar": "نعم، لدي حجز."
+      }
+    },
+    {
+      "hedgehog": "Möchten Sie ein Einzelzimmer oder ein Doppelzimmer?",
+      "translation": {
+        "ru": "Вы хотите одноместный или двухместный номер?",
+        "uk": "Ви хочете одномісний чи двомісний номер?",
+        "en": "Would you like a single room or a double room?",
+        "pl": "Chce pan pokój jednoosobowy czy dwuosobowy?",
+        "es": "¿Quiere una habitación individual o doble?",
+        "fr": "Vous voulez une chambre simple ou double ?",
+        "tr": "Tek kişilik mi, çift kişilik oda mı istersiniz?",
+        "ro": "Doriți o cameră single sau dublă?",
+        "uz": "Bir kishilik yoki ikki kishilik xona xohlaysizmi?",
+        "hi": "आपको सिंगल रूम चाहिए या डबल रूम?",
+        "ar": "هل تريد غرفة مفردة أم مزدوجة؟"
+      },
+      "expect": "The student chooses a room: Ein Doppelzimmer, bitte. / Ich möchte ein Einzelzimmer. / Ein Einzelzimmer für zwei Nächte.",
+      "example": "Ein Doppelzimmer für zwei Nächte, bitte.",
+      "exampleTranslation": {
+        "ru": "Двухместный номер на две ночи, пожалуйста.",
+        "uk": "Двомісний номер на дві ночі, будь ласка.",
+        "en": "A double room for two nights, please.",
+        "pl": "Pokój dwuosobowy na dwie noce, proszę.",
+        "es": "Una habitación doble para dos noches, por favor.",
+        "fr": "Une chambre double pour deux nuits, s’il vous plaît.",
+        "tr": "İki gece için çift kişilik oda, lütfen.",
+        "ro": "O cameră dublă pentru două nopți, vă rog.",
+        "uz": "Ikki kechaga ikki kishilik xona, iltimos.",
+        "hi": "दो रातों के लिए एक डबल रूम, कृपया।",
+        "ar": "غرفة مزدوجة لليلتين من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Mit Frühstück oder ohne?",
+      "translation": {
+        "ru": "С завтраком или без?",
+        "uk": "Зі сніданком чи без?",
+        "en": "With breakfast or without?",
+        "pl": "Ze śniadaniem czy bez?",
+        "es": "¿Con desayuno o sin él?",
+        "fr": "Avec petit-déjeuner ou sans ?",
+        "tr": "Kahvaltılı mı, kahvaltısız mı?",
+        "ro": "Cu mic dejun sau fără?",
+        "uz": "Nonushta bilanmi yoki nonushtasizmi?",
+        "hi": "नाश्ते के साथ या बिना?",
+        "ar": "مع الفطور أم بدونه؟"
+      },
+      "expect": "The student chooses and may ask when breakfast is: Mit Frühstück, bitte. Wann ist Frühstück? / Ohne Frühstück. / Mit Frühstück.",
+      "example": "Mit Frühstück, bitte. Wann ist Frühstück?",
+      "exampleTranslation": {
+        "ru": "С завтраком, пожалуйста. Когда завтрак?",
+        "uk": "Зі сніданком, будь ласка. Коли сніданок?",
+        "en": "With breakfast, please. When is breakfast?",
+        "pl": "Ze śniadaniem, proszę. Kiedy jest śniadanie?",
+        "es": "Con desayuno, por favor. ¿Cuándo es el desayuno?",
+        "fr": "Avec petit-déjeuner, s’il vous plaît. C’est à quelle heure ?",
+        "tr": "Kahvaltılı, lütfen. Kahvaltı ne zaman?",
+        "ro": "Cu mic dejun, vă rog. Când e micul dejun?",
+        "uz": "Nonushta bilan, iltimos. Nonushta qachon?",
+        "hi": "नाश्ते के साथ, कृपया। नाश्ता कब है?",
+        "ar": "مع الفطور من فضلك. متى الفطور؟"
+      }
+    },
+    {
+      "hedgehog": "Frühstück ist von sieben bis zehn Uhr. Ich brauche Ihren Ausweis, bitte.",
+      "translation": {
+        "ru": "Завтрак с семи до десяти. Мне нужен ваш паспорт, пожалуйста.",
+        "uk": "Сніданок із сьомої до десятої. Мені потрібен ваш паспорт, будь ласка.",
+        "en": "Breakfast is from seven to ten. I need your ID, please.",
+        "pl": "Śniadanie jest od siódmej do dziesiątej. Potrzebuję pana dowodu, proszę.",
+        "es": "El desayuno es de siete a diez. Necesito su documento, por favor.",
+        "fr": "Le petit-déjeuner est de sept à dix heures. J’ai besoin de votre pièce d’identité, s’il vous plaît.",
+        "tr": "Kahvaltı yediden ona kadar. Kimliğinizi rica edeyim.",
+        "ro": "Micul dejun e de la șapte la zece. Am nevoie de actul dumneavoastră, vă rog.",
+        "uz": "Nonushta yettidan o‘ngacha. Pasportingiz kerak, iltimos.",
+        "hi": "नाश्ता सात से दस बजे तक है। मुझे आपका पहचान पत्र चाहिए।",
+        "ar": "الفطور من السابعة حتى العاشرة. أحتاج هويتك من فضلك."
+      },
+      "expect": "The student gives the ID: Hier, bitte. / Ja, hier ist mein Ausweis. / Bitte schön.",
+      "example": "Hier ist mein Ausweis, bitte.",
+      "exampleTranslation": {
+        "ru": "Вот мой паспорт, пожалуйста.",
+        "uk": "Ось мій паспорт, будь ласка.",
+        "en": "Here is my ID.",
+        "pl": "Oto mój dowód, proszę.",
+        "es": "Aquí tiene mi documento.",
+        "fr": "Voici ma pièce d’identité.",
+        "tr": "Buyurun, kimliğim.",
+        "ro": "Poftiți actul meu.",
+        "uz": "Mana pasportim, marhamat.",
+        "hi": "यह रहा मेरा पहचान पत्र।",
+        "ar": "هذه هويتي، تفضلي."
+      }
+    },
+    {
+      "hedgehog": "Danke. Haben Sie noch eine Frage?",
+      "translation": {
+        "ru": "Спасибо. У вас есть ещё вопрос?",
+        "uk": "Дякую. У вас є ще запитання?",
+        "en": "Thank you. Do you have another question?",
+        "pl": "Dziękuję. Ma pan jeszcze pytanie?",
+        "es": "Gracias. ¿Tiene alguna otra pregunta?",
+        "fr": "Merci. Vous avez encore une question ?",
+        "tr": "Teşekkürler. Başka sorunuz var mı?",
+        "ro": "Mulțumesc. Mai aveți vreo întrebare?",
+        "uz": "Rahmat. Yana savolingiz bormi?",
+        "hi": "धन्यवाद। क्या आपका कोई और सवाल है?",
+        "ar": "شكرًا. هل لديك سؤال آخر؟"
+      },
+      "expect": "The student asks with Gibt es ...? or Wo ist ...?: Gibt es WLAN? / Wo ist der Aufzug? / Gibt es einen Parkplatz?",
+      "example": "Ja. Gibt es WLAN?",
+      "exampleTranslation": {
+        "ru": "Да. Здесь есть вай-фай?",
+        "uk": "Так. Тут є вайфай?",
+        "en": "Yes. Is there Wi-Fi?",
+        "pl": "Tak. Czy jest Wi-Fi?",
+        "es": "Sí. ¿Hay wifi?",
+        "fr": "Oui. Il y a le wifi ?",
+        "tr": "Evet. Wi-Fi var mı?",
+        "ro": "Da. Există Wi-Fi?",
+        "uz": "Ha. Wi-Fi bormi?",
+        "hi": "हाँ। क्या यहाँ वाई-फ़ाई है?",
+        "ar": "نعم. هل يوجد واي فاي؟"
+      }
+    },
+    {
+      "hedgehog": "Guten Abend! Ist alles gut im Zimmer?",
+      "translation": {
+        "ru": "Добрый вечер! В номере всё хорошо?",
+        "uk": "Добрий вечір! У номері все добре?",
+        "en": "Good evening! Is everything fine in the room?",
+        "pl": "Dobry wieczór! Czy w pokoju wszystko w porządku?",
+        "es": "¡Buenas tardes! ¿Está todo bien en la habitación?",
+        "fr": "Bonsoir ! Tout va bien dans la chambre ?",
+        "tr": "İyi akşamlar! Odada her şey yolunda mı?",
+        "ro": "Bună seara! E totul în regulă în cameră?",
+        "uz": "Xayrli kech! Xonada hammasi yaxshimi?",
+        "hi": "शुभ संध्या! क्या कमरे में सब ठीक है?",
+        "ar": "مساء الخير! هل كل شيء جيد في الغرفة؟"
+      },
+      "expect": "The student reports a problem with funktioniert nicht: Nein, es gibt ein Problem. Die Heizung funktioniert nicht. / Das WLAN funktioniert nicht. / Ja, alles gut.",
+      "example": "Nein, es gibt ein Problem. Die Heizung funktioniert nicht.",
+      "exampleTranslation": {
+        "ru": "Нет, есть проблема. Отопление не работает.",
+        "uk": "Ні, є проблема. Опалення не працює.",
+        "en": "No, there is a problem. The heating does not work.",
+        "pl": "Nie, jest problem. Ogrzewanie nie działa.",
+        "es": "No, hay un problema. La calefacción no funciona.",
+        "fr": "Non, il y a un problème. Le chauffage ne marche pas.",
+        "tr": "Hayır, bir sorun var. Kalorifer çalışmıyor.",
+        "ro": "Nu, e o problemă. Încălzirea nu funcționează.",
+        "uz": "Yo‘q, muammo bor. Isitish ishlamayapti.",
+        "hi": "नहीं, एक समस्या है। हीटिंग काम नहीं कर रही।",
+        "ar": "لا، هناك مشكلة. التدفئة لا تعمل."
+      }
+    },
+    {
+      "hedgehog": "Guten Morgen! Möchten Sie jetzt auschecken?",
+      "translation": {
+        "ru": "Доброе утро! Вы хотите сейчас выехать?",
+        "uk": "Доброго ранку! Ви хочете зараз виселитися?",
+        "en": "Good morning! Would you like to check out now?",
+        "pl": "Dzień dobry! Chce pan się teraz wymeldować?",
+        "es": "¡Buenos días! ¿Quiere hacer el check-out ahora?",
+        "fr": "Bonjour ! Vous voulez régler votre départ maintenant ?",
+        "tr": "Günaydın! Şimdi çıkış yapmak ister misiniz?",
+        "ro": "Bună dimineața! Doriți să faceți check-out acum?",
+        "uz": "Xayrli tong! Hozir chiqib ketmoqchimisiz?",
+        "hi": "सुप्रभात! क्या आप अभी चेक-आउट करना चाहेंगे?",
+        "ar": "صباح الخير! هل تريد تسجيل المغادرة الآن؟"
+      },
+      "expect": "The student answers, Kann ich ...? is welcome: Ja, bitte. / Kann ich später auschecken? / Ja, die Rechnung, bitte.",
+      "example": "Kann ich später auschecken?",
+      "exampleTranslation": {
+        "ru": "Можно мне выехать позже?",
+        "uk": "Можна мені виселитися пізніше?",
+        "en": "Can I check out later?",
+        "pl": "Czy mogę wymeldować się później?",
+        "es": "¿Puedo hacer el check-out más tarde?",
+        "fr": "Je peux partir plus tard ?",
+        "tr": "Daha geç çıkış yapabilir miyim?",
+        "ro": "Pot face check-out mai târziu?",
+        "uz": "Keyinroq chiqib ketsam bo‘ladimi?",
+        "hi": "क्या मैं बाद में चेक-आउट कर सकता हूँ?",
+        "ar": "هل يمكنني المغادرة لاحقًا؟"
+      }
+    },
+    {
+      "hedgehog": "Auschecken ist bis zwölf Uhr. Zahlen Sie bar oder mit Karte?",
+      "translation": {
+        "ru": "Выезд до двенадцати часов. Вы платите наличными или картой?",
+        "uk": "Виїзд до дванадцятої. Ви платите готівкою чи карткою?",
+        "en": "Check-out is until twelve o’clock. Are you paying cash or by card?",
+        "pl": "Wymeldowanie jest do dwunastej. Płaci pan gotówką czy kartą?",
+        "es": "La salida es hasta las doce. ¿Paga en efectivo o con tarjeta?",
+        "fr": "Le départ est jusqu’à midi. Vous payez en espèces ou par carte ?",
+        "tr": "Çıkış saat on ikiye kadar. Nakit mi ödersiniz, kartla mı?",
+        "ro": "Check-out-ul e până la ora douăsprezece. Plătiți cash sau cu cardul?",
+        "uz": "Chiqish soat o‘n ikkigacha. Naqd to‘laysizmi yoki karta bilan?",
+        "hi": "चेक-आउट बारह बजे तक है। आप नकद देंगे या कार्ड से?",
+        "ar": "المغادرة حتى الساعة الثانية عشرة. هل تدفع نقدًا أم بالبطاقة؟"
+      },
+      "expect": "The student answers and may ask for a receipt: Ich bezahle mit Karte. / Bar, bitte. Ich brauche eine Quittung. / Mit Karte, bitte.",
+      "example": "Ich bezahle mit Karte. Ich brauche eine Quittung, bitte.",
+      "exampleTranslation": {
+        "ru": "Я плачу картой. Мне нужна квитанция, пожалуйста.",
+        "uk": "Я плачу карткою. Мені потрібна квитанція, будь ласка.",
+        "en": "I am paying by card. I need a receipt, please.",
+        "pl": "Płacę kartą. Potrzebuję paragonu, proszę.",
+        "es": "Pago con tarjeta. Necesito un recibo, por favor.",
+        "fr": "Je paie par carte. J’ai besoin d’un reçu, s’il vous plaît.",
+        "tr": "Kartla ödüyorum. Fiş lazım, lütfen.",
+        "ro": "Plătesc cu cardul. Am nevoie de o chitanță, vă rog.",
+        "uz": "Karta bilan to‘layman. Menga kvitansiya kerak, iltimos.",
+        "hi": "मैं कार्ड से दूँगा। मुझे रसीद चाहिए।",
+        "ar": "أدفع بالبطاقة. أحتاج إيصالًا من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Wohin fahren Sie jetzt?",
+      "translation": {
+        "ru": "Куда вы сейчас едете?",
+        "uk": "Куди ви зараз їдете?",
+        "en": "Where are you going now?",
+        "pl": "Dokąd pan teraz jedzie?",
+        "es": "¿Adónde va ahora?",
+        "fr": "Où allez-vous maintenant ?",
+        "tr": "Şimdi nereye gidiyorsunuz?",
+        "ro": "Unde mergeți acum?",
+        "uz": "Hozir qayerga ketyapsiz?",
+        "hi": "आप अब कहाँ जा रहे हैं?",
+        "ar": "إلى أين تذهب الآن؟"
+      },
+      "expect": "The student names a place: Zum Bahnhof. / Ich fahre zum Flughafen. / Zum Flughafen, ich brauche ein Taxi.",
+      "example": "Ich fahre zum Flughafen.",
+      "exampleTranslation": {
+        "ru": "Я еду в аэропорт.",
+        "uk": "Я їду в аеропорт.",
+        "en": "I am going to the airport.",
+        "pl": "Jadę na lotnisko.",
+        "es": "Voy al aeropuerto.",
+        "fr": "Je vais à l’aéroport.",
+        "tr": "Havalimanına gidiyorum.",
+        "ro": "Merg la aeroport.",
+        "uz": "Men aeroportga ketyapman.",
+        "hi": "मैं हवाई अड्डे जा रहा हूँ।",
+        "ar": "أذهب إلى المطار."
+      }
+    },
+    {
+      "hedgehog": "Fahren Sie mit dem Bus oder mit dem Taxi?",
+      "translation": {
+        "ru": "Вы поедете на автобусе или на такси?",
+        "uk": "Ви поїдете автобусом чи таксі?",
+        "en": "Are you going by bus or by taxi?",
+        "pl": "Jedzie pan autobusem czy taksówką?",
+        "es": "¿Va en autobús o en taxi?",
+        "fr": "Vous y allez en bus ou en taxi ?",
+        "tr": "Otobüsle mi gidiyorsunuz, taksiyle mi?",
+        "ro": "Mergeți cu autobuzul sau cu taxiul?",
+        "uz": "Avtobusda borasizmi yoki taksida?",
+        "hi": "आप बस से जाएँगे या टैक्सी से?",
+        "ar": "هل تذهب بالحافلة أم بسيارة الأجرة؟"
+      },
+      "expect": "The student answers with mit dem or mit der: Mit dem Taxi. Können Sie ein Taxi bestellen? / Ich fahre mit dem Bus. / Mit der U-Bahn. If they say mit der Bus, correct it to mit dem Bus.",
+      "example": "Mit dem Taxi. Können Sie bitte ein Taxi bestellen?",
+      "exampleTranslation": {
+        "ru": "На такси. Можете, пожалуйста, вызвать такси?",
+        "uk": "Таксі. Можете, будь ласка, викликати таксі?",
+        "en": "By taxi. Can you order a taxi, please?",
+        "pl": "Taksówką. Może pani zamówić taksówkę?",
+        "es": "En taxi. ¿Puede pedir un taxi, por favor?",
+        "fr": "En taxi. Vous pouvez commander un taxi, s’il vous plaît ?",
+        "tr": "Taksiyle. Bir taksi çağırabilir misiniz, lütfen?",
+        "ro": "Cu taxiul. Puteți comanda un taxi, vă rog?",
+        "uz": "Taksida. Iltimos, taksi chaqira olasizmi?",
+        "hi": "टैक्सी से। क्या आप टैक्सी बुला सकती हैं?",
+        "ar": "بسيارة الأجرة. هل يمكنك طلب سيارة أجرة من فضلك؟"
+      }
+    },
+    {
+      "hedgehog": "Danke! Gute Reise und auf Wiedersehen!",
+      "translation": {
+        "ru": "Спасибо! Хорошей поездки и до свидания!",
+        "uk": "Дякую! Гарної подорожі й до побачення!",
+        "en": "Thank you! Have a good trip and goodbye!",
+        "pl": "Dziękuję! Dobrej podróży i do widzenia!",
+        "es": "¡Gracias! ¡Buen viaje y adiós!",
+        "fr": "Merci ! Bon voyage et au revoir !",
+        "tr": "Teşekkürler! İyi yolculuklar ve hoşça kalın!",
+        "ro": "Mulțumesc! Drum bun și la revedere!",
+        "uz": "Rahmat! Yaxshi yo‘l va xayr!",
+        "hi": "धन्यवाद! यात्रा शुभ हो और अलविदा!",
+        "ar": "شكرًا! رحلة سعيدة وإلى اللقاء!"
+      },
+      "expect": "The student thanks and says goodbye: Danke! Auf Wiedersehen! / Vielen Dank, tschüss! / Danke schön!",
+      "example": "Danke! Auf Wiedersehen!",
+      "exampleTranslation": {
+        "ru": "Спасибо! До свидания!",
+        "uk": "Дякую! До побачення!",
+        "en": "Thanks! Goodbye!",
+        "pl": "Dziękuję! Do widzenia!",
+        "es": "¡Gracias! ¡Adiós!",
+        "fr": "Merci ! Au revoir !",
+        "tr": "Teşekkürler! Hoşça kalın!",
+        "ro": "Mulțumesc! La revedere!",
+        "uz": "Rahmat! Xayr!",
+        "hi": "धन्यवाद! अलविदा!",
+        "ar": "شكرًا! إلى اللقاء!"
+      }
+    }
+  ]
+}

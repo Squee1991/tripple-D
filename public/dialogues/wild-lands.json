@@ -1,0 +1,379 @@
+{
+  "region": "wild-lands",
+  "level": "A1",
+  "context": "Speaking practice at the end of the eighteenth land of the course. You are Mia, a friendly German woman. You talk with the student about nature: whether they like it, where they go, what they see, the weather and the seasons, the mountains and the sea; react to their answers. Go through what the land taught: die Natur, der Wald, der Baum, der See, das Wasser with ist and an adjective; animals (der Vogel, der Fuchs, der Schmetterling); die Sonne scheint, die Luft ist frisch; weather (es regnet, es schneit, windig, der Schnee); the night sky (der Mond, die Sterne, der Himmel, dunkel, hell); mountains and the sea (der Berg, hoch, das Meer, der Strand); the thunderstorm (das Gewitter, der Blitz, der Donner, laut); the meadow (die Wiese, bunt); time first and the verb second (Am Morgen singen die Vögel). The student also knows the first seventeen lands. Accept short answers. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Magst du die Natur?",
+      "translation": {
+        "ru": "Привет! Ты любишь природу?",
+        "uk": "Привіт! Ти любиш природу?",
+        "en": "Hi! Do you like nature?",
+        "pl": "Cześć! Lubisz przyrodę?",
+        "es": "¡Hola! ¿Te gusta la naturaleza?",
+        "fr": "Salut ! Tu aimes la nature ?",
+        "tr": "Merhaba! Doğayı sever misin?",
+        "ro": "Salut! Îți place natura?",
+        "uz": "Salom! Tabiatni yoqtirasanmi?",
+        "hi": "नमस्ते! क्या तुम्हें प्रकृति पसंद है?",
+        "ar": "مرحبًا! هل تحب الطبيعة؟"
+      },
+      "expect": "The student answers with mag: Ja, ich mag die Natur sehr. / Ja, die Natur ist schön. If they say ich mage, correct it to ich mag.",
+      "example": "Ja, ich mag die Natur sehr.",
+      "exampleTranslation": {
+        "ru": "Да, я очень люблю природу.",
+        "uk": "Так, я дуже люблю природу.",
+        "en": "Yes, I like nature a lot.",
+        "pl": "Tak, bardzo lubię przyrodę.",
+        "es": "Sí, me gusta mucho la naturaleza.",
+        "fr": "Oui, j’aime beaucoup la nature.",
+        "tr": "Evet, doğayı çok severim.",
+        "ro": "Da, îmi place mult natura.",
+        "uz": "Ha, tabiatni juda yoqtiraman.",
+        "hi": "हाँ, मुझे प्रकृति बहुत पसंद है।",
+        "ar": "نعم، أحب الطبيعة كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Gehst du oft in den Wald?",
+      "translation": {
+        "ru": "Ты часто ходишь в лес?",
+        "uk": "Ти часто ходиш до лісу?",
+        "en": "Do you often go to the forest?",
+        "pl": "Często chodzisz do lasu?",
+        "es": "¿Vas a menudo al bosque?",
+        "fr": "Tu vas souvent en forêt ?",
+        "tr": "Sık sık ormana gider misin?",
+        "ro": "Mergi des în pădure?",
+        "uz": "O‘rmonga tez-tez borasanmi?",
+        "hi": "क्या तुम अक्सर जंगल जाते हो?",
+        "ar": "هل تذهب إلى الغابة كثيرًا؟"
+      },
+      "expect": "The student answers, maybe with a reason: Ja, ich gehe oft in den Wald. Die Luft ist frisch. / Nein, ich gehe lieber in den Park. / Am Wochenende gehe ich in den Wald.",
+      "example": "Ja, ich gehe oft in den Wald. Die Luft ist frisch.",
+      "exampleTranslation": {
+        "ru": "Да, я часто хожу в лес. Воздух свежий.",
+        "uk": "Так, я часто ходжу до лісу. Повітря свіже.",
+        "en": "Yes, I often go to the forest. The air is fresh.",
+        "pl": "Tak, często chodzę do lasu. Powietrze jest świeże.",
+        "es": "Sí, voy a menudo al bosque. El aire es fresco.",
+        "fr": "Oui, je vais souvent en forêt. L’air est frais.",
+        "tr": "Evet, sık sık ormana giderim. Hava temiz.",
+        "ro": "Da, merg des în pădure. Aerul e proaspăt.",
+        "uz": "Ha, o‘rmonga tez-tez boraman. Havo toza.",
+        "hi": "हाँ, मैं अक्सर जंगल जाता हूँ। हवा ताज़ी है।",
+        "ar": "نعم، أذهب إلى الغابة كثيرًا. الهواء منعش."
+      }
+    },
+    {
+      "hedgehog": "Siehst du dort Tiere?",
+      "translation": {
+        "ru": "Ты видишь там животных?",
+        "uk": "Ти бачиш там тварин?",
+        "en": "Do you see animals there?",
+        "pl": "Widzisz tam zwierzęta?",
+        "es": "¿Ves animales allí?",
+        "fr": "Tu vois des animaux là-bas ?",
+        "tr": "Orada hayvan görür müsün?",
+        "ro": "Vezi animale acolo?",
+        "uz": "U yerda hayvonlarni ko‘rasanmi?",
+        "hi": "क्या तुम्हें वहाँ जानवर दिखते हैं?",
+        "ar": "هل ترى حيوانات هناك؟"
+      },
+      "expect": "The student names animals: Ja, ich sehe Vögel und manchmal einen Fuchs. / Ja, Vögel. / Nein, ich sehe keine Tiere.",
+      "example": "Ja, ich sehe Vögel und manchmal einen Fuchs.",
+      "exampleTranslation": {
+        "ru": "Да, я вижу птиц, а иногда лису.",
+        "uk": "Так, я бачу птахів, а іноді лисицю.",
+        "en": "Yes, I see birds and sometimes a fox.",
+        "pl": "Tak, widzę ptaki, a czasem lisa.",
+        "es": "Sí, veo pájaros y a veces un zorro.",
+        "fr": "Oui, je vois des oiseaux et parfois un renard.",
+        "tr": "Evet, kuşlar ve bazen bir tilki görürüm.",
+        "ro": "Da, văd păsări și uneori o vulpe.",
+        "uz": "Ha, qushlarni va ba’zan tulkini ko‘raman.",
+        "hi": "हाँ, मुझे पक्षी और कभी-कभी एक लोमड़ी दिखती है।",
+        "ar": "نعم، أرى طيورًا وأحيانًا ثعلبًا."
+      }
+    },
+    {
+      "hedgehog": "Schwimmst du gern im See?",
+      "translation": {
+        "ru": "Ты любишь плавать в озере?",
+        "uk": "Ти любиш плавати в озері?",
+        "en": "Do you like swimming in the lake?",
+        "pl": "Lubisz pływać w jeziorze?",
+        "es": "¿Te gusta nadar en el lago?",
+        "fr": "Tu aimes nager dans le lac ?",
+        "tr": "Gölde yüzmeyi sever misin?",
+        "ro": "Îți place să înoți în lac?",
+        "uz": "Ko‘lda suzishni yoqtirasanmi?",
+        "hi": "क्या तुम्हें झील में तैरना पसंद है?",
+        "ar": "هل تحب السباحة في البحيرة؟"
+      },
+      "expect": "The student answers: Ja, ich schwimme gern im See. / Nein, das Wasser ist zu kalt. / Im Sommer, ja.",
+      "example": "Nein, das Wasser ist zu kalt.",
+      "exampleTranslation": {
+        "ru": "Нет, вода слишком холодная.",
+        "uk": "Ні, вода занадто холодна.",
+        "en": "No, the water is too cold.",
+        "pl": "Nie, woda jest za zimna.",
+        "es": "No, el agua está demasiado fría.",
+        "fr": "Non, l’eau est trop froide.",
+        "tr": "Hayır, su çok soğuk.",
+        "ro": "Nu, apa e prea rece.",
+        "uz": "Yo‘q, suv juda sovuq.",
+        "hi": "नहीं, पानी बहुत ठंडा है।",
+        "ar": "لا، الماء بارد جدًا."
+      }
+    },
+    {
+      "hedgehog": "Wie ist das Wetter heute? Scheint die Sonne?",
+      "translation": {
+        "ru": "Какая сегодня погода? Светит солнце?",
+        "uk": "Яка сьогодні погода? Світить сонце?",
+        "en": "How is the weather today? Is the sun shining?",
+        "pl": "Jaka jest dziś pogoda? Świeci słońce?",
+        "es": "¿Qué tiempo hace hoy? ¿Hace sol?",
+        "fr": "Quel temps fait-il aujourd’hui ? Le soleil brille ?",
+        "tr": "Bugün hava nasıl? Güneş parlıyor mu?",
+        "ro": "Cum e vremea azi? E soare?",
+        "uz": "Bugun ob-havo qanday? Quyosh charaqlayaptimi?",
+        "hi": "आज मौसम कैसा है? क्या धूप निकली है?",
+        "ar": "كيف الطقس اليوم؟ هل الشمس مشرقة؟"
+      },
+      "expect": "The student describes the weather: Ja, die Sonne scheint. / Nein, es regnet und es ist windig. / Es schneit.",
+      "example": "Nein, es regnet und es ist windig.",
+      "exampleTranslation": {
+        "ru": "Нет, идёт дождь и ветрено.",
+        "uk": "Ні, йде дощ і вітряно.",
+        "en": "No, it is raining and windy.",
+        "pl": "Nie, pada deszcz i wieje wiatr.",
+        "es": "No, llueve y hace viento.",
+        "fr": "Non, il pleut et il y a du vent.",
+        "tr": "Hayır, yağmur yağıyor ve rüzgârlı.",
+        "ro": "Nu, plouă și bate vântul.",
+        "uz": "Yo‘q, yomg‘ir yog‘yapti va shamol bor.",
+        "hi": "नहीं, बारिश हो रही है और हवा चल रही है।",
+        "ar": "لا، إنها تمطر والجو عاصف."
+      }
+    },
+    {
+      "hedgehog": "Magst du den Winter und den Schnee?",
+      "translation": {
+        "ru": "Ты любишь зиму и снег?",
+        "uk": "Ти любиш зиму й сніг?",
+        "en": "Do you like winter and snow?",
+        "pl": "Lubisz zimę i śnieg?",
+        "es": "¿Te gustan el invierno y la nieve?",
+        "fr": "Tu aimes l’hiver et la neige ?",
+        "tr": "Kışı ve karı sever misin?",
+        "ro": "Îți plac iarna și zăpada?",
+        "uz": "Qishni va qorni yoqtirasanmi?",
+        "hi": "क्या तुम्हें सर्दी और बर्फ़ पसंद है?",
+        "ar": "هل تحب الشتاء والثلج؟"
+      },
+      "expect": "The student answers with mag and the accusative: Ja, ich mag den Schnee. Alles ist weiß. / Nein, der Winter ist zu kalt. If they say ich mag der Schnee, correct it to den Schnee.",
+      "example": "Ja, ich mag den Schnee. Alles ist weiß.",
+      "exampleTranslation": {
+        "ru": "Да, я люблю снег. Всё белое.",
+        "uk": "Так, я люблю сніг. Усе біле.",
+        "en": "Yes, I like snow. Everything is white.",
+        "pl": "Tak, lubię śnieg. Wszystko jest białe.",
+        "es": "Sí, me gusta la nieve. Todo está blanco.",
+        "fr": "Oui, j’aime la neige. Tout est blanc.",
+        "tr": "Evet, karı severim. Her yer beyaz.",
+        "ro": "Da, îmi place zăpada. Totul e alb.",
+        "uz": "Ha, qorni yoqtiraman. Hamma yoq oppoq.",
+        "hi": "हाँ, मुझे बर्फ़ पसंद है। सब कुछ सफ़ेद है।",
+        "ar": "نعم، أحب الثلج. كل شيء أبيض."
+      }
+    },
+    {
+      "hedgehog": "Und in der Nacht? Siehst du gern die Sterne?",
+      "translation": {
+        "ru": "А ночью? Ты любишь смотреть на звёзды?",
+        "uk": "А вночі? Ти любиш дивитися на зорі?",
+        "en": "And at night? Do you like looking at the stars?",
+        "pl": "A w nocy? Lubisz patrzeć na gwiazdy?",
+        "es": "¿Y por la noche? ¿Te gusta mirar las estrellas?",
+        "fr": "Et la nuit ? Tu aimes regarder les étoiles ?",
+        "tr": "Peki gece? Yıldızlara bakmayı sever misin?",
+        "ro": "Și noaptea? Îți place să te uiți la stele?",
+        "uz": "Kechasi-chi? Yulduzlarga qarashni yoqtirasanmi?",
+        "hi": "और रात में? क्या तुम्हें तारे देखना पसंद है?",
+        "ar": "وفي الليل؟ هل تحب مشاهدة النجوم؟"
+      },
+      "expect": "The student answers: Ja, der Himmel ist dunkel und die Sterne sind hell. / Ja, und der Mond ist schön. / Nein, in der Stadt sehe ich keine Sterne.",
+      "example": "Ja, der Himmel ist dunkel und die Sterne sind hell.",
+      "exampleTranslation": {
+        "ru": "Да, небо тёмное, а звёзды яркие.",
+        "uk": "Так, небо темне, а зорі яскраві.",
+        "en": "Yes, the sky is dark and the stars are bright.",
+        "pl": "Tak, niebo jest ciemne, a gwiazdy jasne.",
+        "es": "Sí, el cielo está oscuro y las estrellas brillan.",
+        "fr": "Oui, le ciel est sombre et les étoiles sont brillantes.",
+        "tr": "Evet, gökyüzü karanlık ve yıldızlar parlak.",
+        "ro": "Da, cerul e întunecat și stelele sunt strălucitoare.",
+        "uz": "Ha, osmon qorong‘i, yulduzlar esa yorqin.",
+        "hi": "हाँ, आसमान अंधेरा है और तारे चमकीले हैं।",
+        "ar": "نعم، السماء مظلمة والنجوم ساطعة."
+      }
+    },
+    {
+      "hedgehog": "Was magst du mehr, die Berge oder das Meer?",
+      "translation": {
+        "ru": "Что тебе больше нравится, горы или море?",
+        "uk": "Що тобі більше подобається, гори чи море?",
+        "en": "What do you like more, the mountains or the sea?",
+        "pl": "Co bardziej lubisz, góry czy morze?",
+        "es": "¿Qué te gusta más, la montaña o el mar?",
+        "fr": "Qu’est-ce que tu préfères, la montagne ou la mer ?",
+        "tr": "Hangisini daha çok seversin, dağları mı denizi mi?",
+        "ro": "Ce îți place mai mult, munții sau marea?",
+        "uz": "Senga ko‘proq nima yoqadi, tog‘larmi yoki dengiz?",
+        "hi": "तुम्हें क्या ज़्यादा पसंद है, पहाड़ या समुद्र?",
+        "ar": "ماذا تحب أكثر، الجبال أم البحر؟"
+      },
+      "expect": "The student chooses and may add a reason: Ich mag das Meer. Der Strand ist schön. / Ich mag die Berge. Sie sind hoch und still.",
+      "example": "Ich mag das Meer. Der Strand ist schön.",
+      "exampleTranslation": {
+        "ru": "Я люблю море. Пляж красивый.",
+        "uk": "Я люблю море. Пляж гарний.",
+        "en": "I like the sea. The beach is beautiful.",
+        "pl": "Lubię morze. Plaża jest piękna.",
+        "es": "Me gusta el mar. La playa es bonita.",
+        "fr": "J’aime la mer. La plage est belle.",
+        "tr": "Denizi severim. Sahil güzel.",
+        "ro": "Îmi place marea. Plaja e frumoasă.",
+        "uz": "Dengizni yoqtiraman. Sohil chiroyli.",
+        "hi": "मुझे समुद्र पसंद है। समुद्र तट सुंदर है।",
+        "ar": "أحب البحر. الشاطئ جميل."
+      }
+    },
+    {
+      "hedgehog": "Und ein Gewitter? Magst du Gewitter?",
+      "translation": {
+        "ru": "А гроза? Ты любишь грозу?",
+        "uk": "А гроза? Ти любиш грозу?",
+        "en": "And a thunderstorm? Do you like thunderstorms?",
+        "pl": "A burza? Lubisz burze?",
+        "es": "¿Y las tormentas? ¿Te gustan?",
+        "fr": "Et l’orage ? Tu aimes les orages ?",
+        "tr": "Peki fırtına? Fırtınayı sever misin?",
+        "ro": "Și furtuna? Îți plac furtunile?",
+        "uz": "Momaqaldiroq-chi? Uni yoqtirasanmi?",
+        "hi": "और आँधी-तूफ़ान? क्या तुम्हें यह पसंद है?",
+        "ar": "والعاصفة الرعدية؟ هل تحبها؟"
+      },
+      "expect": "The student answers: Nein, der Donner ist zu laut. / Ja, der Blitz ist schön. / Bei Gewitter bleibe ich zu Hause.",
+      "example": "Nein, der Donner ist zu laut.",
+      "exampleTranslation": {
+        "ru": "Нет, гром слишком громкий.",
+        "uk": "Ні, грім занадто гучний.",
+        "en": "No, the thunder is too loud.",
+        "pl": "Nie, grzmot jest za głośny.",
+        "es": "No, el trueno es demasiado fuerte.",
+        "fr": "Non, le tonnerre est trop fort.",
+        "tr": "Hayır, gök gürültüsü çok yüksek.",
+        "ro": "Nu, tunetul e prea puternic.",
+        "uz": "Yo‘q, momaqaldiroq juda baland.",
+        "hi": "नहीं, गरज बहुत तेज़ है।",
+        "ar": "لا، الرعد عالٍ جدًا."
+      }
+    },
+    {
+      "hedgehog": "Am Morgen singen die Vögel. Was machst du am Morgen?",
+      "translation": {
+        "ru": "Утром поют птицы. А что ты делаешь утром?",
+        "uk": "Уранці співають птахи. А що ти робиш уранці?",
+        "en": "In the morning the birds sing. What do you do in the morning?",
+        "pl": "Rano śpiewają ptaki. Co robisz rano?",
+        "es": "Por la mañana cantan los pájaros. ¿Qué haces por la mañana?",
+        "fr": "Le matin, les oiseaux chantent. Qu’est-ce que tu fais le matin ?",
+        "tr": "Sabahları kuşlar öter. Sen sabah ne yaparsın?",
+        "ro": "Dimineața cântă păsările. Ce faci dimineața?",
+        "uz": "Ertalab qushlar sayraydi. Sen ertalab nima qilasan?",
+        "hi": "सुबह पक्षी गाते हैं। तुम सुबह क्या करते हो?",
+        "ar": "في الصباح تغني الطيور. ماذا تفعل في الصباح؟"
+      },
+      "expect": "The student answers with time first and the verb second: Am Morgen trinke ich Kaffee. / Am Morgen gehe ich in den Park. If they say am Morgen ich trinke, correct it to am Morgen trinke ich.",
+      "example": "Am Morgen trinke ich Kaffee.",
+      "exampleTranslation": {
+        "ru": "Утром я пью кофе.",
+        "uk": "Уранці я п’ю каву.",
+        "en": "In the morning I drink coffee.",
+        "pl": "Rano piję kawę.",
+        "es": "Por la mañana tomo café.",
+        "fr": "Le matin, je bois du café.",
+        "tr": "Sabah kahve içerim.",
+        "ro": "Dimineața beau cafea.",
+        "uz": "Ertalab qahva ichaman.",
+        "hi": "सुबह मैं कॉफ़ी पीता हूँ।",
+        "ar": "في الصباح أشرب القهوة."
+      }
+    },
+    {
+      "hedgehog": "Gehst du gern auf die Wiese? Dort sind die Blumen bunt.",
+      "translation": {
+        "ru": "Ты любишь ходить на луг? Там цветы яркие.",
+        "uk": "Ти любиш ходити на луку? Там квіти яскраві.",
+        "en": "Do you like going to the meadow? The flowers there are colourful.",
+        "pl": "Lubisz chodzić na łąkę? Tam kwiaty są kolorowe.",
+        "es": "¿Te gusta ir al prado? Allí las flores son de colores.",
+        "fr": "Tu aimes aller dans la prairie ? Là-bas, les fleurs sont colorées.",
+        "tr": "Çayıra gitmeyi sever misin? Orada çiçekler rengârenk.",
+        "ro": "Îți place să mergi pe pajiște? Acolo florile sunt colorate.",
+        "uz": "O‘tloqqa borishni yoqtirasanmi? U yerda gullar rang-barang.",
+        "hi": "क्या तुम्हें घास के मैदान में जाना पसंद है? वहाँ फूल रंग-बिरंगे हैं।",
+        "ar": "هل تحب الذهاب إلى المرج؟ هناك الزهور ملونة."
+      },
+      "expect": "The student answers: Ja, die Blumen sind bunt und die Schmetterlinge fliegen. / Ja, sehr gern. / Nein, ich gehe lieber in den Wald.",
+      "example": "Ja, und die Schmetterlinge sind sehr schön.",
+      "exampleTranslation": {
+        "ru": "Да, и бабочки очень красивые.",
+        "uk": "Так, і метелики дуже гарні.",
+        "en": "Yes, and the butterflies are very beautiful.",
+        "pl": "Tak, a motyle są bardzo piękne.",
+        "es": "Sí, y las mariposas son muy bonitas.",
+        "fr": "Oui, et les papillons sont très beaux.",
+        "tr": "Evet, kelebekler de çok güzel.",
+        "ro": "Da, iar fluturii sunt foarte frumoși.",
+        "uz": "Ha, kapalaklar ham juda chiroyli.",
+        "hi": "हाँ, और तितलियाँ बहुत सुंदर हैं।",
+        "ar": "نعم، والفراشات جميلة جدًا."
+      }
+    },
+    {
+      "hedgehog": "Die Natur ist schön! Bis bald!",
+      "translation": {
+        "ru": "Природа прекрасна! До скорого!",
+        "uk": "Природа прекрасна! До зустрічі!",
+        "en": "Nature is beautiful! See you soon!",
+        "pl": "Przyroda jest piękna! Do zobaczenia!",
+        "es": "¡La naturaleza es preciosa! ¡Hasta pronto!",
+        "fr": "La nature est belle ! À bientôt !",
+        "tr": "Doğa çok güzel! Görüşürüz!",
+        "ro": "Natura e frumoasă! Pe curând!",
+        "uz": "Tabiat go‘zal! Ko‘rishguncha!",
+        "hi": "प्रकृति सुंदर है! जल्द मिलेंगे!",
+        "ar": "الطبيعة جميلة! أراك قريبًا!"
+      },
+      "expect": "The student says goodbye: Bis bald! / Tschüss!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}
