@@ -135,7 +135,7 @@ import {isSoundEnabled, setSoundEnabled, unlockAudioByUserGesture} from '~/utils
 import {useAchievementStore} from '~/store/achievementStore.js'
 import LangSwitcher from '~/src/components/langSwitcher.vue'
 import VBanner from '~/src/components/V-banner.vue'
-import SettingIcon from '../../assets/images/settings.svg'
+import SettingIcon from '../../assets/images/gear.svg'
 import VArrowNav from '~/src/components/V-arrowNav.vue'
 import VLevelPicker from '~/src/components/V-levelPicker.vue'
 import {userAuthStore} from '~/store/authStore.js'

@@ -6,6 +6,15 @@
           <span class="map__title-text">{{ t('locationsMenu.title') }}</span>
         </span>
       </h1>
+      <Teleport to="body">
+        <transition name="daily-sheet">
+          <div v-if="isDailyOpen" class="daily-sheet" :dir="locale === 'ar' ? 'rtl' : 'ltr'" @click.self="isDailyOpen = false">
+            <div class="daily-sheet__panel" role="dialog" aria-modal="true">
+              <VDaily in-sheet @navigate="isDailyOpen = false" @close="isDailyOpen = false"/>
+            </div>
+          </div>
+        </transition>
+      </Teleport>
       <div class="map-layout">
         <transition name="fade">
           <div
@@ -80,8 +89,49 @@
           </div>
         </transition>
         <div class="map-right-container">
-          <div class="map__event" :class="{ 'is-rtl': locale === 'ar' }">
-            <VEventTile/>
+          <div class="map__actions">
+            <div class="map__side">
+              <button
+                  class="map__round map__round--plus"
+                  type="button"
+                  aria-label="SkillUp+"
+                  data-track="map_plus_clicked"
+                  @click="router.push('/pay')"
+              >
+                <img class="map__round-icon map__plus-logo" :class="{ 'map__plus-logo--inactive': !authStore.isPremium }" :src="UpPlusLogo" alt="" decoding="async">
+              </button>
+              <VEventTile/>
+            </div>
+            <div class="map__side map__side--end">
+              <button
+                  class="map__round map__round--daily"
+                  type="button"
+                  :aria-label="t('dailyPanel.title')"
+                  data-track="map_daily_clicked"
+                  @click="isDailyOpen = true"
+              >
+                <img class="map__round-icon" :src="DailyIcon" alt="" decoding="async">
+                <span class="map__round-badge" :class="{ 'map__round-badge--done': areAllDailyQuestsDone }" aria-hidden="true">✓</span>
+              </button>
+              <button
+                  class="map__round"
+                  type="button"
+                  :aria-label="t('cabinetSidebar.valueThree')"
+                  data-track="map_shop_clicked"
+                  @click="router.push('/shop')"
+              >
+                <img class="map__round-icon" :src="ShopIcon" alt="" decoding="async">
+              </button>
+              <button
+                  class="map__round"
+                  type="button"
+                  :aria-label="t('accountPanel.eventCalendar')"
+                  data-track="map_calendar_clicked"
+                  @click="router.push('/calendar')"
+              >
+                <img class="map__round-icon" :src="CalendarIcon" alt="" decoding="async">
+              </button>
+            </div>
           </div>
           <!-- пагинация разделов пока скрыта, раздел виден по прокрутке карты
           <div class="map-pagination-arrows">
@@ -159,13 +209,25 @@ import {visibleRegionCategories, levelOfCategory, LEVEL_SUMMITS, isLevelFinished
 import VLandsMap from "~/src/components/V-landsMap.vue";
 import VEventTile from "~/src/components/V-eventTile.vue";
 import VTestLockedModal from "~/src/components/V-testLockedModal.vue";
+import VDaily from "~/src/components/Vdaily.vue";
+import UpPlusLogo from '~/assets/images/up+.svg'
+import ShopIcon from '~/assets/images/shopping-cart.svg'
+import CalendarIcon from '~/assets/images/calendar (2).svg'
+import DailyIcon from '~/assets/images/dailyIcons/dailyCompleted.svg'
 import {userChainStore} from "~/store/chainStore.js";
+import {dailyStore} from "~/store/dailyStore.js";
 import {landsWithProgress, landCompletion, isLandOpen, previousRegion} from "~/utils/landProgress.js";
 
 const authStore = userAuthStore()
 const {t, locale} = useI18n()
 const router = useRouter()
 const chainStore = userChainStore()
+const dailyQuestStore = dailyStore()
+const isDailyOpen = ref(false)
+const areAllDailyQuestsDone = computed(() => {
+  const quests = dailyQuestStore.todayQuests
+  return quests.length > 0 && quests.every(quest => quest.isCompleted)
+})
 // разделы ниже выбранного уровня немецкого скрыты (A2 не видит земли A1)
 const categoryKeys = computed(() => visibleRegionCategories(authStore.germanLevel))
 const activeCategory = ref(categoryKeys.value[0] || 'beginner')
@@ -402,6 +464,7 @@ watch([isPanelOpen, windowWidth], ([newIsOpen, newWidth]) => {
 
 onMounted(() => {
   handleResize()
+  if (windowWidth.value <= 767 && !dailyQuestStore.currentCycle) dailyQuestStore.init()
   // после первой отрисовки высота шапки уже известна
   requestAnimationFrame(measureScrollHeight)
   if (typeof window !== 'undefined') {
@@ -448,17 +511,139 @@ onBeforeUnmount(() => {
   margin: 0 auto;
 }
 
-/* плитка идущего ивента: в левом верхнем углу колонки с картой, поверх карты, дорогу не сдвигает */
-.map__event {
+.map__actions {
   position: absolute;
   top: 8px;
-  left: 10px;
+  left: 4px;
+  right: 4px;
   z-index: 6;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  pointer-events: none;
 }
 
-.map__event.is-rtl {
-  left: auto;
-  right: 14px;
+.map__side {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.map__side--end {
+  align-items: flex-end;
+}
+
+.map__side > * {
+  pointer-events: auto;
+}
+
+.map__round {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 7px;
+  border: 2px solid var(--tabsSlideBorderColor);
+  border-radius: 14px;
+  background: var(--tabBg);
+  box-shadow: var(--boxShadowMobile);
+  cursor: pointer;
+  transition: transform 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.map__round:active {
+  transform: translateY(2px);
+}
+
+.map__round-icon {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+.map__round--plus {
+  width: 54px;
+  height: 54px;
+}
+
+.map__plus-logo {
+  transform: scale(1.3);
+}
+
+.map__plus-logo--inactive {
+  filter: grayscale(1);
+}
+
+.map__round-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #6b7280;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 900;
+  line-height: 1;
+}
+
+.map__round-badge--done {
+  background: #16a34a;
+}
+
+.daily-sheet {
+  position: fixed;
+  inset: 0;
+  z-index: 111000;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+.daily-sheet__panel {
+  width: 100%;
+  max-width: 560px;
+  max-height: 85dvh;
+  overflow-y: auto;
+  padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+  border-top: 3px solid var(--tabsSlideBorderColor);
+  border-radius: 24px 24px 0 0;
+  background: var(--bg);
+}
+
+.daily-sheet-enter-active,
+.daily-sheet-leave-active {
+  transition: opacity 0.25s ease;
+}
+
+.daily-sheet-enter-active .daily-sheet__panel,
+.daily-sheet-leave-active .daily-sheet__panel {
+  transition: transform 0.3s ease;
+}
+
+.daily-sheet-enter-from,
+.daily-sheet-leave-to {
+  opacity: 0;
+}
+
+.daily-sheet-enter-from .daily-sheet__panel,
+.daily-sheet-leave-to .daily-sheet__panel {
+  transform: translateY(100%);
+}
+
+@media (min-width: 768px) {
+  .map__round--daily {
+    display: none;
+  }
 }
 
 /* заголовок карты: лента в цвет приложения на всю ширину, максимум 768px */

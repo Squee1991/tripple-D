@@ -26,9 +26,7 @@ import { useRoute } from 'vue-router'
 import { userAuthStore } from "~/store/authStore.js";
 const { t , locale } = useI18n();
 import Home from '../../assets/images/app-nav-icons/home.svg'
-import Events from '../../assets/images/app-nav-icons/events.svg'
 import Game from '../../assets/images/app-nav-icons/game.svg'
-import Cabinet from '../../assets/images/app-nav-icons/cabinet.svg'
 import Study from '../../assets/images/app-nav-icons/study.svg'
 
 
@@ -36,7 +34,7 @@ import Study from '../../assets/images/app-nav-icons/study.svg'
 const getTransformX = (index) => {
   if (index === -1) return 0;
   if (locale.value === 'ar') {
-    return (footerNav.length - 1 - index) * 100;
+    return (footerNav.value.length - 1 - index) * 100;
   }
   return index * 100;
 };
@@ -45,10 +43,8 @@ const authStore = userAuthStore()
 const route = useRoute()
 const footerNav = computed(()=> [
   { id: 'study', path: '/study', label: t('footerNavLabel.learn'), icon: Study, alt: 'Study' },
-  { id: 'game', path: '/play', label: t('footerNavLabel.games'), icon: Game, alt: 'Game' },
   { id: 'home', path: '/', label: t('footerNavLabel.home'), icon: Home, alt: 'Home' },
-  { id: 'events', path: '/events', label: t('footerNavLabel.events'), icon: Events, alt: 'Events' },
-  { id: 'cabinet', path: '/cabinet', label: t('footerNavLabel.cabinet'), icon: Cabinet, alt: 'Exams' },
+  { id: 'game', path: '/play', label: t('footerNavLabel.games'), icon: Game, alt: 'Game' },
 ])
 const activeIndex = computed(() => {
   return footerNav.value.findIndex(item => {
@@ -103,7 +99,7 @@ const activeIndex = computed(() => {
   top: 0;
   left: 0;
   height: 100%;
-  width: 20%;
+  width: calc(100% / 3);
   background: var(--tabsSlideBg);
   box-shadow: var(--tabSlideBoxShadow);
   border-radius: 30px;

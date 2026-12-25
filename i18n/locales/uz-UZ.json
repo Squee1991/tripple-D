@@ -21342,6 +21342,10 @@
     "quest": "Topshiriq {number}/{total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Suhbat rejasi",
+    "pauseTip": "Shoshilma, o‘ylab olsang bo‘ladi. Javobni darhol yuborish uchun mikrofonni yana bir marta bos.",
+    "recapTitle": "Xatolaring",
+    "recapText": "Bu gaplarni yana bir bor ayt, endi to‘g‘ri",
     "title": "Gapirish mashqi",
     "yourAnswer": "Sizning javobingiz",
     "locked": "Suhbatni ochish uchun hududni yakunlang",

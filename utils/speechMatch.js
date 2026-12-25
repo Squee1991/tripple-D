@@ -88,3 +88,7 @@ export function compareSpokenPhrase(expected, transcripts) {
 		return result.matchedCount > best.matchedCount ? result : best
 	})
 }
+
+export function isWholePhraseSaid(expected, transcripts) {
+	return Boolean(compareSpokenPhrase(expected, transcripts)?.words.every(word => word.isMatched))
+}

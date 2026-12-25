@@ -21352,6 +21352,10 @@
     "quest": "Quest {number} of {total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Conversation plan",
+    "pauseTip": "Take your time to think. To send your answer right away, tap the microphone again.",
+    "recapTitle": "Your mistakes",
+    "recapText": "Say these phrases again, this time correctly",
     "title": "Speaking practice",
     "yourAnswer": "Your answer",
     "locked": "Finish the land to unlock the conversation",

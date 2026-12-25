@@ -21346,6 +21346,10 @@
     "quest": "Zadanie {number} z {total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Plan rozmowy",
+    "pauseTip": "Nie spiesz się, możesz pomyśleć. Aby wysłać odpowiedź od razu, dotknij mikrofonu jeszcze raz.",
+    "recapTitle": "Twoje błędy",
+    "recapText": "Powiedz te zdania jeszcze raz, tym razem poprawnie",
     "title": "Praktyka mówienia",
     "yourAnswer": "Twoja odpowiedź",
     "locked": "Ukończ krainę, aby odblokować rozmowę",

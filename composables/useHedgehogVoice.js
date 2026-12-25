@@ -4,10 +4,32 @@ import { Capacitor } from '@capacitor/core'
 import { getDialogueAudioUrl } from '~/utils/dialogueAudio.js'
 
 const RECORDING_WAIT_MS = 2000
+const RECORDING_CHECK_MS = 4000
 
 export function useHedgehogVoice() {
 	const isSpeaking = ref(false)
 	let currentRecording = null
+	let hasAllRecordings = true
+
+	const isRecorded = async (text) => {
+		const recording = new Audio(await getDialogueAudioUrl(text))
+		return new Promise(resolve => {
+			const timer = setTimeout(() => resolve(true), RECORDING_CHECK_MS)
+			const finish = (isFound) => {
+				clearTimeout(timer)
+				resolve(isFound)
+			}
+			recording.onloadedmetadata = () => finish(true)
+			recording.onerror = () => finish(false)
+			recording.preload = 'metadata'
+			recording.load()
+		})
+	}
+
+	const prepareVoice = async (texts) => {
+		const checks = await Promise.all(texts.map(isRecorded))
+		hasAllRecordings = checks.every(Boolean)
+	}
 
 	const prepareRecording = async (text) => {
 		const recording = new Audio(await getDialogueAudioUrl(text))
@@ -76,7 +98,7 @@ export function useHedgehogVoice() {
 		}
 		isSpeaking.value = true
 		try {
-			const loadedRecordings = spokenTexts.map(prepareRecording)
+			const loadedRecordings = spokenTexts.map(text => hasAllRecordings ? prepareRecording(text) : null)
 			for (const [index, text] of spokenTexts.entries()) {
 				await speakText(text, loadedRecordings[index], announce)
 			}
@@ -98,5 +120,5 @@ export function useHedgehogVoice() {
 		isSpeaking.value = false
 	}
 
-	return { isSpeaking, speak, stop }
+	return { isSpeaking, prepareVoice, speak, stop }
 }

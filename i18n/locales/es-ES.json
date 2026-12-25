@@ -21343,6 +21343,10 @@
     "quest": "Misión {number} de {total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Plan de la conversación",
+    "pauseTip": "Tómate tu tiempo para pensar. Para enviar la respuesta enseguida, toca el micrófono otra vez.",
+    "recapTitle": "Tus errores",
+    "recapText": "Di estas frases otra vez, ahora correctamente",
     "title": "Práctica oral",
     "yourAnswer": "Tu respuesta",
     "locked": "Completa la tierra para desbloquear la conversación",

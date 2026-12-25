@@ -1,7 +1,89 @@
 {
   "region": "east-plain",
   "level": "A1",
-  "context": "Speaking practice at the end of the first land of the course. You are Mia, a friendly German woman. You talk with the student and go through what the land taught: greeting, name, how are you, where you come from and live, jobs, family, ordering a drink, prices, paying, phone numbers, goodbye. The student knows only these phrases: greetings and goodbyes, Wie geht’s with gut, schlecht, es geht, danke, Und dir?, Ich heiße, Ich bin, Mein Name ist, Freut mich, Ich komme aus, Ich wohne in, er ist, sie ist, numbers up to 100, Euro, Was kostet das?, Ich möchte einen Kaffee, Tee, Wasser, mit Milch, bitte, danke, die Rechnung, bar oder mit Karte, Telefonnummer, family words Mutter, Vater, Bruder, Schwester, Familie, jobs Lehrer, Arzt, Koch, Kellner, Student, ja, nein, Entschuldigung. Never assume the answer. Never give yourself a name.",
+  "context": "Speaking practice at the end of the first land of the course. You are Mia, a friendly German woman. You and the student meet in a café and get to know each other: greeting, name, how are you, ordering a drink, where you both come from and live, family, job. At the end you ask for the bill, exchange phone numbers and say goodbye. The student knows only these phrases: greetings and goodbyes, Wie geht’s with gut, schlecht, es geht, danke, Und dir?, Ich heiße, Ich bin, Mein Name ist, Freut mich, Ich komme aus, Ich wohne in, er ist, sie ist, numbers up to 100, Ich möchte einen Kaffee, Tee, Wasser, mit Milch, bitte, danke, die Rechnung, Telefonnummer, Familie, Mutter, Vater, Bruder, Schwester, jobs Lehrer, Arzt, Koch, Kellner, Student, ja, nein, Entschuldigung. Never assume the answer. Never give yourself a name.",
+  "scene": {
+    "title": {
+      "ru": "Знакомство в кафе",
+      "uk": "Знайомство в кафе",
+      "en": "Meeting in a café",
+      "pl": "Spotkanie w kawiarni",
+      "es": "Un encuentro en la cafetería",
+      "fr": "Rencontre au café",
+      "tr": "Kafede tanışma",
+      "ro": "Întâlnire la cafenea",
+      "uz": "Qahvaxonada tanishuv",
+      "hi": "कैफ़े में मुलाक़ात",
+      "ar": "تعارف في المقهى"
+    },
+    "text": {
+      "ru": "Ты в кафе в Германии. За твоим столиком сидит Мия, вы видитесь впервые. Познакомьтесь и поговорите за чашкой кофе.",
+      "uk": "Ти в кафе в Німеччині. За твоїм столиком сидить Мія, ви бачитеся вперше. Познайомтеся й поговоріть за чашкою кави.",
+      "en": "You are in a café in Germany. Mia is sitting at your table, and you have never met before. Get to know each other and chat over a cup of coffee.",
+      "pl": "Jesteś w kawiarni w Niemczech. Przy twoim stoliku siedzi Mia, widzicie się pierwszy raz. Poznajcie się i porozmawiajcie przy kawie.",
+      "es": "Estás en una cafetería en Alemania. En tu mesa está sentada Mia y es la primera vez que os veis. Conoceos y charlad tomando un café.",
+      "fr": "Tu es dans un café en Allemagne. Mia est assise à ta table, vous vous voyez pour la première fois. Faites connaissance et discutez autour d’un café.",
+      "tr": "Almanya’da bir kafedesin. Masanda Mia oturuyor, ilk kez görüşüyorsunuz. Tanışın ve kahve içerken sohbet edin.",
+      "ro": "Ești într-o cafenea din Germania. La masa ta stă Mia, vă vedeți pentru prima dată. Faceți cunoștință și stați de vorbă la o cafea.",
+      "uz": "Sen Germaniyadagi qahvaxonadasan. Stolingda Mia o‘tiribdi, siz birinchi marta ko‘rishyapsiz. Tanishing va qahva ustida suhbatlashing.",
+      "hi": "तुम जर्मनी के एक कैफ़े में हो। तुम्हारी मेज़ पर मिया बैठी है और तुम दोनों पहली बार मिल रहे हो। एक-दूसरे को जानो और कॉफ़ी पर बातें करो।",
+      "ar": "أنت في مقهى في ألمانيا. تجلس ميا إلى طاولتك وتلتقيان لأول مرة. تعارفا وتحدثا مع فنجان قهوة."
+    },
+    "steps": [
+      {
+        "ru": "Поздоровайся и назови своё имя",
+        "uk": "Привітайся й назви своє ім’я",
+        "en": "Say hello and give your name",
+        "pl": "Przywitaj się i powiedz, jak masz na imię",
+        "es": "Saluda y di tu nombre",
+        "fr": "Salue et dis ton prénom",
+        "tr": "Selam ver ve adını söyle",
+        "ro": "Salută și spune cum te cheamă",
+        "uz": "Salomlash va ismingni ayt",
+        "hi": "नमस्ते कहो और अपना नाम बताओ",
+        "ar": "ألقِ التحية واذكر اسمك"
+      },
+      {
+        "ru": "Закажи напиток",
+        "uk": "Замов напій",
+        "en": "Order a drink",
+        "pl": "Zamów coś do picia",
+        "es": "Pide una bebida",
+        "fr": "Commande une boisson",
+        "tr": "Bir içecek sipariş et",
+        "ro": "Comandă o băutură",
+        "uz": "Ichimlik buyurt qil",
+        "hi": "कुछ पीने के लिए ऑर्डर करो",
+        "ar": "اطلب مشروبًا"
+      },
+      {
+        "ru": "Расскажи, откуда ты, где живёт твоя семья и кем ты работаешь",
+        "uk": "Розкажи, звідки ти, де живе твоя сім’я і ким ти працюєш",
+        "en": "Say where you come from, where your family lives and what you do",
+        "pl": "Opowiedz, skąd jesteś, gdzie mieszka twoja rodzina i czym się zajmujesz",
+        "es": "Cuenta de dónde eres, dónde vive tu familia y en qué trabajas",
+        "fr": "Raconte d’où tu viens, où vit ta famille et ce que tu fais dans la vie",
+        "tr": "Nereli olduğunu, ailenin nerede yaşadığını ve ne iş yaptığını anlat",
+        "ro": "Spune de unde ești, unde locuiește familia ta și ce lucrezi",
+        "uz": "Qayerdan ekaningni, oilang qayerda yashashini va kim bo‘lib ishlashingni ayt",
+        "hi": "बताओ कि तुम कहाँ से हो, तुम्हारा परिवार कहाँ रहता है और तुम क्या काम करते हो",
+        "ar": "أخبرها من أين أنت وأين تعيش عائلتك وما عملك"
+      },
+      {
+        "ru": "Дай свой номер телефона (можно придумать) и попрощайся",
+        "uk": "Дай свій номер телефону (можна вигадати) і попрощайся",
+        "en": "Give your phone number (you can make one up) and say goodbye",
+        "pl": "Podaj swój numer telefonu (możesz go wymyślić) i pożegnaj się",
+        "es": "Da tu número de teléfono (puedes inventarlo) y despídete",
+        "fr": "Donne ton numéro de téléphone (tu peux l’inventer) et dis au revoir",
+        "tr": "Telefon numaranı ver (uydurabilirsin) ve vedalaş",
+        "ro": "Dă-i numărul tău de telefon (îl poți inventa) și ia-ți rămas-bun",
+        "uz": "Telefon raqamingni ayt (o‘ylab topsang ham bo‘ladi) va xayrlash",
+        "hi": "अपना फ़ोन नंबर दो (मन से भी बना सकते हो) और अलविदा कहो",
+        "ar": "أعطها رقم هاتفك (يمكنك اختراع رقم) وودّعها"
+      }
+    ]
+  },
   "lines": [
     {
       "hedgehog": "Guten Tag!",
@@ -97,19 +179,50 @@
       }
     },
     {
-      "hedgehog": "Und woher kommst du?",
+      "hedgehog": "Das Café ist sehr gut! Ich möchte einen Kaffee. Und du?",
       "translation": {
-        "ru": "А откуда ты?",
-        "uk": "А звідки ти?",
-        "en": "And where are you from?",
-        "pl": "A skąd jesteś?",
-        "es": "¿Y de dónde eres?",
-        "fr": "Et d’où tu viens ?",
-        "tr": "Peki nerelisin?",
-        "ro": "Și de unde ești?",
+        "ru": "Кафе очень хорошее! Я хочу кофе. А ты?",
+        "uk": "Кафе дуже гарне! Я хочу каву. А ти?",
+        "en": "The café is very good! I would like a coffee. And you?",
+        "pl": "Kawiarnia jest bardzo dobra! Chcę kawę. A ty?",
+        "es": "¡La cafetería es muy buena! Quiero un café. ¿Y tú?",
+        "fr": "Le café est très bien ! Je voudrais un café. Et toi ?",
+        "tr": "Kafe çok iyi! Ben kahve istiyorum. Ya sen?",
+        "ro": "Cafeneaua este foarte bună! Aș vrea o cafea. Și tu?",
+        "uz": "Kafe juda yaxshi! Men qahva xohlayman. Sen-chi?",
+        "hi": "कैफ़े बहुत अच्छा है! मुझे कॉफ़ी चाहिए। और तुम?",
+        "ar": "المقهى جيد جدًا! أريد قهوة. وأنت؟"
+      },
+      "expect": "The two sit in a café and the student says what they want to drink: Ich möchte einen Tee, Einen Kaffee, bitte, Wasser, bitte, Tee mit Milch and so on. Any drink is fine. Naming a drink with bitte is enough.",
+      "example": "Ich möchte einen Tee, bitte.",
+      "exampleTranslation": {
+        "ru": "Я хочу чай, пожалуйста.",
+        "uk": "Я хочу чай, будь ласка.",
+        "en": "I would like a tea, please.",
+        "pl": "Poproszę herbatę.",
+        "es": "Quiero un té, por favor.",
+        "fr": "Je voudrais un thé, s’il te plaît.",
+        "tr": "Bir çay istiyorum, lütfen.",
+        "ro": "Aș vrea un ceai, te rog.",
+        "uz": "Men choy xohlayman, iltimos.",
+        "hi": "मुझे चाय चाहिए, कृपया।",
+        "ar": "أريد شايًا من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Woher kommst du?",
+      "translation": {
+        "ru": "Откуда ты?",
+        "uk": "Звідки ти?",
+        "en": "Where are you from?",
+        "pl": "Skąd jesteś?",
+        "es": "¿De dónde eres?",
+        "fr": "D’où viens-tu ?",
+        "tr": "Nerelisin?",
+        "ro": "De unde ești?",
         "uz": "Qayerdansan?",
-        "hi": "और तुम कहाँ से हो?",
-        "ar": "ومن أين أنت؟"
+        "hi": "तुम कहाँ से हो?",
+        "ar": "من أين أنت؟"
       },
       "expect": "The student says where they come from: Ich komme aus ... (any country or city).",
       "example": "Ich komme aus Spanien.",
@@ -159,6 +272,37 @@
       }
     },
     {
+      "hedgehog": "Meine Familie wohnt in Hamburg. Wo wohnt deine Familie?",
+      "translation": {
+        "ru": "Моя семья живёт в Гамбурге. Где живёт твоя семья?",
+        "uk": "Моя родина живе в Гамбурзі. Де живе твоя родина?",
+        "en": "My family lives in Hamburg. Where does your family live?",
+        "pl": "Moja rodzina mieszka w Hamburgu. Gdzie mieszka twoja rodzina?",
+        "es": "Mi familia vive en Hamburgo. ¿Dónde vive tu familia?",
+        "fr": "Ma famille habite à Hambourg. Où habite ta famille ?",
+        "tr": "Ailem Hamburg’da yaşıyor. Senin ailen nerede yaşıyor?",
+        "ro": "Familia mea locuiește în Hamburg. Unde locuiește familia ta?",
+        "uz": "Oilam Gamburgda yashaydi. Sening oilang qayerda yashaydi?",
+        "hi": "मेरा परिवार हैम्बर्ग में रहता है। तुम्हारा परिवार कहाँ रहता है?",
+        "ar": "عائلتي تسكن في هامبورغ. أين تسكن عائلتك؟"
+      },
+      "expect": "The student says where their family lives: Meine Familie wohnt in ... or In ... Any place is fine. Saying they live alone or have no family is fine too. One sentence is enough.",
+      "example": "Meine Familie wohnt in München.",
+      "exampleTranslation": {
+        "ru": "Моя семья живёт в Мюнхене.",
+        "uk": "Моя родина живе в Мюнхені.",
+        "en": "My family lives in Munich.",
+        "pl": "Moja rodzina mieszka w Monachium.",
+        "es": "Mi familia vive en Múnich.",
+        "fr": "Ma famille habite à Munich.",
+        "tr": "Ailem Münih’te yaşıyor.",
+        "ro": "Familia mea locuiește în München.",
+        "uz": "Oilam Myunxenda yashaydi.",
+        "hi": "मेरा परिवार म्यूनिख में रहता है।",
+        "ar": "عائلتي تسكن في ميونخ."
+      }
+    },
+    {
       "hedgehog": "Ich bin Lehrerin. Und du? Bist du Student?",
       "translation": {
         "ru": "Я учительница. А ты? Ты студент?",
@@ -190,112 +334,19 @@
       }
     },
     {
-      "hedgehog": "Meine Familie wohnt in Hamburg. Und deine Familie?",
+      "hedgehog": "Die Rechnung, bitte! Und wie ist deine Telefonnummer?",
       "translation": {
-        "ru": "Моя семья живёт в Гамбурге. А твоя семья?",
-        "uk": "Моя родина живе в Гамбурзі. А твоя родина?",
-        "en": "My family lives in Hamburg. And your family?",
-        "pl": "Moja rodzina mieszka w Hamburgu. A twoja rodzina?",
-        "es": "Mi familia vive en Hamburgo. ¿Y tu familia?",
-        "fr": "Ma famille habite à Hambourg. Et ta famille ?",
-        "tr": "Ailem Hamburg’da yaşıyor. Ya senin ailen?",
-        "ro": "Familia mea locuiește în Hamburg. Și familia ta?",
-        "uz": "Oilam Gamburgda yashaydi. Sening oilang-chi?",
-        "hi": "मेरा परिवार हैम्बर्ग में रहता है। और तुम्हारा परिवार?",
-        "ar": "عائلتي تسكن في هامبورغ. وعائلتك؟"
-      },
-      "expect": "The student says where their family lives or who is in it, for example Meine Familie wohnt in ..., Meine Mutter ist Lehrerin or Mein Bruder ist Student. Saying they live alone or have no family here is fine too. One sentence is enough.",
-      "example": "Meine Familie wohnt in München. Meine Mutter ist Lehrerin.",
-      "exampleTranslation": {
-        "ru": "Моя семья живёт в Мюнхене. Моя мама учительница.",
-        "uk": "Моя родина живе в Мюнхені. Моя мама вчителька.",
-        "en": "My family lives in Munich. My mother is a teacher.",
-        "pl": "Moja rodzina mieszka w Monachium. Moja mama jest nauczycielką.",
-        "es": "Mi familia vive en Múnich. Mi madre es profesora.",
-        "fr": "Ma famille habite à Munich. Ma mère est professeure.",
-        "tr": "Ailem Münih’te yaşıyor. Annem öğretmen.",
-        "ro": "Familia mea locuiește în München. Mama mea e profesoară.",
-        "uz": "Oilam Myunxenda yashaydi. Onam o‘qituvchi.",
-        "hi": "मेरा परिवार म्यूनिख में रहता है। मेरी माँ टीचर हैं।",
-        "ar": "عائلتي تسكن في ميونخ. أمي معلمة."
-      }
-    },
-    {
-      "hedgehog": "Wie heißt deine Mutter?",
-      "translation": {
-        "ru": "Как зовут твою маму?",
-        "uk": "Як звати твою маму?",
-        "en": "What is your mother’s name?",
-        "pl": "Jak ma na imię twoja mama?",
-        "es": "¿Cómo se llama tu madre?",
-        "fr": "Comment s’appelle ta mère ?",
-        "tr": "Annenin adı ne?",
-        "ro": "Cum o cheamă pe mama ta?",
-        "uz": "Onangning ismi nima?",
-        "hi": "तुम्हारी माँ का नाम क्या है?",
-        "ar": "ما اسم أمك؟"
-      },
-      "expect": "The student says their mother’s name: Sie heißt ... or Meine Mutter heißt ... A name alone is also fine.",
-      "example": "Sie heißt Maria.",
-      "exampleTranslation": {
-        "ru": "Её зовут Мария.",
-        "uk": "Її звати Марія.",
-        "en": "Her name is Maria.",
-        "pl": "Ma na imię Maria.",
-        "es": "Se llama María.",
-        "fr": "Elle s’appelle Maria.",
-        "tr": "Onun adı Maria.",
-        "ro": "O cheamă Maria.",
-        "uz": "Uning ismi Mariya.",
-        "hi": "उनका नाम मारिया है।",
-        "ar": "اسمها ماريا."
-      }
-    },
-    {
-      "hedgehog": "Ich möchte einen Kaffee. Und du? Kaffee, Tee oder Wasser?",
-      "translation": {
-        "ru": "Я хочу кофе. А ты? Кофе, чай или воду?",
-        "uk": "Я хочу каву. А ти? Каву, чай чи воду?",
-        "en": "I would like a coffee. And you? Coffee, tea or water?",
-        "pl": "Chcę kawę. A ty? Kawę, herbatę czy wodę?",
-        "es": "Quiero un café. ¿Y tú? ¿Café, té o agua?",
-        "fr": "Je voudrais un café. Et toi ? Café, thé ou eau ?",
-        "tr": "Kahve istiyorum. Ya sen? Kahve, çay mı su mu?",
-        "ro": "Aș vrea o cafea. Și tu? Cafea, ceai sau apă?",
-        "uz": "Men qahva xohlayman. Sen-chi? Qahva, choy yoki suv?",
-        "hi": "मुझे कॉफ़ी चाहिए। और तुम? कॉफ़ी, चाय या पानी?",
-        "ar": "أريد قهوة. وأنت؟ قهوة أم شاي أم ماء؟"
-      },
-      "expect": "The student orders a drink: Ich möchte einen Tee, Einen Kaffee, bitte, Wasser, bitte, Tee mit Milch and so on. Naming a drink with bitte is enough.",
-      "example": "Ich möchte einen Tee, bitte.",
-      "exampleTranslation": {
-        "ru": "Я хочу чай, пожалуйста.",
-        "uk": "Я хочу чай, будь ласка.",
-        "en": "I would like a tea, please.",
-        "pl": "Poproszę herbatę.",
-        "es": "Quiero un té, por favor.",
-        "fr": "Je voudrais un thé, s’il te plaît.",
-        "tr": "Bir çay istiyorum, lütfen.",
-        "ro": "Aș vrea un ceai, te rog.",
-        "uz": "Men choy xohlayman, iltimos.",
-        "hi": "मुझे चाय चाहिए, कृपया।",
-        "ar": "أريد شايًا من فضلك."
-      }
-    },
-    {
-      "hedgehog": "Meine Telefonnummer ist null eins fünf, zwei drei, vier fünf. Und deine Telefonnummer?",
-      "translation": {
-        "ru": "Мой номер телефона: ноль один пять, два три, четыре пять. А твой номер телефона?",
-        "uk": "Мій номер телефону: нуль один п’ять, два три, чотири п’ять. А твій номер телефону?",
-        "en": "My phone number is zero one five, two three, four five. And your phone number?",
-        "pl": "Mój numer telefonu to zero jeden pięć, dwa trzy, cztery pięć. A twój numer telefonu?",
-        "es": "Mi número de teléfono es cero uno cinco, dos tres, cuatro cinco. ¿Y tu número de teléfono?",
-        "fr": "Mon numéro de téléphone, c’est zéro un cinq, deux trois, quatre cinq. Et ton numéro de téléphone ?",
-        "tr": "Telefon numaram sıfır bir beş, iki üç, dört beş. Ya senin telefon numaran?",
-        "ro": "Numărul meu de telefon este zero unu cinci, doi trei, patru cinci. Și numărul tău de telefon?",
-        "uz": "Mening telefon raqamim nol bir besh, ikki uch, to‘rt besh. Sening telefon raqaming-chi?",
-        "hi": "मेरा फ़ोन नंबर है शून्य एक पाँच, दो तीन, चार पाँच। और तुम्हारा फ़ोन नंबर?",
-        "ar": "رقم هاتفي صفر واحد خمسة، اثنان ثلاثة، أربعة خمسة. ورقم هاتفك؟"
+        "ru": "Счёт, пожалуйста! А какой у тебя номер телефона?",
+        "uk": "Рахунок, будь ласка! А який у тебе номер телефону?",
+        "en": "The bill, please! And what is your phone number?",
+        "pl": "Poproszę rachunek! A jaki jest twój numer telefonu?",
+        "es": "¡La cuenta, por favor! ¿Y cuál es tu número de teléfono?",
+        "fr": "L’addition, s’il vous plaît ! Et quel est ton numéro de téléphone ?",
+        "tr": "Hesap, lütfen! Peki telefon numaran ne?",
+        "ro": "Nota, vă rog! Și care este numărul tău de telefon?",
+        "uz": "Hisob, iltimos! Telefon raqaming nechchi?",
+        "hi": "बिल दीजिए! और तुम्हारा फ़ोन नंबर क्या है?",
+        "ar": "الحساب من فضلك! وما رقم هاتفك؟"
       },
       "expect": "The student says a phone number with German numbers, for example Meine Telefonnummer ist null eins sieben, drei vier ... Any numbers are fine, the number does not have to be real. Digits one by one or in pairs are both fine.",
       "example": "Meine Telefonnummer ist null eins sieben, drei vier, sechs acht.",

@@ -21344,6 +21344,10 @@
     "quest": "Görev {number}/{total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Konuşma planı",
+    "pauseTip": "Acele etme, düşünebilirsin. Cevabını hemen göndermek için mikrofona bir kez daha dokun.",
+    "recapTitle": "Hataların",
+    "recapText": "Bu cümleleri tekrar söyle, bu kez doğru",
     "title": "Konuşma pratiği",
     "yourAnswer": "Cevabın",
     "locked": "Sohbeti açmak için bölgeyi tamamla",

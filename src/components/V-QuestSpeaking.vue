@@ -133,7 +133,7 @@ import MicIcon from '~/assets/images/microphone.svg'
 import TeacherMascot from '~/assets/images/AudioTeacherMoscot.svg'
 import HedgehogThumbsUp from '~/assets/animation/hedgehog_thumbs_up.json'
 import HedgehogShrug from '~/assets/animation/hedgehog_shrug_2.json'
-import { compareSpokenPhrase } from '~/utils/speechMatch.js'
+import { compareSpokenPhrase, isWholePhraseSaid } from '~/utils/speechMatch.js'
 import { useSpeechRecognition } from '~/composables/useSpeechRecognition.js'
 import { playCorrect, playWrong } from '~/utils/soundManager.js'
 
@@ -192,7 +192,11 @@ const toggleListening = async () => {
     unavailableText.value = t('questSpeaking.permission')
     return
   }
-  const transcripts = await recognition.listen()
+  const transcripts = await recognition.listen(variants => isWholePhraseSaid(currentPhrase.value.german, variants))
+  if (!transcripts.length && recognition.failure.value) {
+    unavailableText.value = t(`questSpeaking.${recognition.failure.value}`)
+    return
+  }
   const comparison = compareSpokenPhrase(currentPhrase.value.german, transcripts)
   if (!comparison) {
     isNothingHeard.value = true

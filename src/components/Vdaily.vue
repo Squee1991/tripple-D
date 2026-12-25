@@ -1,15 +1,32 @@
 <template>
-  <div class="daily">
+  <div class="daily" :class="{ 'daily--sheet': inSheet }">
     <section class="qd" v-if="ready && todayQuests.length">
       <header class="qd__header">
         <h3 class="qd__title">{{ t('dailyPanel.title')}}</h3>
         <div class="qd__right">
           <img class="timer__icon" src="../../assets/images/dailyIcons/timer.svg" alt="Timer_daily"/>
           <span class="qd__timer">{{ prettyMs(msLeft) }}</span>
+          <button
+              v-if="inSheet"
+              class="qd__close"
+              type="button"
+              aria-label="Close"
+              @click="emit('close')"
+          >✕</button>
         </div>
       </header>
       <ul class="qd__list">
-        <li class="qd__item" v-for="(quest, index) in todayQuests" :key="index">
+        <li
+            v-for="(quest, index) in todayQuests"
+            :key="index"
+            class="qd__item"
+            :class="{ 'qd__item--link': quest.url }"
+            :role="quest.url ? 'link' : undefined"
+            :tabindex="quest.url ? 0 : undefined"
+            :data-track="'daily_quest_clicked_' + quest.id"
+            @click="openQuest(quest)"
+            @keydown.enter="openQuest(quest)"
+        >
           <div class="qd__body">
             <h4 class="qd__name">{{ t(quest.title) }}</h4>
             <div class="qd__barwrap">
@@ -29,6 +46,13 @@
         <div class="qd__right">
           <img class="timer__icon" src="../../assets/images/dailyIcons/timer.svg" alt="Timer_daily"/>
           <span class="qd__timer">--:--:--</span>
+          <button
+              v-if="inSheet"
+              class="qd__close"
+              type="button"
+              aria-label="Close"
+              @click="emit('close')"
+          >✕</button>
         </div>
       </div>
       <p class="loading">{{ t('dailyPanel.loading')}}</p>
@@ -40,14 +64,24 @@
 import {ref, onMounted, onUnmounted} from 'vue'
 import {storeToRefs } from 'pinia'
 import {dailyStore} from '~/store/dailyStore.js'
+import {userChainStore} from '~/store/chainStore.js'
+import {userAuthStore} from '~/store/authStore.js'
+import {nextQuest} from '~/utils/landProgress.js'
 import NotCompleted from '~/assets/images/dailyIcons/dailyNotCompleted.svg'
 import Completed from '~/assets/images/dailyIcons/dailyCompleted.svg'
 
 const { t } = useI18n()
 const store = dailyStore()
+const chainStore = userChainStore()
+const authStore = userAuthStore()
 const {todayQuests, msLeft} = storeToRefs(store)
 const router = useRouter()
 const ready = ref(false)
+
+defineProps({
+  inSheet: { type: Boolean, default: false }
+})
+const emit = defineEmits(['navigate', 'close'])
 
 onMounted(async () => {
   store.start()
@@ -74,11 +108,16 @@ function prettyMs(x) {
   return `${pad(h)}:${pad(m)}:${pad(s)}`
 }
 
-// function openQuest(quest) {
-//   if (quest?.url) {
-//     router.push(quest.url)
-//   }
-// }
+function currentLandPath() {
+  const next = nextQuest(chainStore.questProgress, authStore.germanLevel)
+  return next ? `/location/${next.region.pathTo}` : '/'
+}
+
+function openQuest(quest) {
+  if (!quest.url) return
+  emit('navigate')
+  router.push(quest.id === 'perfectQuest' ? currentLandPath() : quest.url)
+}
 
 onMounted(() => {
   store.init()
@@ -115,6 +154,32 @@ onUnmounted(() => {
   color: var(--titleColor);
   box-shadow: var(--boxShadowMobile);
   margin-bottom: 10px;
+}
+
+.daily--sheet {
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+
+.qd__close {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--tabsSlideBorderColor);
+  border-radius: 50%;
+  background: var(--menuItemsBg);
+  color: var(--titleColor);
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.qd__item--link {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .qd__header {

@@ -67,6 +67,7 @@ import {regions} from "~/utils/regions.js";
 import {userChainStore} from "~/store/chainStore.js";
 import {userlangStore} from '~/store/learningStore.js';
 import {userAuthStore} from "~/store/authStore.js";
+import { OPEN_ALL_FOR_TESTING } from '~/utils/testingAccess.js'
 import {useSeoMeta} from '#imports';
 import VHearts from '../../src/components/V-hearts.vue';
 import VBackBtn from "~/src/components/V-back-btn.vue";
@@ -215,12 +216,17 @@ function proceedToQuest(quest) {
   });
 }
 
+function isQuestLocked(quest) {
+  if (OPEN_ALL_FOR_TESTING || quest.isSuccess || quest.hasMistakes) return false;
+  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
+  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
+  return firstOpen !== -1 && index > firstOpen;
+}
+
 function handleStartQuest(quest) {
   if (!quest?.questId) return;
   // через задания не перескакиваем: можно только пройденные и первое непройденное
-  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
-  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
-  if (firstOpen !== -1 && index > firstOpen && !quest.isSuccess && !quest.hasMistakes) return;
+  if (isQuestLocked(quest)) return;
   isApplication();
   if (!authStore.isPremium && chainStore.lives <= 0) {
     pendingQuest.value = quest;
@@ -234,9 +240,7 @@ function handleStartQuest(quest) {
 function handleLearnWords(quest) {
   if (!quest?.questId) return;
   // материал закрытого задания не открываем, как и само задание
-  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
-  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
-  if (firstOpen !== -1 && index > firstOpen && !quest.isSuccess && !quest.hasMistakes) return;
+  if (isQuestLocked(quest)) return;
   router.push({
     path: `/location/word-session`,
     query: { questId: quest.questId, region: currentRegionKey.value }
@@ -246,7 +250,7 @@ function handleLearnWords(quest) {
 // ветка «Письмо»: диктант из фраз квеста, после него — обратно на эту землю
 // письмо открывается только после прохождения квеста (тряску и подсказку показывает VQuestPath)
 function handleWrite(quest) {
-  if (!quest?.questId || !currentRegion.value || !quest.isSuccess) return;
+  if (!quest?.questId || !currentRegion.value || !(OPEN_ALL_FOR_TESTING || quest.isSuccess)) return;
   dictationStore.setCurrent(currentRegion.value.id, quest.questId);
   router.push({
     path: '/dictation/session',

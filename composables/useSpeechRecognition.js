@@ -5,15 +5,38 @@ import { SpeechRecognition } from '@capacitor-community/speech-recognition'
 const LANGUAGE = 'de-DE'
 const MAX_ALTERNATIVES = 5
 const FINAL_RESULT_WAIT_MS = 700
-const MAX_LISTENING_MS = 15000
+const FIRST_WORD_WAIT_MS = 15000
+const THINKING_PAUSE_MS = 4000
+const MAX_LISTENING_MS = 60000
+const EARLY_END_MS = 1500
+const RETRY_DELAY_MS = 300
+const DEVICE_RESUME_DELAY_MS = 400
+const PERMISSION_ERRORS = ['not-allowed', 'audio-capture']
+const UNAVAILABLE_ERRORS = ['network', 'service-not-allowed', 'language-not-supported']
+
+const joinVariants = (firstPart, secondPart) => {
+	if (!firstPart.length) return secondPart
+	if (!secondPart.length) return firstPart
+	const variantCount = Math.max(firstPart.length, secondPart.length)
+	return Array.from({ length: variantCount }, (_, index) =>
+		`${firstPart[index] || firstPart[0]} ${secondPart[index] || secondPart[0]}`)
+}
 
 export function useSpeechRecognition() {
 	const isListening = ref(false)
+	let spokenBefore = []
 	let transcripts = []
+	let isAnswerComplete = null
 	let finishListening = null
 	let listeners = []
 	let browserRecognition = null
 	let limitTimer = null
+	let silenceTimer = null
+	let restartTimer = null
+	let startedAt = 0
+	let hasRetried = false
+	let isStopRequested = false
+	const failure = ref('')
 
 	const getBrowserRecognitionClass = () => window.SpeechRecognition || window.webkitSpeechRecognition || null
 
@@ -39,9 +62,21 @@ export function useSpeechRecognition() {
 		}
 	}
 
+	const getSpokenVariants = () => joinVariants(spokenBefore, transcripts)
+
+	const waitForSilence = (delay) => {
+		clearTimeout(silenceTimer)
+		silenceTimer = setTimeout(stop, delay)
+	}
+
 	const rememberTranscripts = (matches) => {
 		const cleanMatches = (matches || []).map(match => String(match || '').trim()).filter(Boolean)
-		if (cleanMatches.length) transcripts = cleanMatches
+		if (!cleanMatches.length) return
+		const hasNewWords = cleanMatches[0].toLowerCase() !== transcripts[0]?.toLowerCase()
+		transcripts = cleanMatches
+		if (!finishListening || isStopRequested) return
+		if (isAnswerComplete?.(getSpokenVariants())) stop()
+		else if (hasNewWords) waitForSilence(THINKING_PAUSE_MS)
 	}
 
 	const removeListeners = async () => {
@@ -50,15 +85,44 @@ export function useSpeechRecognition() {
 		await Promise.all(activeListeners.map(listener => listener.remove().catch(() => {})))
 	}
 
+	const hasSpoken = () => Boolean(spokenBefore.length || transcripts.length)
+
+	const shouldRestart = () => {
+		if (isStopRequested || failure.value) return false
+		return hasSpoken() || (!hasRetried && Date.now() - startedAt < EARLY_END_MS)
+	}
+
+	const getRestartDelay = () => {
+		if (!transcripts.length) return RETRY_DELAY_MS
+		return Capacitor.isNativePlatform() ? DEVICE_RESUME_DELAY_MS : 0
+	}
+
+	const restart = () => {
+		hasRetried = true
+		restartTimer = setTimeout(async () => {
+			await removeListeners()
+			restartTimer = null
+			if (isStopRequested) return
+			spokenBefore = getSpokenVariants()
+			transcripts = []
+			await startRecognizer()
+		}, getRestartDelay())
+	}
+
 	const complete = () => {
+		if (!finishListening || (restartTimer && !isStopRequested)) return
+		if (shouldRestart()) {
+			restart()
+			return
+		}
 		clearTimeout(limitTimer)
-		if (!finishListening) return
+		clearTimeout(silenceTimer)
 		const resolveListening = finishListening
 		finishListening = null
 		setTimeout(async () => {
 			isListening.value = false
 			await removeListeners()
-			resolveListening([...transcripts])
+			resolveListening([...getSpokenVariants()])
 		}, FINAL_RESULT_WAIT_MS)
 	}
 
@@ -82,30 +146,48 @@ export function useSpeechRecognition() {
 		browserRecognition = new RecognitionClass()
 		browserRecognition.lang = LANGUAGE
 		browserRecognition.interimResults = true
+		browserRecognition.continuous = !/Android/i.test(navigator.userAgent)
 		browserRecognition.maxAlternatives = MAX_ALTERNATIVES
 		browserRecognition.onresult = (event) => {
-			const latestResult = event.results[event.results.length - 1]
-			rememberTranscripts(Array.from(latestResult, alternative => alternative.transcript))
+			const phraseParts = Array.from(event.results, result =>
+				Array.from(result, alternative => alternative.transcript.trim()).filter(Boolean))
+			rememberTranscripts(phraseParts.reduce(joinVariants, []))
 		}
-		browserRecognition.onerror = complete
+		browserRecognition.onerror = (event) => {
+			console.error('Speech recognition:', event.error)
+			if (PERMISSION_ERRORS.includes(event.error)) failure.value = 'permission'
+			else if (UNAVAILABLE_ERRORS.includes(event.error)) failure.value = 'unavailable'
+		}
 		browserRecognition.onend = complete
 		browserRecognition.start()
 	}
 
-	const listen = async () => {
+	const startRecognizer = async () => {
+		startedAt = Date.now()
+		try {
+			if (Capacitor.isNativePlatform()) await listenOnDevice()
+			else listenInBrowser()
+		} catch (error) {
+			console.error(error)
+			complete()
+		}
+	}
+
+	const listen = async (isComplete = null) => {
 		if (isListening.value) return []
+		spokenBefore = []
 		transcripts = []
+		isAnswerComplete = isComplete
+		failure.value = ''
+		hasRetried = false
+		isStopRequested = false
 		isListening.value = true
 		const result = new Promise(resolve => {
 			finishListening = resolve
 		})
 		limitTimer = setTimeout(stop, MAX_LISTENING_MS)
-		try {
-			if (Capacitor.isNativePlatform()) await listenOnDevice()
-			else listenInBrowser()
-		} catch {
-			complete()
-		}
+		waitForSilence(FIRST_WORD_WAIT_MS)
+		await startRecognizer()
 		return result
 	}
 
@@ -115,10 +197,11 @@ export function useSpeechRecognition() {
 	}
 
 	const stop = async () => {
-		if (!isListening.value) return
+		if (!isListening.value || isStopRequested) return
+		isStopRequested = true
 		await stopRecognizer().catch(() => {})
 		complete()
 	}
 
-	return { isListening, isSupported, askPermission, listen, stop }
+	return { isListening, failure, isSupported, askPermission, listen, stop }
 }

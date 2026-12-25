@@ -52,7 +52,7 @@
       </span>
     </div>
     <button
-        v-for="(node, index) in nodes"
+        v-for="node in nodes"
         :key="node.region.id"
         type="button"
         class="land-node"
@@ -62,7 +62,7 @@
           'land-node--locked': node.locked,
           'land-node--done': node.done
         }"
-        :style="{ left: node.x + '%', top: node.y + 'px', '--delay': (index * 0.35) + 's' }"
+        :style="{ left: node.x + '%', top: node.y + 'px' }"
         :data-land-id="node.region.id"
         :data-track="'region_card_clicked_' + node.region.id"
         @click="$emit('select', node.region)"
@@ -91,7 +91,7 @@
       <span
           v-if="node.region.id === currentId"
           class="land-node__pointer"
-          :class="'land-node__pointer--' + (node.side === 'left' ? 'right' : 'left')"
+          :class="'land-node__pointer--' + node.pointerSide"
           aria-hidden="true"
       >
         <svg viewBox="0 0 44 38" width="32" height="28">
@@ -109,7 +109,7 @@
           <circle cx="37.5" cy="15.5" r="1.3" fill="#fff" opacity="0.9"/>
         </svg>
       </span>
-      <span class="land-node__label" :class="'land-node__label--' + node.side">
+      <span class="land-node__label">
         <span class="land-node__name">{{ t(node.region.name) }}</span>
         <span v-if="!node.locked && node.done" class="land-node__check" aria-hidden="true">
           <svg viewBox="0 0 24 24" width="10" height="10" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><polyline points="5 13 10 18 19 7"></polyline></svg>
@@ -168,7 +168,7 @@ defineEmits(['select', 'test'])
 const { t } = useI18n()
 
 // расстояние между землями по вертикали и отступы карты
-const ROW = 112
+const ROW = 130
 const TOP = 80
 // раздел нового уровня начинается с ворот, поэтому земли опускаются ниже
 const GATE_TOP = 196
@@ -181,8 +181,7 @@ const BOTTOM = 50
 // змейка: центр, справа, центр, слева
 const X_PATTERN = [50, 70, 50, 30]
 
-// подпись стоит сбоку от земли, там где больше места; дорога входит сверху и уходит вниз, бока свободны
-const LABEL_SIDE = ['left', 'left', 'right', 'right']
+const POINTER_SIDE = ['right', 'right', 'left', 'left']
 
 const LAND_RING_LEN = 2 * Math.PI * 41
 // зазор между делениями кольца
@@ -206,7 +205,7 @@ const nodes = computed(() => props.regions.map((region, i) => {
     region,
     x: X_PATTERN[i % X_PATTERN.length],
     y: top.value + i * ROW,
-    side: LABEL_SIDE[i % LABEL_SIDE.length],
+    pointerSide: POINTER_SIDE[i % POINTER_SIDE.length],
     locked: props.isLocked(region),
     progress,
     done: progress.total > 0 && progress.done >= progress.total
@@ -214,10 +213,10 @@ const nodes = computed(() => props.regions.map((region, i) => {
 }))
 
 // под последней землёй последнего раздела оставляем место только для подписи
-const TEST_ROW = 126
+const TEST_ROW = 142
 const testY = computed(() => top.value + Math.max(props.regions.length - 1, 0) * ROW + TEST_ROW)
 const lastY = computed(() => props.testLevel ? testY.value + 40 : top.value + Math.max(props.regions.length - 1, 0) * ROW)
-const mapHeight = computed(() => lastY.value + (props.isLast ? 70 : BOTTOM + 40))
+const mapHeight = computed(() => lastY.value + (props.isLast && props.testLevel ? 70 : BOTTOM + 46))
 
 // реальная ширина карты в пикселях: дорога рисуется без растяжения, изгибы ровные
 const root = ref(null)
@@ -596,7 +595,7 @@ const handover = computed(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: 70px;
+  width: 58px;
   padding: 0;
   border: none;
   background: none;
@@ -608,37 +607,33 @@ const handover = computed(() => {
 .land-node__base {
   /* объёмное основание островка */
   position: absolute;
-  top: 46px;
+  top: 44px;
   left: 50%;
-  width: 84px;
-  height: 28px;
+  width: 96px;
+  height: 32px;
   transform: translateX(-50%);
   border-radius: 50%;
   background: linear-gradient(180deg, #8b5a2b, #5e3b1a);
   box-shadow: 0 10px 14px rgba(0, 0, 0, 0.3);
 }
 
-/* земля вместе с кольцом прогресса: покачиваются вместе */
 .land-node__orb {
   position: relative;
   display: block;
-  width: 70px;
-  height: 70px;
-  animation: land-float 3.4s ease-in-out infinite;
-  animation-delay: var(--delay);
+  width: 58px;
+  height: 58px;
 }
 
 .land-node__island {
   position: relative;
   display: block;
-  width: 70px;
-  height: 70px;
+  width: 58px;
+  height: 58px;
   border-radius: 50%;
   border: 3px solid var(--tabsSlideBorderColor);
   overflow: hidden;
   background: var(--landsTabBg);
   box-shadow: 0 5px 0 rgba(0, 0, 0, 0.25), 0 8px 14px rgba(0, 0, 0, 0.25);
-  transition: transform 0.15s ease;
 }
 
 /* кольцо прогресса вокруг земли, как у медали уровня */
@@ -646,8 +641,8 @@ const handover = computed(() => {
   position: absolute;
   top: 50%;
   left: 50%;
-  width: 92px;
-  height: 92px;
+  width: 76px;
+  height: 76px;
   overflow: visible;
   transform: translate(-50%, -50%) rotate(-90deg);
   pointer-events: none;
@@ -660,6 +655,7 @@ const handover = computed(() => {
 
 /* подложка закрывает дорогу под кольцом */
 .land-node__ring .land-node__ring-base {
+  fill: var(--landsTabBg);
   stroke: var(--landsTabBg);
   stroke-width: 9;
 }
@@ -687,6 +683,8 @@ const handover = computed(() => {
 .land-node__check {
   position: absolute;
   top: 0;
+  right: 0;
+  transform: translate(40%, -55%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -694,17 +692,6 @@ const handover = computed(() => {
   color: #fff;
   font-weight: 900;
   box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
-}
-
-/* значок на углу подписи, который ближе к земле: у края экрана его не обрежет */
-.land-node__label--left .land-node__check {
-  right: 0;
-  transform: translate(40%, -55%);
-}
-
-.land-node__label--right .land-node__check {
-  left: 0;
-  transform: translate(-40%, -55%);
 }
 
 .land-node__check {
@@ -717,7 +704,7 @@ const handover = computed(() => {
 /* стрелка у земли, где игрок остановился: смотрит остриём на землю и прыгает к ней */
 .land-node__pointer {
   position: absolute;
-  top: 35px;
+  top: 29px;
   z-index: 3;
   display: block;
   line-height: 0;
@@ -751,7 +738,7 @@ const handover = computed(() => {
 
 /* стрелка справа от земли: остриё влево */
 .land-node__pointer--right {
-  left: calc(100% + 7px);
+  left: calc(100% + 5px);
   animation: pointer-hop-left 1.6s infinite;
   /* сжимается к острию, как будто упирается в землю */
   transform-origin: left center;
@@ -759,7 +746,7 @@ const handover = computed(() => {
 
 /* стрелка слева от земли: остриё вправо */
 .land-node__pointer--left {
-  right: calc(100% + 14px);
+  right: calc(100% + 5px);
   animation: pointer-hop-right 1.6s infinite;
   transform-origin: right center;
 }
@@ -785,10 +772,6 @@ const handover = computed(() => {
   100% { transform: translate(-9px, -50%) scale(1, 1); }
 }
 
-.land-node:active .land-node__island {
-  transform: translateY(5px) scale(0.97);
-}
-
 .land-node__img {
   width: 100%;
   height: 100%;
@@ -796,19 +779,14 @@ const handover = computed(() => {
   display: block;
 }
 
-@keyframes land-float {
-  0%, 100% { translate: 0 0; }
-  50% { translate: 0 -5px; }
-}
-
 .land-node__label {
-  /* подпись сбоку от земли, по центру по высоте: дорога сверху и снизу остаётся видна */
   position: absolute;
-  top: 50%;
+  top: 72px;
+  left: 50%;
   z-index: 3;
   width: max-content;
   max-width: 124px;
-  transform: translateY(-50%);
+  transform: translateX(-50%);
   padding: 4px 9px;
   border-radius: 10px;
   border: 2px solid var(--tabsSlideBorderColor);
@@ -821,22 +799,13 @@ const handover = computed(() => {
   box-shadow: 0 3px 0 rgba(0, 0, 0, 0.2);
 }
 
-/* отступ с учётом кольца вокруг земли */
-.land-node__label--left {
-  right: calc(100% + 16px);
-}
-
-.land-node__label--right {
-  left: calc(100% + 16px);
-}
-
 /* закрытая земля */
 .land-node--locked .land-node__img {
   filter: grayscale(0.85) brightness(0.8);
 }
 
 .land-node--locked .land-node__label {
-  opacity: 0.75;
+  filter: brightness(0.8);
 }
 
 /* выбранная земля: золотое кольцо и ёжик над ней */
@@ -852,10 +821,6 @@ const handover = computed(() => {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .land-node__orb {
-    animation: none;
-  }
-
   .land-node__pointer {
     animation: none;
     transform: translateY(-50%);

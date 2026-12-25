@@ -21343,6 +21343,10 @@
     "quest": "Misiunea {number} din {total}"
   },
   "hedgehogDialogue": {
+    "planTitle": "Planul conversației",
+    "pauseTip": "Nu te grăbi, te poți gândi. Ca să trimiți răspunsul imediat, apasă din nou pe microfon.",
+    "recapTitle": "Greșelile tale",
+    "recapText": "Spune din nou aceste propoziții, de data asta corect",
     "title": "Exersarea vorbirii",
     "yourAnswer": "Răspunsul tău",
     "locked": "Termină ținutul ca să deblochezi conversația",

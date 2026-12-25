@@ -29,7 +29,7 @@
       <div class="passport__scroll">
       <ol class="passport__list">
         <template v-for="(node, index) in nodes" :key="node.quest.questId">
-        <li class="passport__item" :class="{ 'passport__item--walked': node.quest.isSuccess, 'passport__item--hint': hintId === node.quest.questId || hintId === 'quest-' + node.quest.questId }">
+        <li class="passport__item" :class="{ 'passport__item--walked': node.quest.isSuccess, 'passport__item--before-stop': stopsByQuestIndex[index], 'passport__item--hint': hintId === node.quest.questId || hintId === 'quest-' + node.quest.questId }">
           <div class="passport__row">
             <div class="passport__side">
               <button
@@ -80,8 +80,7 @@
                 </span>
               </transition>
               <span class="passport__title">{{ t(node.quest.title) }}</span>
-              <!-- место под кнопку есть в каждом ряду, чтобы расстояния между квестами были одинаковыми -->
-              <div class="passport__action">
+              <div v-if="node.quest.hasMistakes || node.isCurrent" class="passport__action">
                 <button v-if="node.quest.hasMistakes" type="button" class="passport__label passport__label--fix"
                         :data-track="'region_startQuest_clicked_' + node.quest.questId"
                         @click="startQuest(node.quest)">
@@ -102,11 +101,11 @@
                   type="button"
                   class="postcard"
                   :class="{
-                    'postcard--blank': !node.quest.isSuccess,
+                    'postcard--blank': !node.isWriteOpen,
                     'postcard--done': node.writeDone,
                     'postcard--shake': shakingId === node.quest.questId
                   }"
-                  :data-track="(node.quest.isSuccess ? 'region_write_clicked_' : 'region_write_locked_') + node.quest.questId"
+                  :data-track="(node.isWriteOpen ? 'region_write_clicked_' : 'region_write_locked_') + node.quest.questId"
                   :aria-label="t('questPath.writing')"
                   @click="onWrite(node)"
               >
@@ -116,7 +115,7 @@
                   <span class="postcard__line"></span>
                   <span class="postcard__line postcard__line--short"></span>
                 </span>
-                <span v-if="node.quest.isSuccess" class="postcard__pencil" aria-hidden="true"></span>
+                <span v-if="node.isWriteOpen" class="postcard__pencil" aria-hidden="true"></span>
                 <span v-else class="postcard__lock">
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
                     <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/>
@@ -125,8 +124,8 @@
                 <span v-if="node.writeDone" class="postcard__stamp">★</span>
               </button>
               <span class="passport__label"
-                    :class="node.quest.isSuccess ? 'passport__label--write' : 'passport__label--locked'">
-                <template v-if="node.quest.isSuccess && node.writeProgress.total">
+                    :class="node.isWriteOpen ? 'passport__label--write' : 'passport__label--locked'">
+                <template v-if="node.isWriteOpen && node.writeProgress.total">
                   {{ t('questPath.writing') }} {{ node.writeProgress.done }}/{{ node.writeProgress.total }}
                 </template>
                 <template v-else>{{ t('questPath.writing') }}</template>
@@ -138,7 +137,6 @@
               </transition>
             </div>
           </div>
-          <div class="passport__route" aria-hidden="true"></div>
         </li>
         <li v-if="stopsByQuestIndex[index]" class="passport__item speaking-stop"
             :class="{ 'passport__item--walked': stopsByQuestIndex[index].isOpen, 'speaking-stop--locked': !stopsByQuestIndex[index].isOpen, 'passport__item--hint': hintId === stopsByQuestIndex[index].id }">
@@ -176,7 +174,6 @@
             </transition>
             <span class="passport__title">{{ t('questPath.speaking') }}</span>
           </div>
-          <div class="passport__route" aria-hidden="true"></div>
         </li>
         </template>
       </ol>
@@ -316,7 +313,7 @@
                       @click="emitAndClose('learn')">
                 📘 {{ t('locationWordSession.stuff') }}
               </button>
-              <button v-if="openedQuest.isSuccess" type="button" class="qsheet__btn qsheet__btn--write"
+              <button v-if="openedNode.isWriteOpen" type="button" class="qsheet__btn qsheet__btn--write"
                       :data-track="'region_write_clicked_' + openedQuest.questId"
                       @click="emitAndClose('write')">
                 ✉️ {{ t('questPath.writeAction') }}
@@ -362,7 +359,7 @@ const props = defineProps({
 
 const emit = defineEmits(['start', 'learn', 'write', 'speak', 'claim-chest', 'talk'])
 
-const QUESTS_PER_SPEAKING_STOP = 3
+const QUESTS_PER_SPEAKING_STOP = 2
 
 const talkShaking = ref(false)
 const isTalkOpen = computed(() => !TALK_NEEDS_LAND || landComplete.value)
@@ -408,6 +405,7 @@ const nodes = computed(() => props.quests.map((quest, index) => {
     quest,
     state,
     isCurrent: index === currentIndex.value,
+    isWriteOpen: OPEN_ALL_FOR_TESTING || quest.isSuccess,
     writeProgress: progress,
     writeDone: progress.total > 0 && progress.done >= progress.total
   }
@@ -574,7 +572,7 @@ function emitAndClose(action) {
 }
 
 function onWrite(node) {
-  if (node.quest.isSuccess) {
+  if (node.isWriteOpen) {
     vibrateTap()
     emit('write', node.quest)
     return
@@ -868,15 +866,12 @@ onBeforeUnmount(() => {
   color: var(--ink);
 }
 
-/* название квеста всегда занимает две строки, а под ним — слот кнопки одной высоты,
-   поэтому все ряды одинаковые по высоте */
 .passport__center .passport__title {
   display: -webkit-box;
   padding: 0 6px;
   border-radius: 10px;
   /* цвет бумаги, чтобы дорожка не проходила сквозь текст */
   background: #fdf3dc;
-  height: 36px;
   overflow: hidden;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -886,16 +881,18 @@ onBeforeUnmount(() => {
   display: flex;
   justify-content: center;
   height: 34px;
-}
-
-/* отступ между рядами */
-.passport__route {
-  height: 10px;
+  margin-top: -4px;
 }
 
 /* сплошная дорожка из точек от центра одного квеста до центра следующего (под кружками) */
 .passport__item {
   position: relative;
+  min-height: 166px;
+}
+
+.passport__item--before-stop,
+.passport__item.speaking-stop {
+  min-height: 140px;
 }
 
 .passport__item::after {
@@ -954,6 +951,12 @@ onBeforeUnmount(() => {
   background: none;
   cursor: pointer;
   transition: transform 0.12s ease;
+}
+
+.passport__scroll .visa {
+  width: 70px;
+  height: 70px;
+  margin-top: 6px;
 }
 
 .visa:focus {
@@ -1045,7 +1048,7 @@ onBeforeUnmount(() => {
 
 /* подсказка о закрытом задании — под кружком, по центру */
 .passport__hint--quest {
-  top: 104px;
+  top: 98px;
   inset-inline-end: auto;
   left: 50%;
   transform: translateX(-50%);
@@ -1333,8 +1336,8 @@ onBeforeUnmount(() => {
 }
 
 .speaking-stop__art {
-  width: 50px;
-  height: 50px;
+  width: 42px;
+  height: 42px;
 }
 
 .speaking-stop--locked .speaking-stop__art {
@@ -1456,8 +1459,8 @@ onBeforeUnmount(() => {
 }
 
 .land-talk__art {
-  width: 64px;
-  height: 59px;
+  width: 54px;
+  height: 50px;
   overflow: visible;
 }
 
@@ -2036,17 +2039,6 @@ onBeforeUnmount(() => {
   .chest-modal__star,
   .qsheet__card {
     animation: none;
-  }
-}
-
-@media (max-width: 360px) {
-  .visa {
-    width: 74px;
-    height: 74px;
-  }
-
-  .passport__row::before {
-    top: 51px;
   }
 }
 </style>

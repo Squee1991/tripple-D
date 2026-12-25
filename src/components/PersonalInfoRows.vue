@@ -1,5 +1,17 @@
 <template>
   <div class="profile-wrapper">
+    <nav class="panel-grid">
+      <NuxtLink
+          v-for="panelLink in panelLinks"
+          :key="panelLink.id"
+          :to="panelLink.route"
+          :data-track="'cabinet_panel_' + panelLink.id"
+          class="stat-card panel-card"
+      >
+        <img class="panel-card__icon" :src="panelLink.icon" alt="">
+        <span class="panel-card__label">{{ panelLink.title }}</span>
+      </NuxtLink>
+    </nav>
     <h3 class="section-title">{{ t('personalAccount.statsAndAchievements') }}</h3>
     <div class="stats-grid">
       <div v-for="card in dataStats" class="stat-card">
@@ -121,8 +133,17 @@ import PlusIcon from '~/assets/images/PlusLogo.png'
 import RewardIcon from '~/assets/images/rewards.svg'
 import DailyIcon from '~/assets/images/daily.svg'
 import HatsIcon from '~/assets/images/hatsNAv.svg'
+import GraphIcon from '~/assets/images/graph.svg'
+import AchievementsPanelIcon from '~/assets/images/AchPanelIcon.svg'
+import RankedIcon from '~/assets/images/RankedIcon.svg'
 
 const { t, locale } = useI18n()
+
+const panelLinks = computed(() => [
+  { id: 'stats', icon: GraphIcon, title: t('accountPanel.stats'), route: '/statistics' },
+  { id: 'achievement', icon: AchievementsPanelIcon, title: t('accountPanel.achievement'), route: '/achievements' },
+  { id: 'ranked', icon: RankedIcon, title: t('accountPanel.ranked'), route: '/leaderboard' }
+])
 const authStore = userAuthStore()
 const rankStore = useRankUserStore()
 const dStore = dailyStore()
@@ -238,6 +259,39 @@ const dataStats = ref([
   flex-direction: column;
   padding: 10px 5px 60px 5px;
   height: 100%;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 4px 0 23px;
+}
+
+.stat-card.panel-card {
+  flex-direction: column;
+  justify-content: center;
+  padding: 10px 6px;
+  text-align: center;
+  text-decoration: none;
+}
+
+.stat-card.panel-card:active {
+  transform: translateY(3px);
+}
+
+.panel-card__icon {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+}
+
+.panel-card__label {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 800;
+  color: var(--titleColor);
 }
 
 .section-title {

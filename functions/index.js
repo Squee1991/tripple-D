@@ -601,7 +601,10 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 	}
 });
 
-const DIALOGUE_DAILY_LIMIT = 300;
+const IS_DEV_PROJECT = process.env.GCLOUD_PROJECT === "tripple-d-dev";
+const DIALOGUE_PREMIUM_DAILY_LIMIT = IS_DEV_PROJECT ? 300 : 60;
+const DIALOGUE_FREE_DAILY_LIMIT = IS_DEV_PROJECT ? 300 : 30;
+const FREE_DIALOGUE_LAND = "east-plain";
 const DIALOGUE_ACTIONS = ["next", "longer", "retry", "stay"];
 const DIALOGUE_LOOK_AHEAD = 2;
 const DIALOGUE_PRAISE = {
@@ -658,6 +661,24 @@ const findStudentQuestion = (heard, question) => {
 	return STUDENT_QUESTIONS.find(item => item.topic.test(question))?.answer || "";
 };
 
+const reserveDialogueTurn = async (uid, regionId) => {
+	const today = new Date().toISOString().split('T')[0];
+	const userRef = db.collection("users").doc(uid);
+	const usageRef = userRef.collection("usage").doc(today);
+	return db.runTransaction(async (transaction) => {
+		const [userSnap, usageSnap] = await transaction.getAll(userRef, usageRef);
+		const isPremium = userSnap.data()?.isPremium === true;
+		if (!isPremium && !IS_DEV_PROJECT && regionId !== FREE_DIALOGUE_LAND) return "PREMIUM_ONLY";
+		const dailyLimit = isPremium ? DIALOGUE_PREMIUM_DAILY_LIMIT : DIALOGUE_FREE_DAILY_LIMIT;
+		if ((usageSnap.data()?.dialogueCount || 0) >= dailyLimit) return "LIMIT_REACHED";
+		transaction.set(usageRef, {
+			dialogueCount: admin.firestore.FieldValue.increment(1),
+			updatedAt: admin.firestore.FieldValue.serverTimestamp()
+		}, { merge: true });
+		return "";
+	});
+};
+
 exports.hedgehogDialogue = onCall({
 	secrets: [GEMINI_API_KEY],
 	memory: "256Mi",
@@ -692,13 +713,9 @@ exports.hedgehogDialogue = onCall({
 	if (!transcripts.length) return { error: "NO_TEXT" };
 	if (!question) return { error: "NO_QUESTION" };
 
-	const today = new Date().toISOString().split('T')[0];
-	const usageRef = db.collection("users").doc(request.auth.uid).collection("usage").doc(today);
-
 	try {
-		const usageSnap = await usageRef.get();
-		const turnsToday = usageSnap.exists ? (usageSnap.data().dialogueCount || 0) : 0;
-		if (turnsToday >= DIALOGUE_DAILY_LIMIT) return { error: "LIMIT_REACHED" };
+		const refusal = await reserveDialogueTurn(request.auth.uid, String(dataIn.regionId || ""));
+		if (refusal) return { error: refusal };
 
 		const plannedAhead = nextLines.length
 			? nextLines.map((line, index) => `${index + 1}. "${line.question}" expects: ${line.expect}`).join("\n")
@@ -730,15 +747,15 @@ Respond ONLY with valid JSON:
 }
 
 RULES:
-- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. Any sensible true answer also fits, even when it differs from the examples, for example "Nein, ich arbeite." to "Bist du Student?". It is false when the answer is not German or has nothing to do with the question.
+- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. Any sensible true answer also fits, even when it differs from the examples, for example "Nein, ich arbeite." to "Bist du Student?". It is false when the answer is not German, has nothing to do with the question, does not give the information the question asks for (for example "mit mir" to "Wo wohnt deine Familie?"), or makes no sense, for example random words put together.
 - "correct" is true when the answer is correct spoken German. Level ${level} is the minimum, not a limit: words, phrases and grammar above the level are welcome and never a mistake. Only real grammar mistakes make it false, for example wrong word order, a wrong verb form or a wrong article. Never the content. This is speech, so never judge spelling, capitalization, punctuation, apostrophes or ß and ss. Extra correct words like schon, auch, sehr, ja, also, noch are fine. Colloquial spoken forms like alleine, gerne, nee, ne are correct. A word that looks cut or misspelled is a speech recognition slip: assume the student said the right word and never correct it. Names of people, cities and countries are the student's free choice: any name is fine, even an unusual or made-up one like Mutter or Mutte, never correct or comment on it. Answering more than asked or asking back (Und du?, Wie geht's?) is never a mistake. Missing greetings are fine. Speech recognition can drop small words, so do not mark an answer wrong only because of that.
 - "german": false only when the student did not speak German at all.
-- "correction": only when "fits" is true and "correct" is false, a short natural German version of exactly what the student said, keeping the student's meaning, facts and extra words, changing only the grammar mistake. Never invent an answer the student did not give and never shorten it. Otherwise an empty string.
+- "correction": only when "fits" is true and "correct" is false, a short natural German version of exactly what the student said, keeping the student's meaning, facts and extra words, changing only the grammar mistake. It must be a sentence a native speaker would really say and it must answer the current question. If you cannot make such a sentence from the student's words, set "fits" to false and leave it empty. Never invent an answer the student did not give and never shorten it. Otherwise an empty string.
 - "action": "stay" when "fits" is false; "longer" when the answer fits but is only one or two words where the expectation needs a sentence; "retry" when it fits but "correct" is false; "next" when "fits" and "correct" are true.
 - "answeredAhead": only with "next", the numbers (1 or 2) of the next planned questions the student already clearly answered, and of the next planned questions that make no sense anymore after what the student said, for example a question about their mother after they said they live alone or have no family. Otherwise an empty array.
 - "reaction": with "next", you are a friend in a conversation, not a teacher: never praise or grade the answer, the grading is shown separately. Choose a reaction only when a real person would react to the content of what the student said: ${listReactions(DIALOGUE_PRAISE)}. For greetings, names, simple facts and short answers that need no reaction, use an empty string; an empty string is the most common choice. ${recentReactions.length ? `Do not repeat these recent reactions: ${recentReactions.join(", ")}.` : ""} Otherwise an empty string.
 - "answer": when the student asked you something, also only with "Und du?" or "Und dir?", pick the answer to it: ${listReactions(DIALOGUE_ANSWERS)}. "Und du?" after the student told their name asks your name, so it is ichHeisse; after "Wie geht's?" it is mirGehtEsGut; after telling where they come from it is ichKomme. Your name is Mia. Otherwise an empty string.
-- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}, talking to the student informally (like du, ты, ти, tu). If correct, praise briefly. If not correct, name the fix in simple words. If "fits" is false, say kindly what the question asks, without giving the answer. Never use the dash characters "—" or "–".`;
+- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}, talking to the student informally (like du, ты, ти, tu). If correct, praise briefly. If not correct, say in simple words which word to change and to what. Never use grammar terms like case, declension or conjugation, and never explain a rule you are not completely sure about. If "fits" is false, say kindly what the question asks, without giving the answer. Never use the dash characters "—" or "–".`;
 
 		const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
 		const response = await fetch(url, {
@@ -766,11 +783,6 @@ RULES:
 		let answer = JSON.parse(content);
 		if (Array.isArray(answer)) answer = answer[0] || {};
 
-		await usageRef.set({
-			dialogueCount: admin.firestore.FieldValue.increment(1),
-			updatedAt: admin.firestore.FieldValue.serverTimestamp()
-		}, { merge: true });
-
 		const heard = String(answer.heard || "").trim() || transcripts[0];
 		const fits = answer.fits === true;
 		const correct = fits && answer.correct === true;
@@ -790,7 +802,7 @@ RULES:
 			fits,
 			correct,
 			correction,
-			feedback: String(answer.feedback || "").trim(),
+			feedback: String(answer.feedback || "").replace(/\s*[—–]\s*/g, ", ").trim(),
 			action: action === "retry" && !correction ? "next" : action,
 			answeredAhead,
 			reaction: action === "retry" && !correction ? "" : reaction,

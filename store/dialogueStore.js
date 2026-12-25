@@ -11,7 +11,7 @@ export const DIALOGUE_LANDS = [
 	'past-simple', 'past-land', 'place-prepositions', 'direction-prepositions', 'action-prepositions', 'action-valley', 'requests-land', 'order-valley', 'calendar-valley', 'time-road', 'comparison-hills', 'advice-garden', 'choice-crossing', 'nobody-village', 'future-land', 'edge-images', 'secret-lands', 'definite-indefinite', 'time-gate', 'a2-summit'
 ]
 export const TALK_NEEDS_LAND = false
-export const DIALOGUE_ENABLED = true
+export const DIALOGUE_ENABLED = false
 export const FREE_DIALOGUE_LAND = 'east-plain'
 export const DAILY_DIALOGUE_LIMIT = 3
 
