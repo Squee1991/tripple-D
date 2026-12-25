@@ -28,8 +28,8 @@
       <!-- обложка стоит на месте, прокручиваются только задания внутри -->
       <div class="passport__scroll">
       <ol class="passport__list">
-        <li v-for="(node, index) in nodes" :key="node.quest.questId" class="passport__item"
-            :class="{ 'passport__item--walked': node.quest.isSuccess }">
+        <template v-for="(node, index) in nodes" :key="node.quest.questId">
+        <li class="passport__item" :class="{ 'passport__item--walked': node.quest.isSuccess, 'passport__item--before-stop': stopsByQuestIndex[index], 'passport__item--hint': hintId === node.quest.questId || hintId === 'quest-' + node.quest.questId }">
           <div class="passport__row">
             <div class="passport__side">
               <button
@@ -80,8 +80,7 @@
                 </span>
               </transition>
               <span class="passport__title">{{ t(node.quest.title) }}</span>
-              <!-- место под кнопку есть в каждом ряду, чтобы расстояния между квестами были одинаковыми -->
-              <div class="passport__action">
+              <div v-if="node.quest.hasMistakes || node.isCurrent" class="passport__action">
                 <button v-if="node.quest.hasMistakes" type="button" class="passport__label passport__label--fix"
                         :data-track="'region_startQuest_clicked_' + node.quest.questId"
                         @click="startQuest(node.quest)">
@@ -102,11 +101,11 @@
                   type="button"
                   class="postcard"
                   :class="{
-                    'postcard--blank': !node.quest.isSuccess,
+                    'postcard--blank': !node.isWriteOpen,
                     'postcard--done': node.writeDone,
                     'postcard--shake': shakingId === node.quest.questId
                   }"
-                  :data-track="(node.quest.isSuccess ? 'region_write_clicked_' : 'region_write_locked_') + node.quest.questId"
+                  :data-track="(node.isWriteOpen ? 'region_write_clicked_' : 'region_write_locked_') + node.quest.questId"
                   :aria-label="t('questPath.writing')"
                   @click="onWrite(node)"
               >
@@ -116,7 +115,7 @@
                   <span class="postcard__line"></span>
                   <span class="postcard__line postcard__line--short"></span>
                 </span>
-                <span v-if="node.quest.isSuccess" class="postcard__pencil" aria-hidden="true"></span>
+                <span v-if="node.isWriteOpen" class="postcard__pencil" aria-hidden="true"></span>
                 <span v-else class="postcard__lock">
                   <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
                     <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/>
@@ -125,8 +124,8 @@
                 <span v-if="node.writeDone" class="postcard__stamp">★</span>
               </button>
               <span class="passport__label"
-                    :class="node.quest.isSuccess ? 'passport__label--write' : 'passport__label--locked'">
-                <template v-if="node.quest.isSuccess && node.writeProgress.total">
+                    :class="node.isWriteOpen ? 'passport__label--write' : 'passport__label--locked'">
+                <template v-if="node.isWriteOpen && node.writeProgress.total">
                   {{ t('questPath.writing') }} {{ node.writeProgress.done }}/{{ node.writeProgress.total }}
                 </template>
                 <template v-else>{{ t('questPath.writing') }}</template>
@@ -138,9 +137,83 @@
               </transition>
             </div>
           </div>
-          <div class="passport__route" aria-hidden="true"></div>
         </li>
+        <li v-if="stopsByQuestIndex[index]" class="passport__item speaking-stop"
+            :class="{ 'passport__item--walked': stopsByQuestIndex[index].isOpen, 'speaking-stop--locked': !stopsByQuestIndex[index].isOpen, 'passport__item--hint': hintId === stopsByQuestIndex[index].id }">
+          <div class="speaking-stop__body">
+            <button
+                type="button"
+                class="visa speaking-stop__btn"
+                :class="['visa--' + stopsByQuestIndex[index].state, { 'visa--shake': shakingId === stopsByQuestIndex[index].id }]"
+                :data-track="'region_speaking_stop_clicked_' + stopsByQuestIndex[index].id"
+                :aria-label="t('questPath.speaking')"
+                @click="onStopClick(stopsByQuestIndex[index])"
+            >
+              <span class="visa__ring speaking-stop__ring">
+                <img :src="MicIcon" alt="" class="speaking-stop__art">
+              </span>
+              <span v-if="stopsByQuestIndex[index].best !== null" class="visa__num speaking-stop__score">
+                {{ stopsByQuestIndex[index].best }}/{{ SPEAKING_PHRASE_COUNT }}
+              </span>
+              <span v-if="stopsByQuestIndex[index].state === 'perfect'" class="visa__badge" :aria-label="t('locationQuests.done')">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="4"
+                     stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 12 10 18 20 6"></polyline>
+                </svg>
+              </span>
+              <span v-else-if="stopsByQuestIndex[index].state === 'locked'" class="visa__badge visa__badge--lock">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/>
+                </svg>
+              </span>
+            </button>
+            <transition name="passport-pop">
+              <span v-if="hintId === stopsByQuestIndex[index].id" class="passport__hint passport__hint--quest">
+                {{ t('questPath.speakLocked') }}
+              </span>
+            </transition>
+            <span class="passport__title">{{ t('questPath.speaking') }}</span>
+          </div>
+        </li>
+        </template>
       </ol>
+      <div v-if="hasDialogue" class="land-talk" :class="{ 'land-talk--locked': !isTalkOpen }">
+        <button type="button" class="visa land-talk__btn" :class="['visa--' + talkState, { 'visa--shake': talkShaking }]"
+                :aria-label="t('hedgehogDialogue.title')" data-track="region_dialogue_clicked" @click="onTalkClick">
+          <span class="visa__ring land-talk__ring">
+            <svg class="land-talk__art" viewBox="0 0 120 110" aria-hidden="true">
+              <g class="land-talk__bubble land-talk__bubble--back">
+                <path d="M14 14h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10H34l-12 11v-11h-8A10 10 0 0 1 4 50V24a10 10 0 0 1 10-10z"
+                      fill="#ffb02e" stroke="#d97f00" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M14 18h56a6 6 0 0 1 6 6v4H8v-4a6 6 0 0 1 6-6z" fill="#fff" opacity="0.3"/>
+                <circle class="land-talk__dot" cx="26" cy="37" r="5" fill="#fff"/>
+                <circle class="land-talk__dot" cx="42" cy="37" r="5" fill="#fff"/>
+                <circle class="land-talk__dot" cx="58" cy="37" r="5" fill="#fff"/>
+              </g>
+              <g class="land-talk__bubble land-talk__bubble--front">
+                <path d="M50 42h56a10 10 0 0 1 10 10v26a10 10 0 0 1-10 10h-8v11l-12-11H50a10 10 0 0 1-10-10V52a10 10 0 0 1 10-10z"
+                      fill="#fff" stroke="#c99a5b" stroke-width="4" stroke-linejoin="round"/>
+                <path d="M50 46h56a6 6 0 0 1 6 6v20H44V52a6 6 0 0 1 6-6z" fill="#fff7e8"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="62" cy="65" r="5" fill="#c99a5b"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="78" cy="65" r="5" fill="#c99a5b"/>
+                <circle class="land-talk__dot land-talk__dot--late" cx="94" cy="65" r="5" fill="#c99a5b"/>
+              </g>
+            </svg>
+          </span>
+          <span v-if="talkState === 'perfect' && !dialoguePremium" class="visa__badge" :aria-label="t('locationQuests.done')">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="4"
+                 stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="4 12 10 18 20 6"></polyline>
+            </svg>
+          </span>
+          <span v-else-if="talkState === 'locked' || dialoguePremium" class="visa__badge visa__badge--lock">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+              <path d="M12 2a5 5 0 0 0-5 5v3H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8a2 2 0 0 0-2-2h-1V7a5 5 0 0 0-5-5zm-3 8V7a3 3 0 0 1 6 0v3H9z"/>
+            </svg>
+          </span>
+        </button>
+        <span class="passport__title">{{ t('hedgehogDialogue.title') }}</span>
+      </div>
       <div class="land-chest" :class="'land-chest--' + chestState">
         <button type="button" class="land-chest__btn" :class="{ 'land-chest__btn--shake': chestShaking }"
                 :aria-label="chestLabel" data-track="region_chest_clicked" @click="onChestClick">
@@ -240,7 +313,7 @@
                       @click="emitAndClose('learn')">
                 📘 {{ t('locationWordSession.stuff') }}
               </button>
-              <button v-if="openedQuest.isSuccess" type="button" class="qsheet__btn qsheet__btn--write"
+              <button v-if="openedNode.isWriteOpen" type="button" class="qsheet__btn qsheet__btn--write"
                       :data-track="'region_write_clicked_' + openedQuest.questId"
                       @click="emitAndClose('write')">
                 ✉️ {{ t('questPath.writeAction') }}
@@ -265,7 +338,11 @@ import { ref, computed, nextTick, watch, onBeforeUnmount } from 'vue'
 import { vibrateTap, vibrateError, vibrateSuccess } from '~/utils/haptics.js'
 import { playLevelCompleted } from '~/utils/soundManager.js'
 import CoinIcon from '~/assets/images/article.svg'
+import MicIcon from '~/assets/images/microphone.svg'
 import VLandChest from '~/src/components/V-landChest.vue'
+import { TALK_NEEDS_LAND } from '~/store/dialogueStore.js'
+import { hasEnoughSpeakingPhrases, SPEAKING_PHRASE_COUNT } from '~/utils/questSpeakingPhrases.js'
+import { OPEN_ALL_FOR_TESTING, OPEN_SPEAKING_FOR_TESTING } from '~/utils/testingAccess.js'
 
 const props = defineProps({
   quests: { type: Array, required: true },
@@ -273,10 +350,34 @@ const props = defineProps({
   // { [questId]: { done, total } } — фразы диктанта, написанные без ошибок
   writeProgress: { type: Object, default: () => ({}) },
   chestClaimed: { type: Boolean, default: false },
-  chestReward: { type: Number, default: 10 }
+  chestReward: { type: Number, default: 10 },
+  hasDialogue: { type: Boolean, default: false },
+  speakingResults: { type: Object, default: () => ({}) },
+  dialogueResult: { type: Object, default: null },
+  dialoguePremium: { type: Boolean, default: false }
 })
 
-const emit = defineEmits(['start', 'learn', 'write', 'claim-chest'])
+const emit = defineEmits(['start', 'learn', 'write', 'speak', 'claim-chest', 'talk'])
+
+const QUESTS_PER_SPEAKING_STOP = 2
+
+const talkShaking = ref(false)
+const isTalkOpen = computed(() => !TALK_NEEDS_LAND || landComplete.value)
+const talkState = computed(() => {
+  if (!isTalkOpen.value) return 'locked'
+  return props.dialogueResult ? 'perfect' : 'talk'
+})
+
+function onTalkClick() {
+  if (isTalkOpen.value) {
+    vibrateTap()
+    emit('talk')
+    return
+  }
+  vibrateError()
+  talkShaking.value = false
+  nextTick(() => { talkShaking.value = true })
+}
 
 const { t } = useI18n()
 
@@ -299,15 +400,34 @@ const nodes = computed(() => props.quests.map((quest, index) => {
   else if (quest.isSuccess || quest.hasMistakes) state = 'mistakes'
   else if (index === currentIndex.value) state = 'current'
   // через задания не перескакиваем: дальше первого непройденного закрыто
-  else if (currentIndex.value !== -1 && index > currentIndex.value) state = 'locked'
+  else if (!OPEN_ALL_FOR_TESTING && currentIndex.value !== -1 && index > currentIndex.value) state = 'locked'
   return {
     quest,
     state,
     isCurrent: index === currentIndex.value,
+    isWriteOpen: OPEN_ALL_FOR_TESTING || quest.isSuccess,
     writeProgress: progress,
     writeDone: progress.total > 0 && progress.done >= progress.total
   }
 }))
+
+const speakingStops = computed(() => {
+  const stops = []
+  for (let start = 0; start + QUESTS_PER_SPEAKING_STOP <= props.quests.length; start += QUESTS_PER_SPEAKING_STOP) {
+    const groupQuests = props.quests.slice(start, start + QUESTS_PER_SPEAKING_STOP)
+    const groupTasks = groupQuests.flatMap(quest => quest.tasks || [])
+    if (!hasEnoughSpeakingPhrases(groupTasks, t)) continue
+    const id = 'speaking-' + groupQuests.map(quest => quest.questId).join('-')
+    const isOpen = OPEN_ALL_FOR_TESTING || OPEN_SPEAKING_FOR_TESTING || groupQuests.every(quest => quest.isSuccess)
+    const best = props.speakingResults[id] ?? null
+    let state = 'locked'
+    if (isOpen) state = best === SPEAKING_PHRASE_COUNT ? 'perfect' : 'speak'
+    stops.push({ id, questIds: groupQuests.map(quest => quest.questId), afterIndex: start + QUESTS_PER_SPEAKING_STOP - 1, isOpen, best, state })
+  }
+  return stops
+})
+
+const stopsByQuestIndex = computed(() => Object.fromEntries(speakingStops.value.map(stop => [stop.afterIndex, stop])))
 
 const doneCount = computed(() => props.quests.filter(quest => quest.isSuccess).length)
 const writtenCount = computed(() => nodes.value.filter(node => node.writeDone).length)
@@ -452,7 +572,7 @@ function emitAndClose(action) {
 }
 
 function onWrite(node) {
-  if (node.quest.isSuccess) {
+  if (node.isWriteOpen) {
     vibrateTap()
     emit('write', node.quest)
     return
@@ -463,6 +583,15 @@ function onWrite(node) {
   clearTimeout(hintTimer)
   hintId.value = node.quest.questId
   hintTimer = setTimeout(() => { hintId.value = '' }, HINT_MS)
+}
+
+function onStopClick(stop) {
+  if (stop.isOpen) {
+    vibrateTap()
+    emit('speak', stop)
+    return
+  }
+  showLockedHint(stop.id)
 }
 
 function scrollParent(el) {
@@ -655,7 +784,7 @@ onBeforeUnmount(() => {
 .passport__row::before {
   content: '';
   position: absolute;
-  top: 62px;
+  top: 55px;
   left: 18%;
   right: 18%;
   height: 8px;
@@ -737,15 +866,12 @@ onBeforeUnmount(() => {
   color: var(--ink);
 }
 
-/* название квеста всегда занимает две строки, а под ним — слот кнопки одной высоты,
-   поэтому все ряды одинаковые по высоте */
 .passport__center .passport__title {
   display: -webkit-box;
   padding: 0 6px;
   border-radius: 10px;
   /* цвет бумаги, чтобы дорожка не проходила сквозь текст */
   background: #fdf3dc;
-  height: 36px;
   overflow: hidden;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -755,17 +881,18 @@ onBeforeUnmount(() => {
   display: flex;
   justify-content: center;
   height: 34px;
-}
-
-/* отступ между рядами */
-.passport__route {
-  height: 26px;
-  margin: 2px 0;
+  margin-top: -4px;
 }
 
 /* сплошная дорожка из точек от центра одного квеста до центра следующего (под кружками) */
 .passport__item {
   position: relative;
+  min-height: 166px;
+}
+
+.passport__item--before-stop,
+.passport__item.speaking-stop {
+  min-height: 140px;
 }
 
 .passport__item::after {
@@ -777,6 +904,10 @@ onBeforeUnmount(() => {
   width: 10px;
   margin-left: -5px;
   background: radial-gradient(circle, #e6c89a 4px, transparent 4.5px) center top / 10px 14px repeat-y;
+}
+
+.passport__item--hint {
+  z-index: 10;
 }
 
 .passport__item:last-child::after {
@@ -812,14 +943,20 @@ onBeforeUnmount(() => {
   --stamp: #c9c1b1;
   --stamp-dark: #a39a88;
   position: relative;
-  width: 96px;
-  height: 96px;
+  width: 82px;
+  height: 82px;
   margin-bottom: 10px;
   padding: 0;
   border: none;
   background: none;
   cursor: pointer;
   transition: transform 0.12s ease;
+}
+
+.passport__scroll .visa {
+  width: 70px;
+  height: 70px;
+  margin-top: 6px;
 }
 
 .visa:focus {
@@ -911,7 +1048,7 @@ onBeforeUnmount(() => {
 
 /* подсказка о закрытом задании — под кружком, по центру */
 .passport__hint--quest {
-  top: 104px;
+  top: 98px;
   inset-inline-end: auto;
   left: 50%;
   transform: translateX(-50%);
@@ -954,6 +1091,7 @@ onBeforeUnmount(() => {
   cursor: pointer;
   transform: rotate(-6deg);
   transition: transform 0.12s ease;
+  zoom: 0.85;
 }
 
 .guidebook--locked {
@@ -1025,6 +1163,7 @@ onBeforeUnmount(() => {
   width: 58px;
   height: 68px;
   margin-top: 16px;
+  zoom: 0.85;
   padding: 0;
   border: none;
   border-radius: 10px;
@@ -1164,6 +1303,63 @@ onBeforeUnmount(() => {
   animation: passport-shake 0.4s ease;
 }
 
+.speaking-stop {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.speaking-stop__body {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding-top: 16px;
+}
+
+.speaking-stop__btn {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.visa--speak {
+  --stamp: #8c7cf0;
+  --stamp-dark: #4b3db8;
+}
+
+.speaking-stop__ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1edff;
+}
+
+.speaking-stop__art {
+  width: 42px;
+  height: 42px;
+}
+
+.speaking-stop--locked .speaking-stop__art {
+  filter: grayscale(1);
+  opacity: 0.45;
+}
+
+.speaking-stop .passport__title {
+  padding: 0 8px;
+  border-radius: 10px;
+  background: #fdf3dc;
+}
+
+.speaking-stop__score {
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.speaking-stop--locked .speaking-stop__score {
+  display: none;
+}
+
 /* сундук земли */
 .land-chest {
   display: flex;
@@ -1237,6 +1433,104 @@ onBeforeUnmount(() => {
   transform: translateY(4px);
   box-shadow: 0 1px 0 #e5a400;
 }
+
+.land-talk {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.land-talk__btn {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.visa--talk {
+  --stamp: #ffb02e;
+  --stamp-dark: #d97f00;
+}
+
+.land-talk__ring {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff7e8;
+}
+
+.land-talk__art {
+  width: 54px;
+  height: 50px;
+  overflow: visible;
+}
+
+.land-talk--locked .land-talk__art {
+  filter: grayscale(1);
+  opacity: 0.45;
+}
+
+.land-talk__bubble {
+  transform-box: fill-box;
+  animation: talk-float 3s ease-in-out infinite;
+}
+
+.land-talk__bubble--back {
+  transform-origin: 20% 100%;
+}
+
+.land-talk__bubble--front {
+  transform-origin: 80% 100%;
+  animation-delay: -1.5s;
+}
+
+.land-talk__dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: talk-dot 1.5s ease-in-out infinite;
+}
+
+.land-talk__dot:nth-of-type(2) {
+  animation-delay: 0.2s;
+}
+
+.land-talk__dot:nth-of-type(3) {
+  animation-delay: 0.4s;
+}
+
+.land-talk__dot--late {
+  animation-delay: 0.75s;
+}
+
+.land-talk__dot--late:nth-of-type(2) {
+  animation-delay: 0.95s;
+}
+
+.land-talk__dot--late:nth-of-type(3) {
+  animation-delay: 1.15s;
+}
+
+.land-talk--locked .land-talk__bubble,
+.land-talk--locked .land-talk__dot {
+  animation: none;
+}
+
+@keyframes talk-float {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-4px) rotate(-2deg); }
+}
+
+@keyframes talk-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.55; }
+  30% { transform: translateY(-4px); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .land-talk__bubble,
+  .land-talk__dot {
+    animation: none;
+  }
+}
+
 
 /* открытие сундука на весь экран */
 .chest-modal {
@@ -1745,17 +2039,6 @@ onBeforeUnmount(() => {
   .chest-modal__star,
   .qsheet__card {
     animation: none;
-  }
-}
-
-@media (max-width: 360px) {
-  .visa {
-    width: 84px;
-    height: 84px;
-  }
-
-  .passport__row::before {
-    top: 54px;
   }
 }
 </style>

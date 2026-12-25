@@ -1,0 +1,379 @@
+{
+  "region": "edge-images",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about adjective endings after der, die, das. You are Mia, a friendly German woman. You have a new flat and ask the student to help you choose furniture (two sofas, two tables, where the lamp and the picture go); then you talk about the student’s home, clothes, films and where they would like to live, and invite them to your party; react to their answers. Go through what the land taught: adjective endings after the definite article in the nominative (der neue Tisch, die kleine Katze, das blaue Sofa), accusative (den großen Tisch, den warmen Pullover), dative (auf dem alten Sofa, in der großen Stadt, neben dem blauen Sofa) and plural (die alten Filme), also with the Perfekt and with werden. The student also knows all of A1 and the earlier A2 lands. If the student says den große Tisch, dem alte Sofa or die neuen Lampe, gently give the right ending. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich habe eine neue Wohnung und kaufe Möbel. Hilfst du mir?",
+      "translation": {
+        "ru": "Привет! У меня новая квартира, я покупаю мебель. Поможешь мне?",
+        "uk": "Привіт! У мене нова квартира, я купую меблі. Допоможеш мені?",
+        "en": "Hi! I have a new flat and I am buying furniture. Will you help me?",
+        "pl": "Cześć! Mam nowe mieszkanie i kupuję meble. Pomożesz mi?",
+        "es": "¡Hola! Tengo un piso nuevo y compro muebles. ¿Me ayudas?",
+        "fr": "Salut ! J’ai un nouvel appartement et j’achète des meubles. Tu m’aides ?",
+        "tr": "Merhaba! Yeni bir evim var ve mobilya alıyorum. Bana yardım eder misin?",
+        "ro": "Salut! Am un apartament nou și cumpăr mobilă. Mă ajuți?",
+        "uz": "Salom! Mening yangi kvartiram bor, mebel sotib olyapman. Yordam berasanmi?",
+        "hi": "नमस्ते! मेरे पास नया फ़्लैट है और मैं फ़र्नीचर ख़रीद रही हूँ। क्या तुम मेरी मदद करोगे?",
+        "ar": "مرحبًا! عندي شقة جديدة وأشتري الأثاث. هل تساعدني؟"
+      },
+      "expect": "The student agrees: Ja, gern! / Ja, ich helfe dir. / Klar!",
+      "example": "Ja, gern! Ich helfe dir.",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Я тебе помогу.",
+        "uk": "Так, залюбки! Я тобі допоможу.",
+        "en": "Yes, gladly! I will help you.",
+        "pl": "Tak, chętnie! Pomogę ci.",
+        "es": "¡Sí, con gusto! Te ayudo.",
+        "fr": "Oui, avec plaisir ! Je t’aide.",
+        "tr": "Evet, memnuniyetle! Sana yardım ederim.",
+        "ro": "Da, cu plăcere! Te ajut.",
+        "uz": "Ha, bajonidil! Senga yordam beraman.",
+        "hi": "हाँ, ज़रूर! मैं तुम्हारी मदद करूँगा।",
+        "ar": "نعم، بكل سرور! سأساعدك."
+      }
+    },
+    {
+      "hedgehog": "Zuerst das Sofa. Welches Sofa gefällt dir besser, das blaue oder das graue?",
+      "translation": {
+        "ru": "Сначала диван. Какой диван тебе больше нравится, синий или серый?",
+        "uk": "Спочатку диван. Який диван тобі більше подобається, синій чи сірий?",
+        "en": "First the sofa. Which sofa do you like better, the blue one or the grey one?",
+        "pl": "Najpierw kanapa. Która kanapa bardziej ci się podoba, niebieska czy szara?",
+        "es": "Primero el sofá. ¿Qué sofá te gusta más, el azul o el gris?",
+        "fr": "D’abord le canapé. Quel canapé te plaît le plus, le bleu ou le gris ?",
+        "tr": "Önce kanepe. Hangi kanepeyi daha çok beğendin, maviyi mi griyi mi?",
+        "ro": "Mai întâi canapeaua. Care canapea îți place mai mult, cea albastră sau cea gri?",
+        "uz": "Avval divan. Qaysi divan senga ko‘proq yoqadi, ko‘kimi yoki kulrangimi?",
+        "hi": "पहले सोफ़ा। तुम्हें कौन-सा सोफ़ा ज़्यादा पसंद है, नीला या स्लेटी?",
+        "ar": "أولًا الأريكة. أي أريكة تعجبك أكثر، الزرقاء أم الرمادية؟"
+      },
+      "expect": "The student chooses with das and an adjective: Das blaue Sofa gefällt mir besser. / Das graue ist schöner. If they say das blau Sofa, correct it to das blaue Sofa.",
+      "example": "Das blaue Sofa gefällt mir besser.",
+      "exampleTranslation": {
+        "ru": "Синий диван мне нравится больше.",
+        "uk": "Синій диван мені подобається більше.",
+        "en": "I like the blue sofa better.",
+        "pl": "Niebieska kanapa bardziej mi się podoba.",
+        "es": "Me gusta más el sofá azul.",
+        "fr": "Le canapé bleu me plaît davantage.",
+        "tr": "Mavi kanepeyi daha çok beğendim.",
+        "ro": "Canapeaua albastră îmi place mai mult.",
+        "uz": "Ko‘k divan menga ko‘proq yoqadi.",
+        "hi": "मुझे नीला सोफ़ा ज़्यादा पसंद है।",
+        "ar": "تعجبني الأريكة الزرقاء أكثر."
+      }
+    },
+    {
+      "hedgehog": "Gut! Und welchen Tisch nehme ich, den kleinen oder den großen?",
+      "translation": {
+        "ru": "Хорошо! А какой стол мне взять, маленький или большой?",
+        "uk": "Добре! А який стіл мені взяти, маленький чи великий?",
+        "en": "Good! And which table shall I take, the small one or the big one?",
+        "pl": "Dobrze! A który stół mam wziąć, mały czy duży?",
+        "es": "¡Bien! ¿Y qué mesa me llevo, la pequeña o la grande?",
+        "fr": "Bien ! Et quelle table je prends, la petite ou la grande ?",
+        "tr": "Tamam! Peki hangi masayı alayım, küçüğü mü büyüğü mü?",
+        "ro": "Bine! Și ce masă iau, cea mică sau cea mare?",
+        "uz": "Yaxshi! Qaysi stolni olay, kichiginimi yoki kattasinimi?",
+        "hi": "ठीक है! और मैं कौन-सी मेज़ लूँ, छोटी या बड़ी?",
+        "ar": "جيد! وأي طاولة آخذ، الصغيرة أم الكبيرة؟"
+      },
+      "expect": "The student answers with den and the accusative ending -en: Nimm den großen Tisch! / Ich nehme den kleinen. If they say den große Tisch, correct it to den großen Tisch.",
+      "example": "Nimm den großen Tisch!",
+      "exampleTranslation": {
+        "ru": "Возьми большой стол!",
+        "uk": "Візьми великий стіл!",
+        "en": "Take the big table!",
+        "pl": "Weź duży stół!",
+        "es": "¡Llévate la mesa grande!",
+        "fr": "Prends la grande table !",
+        "tr": "Büyük masayı al!",
+        "ro": "Ia masa mare!",
+        "uz": "Katta stolni ol!",
+        "hi": "बड़ी मेज़ लो!",
+        "ar": "خذي الطاولة الكبيرة!"
+      }
+    },
+    {
+      "hedgehog": "Und wo soll die neue Lampe stehen?",
+      "translation": {
+        "ru": "А где должна стоять новая лампа?",
+        "uk": "А де має стояти нова лампа?",
+        "en": "And where should the new lamp stand?",
+        "pl": "A gdzie ma stać nowa lampa?",
+        "es": "¿Y dónde pongo la lámpara nueva?",
+        "fr": "Et où est-ce que la nouvelle lampe doit aller ?",
+        "tr": "Peki yeni lamba nerede durmalı?",
+        "ro": "Și unde să stea lampa nouă?",
+        "uz": "Yangi chiroq qayerda turishi kerak?",
+        "hi": "और नया लैंप कहाँ रखा जाए?",
+        "ar": "وأين يجب أن يكون المصباح الجديد؟"
+      },
+      "expect": "The student answers with a dative and an adjective ending: Neben dem blauen Sofa. / Auf dem großen Tisch. / Am Fenster. If they say neben dem blaue Sofa, correct it to neben dem blauen Sofa.",
+      "example": "Die neue Lampe soll neben dem blauen Sofa stehen.",
+      "exampleTranslation": {
+        "ru": "Новая лампа пусть стоит рядом с синим диваном.",
+        "uk": "Нова лампа хай стоїть біля синього дивана.",
+        "en": "The new lamp should stand next to the blue sofa.",
+        "pl": "Nowa lampa niech stoi obok niebieskiej kanapy.",
+        "es": "La lámpara nueva debería estar al lado del sofá azul.",
+        "fr": "La nouvelle lampe doit aller à côté du canapé bleu.",
+        "tr": "Yeni lamba mavi kanepenin yanında durmalı.",
+        "ro": "Lampa nouă să stea lângă canapeaua albastră.",
+        "uz": "Yangi chiroq ko‘k divan yonida tursin.",
+        "hi": "नया लैंप नीले सोफ़े के पास रखा जाए।",
+        "ar": "يجب أن يكون المصباح الجديد بجانب الأريكة الزرقاء."
+      }
+    },
+    {
+      "hedgehog": "Und das große Bild? Wo soll es hängen?",
+      "translation": {
+        "ru": "А большая картина? Где она должна висеть?",
+        "uk": "А велика картина? Де вона має висіти?",
+        "en": "And the big picture? Where should it hang?",
+        "pl": "A duży obraz? Gdzie ma wisieć?",
+        "es": "¿Y el cuadro grande? ¿Dónde lo cuelgo?",
+        "fr": "Et le grand tableau ? Où est-ce qu’il doit être accroché ?",
+        "tr": "Peki büyük resim? Nereye asılmalı?",
+        "ro": "Și tabloul mare? Unde să atârne?",
+        "uz": "Katta rasm-chi? U qayerda osilib tursin?",
+        "hi": "और बड़ी तस्वीर? उसे कहाँ टाँगा जाए?",
+        "ar": "واللوحة الكبيرة؟ أين يجب أن تعلق؟"
+      },
+      "expect": "The student answers with a dative and an adjective ending: An der weißen Wand. / Über dem blauen Sofa. / Im Schlafzimmer.",
+      "example": "Das große Bild soll über dem blauen Sofa hängen.",
+      "exampleTranslation": {
+        "ru": "Большая картина пусть висит над синим диваном.",
+        "uk": "Велика картина хай висить над синім диваном.",
+        "en": "The big picture should hang above the blue sofa.",
+        "pl": "Duży obraz niech wisi nad niebieską kanapą.",
+        "es": "El cuadro grande debería estar encima del sofá azul.",
+        "fr": "Le grand tableau doit être au-dessus du canapé bleu.",
+        "tr": "Büyük resim mavi kanepenin üstünde asılı olmalı.",
+        "ro": "Tabloul mare să atârne deasupra canapelei albastre.",
+        "uz": "Katta rasm ko‘k divan ustida osilib tursin.",
+        "hi": "बड़ी तस्वीर नीले सोफ़े के ऊपर टाँगी जाए।",
+        "ar": "يجب أن تعلق اللوحة الكبيرة فوق الأريكة الزرقاء."
+      }
+    },
+    {
+      "hedgehog": "Toll, danke! Und du? Wo sitzt du zu Hause am liebsten?",
+      "translation": {
+        "ru": "Здорово, спасибо! А ты? Где ты больше всего любишь сидеть дома?",
+        "uk": "Чудово, дякую! А ти? Де ти найбільше любиш сидіти вдома?",
+        "en": "Great, thanks! And you? Where do you like to sit most at home?",
+        "pl": "Super, dzięki! A ty? Gdzie najbardziej lubisz siedzieć w domu?",
+        "es": "¡Genial, gracias! ¿Y tú? ¿Dónde te gusta más sentarte en casa?",
+        "fr": "Génial, merci ! Et toi ? Où est-ce que tu préfères t’asseoir chez toi ?",
+        "tr": "Harika, teşekkürler! Ya sen? Evde en çok nerede oturmayı seversin?",
+        "ro": "Super, mulțumesc! Și tu? Unde îți place cel mai mult să stai acasă?",
+        "uz": "Zo‘r, rahmat! Sen-chi? Uyda eng ko‘p qayerda o‘tirishni yoqtirasan?",
+        "hi": "बढ़िया, धन्यवाद! और तुम? घर पर तुम्हें सबसे ज़्यादा कहाँ बैठना पसंद है?",
+        "ar": "رائع، شكرًا! وأنت؟ أين تحب أن تجلس في البيت أكثر شيء؟"
+      },
+      "expect": "The student answers with a dative and an adjective ending: Auf dem alten Sofa. / Am großen Fenster. / In dem bequemen Sessel. If they say auf dem alte Sofa, correct it to auf dem alten Sofa.",
+      "example": "Am liebsten sitze ich auf dem alten Sofa.",
+      "exampleTranslation": {
+        "ru": "Больше всего я люблю сидеть на старом диване.",
+        "uk": "Найбільше я люблю сидіти на старому дивані.",
+        "en": "I like sitting on the old sofa most.",
+        "pl": "Najbardziej lubię siedzieć na starej kanapie.",
+        "es": "Lo que más me gusta es sentarme en el sofá viejo.",
+        "fr": "Je préfère m’asseoir sur le vieux canapé.",
+        "tr": "En çok eski kanepede oturmayı severim.",
+        "ro": "Cel mai mult îmi place să stau pe canapeaua veche.",
+        "uz": "Eng ko‘p eski divanda o‘tirishni yoqtiraman.",
+        "hi": "मुझे पुराने सोफ़े पर बैठना सबसे ज़्यादा पसंद है।",
+        "ar": "أحب الجلوس على الأريكة القديمة أكثر."
+      }
+    },
+    {
+      "hedgehog": "Und was ziehst du heute an, den warmen Pullover oder das blaue T-Shirt?",
+      "translation": {
+        "ru": "А что ты сегодня надеваешь, тёплый свитер или синюю футболку?",
+        "uk": "А що ти сьогодні вдягаєш, теплий светр чи синю футболку?",
+        "en": "And what are you wearing today, the warm sweater or the blue T-shirt?",
+        "pl": "A co dziś zakładasz, ciepły sweter czy niebieską koszulkę?",
+        "es": "¿Y qué te pones hoy, el jersey calentito o la camiseta azul?",
+        "fr": "Et qu’est-ce que tu mets aujourd’hui, le pull chaud ou le t-shirt bleu ?",
+        "tr": "Peki bugün ne giyiyorsun, sıcak kazağı mı mavi tişörtü mü?",
+        "ro": "Și ce te îmbraci azi, puloverul cald sau tricoul albastru?",
+        "uz": "Bugun nima kiyasan, issiq sviterni yoki ko‘k futbolkani?",
+        "hi": "और आज तुम क्या पहन रहे हो, गर्म स्वेटर या नीली टी-शर्ट?",
+        "ar": "وماذا تلبس اليوم، الكنزة الدافئة أم القميص الأزرق؟"
+      },
+      "expect": "The student answers with den or das and an adjective ending, or names other clothes: Ich ziehe den warmen Pullover an. / Das blaue T-Shirt. / Heute trage ich die schwarze Jacke.",
+      "example": "Ich ziehe den warmen Pullover an.",
+      "exampleTranslation": {
+        "ru": "Я надеваю тёплый свитер.",
+        "uk": "Я вдягаю теплий светр.",
+        "en": "I am putting on the warm sweater.",
+        "pl": "Zakładam ciepły sweter.",
+        "es": "Me pongo el jersey calentito.",
+        "fr": "Je mets le pull chaud.",
+        "tr": "Sıcak kazağı giyiyorum.",
+        "ro": "Mă îmbrac cu puloverul cald.",
+        "uz": "Issiq sviterni kiyaman.",
+        "hi": "मैं गर्म स्वेटर पहन रहा हूँ।",
+        "ar": "ألبس الكنزة الدافئة."
+      }
+    },
+    {
+      "hedgehog": "Siehst du lieber die alten oder die neuen Filme?",
+      "translation": {
+        "ru": "Ты больше любишь смотреть старые или новые фильмы?",
+        "uk": "Ти більше любиш дивитися старі чи нові фільми?",
+        "en": "Do you prefer watching the old films or the new ones?",
+        "pl": "Wolisz oglądać stare czy nowe filmy?",
+        "es": "¿Prefieres ver las películas antiguas o las nuevas?",
+        "fr": "Tu préfères regarder les vieux films ou les nouveaux ?",
+        "tr": "Eski filmleri mi yoksa yenileri mi izlemeyi tercih edersin?",
+        "ro": "Preferi filmele vechi sau pe cele noi?",
+        "uz": "Eski filmlarni ko‘rishni afzal ko‘rasanmi yoki yangilarini?",
+        "hi": "तुम्हें पुरानी फ़िल्में देखना ज़्यादा पसंद है या नई?",
+        "ar": "هل تفضل مشاهدة الأفلام القديمة أم الجديدة؟"
+      },
+      "expect": "The student answers with die and the plural ending -en: Ich sehe lieber die alten Filme. / Die neuen Filme gefallen mir besser. If they say die alte Filme, correct it to die alten Filme.",
+      "example": "Ich sehe lieber die alten Filme.",
+      "exampleTranslation": {
+        "ru": "Я больше люблю старые фильмы.",
+        "uk": "Я більше люблю старі фільми.",
+        "en": "I prefer the old films.",
+        "pl": "Wolę stare filmy.",
+        "es": "Prefiero las películas antiguas.",
+        "fr": "Je préfère les vieux films.",
+        "tr": "Eski filmleri tercih ederim.",
+        "ro": "Prefer filmele vechi.",
+        "uz": "Eski filmlarni afzal ko‘raman.",
+        "hi": "मुझे पुरानी फ़िल्में ज़्यादा पसंद हैं।",
+        "ar": "أفضل الأفلام القديمة."
+      }
+    },
+    {
+      "hedgehog": "Möchtest du lieber in der großen Stadt oder in dem kleinen Dorf wohnen?",
+      "translation": {
+        "ru": "Ты бы хотел жить в большом городе или в маленькой деревне?",
+        "uk": "Ти б хотів жити у великому місті чи в маленькому селі?",
+        "en": "Would you rather live in the big city or in the small village?",
+        "pl": "Wolałbyś mieszkać w dużym mieście czy w małej wsi?",
+        "es": "¿Preferirías vivir en la gran ciudad o en el pueblo pequeño?",
+        "fr": "Tu préférerais habiter dans la grande ville ou dans le petit village ?",
+        "tr": "Büyük şehirde mi küçük köyde mi yaşamayı tercih edersin?",
+        "ro": "Ai prefera să locuiești în orașul mare sau în satul mic?",
+        "uz": "Katta shaharda yashashni afzal ko‘rasanmi yoki kichik qishloqda?",
+        "hi": "तुम बड़े शहर में रहना पसंद करोगे या छोटे गाँव में?",
+        "ar": "هل تفضل العيش في المدينة الكبيرة أم في القرية الصغيرة؟"
+      },
+      "expect": "The student answers with a dative and an adjective ending: In der großen Stadt. / Lieber in dem kleinen Dorf. If they say in der große Stadt, correct it to in der großen Stadt.",
+      "example": "Ich möchte lieber in dem kleinen Dorf wohnen.",
+      "exampleTranslation": {
+        "ru": "Я бы лучше жил в маленькой деревне.",
+        "uk": "Я б краще жив у маленькому селі.",
+        "en": "I would rather live in the small village.",
+        "pl": "Wolałbym mieszkać w małej wsi.",
+        "es": "Preferiría vivir en el pueblo pequeño.",
+        "fr": "Je préférerais habiter dans le petit village.",
+        "tr": "Küçük köyde yaşamayı tercih ederim.",
+        "ro": "Aș prefera să locuiesc în satul mic.",
+        "uz": "Kichik qishloqda yashashni afzal ko‘raman.",
+        "hi": "मैं छोटे गाँव में रहना पसंद करूँगा।",
+        "ar": "أفضل العيش في القرية الصغيرة."
+      }
+    },
+    {
+      "hedgehog": "Am Samstag mache ich eine Party in der neuen Wohnung. Kommst du?",
+      "translation": {
+        "ru": "В субботу я устраиваю вечеринку в новой квартире. Придёшь?",
+        "uk": "У суботу я влаштовую вечірку в новій квартирі. Прийдеш?",
+        "en": "On Saturday I am having a party in the new flat. Will you come?",
+        "pl": "W sobotę robię imprezę w nowym mieszkaniu. Przyjdziesz?",
+        "es": "El sábado hago una fiesta en el piso nuevo. ¿Vienes?",
+        "fr": "Samedi, je fais une fête dans le nouvel appartement. Tu viens ?",
+        "tr": "Cumartesi yeni evde parti yapıyorum. Gelir misin?",
+        "ro": "Sâmbătă fac o petrecere în apartamentul nou. Vii?",
+        "uz": "Shanba kuni yangi kvartirada bazm qilaman. Kelasanmi?",
+        "hi": "शनिवार को मैं नए फ़्लैट में पार्टी कर रही हूँ। क्या तुम आओगे?",
+        "ar": "يوم السبت سأقيم حفلة في الشقة الجديدة. هل تأتي؟"
+      },
+      "expect": "The student accepts or declines: Ja, gern! Ich bringe einen Kuchen mit. / Leider kann ich am Samstag nicht.",
+      "example": "Ja, gern! Ich bringe einen Kuchen mit.",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Я принесу торт.",
+        "uk": "Так, залюбки! Я принесу торт.",
+        "en": "Yes, gladly! I will bring a cake.",
+        "pl": "Tak, chętnie! Przyniosę ciasto.",
+        "es": "¡Sí, con gusto! Llevo un pastel.",
+        "fr": "Oui, avec plaisir ! J’apporte un gâteau.",
+        "tr": "Evet, memnuniyetle! Bir pasta getiririm.",
+        "ro": "Da, cu plăcere! Aduc un tort.",
+        "uz": "Ha, bajonidil! Tort olib kelaman.",
+        "hi": "हाँ, ज़रूर! मैं केक लाऊँगा।",
+        "ar": "نعم، بكل سرور! سأحضر كعكة."
+      }
+    },
+    {
+      "hedgehog": "Danke für die gute Hilfe heute!",
+      "translation": {
+        "ru": "Спасибо за хорошую помощь сегодня!",
+        "uk": "Дякую за добру допомогу сьогодні!",
+        "en": "Thanks for the good help today!",
+        "pl": "Dzięki za dobrą pomoc dzisiaj!",
+        "es": "¡Gracias por la buena ayuda de hoy!",
+        "fr": "Merci pour la bonne aide aujourd’hui !",
+        "tr": "Bugünkü güzel yardımın için teşekkürler!",
+        "ro": "Mulțumesc pentru ajutorul bun de azi!",
+        "uz": "Bugungi yaxshi yordaming uchun rahmat!",
+        "hi": "आज अच्छी मदद के लिए धन्यवाद!",
+        "ar": "شكرًا على المساعدة الجيدة اليوم!"
+      },
+      "expect": "The student answers: Gern! Die neue Wohnung wird toll! / Kein Problem!",
+      "example": "Gern! Die neue Wohnung wird toll!",
+      "exampleTranslation": {
+        "ru": "Не за что! Новая квартира будет классной!",
+        "uk": "Нема за що! Нова квартира буде класною!",
+        "en": "You are welcome! The new flat will be great!",
+        "pl": "Nie ma za co! Nowe mieszkanie będzie super!",
+        "es": "¡De nada! ¡El piso nuevo va a quedar genial!",
+        "fr": "De rien ! Le nouvel appartement va être super !",
+        "tr": "Rica ederim! Yeni ev harika olacak!",
+        "ro": "Cu plăcere! Apartamentul nou va fi grozav!",
+        "uz": "Arzimaydi! Yangi kvartira zo‘r bo‘ladi!",
+        "hi": "कोई बात नहीं! नया फ़्लैट शानदार होगा!",
+        "ar": "عفوًا! الشقة الجديدة ستكون رائعة!"
+      }
+    },
+    {
+      "hedgehog": "Schön! Bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! До скорого, пока!",
+        "uk": "Чудово! До зустрічі, бувай!",
+        "en": "Nice! See you soon, bye!",
+        "pl": "Świetnie! Do zobaczenia, cześć!",
+        "es": "¡Qué bien! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! À bientôt, salut !",
+        "tr": "Güzel! Görüşürüz, hoşça kal!",
+        "ro": "Frumos! Pe curând, pa!",
+        "uz": "Ajoyib! Ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! जल्द मिलेंगे, अलविदा!",
+        "ar": "جميل! أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

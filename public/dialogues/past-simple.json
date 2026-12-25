@@ -1,0 +1,379 @@
+{
+  "region": "past-simple",
+  "level": "A2",
+  "context": "Speaking practice at the end of the first A2 land of the course. You are Mia, a friendly German woman. You ask the student about the past and go through what the land taught: war (ich war zu Hause, warst du, wir waren, ihr wart); hatte (ich hatte Zeit, keine Zeit, Urlaub, Kopfschmerzen, Geburtstag); war or hatte (ich war müde, ich hatte Stress, letzte Woche, letztes Jahr); konnte and musste (ich musste arbeiten, ich konnte nicht schlafen); wollte, durfte, sollte (als Kind wollte ich Pilot werden, ich durfte nicht fernsehen); word order with a modal verb in the past (the infinitive goes to the end); yesterday evening (Konzert, Hunger, toll, spät); childhood (als Kind, früher, das Dorf). Always ask in the Präteritum and expect answers in the Präteritum, not in the Perfekt. The student also knows all of A1. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wo warst du gestern?",
+      "translation": {
+        "ru": "Привет! Где ты был вчера?",
+        "uk": "Привіт! Де ти був учора?",
+        "en": "Hi! Where were you yesterday?",
+        "pl": "Cześć! Gdzie byłeś wczoraj?",
+        "es": "¡Hola! ¿Dónde estuviste ayer?",
+        "fr": "Salut ! Où étais-tu hier ?",
+        "tr": "Merhaba! Dün neredeydin?",
+        "ro": "Salut! Unde ai fost ieri?",
+        "uz": "Salom! Kecha qayerda eding?",
+        "hi": "नमस्ते! तुम कल कहाँ थे?",
+        "ar": "مرحبًا! أين كنت أمس؟"
+      },
+      "expect": "The student answers with war: Gestern war ich zu Hause. / Ich war im Büro. / Ich war im Park. If they say ich bin gestern zu Hause or ich hatte zu Hause, correct it to ich war zu Hause.",
+      "example": "Gestern war ich zu Hause.",
+      "exampleTranslation": {
+        "ru": "Вчера я был дома.",
+        "uk": "Учора я був удома.",
+        "en": "Yesterday I was at home.",
+        "pl": "Wczoraj byłem w domu.",
+        "es": "Ayer estuve en casa.",
+        "fr": "Hier, j’étais à la maison.",
+        "tr": "Dün evdeydim.",
+        "ro": "Ieri am fost acasă.",
+        "uz": "Kecha uyda edim.",
+        "hi": "कल मैं घर पर था।",
+        "ar": "أمس كنت في البيت."
+      }
+    },
+    {
+      "hedgehog": "Und wie war das Wetter?",
+      "translation": {
+        "ru": "А какая была погода?",
+        "uk": "А яка була погода?",
+        "en": "And how was the weather?",
+        "pl": "A jaka była pogoda?",
+        "es": "¿Y qué tiempo hizo?",
+        "fr": "Et quel temps faisait-il ?",
+        "tr": "Peki hava nasıldı?",
+        "ro": "Și cum a fost vremea?",
+        "uz": "Ob-havo qanday edi?",
+        "hi": "और मौसम कैसा था?",
+        "ar": "وكيف كان الطقس؟"
+      },
+      "expect": "The student answers with war: Das Wetter war gut. / Es war kalt. / Das Wetter war nicht gut. If they say ist, correct it to war.",
+      "example": "Das Wetter war gut.",
+      "exampleTranslation": {
+        "ru": "Погода была хорошая.",
+        "uk": "Погода була гарна.",
+        "en": "The weather was good.",
+        "pl": "Pogoda była dobra.",
+        "es": "Hizo buen tiempo.",
+        "fr": "Il faisait beau.",
+        "tr": "Hava güzeldi.",
+        "ro": "Vremea a fost bună.",
+        "uz": "Ob-havo yaxshi edi.",
+        "hi": "मौसम अच्छा था।",
+        "ar": "كان الطقس جيدًا."
+      }
+    },
+    {
+      "hedgehog": "Hattest du gestern Zeit?",
+      "translation": {
+        "ru": "У тебя вчера было время?",
+        "uk": "У тебе вчора був час?",
+        "en": "Did you have time yesterday?",
+        "pl": "Miałeś wczoraj czas?",
+        "es": "¿Tuviste tiempo ayer?",
+        "fr": "Tu avais du temps hier ?",
+        "tr": "Dün vaktin var mıydı?",
+        "ro": "Ai avut timp ieri?",
+        "uz": "Kecha vaqting bormidi?",
+        "hi": "क्या कल तुम्हारे पास समय था?",
+        "ar": "هل كان لديك وقت أمس؟"
+      },
+      "expect": "The student answers with hatte: Nein, gestern hatte ich keine Zeit. / Ja, ich hatte Zeit. If they say ich habe Zeit or ich war Zeit, correct it to ich hatte Zeit.",
+      "example": "Nein, gestern hatte ich keine Zeit.",
+      "exampleTranslation": {
+        "ru": "Нет, вчера у меня не было времени.",
+        "uk": "Ні, учора в мене не було часу.",
+        "en": "No, yesterday I had no time.",
+        "pl": "Nie, wczoraj nie miałem czasu.",
+        "es": "No, ayer no tuve tiempo.",
+        "fr": "Non, hier je n’avais pas le temps.",
+        "tr": "Hayır, dün vaktim yoktu.",
+        "ro": "Nu, ieri n-am avut timp.",
+        "uz": "Yo‘q, kecha vaqtim yo‘q edi.",
+        "hi": "नहीं, कल मेरे पास समय नहीं था।",
+        "ar": "لا، أمس لم يكن لدي وقت."
+      }
+    },
+    {
+      "hedgehog": "Warst du gestern müde?",
+      "translation": {
+        "ru": "Ты вчера был уставшим?",
+        "uk": "Ти вчора був утомлений?",
+        "en": "Were you tired yesterday?",
+        "pl": "Byłeś wczoraj zmęczony?",
+        "es": "¿Estabas cansado ayer?",
+        "fr": "Tu étais fatigué hier ?",
+        "tr": "Dün yorgun muydun?",
+        "ro": "Ai fost obosit ieri?",
+        "uz": "Kecha charchagan edingmi?",
+        "hi": "क्या तुम कल थके हुए थे?",
+        "ar": "هل كنت متعبًا أمس؟"
+      },
+      "expect": "The student answers with war and may give a reason with musste or hatte: Ja, ich musste lange arbeiten. / Ja, ich hatte Stress. / Nein, ich war nicht müde. If they say ich hatte müde, correct it to ich war müde.",
+      "example": "Ja, ich musste gestern lange arbeiten.",
+      "exampleTranslation": {
+        "ru": "Да, вчера мне пришлось долго работать.",
+        "uk": "Так, учора мені довелося довго працювати.",
+        "en": "Yes, I had to work late yesterday.",
+        "pl": "Tak, wczoraj musiałem długo pracować.",
+        "es": "Sí, ayer tuve que trabajar mucho tiempo.",
+        "fr": "Oui, hier j’ai dû travailler longtemps.",
+        "tr": "Evet, dün uzun süre çalışmak zorundaydım.",
+        "ro": "Da, ieri a trebuit să lucrez mult.",
+        "uz": "Ha, kecha uzoq ishlashim kerak edi.",
+        "hi": "हाँ, कल मुझे देर तक काम करना पड़ा।",
+        "ar": "نعم، أمس كان علي أن أعمل طويلًا."
+      }
+    },
+    {
+      "hedgehog": "Konntest du gestern gut schlafen?",
+      "translation": {
+        "ru": "Ты смог вчера хорошо поспать?",
+        "uk": "Ти зміг учора добре поспати?",
+        "en": "Could you sleep well yesterday?",
+        "pl": "Mogłeś wczoraj dobrze spać?",
+        "es": "¿Pudiste dormir bien ayer?",
+        "fr": "Tu as pu bien dormir hier ?",
+        "tr": "Dün iyi uyuyabildin mi?",
+        "ro": "Ai putut dormi bine ieri?",
+        "uz": "Kecha yaxshi uxlay oldingmi?",
+        "hi": "क्या तुम कल अच्छी तरह सो पाए?",
+        "ar": "هل استطعت أن تنام جيدًا أمس؟"
+      },
+      "expect": "The student answers with konnte, nicht before the infinitive: Nein, ich konnte nicht schlafen. / Ja, ich konnte gut schlafen. If they say ich konnte schlafen nicht, correct it to ich konnte nicht schlafen.",
+      "example": "Nein, ich konnte nicht schlafen.",
+      "exampleTranslation": {
+        "ru": "Нет, я не мог спать.",
+        "uk": "Ні, я не міг спати.",
+        "en": "No, I could not sleep.",
+        "pl": "Nie, nie mogłem spać.",
+        "es": "No, no pude dormir.",
+        "fr": "Non, je n’ai pas pu dormir.",
+        "tr": "Hayır, uyuyamadım.",
+        "ro": "Nu, n-am putut dormi.",
+        "uz": "Yo‘q, uxlay olmadim.",
+        "hi": "नहीं, मैं सो नहीं पाया।",
+        "ar": "لا، لم أستطع النوم."
+      }
+    },
+    {
+      "hedgehog": "Wo warst du letztes Jahr im Urlaub?",
+      "translation": {
+        "ru": "Где ты был в отпуске в прошлом году?",
+        "uk": "Де ти був у відпустці минулого року?",
+        "en": "Where were you on holiday last year?",
+        "pl": "Gdzie byłeś na urlopie w zeszłym roku?",
+        "es": "¿Dónde estuviste de vacaciones el año pasado?",
+        "fr": "Où étais-tu en vacances l’année dernière ?",
+        "tr": "Geçen yıl tatilde neredeydin?",
+        "ro": "Unde ai fost în concediu anul trecut?",
+        "uz": "O‘tgan yili ta’tilda qayerda eding?",
+        "hi": "पिछले साल छुट्टी में तुम कहाँ थे?",
+        "ar": "أين كنت في الإجازة العام الماضي؟"
+      },
+      "expect": "The student answers with war and a place, the verb second after letztes Jahr: Letztes Jahr war ich in Wien. / Ich war zu Hause. / Ich hatte keinen Urlaub. If they say letztes Jahr ich war, correct it to letztes Jahr war ich.",
+      "example": "Letztes Jahr war ich in Wien.",
+      "exampleTranslation": {
+        "ru": "В прошлом году я был в Вене.",
+        "uk": "Минулого року я був у Відні.",
+        "en": "Last year I was in Vienna.",
+        "pl": "W zeszłym roku byłem w Wiedniu.",
+        "es": "El año pasado estuve en Viena.",
+        "fr": "L’année dernière, j’étais à Vienne.",
+        "tr": "Geçen yıl Viyana’daydım.",
+        "ro": "Anul trecut am fost la Viena.",
+        "uz": "O‘tgan yili Venada edim.",
+        "hi": "पिछले साल मैं वियना में था।",
+        "ar": "العام الماضي كنت في فيينا."
+      }
+    },
+    {
+      "hedgehog": "Was wolltest du als Kind werden?",
+      "translation": {
+        "ru": "Кем ты хотел стать в детстве?",
+        "uk": "Ким ти хотів стати в дитинстві?",
+        "en": "What did you want to be as a child?",
+        "pl": "Kim chciałeś zostać jako dziecko?",
+        "es": "¿Qué querías ser de niño?",
+        "fr": "Qu’est-ce que tu voulais devenir enfant ?",
+        "tr": "Çocukken ne olmak istiyordun?",
+        "ro": "Ce voiai să te faci când erai copil?",
+        "uz": "Bolaligingda kim bo‘lishni xohlarding?",
+        "hi": "बचपन में तुम क्या बनना चाहते थे?",
+        "ar": "ماذا كنت تريد أن تصبح في طفولتك؟"
+      },
+      "expect": "The student answers with wollte and werden at the end: Als Kind wollte ich Pilot werden. / Ich wollte Arzt werden. / Ich wollte Lehrer werden. If they say ich wollte werden Pilot, correct it to ich wollte Pilot werden.",
+      "example": "Als Kind wollte ich Pilot werden.",
+      "exampleTranslation": {
+        "ru": "В детстве я хотел стать пилотом.",
+        "uk": "У дитинстві я хотів стати пілотом.",
+        "en": "As a child I wanted to be a pilot.",
+        "pl": "Jako dziecko chciałem zostać pilotem.",
+        "es": "De niño quería ser piloto.",
+        "fr": "Enfant, je voulais devenir pilote.",
+        "tr": "Çocukken pilot olmak istiyordum.",
+        "ro": "Când eram copil voiam să mă fac pilot.",
+        "uz": "Bolaligimda uchuvchi bo‘lishni xohlardim.",
+        "hi": "बचपन में मैं पायलट बनना चाहता था।",
+        "ar": "في طفولتي كنت أريد أن أصبح طيارًا."
+      }
+    },
+    {
+      "hedgehog": "Durftest du als Kind lange fernsehen?",
+      "translation": {
+        "ru": "Тебе в детстве можно было долго смотреть телевизор?",
+        "uk": "Тобі в дитинстві можна було довго дивитися телевізор?",
+        "en": "Were you allowed to watch TV for long as a child?",
+        "pl": "Czy jako dziecko mogłeś długo oglądać telewizję?",
+        "es": "¿De niño podías ver la tele mucho tiempo?",
+        "fr": "Enfant, tu avais le droit de regarder longtemps la télé ?",
+        "tr": "Çocukken uzun süre televizyon izlemene izin var mıydı?",
+        "ro": "Aveai voie să te uiți mult la televizor când erai copil?",
+        "uz": "Bolaligingda uzoq televizor ko‘rishingga ruxsat bormidi?",
+        "hi": "क्या बचपन में तुम्हें देर तक टीवी देखने की इजाज़त थी?",
+        "ar": "هل كان يُسمح لك بمشاهدة التلفاز طويلًا في طفولتك؟"
+      },
+      "expect": "The student answers with durfte: Nein, ich durfte nicht lange fernsehen. / Ja, ich durfte lange fernsehen. / Nein, ich musste um acht Uhr im Bett sein. If they say ich darf, correct it to ich durfte.",
+      "example": "Nein, ich durfte nicht lange fernsehen.",
+      "exampleTranslation": {
+        "ru": "Нет, мне нельзя было долго смотреть телевизор.",
+        "uk": "Ні, мені не можна було довго дивитися телевізор.",
+        "en": "No, I was not allowed to watch TV for long.",
+        "pl": "Nie, nie mogłem długo oglądać telewizji.",
+        "es": "No, no podía ver la tele mucho tiempo.",
+        "fr": "Non, je n’avais pas le droit de regarder longtemps la télé.",
+        "tr": "Hayır, uzun süre televizyon izleyemezdim.",
+        "ro": "Nu, nu aveam voie să mă uit mult la televizor.",
+        "uz": "Yo‘q, uzoq televizor ko‘rishim mumkin emas edi.",
+        "hi": "नहीं, मुझे देर तक टीवी देखने की इजाज़त नहीं थी।",
+        "ar": "لا، لم يكن يُسمح لي بمشاهدة التلفاز طويلًا."
+      }
+    },
+    {
+      "hedgehog": "Konntest du als Kind schwimmen?",
+      "translation": {
+        "ru": "Ты в детстве умел плавать?",
+        "uk": "Ти в дитинстві вмів плавати?",
+        "en": "Could you swim as a child?",
+        "pl": "Umiałeś pływać jako dziecko?",
+        "es": "¿Sabías nadar de niño?",
+        "fr": "Tu savais nager enfant ?",
+        "tr": "Çocukken yüzebiliyor muydun?",
+        "ro": "Știai să înoți când erai copil?",
+        "uz": "Bolaligingda suza olarmiding?",
+        "hi": "क्या तुम बचपन में तैर सकते थे?",
+        "ar": "هل كنت تستطيع السباحة في طفولتك؟"
+      },
+      "expect": "The student answers with konnte and the infinitive at the end: Ja, als Kind konnte ich schon schwimmen. / Nein, ich konnte nicht schwimmen. If they say ich konnte schwimme or ich kann, correct it to ich konnte schwimmen.",
+      "example": "Ja, als Kind konnte ich schon schwimmen.",
+      "exampleTranslation": {
+        "ru": "Да, в детстве я уже умел плавать.",
+        "uk": "Так, у дитинстві я вже вмів плавати.",
+        "en": "Yes, as a child I could already swim.",
+        "pl": "Tak, jako dziecko już umiałem pływać.",
+        "es": "Sí, de niño ya sabía nadar.",
+        "fr": "Oui, enfant, je savais déjà nager.",
+        "tr": "Evet, çocukken zaten yüzebiliyordum.",
+        "ro": "Da, când eram copil știam deja să înot.",
+        "uz": "Ha, bolaligimda suza olardim.",
+        "hi": "हाँ, बचपन में मैं पहले से तैर सकता था।",
+        "ar": "نعم، في طفولتي كنت أستطيع السباحة."
+      }
+    },
+    {
+      "hedgehog": "Hattest du als Kind eine Katze oder einen Hund?",
+      "translation": {
+        "ru": "У тебя в детстве была кошка или собака?",
+        "uk": "У тебе в дитинстві була кішка чи собака?",
+        "en": "Did you have a cat or a dog as a child?",
+        "pl": "Miałeś jako dziecko kota czy psa?",
+        "es": "¿De niño tenías un gato o un perro?",
+        "fr": "Enfant, tu avais un chat ou un chien ?",
+        "tr": "Çocukken kedin mi vardı, köpeğin mi?",
+        "ro": "Când erai copil aveai o pisică sau un câine?",
+        "uz": "Bolaligingda mushuging bormidi yoki iting?",
+        "hi": "क्या बचपन में तुम्हारे पास बिल्ली थी या कुत्ता?",
+        "ar": "هل كانت لديك قطة أم كلب في طفولتك؟"
+      },
+      "expect": "The student answers with hatte: Als Kind hatte ich eine Katze. / Ich hatte einen Hund. / Ich wollte einen Hund haben, aber ich durfte nicht.",
+      "example": "Als Kind hatte ich eine Katze.",
+      "exampleTranslation": {
+        "ru": "В детстве у меня была кошка.",
+        "uk": "У дитинстві в мене була кішка.",
+        "en": "As a child I had a cat.",
+        "pl": "Jako dziecko miałem kota.",
+        "es": "De niño tenía un gato.",
+        "fr": "Enfant, j’avais un chat.",
+        "tr": "Çocukken bir kedim vardı.",
+        "ro": "Când eram copil aveam o pisică.",
+        "uz": "Bolaligimda mushugim bor edi.",
+        "hi": "बचपन में मेरे पास एक बिल्ली थी।",
+        "ar": "في طفولتي كانت عندي قطة."
+      }
+    },
+    {
+      "hedgehog": "Was wolltest du am Sonntag machen?",
+      "translation": {
+        "ru": "Что ты хотел сделать в воскресенье?",
+        "uk": "Що ти хотів зробити в неділю?",
+        "en": "What did you want to do on Sunday?",
+        "pl": "Co chciałeś robić w niedzielę?",
+        "es": "¿Qué querías hacer el domingo?",
+        "fr": "Qu’est-ce que tu voulais faire dimanche ?",
+        "tr": "Pazar günü ne yapmak istiyordun?",
+        "ro": "Ce voiai să faci duminică?",
+        "uz": "Yakshanba kuni nima qilmoqchi eding?",
+        "hi": "तुम रविवार को क्या करना चाहते थे?",
+        "ar": "ماذا كنت تريد أن تفعل يوم الأحد؟"
+      },
+      "expect": "The student answers with wollte and the infinitive at the end, maybe with aber: Ich wollte ins Kino gehen, aber ich musste arbeiten. / Ich wollte lange schlafen. / Wir wollten Pizza essen.",
+      "example": "Ich wollte ins Kino gehen, aber ich musste arbeiten.",
+      "exampleTranslation": {
+        "ru": "Я хотел пойти в кино, но мне нужно было работать.",
+        "uk": "Я хотів піти в кіно, але мені треба було працювати.",
+        "en": "I wanted to go to the cinema, but I had to work.",
+        "pl": "Chciałem iść do kina, ale musiałem pracować.",
+        "es": "Quería ir al cine, pero tuve que trabajar.",
+        "fr": "Je voulais aller au cinéma, mais je devais travailler.",
+        "tr": "Sinemaya gitmek istiyordum ama çalışmak zorundaydım.",
+        "ro": "Voiam să merg la cinema, dar a trebuit să lucrez.",
+        "uz": "Kinoga bormoqchi edim, lekin ishlashim kerak edi.",
+        "hi": "मैं सिनेमा जाना चाहता था, लेकिन मुझे काम करना पड़ा।",
+        "ar": "كنت أريد الذهاب إلى السينما، لكن كان علي أن أعمل."
+      }
+    },
+    {
+      "hedgehog": "Toll! Ich muss jetzt gehen. Tschüss!",
+      "translation": {
+        "ru": "Здорово! Мне пора идти. Пока!",
+        "uk": "Чудово! Мені треба йти. Бувай!",
+        "en": "Great! I have to go now. Bye!",
+        "pl": "Super! Muszę już iść. Cześć!",
+        "es": "¡Genial! Ahora tengo que irme. ¡Adiós!",
+        "fr": "Super ! Je dois y aller. Salut !",
+        "tr": "Harika! Şimdi gitmem lazım. Hoşça kal!",
+        "ro": "Super! Trebuie să plec acum. Pa!",
+        "uz": "Zo‘r! Endi ketishim kerak. Xayr!",
+        "hi": "बढ़िया! मुझे अब जाना है। अलविदा!",
+        "ar": "رائع! يجب أن أذهب الآن. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald! / Danke, tschüss!",
+      "example": "Tschüss! Bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока! До скорого!",
+        "uk": "Бувай! До зустрічі!",
+        "en": "Bye! See you soon!",
+        "pl": "Cześć! Do zobaczenia!",
+        "es": "¡Adiós! ¡Hasta pronto!",
+        "fr": "Salut ! À bientôt !",
+        "tr": "Hoşça kal! Görüşürüz!",
+        "ro": "Pa! Pe curând!",
+        "uz": "Xayr! Ko‘rishguncha!",
+        "hi": "अलविदा! जल्द मिलेंगे!",
+        "ar": "إلى اللقاء! أراك قريبًا!"
+      }
+    }
+  ]
+}

@@ -6,6 +6,7 @@ const pendingLocale = ref(null)
 const currentActiveCode = computed(() => pendingLocale.value || locale.value)
 
 const searchQuery = ref('')
+const { showLanguageSwitch } = useLanguageSwitch()
 
 const filteredLocales = computed(() => {
   if (!searchQuery.value) return locales.value
@@ -18,6 +19,8 @@ const filteredLocales = computed(() => {
 const selectLanguage = async (code) => {
   if (code === locale.value) return
 
+  const target = locales.value.find(loc => loc.code === code)
+  showLanguageSwitch(locale.value, code, target?.name || code)
   pendingLocale.value = code
 
   try {

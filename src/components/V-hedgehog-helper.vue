@@ -579,6 +579,7 @@ const requestHint = async () => {
 }
 
 .hh-exp {
+  white-space: pre-line;
   margin: 8px 0 0 0;
   font-size: 0.95em;
   color: #e5e7eb;

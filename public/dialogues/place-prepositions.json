@@ -1,0 +1,379 @@
+{
+  "region": "place-prepositions",
+  "level": "A2",
+  "context": "Speaking practice at the end of the first A2 land about place prepositions (Wo?). You are Mia, a friendly German woman. You talk with the student about where they are, where their things are at home, what is near their house and where they meet friends in town; react to their answers and share a little about yourself. Go through what the land taught: in, auf, an with the dative (auf dem Tisch, an der Wand, in der Tasche, im, am); unter and über; vor and hinter; neben and zwischen; im Park, im Café, an der Haltestelle, an der Ecke, am Bahnhof; the question Wo? and mein, dein in the dative (in meinem Zimmer, in meiner Tasche); liegen, stehen, hängen, sitzen. The student also knows all of A1. If the student uses the accusative after a place preposition (auf den Tisch), gently give the dative form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wo bist du gerade?",
+      "translation": {
+        "ru": "Привет! Где ты сейчас?",
+        "uk": "Привіт! Де ти зараз?",
+        "en": "Hi! Where are you right now?",
+        "pl": "Cześć! Gdzie teraz jesteś?",
+        "es": "¡Hola! ¿Dónde estás ahora?",
+        "fr": "Salut ! Tu es où en ce moment ?",
+        "tr": "Merhaba! Şu an neredesin?",
+        "ro": "Salut! Unde ești acum?",
+        "uz": "Salom! Hozir qayerdasan?",
+        "hi": "नमस्ते! तुम अभी कहाँ हो?",
+        "ar": "مرحبًا! أين أنت الآن؟"
+      },
+      "expect": "The student says where they are with in, im or an: Ich bin zu Hause im Wohnzimmer. / Ich bin im Café. / Ich sitze im Bus.",
+      "example": "Ich bin zu Hause in meinem Zimmer.",
+      "exampleTranslation": {
+        "ru": "Я дома, в своей комнате.",
+        "uk": "Я вдома, у своїй кімнаті.",
+        "en": "I am at home in my room.",
+        "pl": "Jestem w domu, w swoim pokoju.",
+        "es": "Estoy en casa, en mi habitación.",
+        "fr": "Je suis à la maison, dans ma chambre.",
+        "tr": "Evdeyim, odamdayım.",
+        "ro": "Sunt acasă, în camera mea.",
+        "uz": "Uydaman, xonamdaman.",
+        "hi": "मैं घर पर अपने कमरे में हूँ।",
+        "ar": "أنا في البيت، في غرفتي."
+      }
+    },
+    {
+      "hedgehog": "Und wo liegt dein Handy jetzt?",
+      "translation": {
+        "ru": "А где сейчас лежит твой телефон?",
+        "uk": "А де зараз лежить твій телефон?",
+        "en": "And where is your phone lying now?",
+        "pl": "A gdzie teraz leży twój telefon?",
+        "es": "¿Y dónde está tu móvil ahora?",
+        "fr": "Et où est ton portable maintenant ?",
+        "tr": "Peki telefonun şu an nerede duruyor?",
+        "ro": "Și unde stă acum telefonul tău?",
+        "uz": "Telefoning hozir qayerda turibdi?",
+        "hi": "और तुम्हारा फ़ोन अभी कहाँ रखा है?",
+        "ar": "وأين هاتفك الآن؟"
+      },
+      "expect": "The student answers with liegt and a dative: Mein Handy liegt auf dem Tisch. / Es ist in meiner Hand. / Es liegt neben mir. If they say auf den Tisch, correct it to auf dem Tisch.",
+      "example": "Mein Handy liegt auf dem Tisch.",
+      "exampleTranslation": {
+        "ru": "Мой телефон лежит на столе.",
+        "uk": "Мій телефон лежить на столі.",
+        "en": "My phone is lying on the table.",
+        "pl": "Mój telefon leży na stole.",
+        "es": "Mi móvil está encima de la mesa.",
+        "fr": "Mon portable est sur la table.",
+        "tr": "Telefonum masanın üstünde.",
+        "ro": "Telefonul meu stă pe masă.",
+        "uz": "Telefonim stol ustida.",
+        "hi": "मेरा फ़ोन मेज़ पर रखा है।",
+        "ar": "هاتفي على الطاولة."
+      }
+    },
+    {
+      "hedgehog": "Ich suche immer meinen Schlüssel. Wo ist dein Schlüssel?",
+      "translation": {
+        "ru": "Я вечно ищу свой ключ. А где твой ключ?",
+        "uk": "Я вічно шукаю свій ключ. А де твій ключ?",
+        "en": "I am always looking for my key. Where is your key?",
+        "pl": "Zawsze szukam swojego klucza. A gdzie jest twój klucz?",
+        "es": "Siempre busco mi llave. ¿Dónde está tu llave?",
+        "fr": "Je cherche toujours ma clé. Où est ta clé ?",
+        "tr": "Hep anahtarımı arıyorum. Senin anahtarın nerede?",
+        "ro": "Mereu îmi caut cheia. Unde e cheia ta?",
+        "uz": "Men doim kalitimni qidiraman. Sening kaliting qayerda?",
+        "hi": "मैं हमेशा अपनी चाबी ढूँढती रहती हूँ। तुम्हारी चाबी कहाँ है?",
+        "ar": "أنا أبحث دائمًا عن مفتاحي. أين مفتاحك؟"
+      },
+      "expect": "The student answers with in and the dative of mein: Mein Schlüssel ist in meiner Tasche. / Er ist in der Jacke. / Er hängt an der Wand. If they say in meine Tasche, correct it to in meiner Tasche.",
+      "example": "Mein Schlüssel ist in meiner Jacke.",
+      "exampleTranslation": {
+        "ru": "Мой ключ в моей куртке.",
+        "uk": "Мій ключ у моїй куртці.",
+        "en": "My key is in my jacket.",
+        "pl": "Mój klucz jest w mojej kurtce.",
+        "es": "Mi llave está en mi chaqueta.",
+        "fr": "Ma clé est dans ma veste.",
+        "tr": "Anahtarım ceketimde.",
+        "ro": "Cheia mea e în geaca mea.",
+        "uz": "Kalitim kurtkamda.",
+        "hi": "मेरी चाबी मेरी जैकेट में है।",
+        "ar": "مفتاحي في سترتي."
+      }
+    },
+    {
+      "hedgehog": "Was hängt in deinem Zimmer an der Wand?",
+      "translation": {
+        "ru": "Что висит на стене в твоей комнате?",
+        "uk": "Що висить на стіні у твоїй кімнаті?",
+        "en": "What is hanging on the wall in your room?",
+        "pl": "Co wisi na ścianie w twoim pokoju?",
+        "es": "¿Qué hay colgado en la pared de tu habitación?",
+        "fr": "Qu’est-ce qui est accroché au mur dans ta chambre ?",
+        "tr": "Odanda duvarda ne asılı?",
+        "ro": "Ce atârnă pe perete în camera ta?",
+        "uz": "Xonangda devorda nima osilgan?",
+        "hi": "तुम्हारे कमरे में दीवार पर क्या टँगा है?",
+        "ar": "ماذا يعلق على الحائط في غرفتك؟"
+      },
+      "expect": "The student answers with hängt: An der Wand hängt ein Bild. / Eine Uhr hängt an der Wand. / Nichts.",
+      "example": "An der Wand hängt ein Bild.",
+      "exampleTranslation": {
+        "ru": "На стене висит картина.",
+        "uk": "На стіні висить картина.",
+        "en": "A picture is hanging on the wall.",
+        "pl": "Na ścianie wisi obraz.",
+        "es": "En la pared hay un cuadro.",
+        "fr": "Au mur, il y a un tableau.",
+        "tr": "Duvarda bir resim asılı.",
+        "ro": "Pe perete atârnă un tablou.",
+        "uz": "Devorda rasm osilgan.",
+        "hi": "दीवार पर एक तस्वीर टँगी है।",
+        "ar": "على الحائط لوحة معلقة."
+      }
+    },
+    {
+      "hedgehog": "Und was steht neben deinem Bett?",
+      "translation": {
+        "ru": "А что стоит рядом с твоей кроватью?",
+        "uk": "А що стоїть біля твого ліжка?",
+        "en": "And what is standing next to your bed?",
+        "pl": "A co stoi obok twojego łóżka?",
+        "es": "¿Y qué hay al lado de tu cama?",
+        "fr": "Et qu’est-ce qu’il y a à côté de ton lit ?",
+        "tr": "Peki yatağının yanında ne var?",
+        "ro": "Și ce stă lângă patul tău?",
+        "uz": "Karavoting yonida nima turibdi?",
+        "hi": "और तुम्हारे बिस्तर के पास क्या रखा है?",
+        "ar": "وماذا يوجد بجانب سريرك؟"
+      },
+      "expect": "The student answers with steht and neben dem: Neben dem Bett steht eine Lampe. / Ein Regal steht neben dem Bett.",
+      "example": "Neben dem Bett steht eine Lampe.",
+      "exampleTranslation": {
+        "ru": "Рядом с кроватью стоит лампа.",
+        "uk": "Біля ліжка стоїть лампа.",
+        "en": "A lamp is standing next to the bed.",
+        "pl": "Obok łóżka stoi lampa.",
+        "es": "Al lado de la cama hay una lámpara.",
+        "fr": "À côté du lit, il y a une lampe.",
+        "tr": "Yatağın yanında bir lamba var.",
+        "ro": "Lângă pat stă o lampă.",
+        "uz": "Karavot yonida chiroq turibdi.",
+        "hi": "बिस्तर के पास एक लैंप रखा है।",
+        "ar": "بجانب السرير مصباح."
+      }
+    },
+    {
+      "hedgehog": "Meine Katze schläft immer unter dem Bett. Hast du ein Tier?",
+      "translation": {
+        "ru": "Моя кошка всегда спит под кроватью. У тебя есть животное?",
+        "uk": "Моя кішка завжди спить під ліжком. У тебе є тварина?",
+        "en": "My cat always sleeps under the bed. Do you have a pet?",
+        "pl": "Mój kot zawsze śpi pod łóżkiem. Masz jakieś zwierzę?",
+        "es": "Mi gata siempre duerme debajo de la cama. ¿Tienes un animal?",
+        "fr": "Ma chatte dort toujours sous le lit. Tu as un animal ?",
+        "tr": "Kedim hep yatağın altında uyur. Senin bir hayvanın var mı?",
+        "ro": "Pisica mea doarme mereu sub pat. Ai un animal?",
+        "uz": "Mushugim doim karavot ostida uxlaydi. Senda hayvon bormi?",
+        "hi": "मेरी बिल्ली हमेशा बिस्तर के नीचे सोती है। क्या तुम्हारे पास कोई पालतू जानवर है?",
+        "ar": "قطتي تنام دائمًا تحت السرير. هل عندك حيوان؟"
+      },
+      "expect": "The student answers and may say where the animal sleeps: Ja, ich habe einen Hund. Er schläft auf dem Sofa. / Nein, ich habe kein Tier.",
+      "example": "Ja, ich habe einen Hund. Er schläft auf dem Sofa.",
+      "exampleTranslation": {
+        "ru": "Да, у меня есть собака. Она спит на диване.",
+        "uk": "Так, у мене є собака. Він спить на дивані.",
+        "en": "Yes, I have a dog. He sleeps on the sofa.",
+        "pl": "Tak, mam psa. Śpi na kanapie.",
+        "es": "Sí, tengo un perro. Duerme en el sofá.",
+        "fr": "Oui, j’ai un chien. Il dort sur le canapé.",
+        "tr": "Evet, bir köpeğim var. Kanepede uyur.",
+        "ro": "Da, am un câine. Doarme pe canapea.",
+        "uz": "Ha, itim bor. U divanda uxlaydi.",
+        "hi": "हाँ, मेरे पास एक कुत्ता है। वह सोफ़े पर सोता है।",
+        "ar": "نعم، عندي كلب. ينام على الأريكة."
+      }
+    },
+    {
+      "hedgehog": "Was siehst du vor deinem Haus?",
+      "translation": {
+        "ru": "Что ты видишь перед своим домом?",
+        "uk": "Що ти бачиш перед своїм будинком?",
+        "en": "What do you see in front of your house?",
+        "pl": "Co widzisz przed swoim domem?",
+        "es": "¿Qué ves delante de tu casa?",
+        "fr": "Qu’est-ce que tu vois devant ta maison ?",
+        "tr": "Evinin önünde ne görüyorsun?",
+        "ro": "Ce vezi în fața casei tale?",
+        "uz": "Uying oldida nimani ko‘rasan?",
+        "hi": "तुम्हें अपने घर के सामने क्या दिखता है?",
+        "ar": "ماذا ترى أمام بيتك؟"
+      },
+      "expect": "The student answers with vor dem and a dative: Vor dem Haus ist eine Straße. / Vor meinem Haus steht mein Auto. / Vor dem Haus ist ein Park.",
+      "example": "Vor meinem Haus ist eine Straße und ein Park.",
+      "exampleTranslation": {
+        "ru": "Перед моим домом улица и парк.",
+        "uk": "Перед моїм будинком вулиця і парк.",
+        "en": "In front of my house there is a street and a park.",
+        "pl": "Przed moim domem jest ulica i park.",
+        "es": "Delante de mi casa hay una calle y un parque.",
+        "fr": "Devant ma maison, il y a une rue et un parc.",
+        "tr": "Evimin önünde bir cadde ve bir park var.",
+        "ro": "În fața casei mele e o stradă și un parc.",
+        "uz": "Uyim oldida ko‘cha va park bor.",
+        "hi": "मेरे घर के सामने एक सड़क और एक पार्क है।",
+        "ar": "أمام بيتي شارع وحديقة."
+      }
+    },
+    {
+      "hedgehog": "Wo ist bei dir die Haltestelle?",
+      "translation": {
+        "ru": "Где у тебя остановка?",
+        "uk": "Де в тебе зупинка?",
+        "en": "Where is the bus stop near you?",
+        "pl": "Gdzie jest u ciebie przystanek?",
+        "es": "¿Dónde está la parada cerca de ti?",
+        "fr": "Où est l’arrêt de bus chez toi ?",
+        "tr": "Senin oralarda durak nerede?",
+        "ro": "Unde e stația la tine?",
+        "uz": "Senda bekat qayerda?",
+        "hi": "तुम्हारे यहाँ बस स्टॉप कहाँ है?",
+        "ar": "أين موقف الحافلات عندك؟"
+      },
+      "expect": "The student describes the place: Die Haltestelle ist an der Ecke. / Sie ist neben dem Supermarkt. / Sie ist zwischen der Bank und der Post.",
+      "example": "Die Haltestelle ist an der Ecke, neben dem Supermarkt.",
+      "exampleTranslation": {
+        "ru": "Остановка на углу, рядом с супермаркетом.",
+        "uk": "Зупинка на розі, біля супермаркету.",
+        "en": "The bus stop is on the corner, next to the supermarket.",
+        "pl": "Przystanek jest na rogu, obok supermarketu.",
+        "es": "La parada está en la esquina, al lado del supermercado.",
+        "fr": "L’arrêt est au coin, à côté du supermarché.",
+        "tr": "Durak köşede, süpermarketin yanında.",
+        "ro": "Stația e la colț, lângă supermarket.",
+        "uz": "Bekat burchakda, supermarket yonida.",
+        "hi": "बस स्टॉप कोने पर है, सुपरमार्केट के पास।",
+        "ar": "الموقف عند الزاوية، بجانب السوبرماركت."
+      }
+    },
+    {
+      "hedgehog": "Und wo kaufst du Brot?",
+      "translation": {
+        "ru": "А где ты покупаешь хлеб?",
+        "uk": "А де ти купуєш хліб?",
+        "en": "And where do you buy bread?",
+        "pl": "A gdzie kupujesz chleb?",
+        "es": "¿Y dónde compras el pan?",
+        "fr": "Et où tu achètes le pain ?",
+        "tr": "Peki ekmeği nereden alırsın?",
+        "ro": "Și de unde cumperi pâine?",
+        "uz": "Nonni qayerdan sotib olasan?",
+        "hi": "और तुम रोटी कहाँ से ख़रीदते हो?",
+        "ar": "ومن أين تشتري الخبز؟"
+      },
+      "expect": "The student answers with in der or im: In der Bäckerei neben der Schule. / Im Supermarkt. If they say in die Bäckerei, correct it to in der Bäckerei.",
+      "example": "Ich kaufe Brot in der Bäckerei neben der Schule.",
+      "exampleTranslation": {
+        "ru": "Я покупаю хлеб в пекарне рядом со школой.",
+        "uk": "Я купую хліб у пекарні біля школи.",
+        "en": "I buy bread at the bakery next to the school.",
+        "pl": "Kupuję chleb w piekarni obok szkoły.",
+        "es": "Compro el pan en la panadería al lado del colegio.",
+        "fr": "J’achète le pain à la boulangerie à côté de l’école.",
+        "tr": "Ekmeği okulun yanındaki fırından alırım.",
+        "ro": "Cumpăr pâine de la brutăria de lângă școală.",
+        "uz": "Nonni maktab yonidagi novvoyxonadan olaman.",
+        "hi": "मैं स्कूल के पास वाली बेकरी से रोटी ख़रीदता हूँ।",
+        "ar": "أشتري الخبز من المخبز بجانب المدرسة."
+      }
+    },
+    {
+      "hedgehog": "Wo triffst du gern deine Freunde?",
+      "translation": {
+        "ru": "Где ты любишь встречаться с друзьями?",
+        "uk": "Де ти любиш зустрічатися з друзями?",
+        "en": "Where do you like to meet your friends?",
+        "pl": "Gdzie lubisz spotykać się z przyjaciółmi?",
+        "es": "¿Dónde te gusta quedar con tus amigos?",
+        "fr": "Où tu aimes retrouver tes amis ?",
+        "tr": "Arkadaşlarınla nerede buluşmayı seversin?",
+        "ro": "Unde îți place să te întâlnești cu prietenii?",
+        "uz": "Do‘stlaring bilan qayerda uchrashishni yoqtirasan?",
+        "hi": "तुम्हें अपने दोस्तों से कहाँ मिलना पसंद है?",
+        "ar": "أين تحب أن تلتقي بأصدقائك؟"
+      },
+      "expect": "The student answers with im or vor dem: Im Café. / Im Park. / Vor dem Kino. / Ich treffe meine Freunde im Café an der Ecke.",
+      "example": "Ich treffe meine Freunde gern im Café.",
+      "exampleTranslation": {
+        "ru": "Я люблю встречаться с друзьями в кафе.",
+        "uk": "Я люблю зустрічатися з друзями в кафе.",
+        "en": "I like to meet my friends at a café.",
+        "pl": "Lubię spotykać się z przyjaciółmi w kawiarni.",
+        "es": "Me gusta quedar con mis amigos en una cafetería.",
+        "fr": "J’aime retrouver mes amis au café.",
+        "tr": "Arkadaşlarımla kafede buluşmayı severim.",
+        "ro": "Îmi place să mă întâlnesc cu prietenii la cafenea.",
+        "uz": "Do‘stlarim bilan kafeda uchrashishni yoqtiraman.",
+        "hi": "मुझे अपने दोस्तों से कैफ़े में मिलना पसंद है।",
+        "ar": "أحب أن ألتقي بأصدقائي في المقهى."
+      }
+    },
+    {
+      "hedgehog": "Trinken wir morgen zusammen einen Kaffee? Wo treffen wir uns?",
+      "translation": {
+        "ru": "Выпьем завтра вместе кофе? Где встретимся?",
+        "uk": "Вип’ємо завтра разом кави? Де зустрінемося?",
+        "en": "Shall we have a coffee together tomorrow? Where shall we meet?",
+        "pl": "Napijemy się jutro razem kawy? Gdzie się spotkamy?",
+        "es": "¿Tomamos un café mañana juntos? ¿Dónde quedamos?",
+        "fr": "On prend un café ensemble demain ? On se retrouve où ?",
+        "tr": "Yarın birlikte kahve içelim mi? Nerede buluşalım?",
+        "ro": "Bem mâine o cafea împreună? Unde ne întâlnim?",
+        "uz": "Ertaga birga qahva ichamizmi? Qayerda uchrashamiz?",
+        "hi": "कल साथ में कॉफ़ी पिएँ? हम कहाँ मिलें?",
+        "ar": "هل نشرب القهوة معًا غدًا؟ أين نلتقي؟"
+      },
+      "expect": "The student accepts and names a place, or declines politely: Gern! Wir treffen uns vor dem Café. / Am Bahnhof. / Morgen kann ich leider nicht.",
+      "example": "Gern! Wir treffen uns vor dem Café an der Ecke.",
+      "exampleTranslation": {
+        "ru": "С удовольствием! Встретимся перед кафе на углу.",
+        "uk": "Із задоволенням! Зустрінемося перед кафе на розі.",
+        "en": "Sure! Let’s meet in front of the café on the corner.",
+        "pl": "Chętnie! Spotkajmy się przed kawiarnią na rogu.",
+        "es": "¡Claro! Quedamos delante de la cafetería de la esquina.",
+        "fr": "Avec plaisir ! On se retrouve devant le café au coin.",
+        "tr": "Memnuniyetle! Köşedeki kafenin önünde buluşalım.",
+        "ro": "Cu plăcere! Ne întâlnim în fața cafenelei de la colț.",
+        "uz": "Bajonidil! Burchakdagi kafe oldida uchrashamiz.",
+        "hi": "ज़रूर! हम कोने वाले कैफ़े के सामने मिलते हैं।",
+        "ar": "بكل سرور! نلتقي أمام المقهى عند الزاوية."
+      }
+    },
+    {
+      "hedgehog": "Gut! Dann bis bald, tschüss!",
+      "translation": {
+        "ru": "Хорошо! Тогда до скорого, пока!",
+        "uk": "Добре! Тоді до зустрічі, бувай!",
+        "en": "Good! See you soon then, bye!",
+        "pl": "Dobrze! To do zobaczenia, cześć!",
+        "es": "¡Bien! Entonces hasta pronto, ¡adiós!",
+        "fr": "Bien ! Alors à bientôt, salut !",
+        "tr": "Tamam! O zaman görüşürüz, hoşça kal!",
+        "ro": "Bine! Atunci pe curând, pa!",
+        "uz": "Yaxshi! Unda ko‘rishguncha, xayr!",
+        "hi": "ठीक है! तो जल्द मिलेंगे, अलविदा!",
+        "ar": "حسنًا! إذن أراك قريبًا، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss, bis bald! / Bis morgen!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

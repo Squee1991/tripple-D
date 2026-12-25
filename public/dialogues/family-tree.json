@@ -1,0 +1,317 @@
+{
+  "region": "family-tree",
+  "level": "A1",
+  "context": "Speaking practice at the end of the seventh land of the course. You are Mia, a friendly German woman. You ask the student about their own family and react to what they tell you; if they have no siblings or are not married, accept it and go on. Go through what the land taught: possessives mein, dein with the ein endings (meine Mutter, mein Bruder); sein for a male owner and ihr for a female owner; unser, euer; the accusative meinen, deinen for masculine nouns after besuchen and vermissen; family words (Eltern, Großeltern, Oma, Opa, Geschwister, Bruder, Schwester, verheiratet, ledig); a family photo (links, rechts, in der Mitte); ähnlich, feiern, Geburtstag. The student also knows the first six lands, including vowel change verbs. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ist deine Familie groß?",
+      "translation": {
+        "ru": "Привет! У тебя большая семья?",
+        "uk": "Привіт! У тебе велика родина?",
+        "en": "Hi! Is your family big?",
+        "pl": "Cześć! Masz dużą rodzinę?",
+        "es": "¡Hola! ¿Tu familia es grande?",
+        "fr": "Salut ! Ta famille est grande ?",
+        "tr": "Merhaba! Ailen büyük mü?",
+        "ro": "Salut! Familia ta e mare?",
+        "uz": "Salom! Oilang kattami?",
+        "hi": "नमस्ते! क्या तुम्हारा परिवार बड़ा है?",
+        "ar": "مرحبًا! هل عائلتك كبيرة؟"
+      },
+      "expect": "The student answers with meine: Ja, meine Familie ist groß. / Nein, meine Familie ist klein. If they say mein Familie, correct it to meine Familie.",
+      "example": "Ja, meine Familie ist groß.",
+      "exampleTranslation": {
+        "ru": "Да, моя семья большая.",
+        "uk": "Так, моя родина велика.",
+        "en": "Yes, my family is big.",
+        "pl": "Tak, moja rodzina jest duża.",
+        "es": "Sí, mi familia es grande.",
+        "fr": "Oui, ma famille est grande.",
+        "tr": "Evet, ailem büyük.",
+        "ro": "Da, familia mea e mare.",
+        "uz": "Ha, oilam katta.",
+        "hi": "हाँ, मेरा परिवार बड़ा है।",
+        "ar": "نعم، عائلتي كبيرة."
+      }
+    },
+    {
+      "hedgehog": "Hast du Geschwister?",
+      "translation": {
+        "ru": "У тебя есть братья или сёстры?",
+        "uk": "У тебе є брати чи сестри?",
+        "en": "Do you have brothers or sisters?",
+        "pl": "Masz rodzeństwo?",
+        "es": "¿Tienes hermanos?",
+        "fr": "Tu as des frères et sœurs ?",
+        "tr": "Kardeşin var mı?",
+        "ro": "Ai frați sau surori?",
+        "uz": "Aka-uka yoki opa-singillaring bormi?",
+        "hi": "क्या तुम्हारे भाई-बहन हैं?",
+        "ar": "هل لديك إخوة؟"
+      },
+      "expect": "The student answers with einen, eine or keine: Ja, ich habe einen Bruder und eine Schwester. / Nein, ich habe keine Geschwister. If they say ein Bruder, correct it to einen Bruder.",
+      "example": "Ja, ich habe einen Bruder und eine Schwester.",
+      "exampleTranslation": {
+        "ru": "Да, у меня есть брат и сестра.",
+        "uk": "Так, у мене є брат і сестра.",
+        "en": "Yes, I have a brother and a sister.",
+        "pl": "Tak, mam brata i siostrę.",
+        "es": "Sí, tengo un hermano y una hermana.",
+        "fr": "Oui, j’ai un frère et une sœur.",
+        "tr": "Evet, bir erkek kardeşim ve bir kız kardeşim var.",
+        "ro": "Da, am un frate și o soră.",
+        "uz": "Ha, akam va opam bor.",
+        "hi": "हाँ, मेरा एक भाई और एक बहन है।",
+        "ar": "نعم، عندي أخ وأخت."
+      }
+    },
+    {
+      "hedgehog": "Wo wohnen deine Eltern?",
+      "translation": {
+        "ru": "Где живут твои родители?",
+        "uk": "Де живуть твої батьки?",
+        "en": "Where do your parents live?",
+        "pl": "Gdzie mieszkają twoi rodzice?",
+        "es": "¿Dónde viven tus padres?",
+        "fr": "Où habitent tes parents ?",
+        "tr": "Annenle baban nerede yaşıyor?",
+        "ro": "Unde locuiesc părinții tăi?",
+        "uz": "Ota-onang qayerda yashaydi?",
+        "hi": "तुम्हारे माता-पिता कहाँ रहते हैं?",
+        "ar": "أين يسكن والداك؟"
+      },
+      "expect": "The student answers with meine Eltern: Meine Eltern wohnen in Polen. / Sie wohnen hier. / Meine Mutter wohnt in Berlin.",
+      "example": "Meine Eltern wohnen in Polen.",
+      "exampleTranslation": {
+        "ru": "Мои родители живут в Польше.",
+        "uk": "Мої батьки живуть у Польщі.",
+        "en": "My parents live in Poland.",
+        "pl": "Moi rodzice mieszkają w Polsce.",
+        "es": "Mis padres viven en Polonia.",
+        "fr": "Mes parents habitent en Pologne.",
+        "tr": "Annemle babam Polonya’da yaşıyor.",
+        "ro": "Părinții mei locuiesc în Polonia.",
+        "uz": "Ota-onam Polshada yashaydi.",
+        "hi": "मेरे माता-पिता पोलैंड में रहते हैं।",
+        "ar": "يسكن والداي في بولندا."
+      }
+    },
+    {
+      "hedgehog": "Vermisst du deine Familie?",
+      "translation": {
+        "ru": "Ты скучаешь по своей семье?",
+        "uk": "Ти сумуєш за своєю родиною?",
+        "en": "Do you miss your family?",
+        "pl": "Tęsknisz za rodziną?",
+        "es": "¿Echas de menos a tu familia?",
+        "fr": "Ta famille te manque ?",
+        "tr": "Aileni özlüyor musun?",
+        "ro": "Îți lipsește familia?",
+        "uz": "Oilangni sog‘inasanmi?",
+        "hi": "क्या तुम्हें अपने परिवार की याद आती है?",
+        "ar": "هل تشتاق إلى عائلتك؟"
+      },
+      "expect": "The student answers with vermisse and the accusative: Ja, ich vermisse meine Eltern. / Ja, ich vermisse meinen Bruder. / Nein, meine Familie wohnt hier. If they say mein Bruder after vermisse, correct it to meinen Bruder.",
+      "example": "Ja, ich vermisse meine Eltern.",
+      "exampleTranslation": {
+        "ru": "Да, я скучаю по родителям.",
+        "uk": "Так, я сумую за батьками.",
+        "en": "Yes, I miss my parents.",
+        "pl": "Tak, tęsknię za rodzicami.",
+        "es": "Sí, echo de menos a mis padres.",
+        "fr": "Oui, mes parents me manquent.",
+        "tr": "Evet, annemle babamı özlüyorum.",
+        "ro": "Da, îmi lipsesc părinții.",
+        "uz": "Ha, ota-onamni sog‘inaman.",
+        "hi": "हाँ, मुझे अपने माता-पिता की याद आती है।",
+        "ar": "نعم، أشتاق إلى والديّ."
+      }
+    },
+    {
+      "hedgehog": "Und deine Großeltern? Besuchst du oft deinen Opa oder deine Oma?",
+      "translation": {
+        "ru": "А бабушка с дедушкой? Ты часто навещаешь дедушку или бабушку?",
+        "uk": "А бабуся з дідусем? Ти часто відвідуєш дідуся чи бабусю?",
+        "en": "And your grandparents? Do you often visit your grandpa or grandma?",
+        "pl": "A dziadkowie? Często odwiedzasz dziadka albo babcię?",
+        "es": "¿Y tus abuelos? ¿Visitas a menudo a tu abuelo o a tu abuela?",
+        "fr": "Et tes grands-parents ? Tu rends souvent visite à ton grand-père ou à ta grand-mère ?",
+        "tr": "Peki büyükannenle büyükbaban? Onları sık ziyaret eder misin?",
+        "ro": "Și bunicii? Îl vizitezi des pe bunic sau pe bunica?",
+        "uz": "Buvang va buving-chi? Ularni tez-tez ko‘rgani borasanmi?",
+        "hi": "और तुम्हारे दादा-दादी? क्या तुम अक्सर दादा या दादी से मिलने जाते हो?",
+        "ar": "وجداك؟ هل تزور جدك أو جدتك كثيرًا؟"
+      },
+      "expect": "The student answers with besuche and meinen or meine: Ja, ich besuche oft meinen Opa. / Ich besuche manchmal meine Oma. / Nein, meine Großeltern wohnen in Spanien.",
+      "example": "Ja, ich besuche oft meine Oma.",
+      "exampleTranslation": {
+        "ru": "Да, я часто навещаю бабушку.",
+        "uk": "Так, я часто відвідую бабусю.",
+        "en": "Yes, I often visit my grandma.",
+        "pl": "Tak, często odwiedzam babcię.",
+        "es": "Sí, visito a menudo a mi abuela.",
+        "fr": "Oui, je rends souvent visite à ma grand-mère.",
+        "tr": "Evet, büyükannemi sık ziyaret ederim.",
+        "ro": "Da, o vizitez des pe bunica.",
+        "uz": "Ha, buvimni tez-tez ko‘rgani boraman.",
+        "hi": "हाँ, मैं अक्सर अपनी दादी से मिलने जाता हूँ।",
+        "ar": "نعم، أزور جدتي كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Bist du verheiratet?",
+      "translation": {
+        "ru": "Ты женат или замужем?",
+        "uk": "Ти одружений чи заміжня?",
+        "en": "Are you married?",
+        "pl": "Jesteś w związku małżeńskim?",
+        "es": "¿Estás casado?",
+        "fr": "Tu es marié ?",
+        "tr": "Evli misin?",
+        "ro": "Ești căsătorit?",
+        "uz": "Uylanganmisan yoki turmushga chiqqanmisan?",
+        "hi": "क्या तुम शादीशुदा हो?",
+        "ar": "هل أنت متزوج؟"
+      },
+      "expect": "The student answers: Nein, ich bin ledig. / Ja, ich bin verheiratet. Meine Frau heißt Anna. / Ja, mein Mann heißt Paul.",
+      "example": "Nein, ich bin ledig.",
+      "exampleTranslation": {
+        "ru": "Нет, я не в браке.",
+        "uk": "Ні, я неодружений.",
+        "en": "No, I am single.",
+        "pl": "Nie, jestem singlem.",
+        "es": "No, estoy soltero.",
+        "fr": "Non, je suis célibataire.",
+        "tr": "Hayır, bekarım.",
+        "ro": "Nu, sunt necăsătorit.",
+        "uz": "Yo‘q, men bo‘ydoqman.",
+        "hi": "नहीं, मैं अविवाहित हूँ।",
+        "ar": "لا، أنا أعزب."
+      }
+    },
+    {
+      "hedgehog": "Hast du ein Familienfoto? Wer ist auf dem Foto?",
+      "translation": {
+        "ru": "У тебя есть семейное фото? Кто на фото?",
+        "uk": "У тебе є сімейне фото? Хто на фото?",
+        "en": "Do you have a family photo? Who is in the photo?",
+        "pl": "Masz zdjęcie rodzinne? Kto jest na zdjęciu?",
+        "es": "¿Tienes una foto de familia? ¿Quién está en la foto?",
+        "fr": "Tu as une photo de famille ? Qui est sur la photo ?",
+        "tr": "Aile fotoğrafın var mı? Fotoğrafta kim var?",
+        "ro": "Ai o fotografie de familie? Cine e în poză?",
+        "uz": "Oilaviy suratlaring bormi? Suratda kim bor?",
+        "hi": "क्या तुम्हारे पास परिवार की फ़ोटो है? फ़ोटो में कौन है?",
+        "ar": "هل لديك صورة عائلية؟ من في الصورة؟"
+      },
+      "expect": "The student describes the photo with links, rechts, in der Mitte: Links ist mein Vater, rechts ist meine Mutter. / In der Mitte ist mein Bruder. / Das sind meine Eltern.",
+      "example": "Links ist mein Vater, rechts ist meine Mutter.",
+      "exampleTranslation": {
+        "ru": "Слева мой папа, справа моя мама.",
+        "uk": "Ліворуч мій тато, праворуч моя мама.",
+        "en": "On the left is my father, on the right is my mother.",
+        "pl": "Po lewej jest mój tata, po prawej moja mama.",
+        "es": "A la izquierda está mi padre, a la derecha mi madre.",
+        "fr": "À gauche, c’est mon père, à droite, ma mère.",
+        "tr": "Solda babam, sağda annem var.",
+        "ro": "În stânga e tatăl meu, în dreapta mama mea.",
+        "uz": "Chapda otam, o‘ngda onam.",
+        "hi": "बाईं ओर मेरे पिता हैं, दाईं ओर मेरी माँ।",
+        "ar": "على اليسار أبي، وعلى اليمين أمي."
+      }
+    },
+    {
+      "hedgehog": "Du und deine Mutter, seid ihr ähnlich?",
+      "translation": {
+        "ru": "Ты и твоя мама похожи?",
+        "uk": "Ти і твоя мама схожі?",
+        "en": "You and your mother, are you alike?",
+        "pl": "Ty i twoja mama jesteście podobni?",
+        "es": "Tú y tu madre, ¿os parecéis?",
+        "fr": "Toi et ta mère, vous vous ressemblez ?",
+        "tr": "Sen ve annen, benziyor musunuz?",
+        "ro": "Tu și mama ta, semănați?",
+        "uz": "Sen va onang o‘xshaysizlarmi?",
+        "hi": "तुम और तुम्हारी माँ, क्या तुम एक जैसे हो?",
+        "ar": "أنت وأمك، هل تتشابهان؟"
+      },
+      "expect": "The student answers with wir sind: Ja, wir sind sehr ähnlich. / Nein, wir sind nicht ähnlich. / Ich bin meinem Vater ähnlich.",
+      "example": "Ja, wir sind sehr ähnlich.",
+      "exampleTranslation": {
+        "ru": "Да, мы очень похожи.",
+        "uk": "Так, ми дуже схожі.",
+        "en": "Yes, we are very alike.",
+        "pl": "Tak, jesteśmy bardzo podobni.",
+        "es": "Sí, nos parecemos mucho.",
+        "fr": "Oui, nous nous ressemblons beaucoup.",
+        "tr": "Evet, çok benziyoruz.",
+        "ro": "Da, semănăm foarte mult.",
+        "uz": "Ha, biz juda o‘xshaymiz.",
+        "hi": "हाँ, हम बहुत एक जैसे हैं।",
+        "ar": "نعم، نحن متشابهان جدًا."
+      }
+    },
+    {
+      "hedgehog": "Feiert ihr zusammen Geburtstag?",
+      "translation": {
+        "ru": "Вы празднуете дни рождения вместе?",
+        "uk": "Ви святкуєте дні народження разом?",
+        "en": "Do you celebrate birthdays together?",
+        "pl": "Świętujecie razem urodziny?",
+        "es": "¿Celebráis juntos los cumpleaños?",
+        "fr": "Vous fêtez les anniversaires ensemble ?",
+        "tr": "Doğum günlerini birlikte kutlar mısınız?",
+        "ro": "Sărbătoriți zilele de naștere împreună?",
+        "uz": "Tug‘ilgan kunlarni birga nishonlaysizlarmi?",
+        "hi": "क्या तुम लोग साथ में जन्मदिन मनाते हो?",
+        "ar": "هل تحتفلون بأعياد الميلاد معًا؟"
+      },
+      "expect": "The student answers with wir feiern: Ja, wir feiern zusammen. / Ja, wir feiern bei meinen Eltern. / Nein, leider nicht.",
+      "example": "Ja, wir feiern immer zusammen.",
+      "exampleTranslation": {
+        "ru": "Да, мы всегда празднуем вместе.",
+        "uk": "Так, ми завжди святкуємо разом.",
+        "en": "Yes, we always celebrate together.",
+        "pl": "Tak, zawsze świętujemy razem.",
+        "es": "Sí, siempre lo celebramos juntos.",
+        "fr": "Oui, nous fêtons toujours ensemble.",
+        "tr": "Evet, hep birlikte kutlarız.",
+        "ro": "Da, sărbătorim mereu împreună.",
+        "uz": "Ha, doim birga nishonlaymiz.",
+        "hi": "हाँ, हम हमेशा साथ में मनाते हैं।",
+        "ar": "نعم، نحتفل دائمًا معًا."
+      }
+    },
+    {
+      "hedgehog": "Schön! Ich besuche jetzt meine Oma. Tschüss!",
+      "translation": {
+        "ru": "Здорово! Я сейчас иду к бабушке. Пока!",
+        "uk": "Чудово! Я зараз іду до бабусі. Бувай!",
+        "en": "Nice! I am visiting my grandma now. Bye!",
+        "pl": "Super! Idę teraz do babci. Cześć!",
+        "es": "¡Qué bien! Ahora voy a ver a mi abuela. ¡Adiós!",
+        "fr": "Super ! Je vais voir ma grand-mère maintenant. Salut !",
+        "tr": "Güzel! Şimdi büyükannemi ziyaret ediyorum. Hoşça kal!",
+        "ro": "Frumos! Acum o vizitez pe bunica. Pa!",
+        "uz": "Zo‘r! Hozir buvimni ko‘rgani boraman. Xayr!",
+        "hi": "बढ़िया! मैं अब अपनी दादी से मिलने जा रही हूँ। अलविदा!",
+        "ar": "جميل! سأزور جدتي الآن. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Viele Grüße an deine Oma!",
+      "example": "Tschüss!",
+      "exampleTranslation": {
+        "ru": "Пока!",
+        "uk": "Бувай!",
+        "en": "Bye!",
+        "pl": "Cześć!",
+        "es": "¡Adiós!",
+        "fr": "Salut !",
+        "tr": "Hoşça kal!",
+        "ro": "Pa!",
+        "uz": "Xayr!",
+        "hi": "अलविदा!",
+        "ar": "إلى اللقاء!"
+      }
+    }
+  ]
+}

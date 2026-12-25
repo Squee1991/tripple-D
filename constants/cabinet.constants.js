@@ -1,7 +1,5 @@
-import Home from '~/assets/images/home.svg'
-import News from '~/assets/images/news.svg'
-import SettingsIcon from '~/assets/images/settings.svg'
-import ShoppingCart from '~/assets/images/shopping-cart.svg'
+// import News from '~/assets/images/news.svg'
+import SettingsIcon from '~/assets/images/gear.svg'
 import AccountIcon from '~/assets/images/account.png'
 import IdCard from '~/assets/images/monitor.svg'
 import Rewards from '~/assets/images/rewards.svg'
@@ -21,12 +19,11 @@ export const AVATAR_EFFECT_MAP = {
 
 export const MAIN_NAV_ITEMS = [
     { key: 'info', labelKey: 'cabinetSidebar.valueOne', alt: 'infoIcon', icon: AccountIcon },
-    { key: 'archive', labelKey: 'cabinetSidebar.valueTwo', alt: 'archiveIcon', icon: News },
-    { key: 'shop', labelKey: 'cabinetSidebar.valueThree', alt: 'shopIcon', icon: ShoppingCart },
+    // { key: 'archive', labelKey: 'cabinetSidebar.valueTwo', alt: 'archiveIcon', icon: News },
     { key: 'settings', labelKey: 'cabinetSidebar.valueFour', alt: 'settingsIcon', icon: SettingsIcon }
 ]
 
-export const HOME_NAV_ITEM = { key: 'home', labelKey: 'cabinet.main', alt: 'Home', icon: Home, url: '/' }
+export const SETTINGS_TAB_KEY = 'settings'
 
 export const ACCOUNT_TABS_CONFIG = [
     { key: 'common', labelKey: 'cabinetNav.common', icon: IdCard, alt: 'IdCard' },

@@ -112,7 +112,7 @@ const view = ref('articles')
 
 const activeIndex = computed(() => view.value === 'articles' ? 0 : 1)
 
-const backTo = () => router.push('/')
+const backTo = () => router.push('/cabinet')
 const articleSessionPath = () => router.push('/articles')
 
 const topics = computed(() => Object.keys(lang.topicStats || {}))

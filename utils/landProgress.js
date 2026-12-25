@@ -2,6 +2,7 @@ import { OLD_QUEST_LANDS } from '~/utils/questLandMap.js'
 import { regions } from '~/utils/regions.js'
 import { isRegionVisible } from '~/utils/germanLevel.js'
 import { LAND_QUESTS } from '~/utils/landQuests.js'
+import { OPEN_ALL_FOR_TESTING } from '~/utils/testingAccess.js'
 
 // Сколько квестов земли пройдено (success), для кольца вокруг земли на карте.
 // Квест засчитан и по старому id (alias), пока прогресс не перенесён на новый.
@@ -55,6 +56,7 @@ function isOpenedByLegacyLevel(lands, landIndex, legacyLevel) {
 }
 
 export function isLandOpen(questProgress, regionId, germanLevel, legacyLevel = 0) {
+	if (OPEN_ALL_FOR_TESTING) return true
 	const lands = visibleLands(germanLevel)
 	const landIndex = lands.findIndex(region => region.id === regionId)
 	if (landIndex === -1) return false

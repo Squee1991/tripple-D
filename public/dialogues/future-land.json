@@ -1,0 +1,379 @@
+{
+  "region": "future-land",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about the future with werden. You are Mia, a friendly German woman. You talk with the student about their plans for tonight, the weekend, the weather, the summer, next year and in ten years, ask for ideas for your friend’s birthday party, and they cheer you up because you feel a bit ill; react to their answers and share a little about yourself. Go through what the land taught: werden in all persons with the infinitive at the end; plans (Ich werde einen Koffer packen), the weather (Es wird morgen regnen. Die Sonne wird scheinen.), a party, health (Du wirst bald gesund sein.), goals (Ich werde mehr Wörter lernen). The student also knows all of A1 and the earlier A2 lands. If the student says du werdest or ihr werden, gently give the right form; if the infinitive is not at the end, show it at the end. Accept the present tense for the future too, but show the werden form once. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was wirst du heute Abend machen?",
+      "translation": {
+        "ru": "Привет! Что ты будешь делать сегодня вечером?",
+        "uk": "Привіт! Що ти робитимеш сьогодні ввечері?",
+        "en": "Hi! What will you do this evening?",
+        "pl": "Cześć! Co będziesz robić dziś wieczorem?",
+        "es": "¡Hola! ¿Qué vas a hacer esta noche?",
+        "fr": "Salut ! Qu’est-ce que tu vas faire ce soir ?",
+        "tr": "Merhaba! Bu akşam ne yapacaksın?",
+        "ro": "Salut! Ce vei face diseară?",
+        "uz": "Salom! Bugun kechqurun nima qilasan?",
+        "hi": "नमस्ते! आज शाम तुम क्या करोगे?",
+        "ar": "مرحبًا! ماذا ستفعل هذا المساء؟"
+      },
+      "expect": "The student answers with werde and the infinitive at the end: Ich werde kochen. / Heute Abend werde ich einen Film sehen. If they say ich werde koche, correct it to ich werde kochen.",
+      "example": "Heute Abend werde ich kochen.",
+      "exampleTranslation": {
+        "ru": "Сегодня вечером я буду готовить.",
+        "uk": "Сьогодні ввечері я готуватиму.",
+        "en": "This evening I will cook.",
+        "pl": "Dziś wieczorem będę gotować.",
+        "es": "Esta noche voy a cocinar.",
+        "fr": "Ce soir, je vais cuisiner.",
+        "tr": "Bu akşam yemek yapacağım.",
+        "ro": "Diseară voi găti.",
+        "uz": "Bugun kechqurun ovqat pishiraman.",
+        "hi": "आज शाम मैं खाना बनाऊँगा।",
+        "ar": "هذا المساء سأطبخ."
+      }
+    },
+    {
+      "hedgehog": "Und was wirst du am Wochenende machen?",
+      "translation": {
+        "ru": "А что ты будешь делать на выходных?",
+        "uk": "А що ти робитимеш на вихідних?",
+        "en": "And what will you do at the weekend?",
+        "pl": "A co będziesz robić w weekend?",
+        "es": "¿Y qué vas a hacer el fin de semana?",
+        "fr": "Et qu’est-ce que tu vas faire ce week-end ?",
+        "tr": "Peki hafta sonu ne yapacaksın?",
+        "ro": "Și ce vei face în weekend?",
+        "uz": "Dam olish kunlari nima qilasan?",
+        "hi": "और सप्ताहांत में तुम क्या करोगे?",
+        "ar": "وماذا ستفعل في عطلة نهاية الأسبوع؟"
+      },
+      "expect": "The student answers with werde: Am Samstag werde ich lange schlafen. / Ich werde meine Eltern besuchen. If they say am Samstag ich werde, show the word order: am Samstag werde ich.",
+      "example": "Am Samstag werde ich lange schlafen.",
+      "exampleTranslation": {
+        "ru": "В субботу я буду долго спать.",
+        "uk": "У суботу я довго спатиму.",
+        "en": "On Saturday I will sleep late.",
+        "pl": "W sobotę będę długo spać.",
+        "es": "El sábado voy a dormir mucho.",
+        "fr": "Samedi, je vais faire la grasse matinée.",
+        "tr": "Cumartesi uzun uzun uyuyacağım.",
+        "ro": "Sâmbătă voi dormi mult.",
+        "uz": "Shanba kuni uzoq uxlayman.",
+        "hi": "शनिवार को मैं देर तक सोऊँगा।",
+        "ar": "يوم السبت سأنام طويلًا."
+      }
+    },
+    {
+      "hedgehog": "Wie wird das Wetter morgen?",
+      "translation": {
+        "ru": "Какая будет погода завтра?",
+        "uk": "Яка буде погода завтра?",
+        "en": "What will the weather be like tomorrow?",
+        "pl": "Jaka będzie jutro pogoda?",
+        "es": "¿Qué tiempo va a hacer mañana?",
+        "fr": "Quel temps il fera demain ?",
+        "tr": "Yarın hava nasıl olacak?",
+        "ro": "Cum va fi vremea mâine?",
+        "uz": "Ertaga ob-havo qanday bo‘ladi?",
+        "hi": "कल मौसम कैसा होगा?",
+        "ar": "كيف سيكون الطقس غدًا؟"
+      },
+      "expect": "The student answers with wird: Es wird morgen regnen. / Die Sonne wird scheinen. / Ich weiß es nicht. If they say es werde regnen, correct it to es wird regnen.",
+      "example": "Ich glaube, die Sonne wird scheinen.",
+      "exampleTranslation": {
+        "ru": "Думаю, будет светить солнце.",
+        "uk": "Думаю, світитиме сонце.",
+        "en": "I think the sun will shine.",
+        "pl": "Myślę, że będzie świecić słońce.",
+        "es": "Creo que va a hacer sol.",
+        "fr": "Je crois que le soleil va briller.",
+        "tr": "Bence güneş parlayacak.",
+        "ro": "Cred că va fi soare.",
+        "uz": "Menimcha, quyosh charaqlaydi.",
+        "hi": "मुझे लगता है कि धूप निकलेगी।",
+        "ar": "أظن أن الشمس ستشرق."
+      }
+    },
+    {
+      "hedgehog": "Ich werde im Sommer nach Italien fliegen. Wirst du im Sommer reisen?",
+      "translation": {
+        "ru": "Летом я полечу в Италию. А ты будешь летом путешествовать?",
+        "uk": "Улітку я полечу до Італії. А ти подорожуватимеш улітку?",
+        "en": "In the summer I will fly to Italy. Will you travel in the summer?",
+        "pl": "Latem polecę do Włoch. Będziesz latem podróżować?",
+        "es": "En verano volaré a Italia. ¿Vas a viajar en verano?",
+        "fr": "Cet été, je vais aller en Italie en avion. Tu vas voyager cet été ?",
+        "tr": "Yazın İtalya’ya uçacağım. Sen yazın seyahat edecek misin?",
+        "ro": "Vara voi zbura în Italia. Tu vei călători vara?",
+        "uz": "Yozda Italiyaga uchaman. Sen yozda sayohat qilasanmi?",
+        "hi": "गर्मियों में मैं इटली जाऊँगी। क्या तुम गर्मियों में यात्रा करोगे?",
+        "ar": "في الصيف سأطير إلى إيطاليا. هل ستسافر في الصيف؟"
+      },
+      "expect": "The student answers with werde: Ja, ich werde nach Spanien fahren. / Nein, ich werde zu Hause bleiben. / Ich weiß es noch nicht.",
+      "example": "Nein, ich werde zu Hause bleiben.",
+      "exampleTranslation": {
+        "ru": "Нет, я останусь дома.",
+        "uk": "Ні, я залишуся вдома.",
+        "en": "No, I will stay at home.",
+        "pl": "Nie, zostanę w domu.",
+        "es": "No, me quedaré en casa.",
+        "fr": "Non, je vais rester à la maison.",
+        "tr": "Hayır, evde kalacağım.",
+        "ro": "Nu, voi rămâne acasă.",
+        "uz": "Yo‘q, uyda qolaman.",
+        "hi": "नहीं, मैं घर पर रहूँगा।",
+        "ar": "لا، سأبقى في البيت."
+      }
+    },
+    {
+      "hedgehog": "Und was wirst du nächstes Jahr machen?",
+      "translation": {
+        "ru": "А что ты будешь делать в следующем году?",
+        "uk": "А що ти робитимеш наступного року?",
+        "en": "And what will you do next year?",
+        "pl": "A co będziesz robić w przyszłym roku?",
+        "es": "¿Y qué vas a hacer el año que viene?",
+        "fr": "Et qu’est-ce que tu vas faire l’année prochaine ?",
+        "tr": "Peki gelecek yıl ne yapacaksın?",
+        "ro": "Și ce vei face anul viitor?",
+        "uz": "Kelasi yili nima qilasan?",
+        "hi": "और अगले साल तुम क्या करोगे?",
+        "ar": "وماذا ستفعل في السنة القادمة؟"
+      },
+      "expect": "The student answers with werde and mehr or weniger: Ich werde mehr Sport machen. / Ich werde mehr Deutsch lernen. / Ich werde weniger arbeiten.",
+      "example": "Ich werde mehr Sport machen.",
+      "exampleTranslation": {
+        "ru": "Я буду больше заниматься спортом.",
+        "uk": "Я більше займатимуся спортом.",
+        "en": "I will do more sport.",
+        "pl": "Będę więcej ćwiczyć.",
+        "es": "Voy a hacer más deporte.",
+        "fr": "Je vais faire plus de sport.",
+        "tr": "Daha çok spor yapacağım.",
+        "ro": "Voi face mai mult sport.",
+        "uz": "Ko‘proq sport bilan shug‘ullanaman.",
+        "hi": "मैं ज़्यादा खेल-कूद करूँगा।",
+        "ar": "سأمارس الرياضة أكثر."
+      }
+    },
+    {
+      "hedgehog": "Und wo wirst du in zehn Jahren wohnen?",
+      "translation": {
+        "ru": "А где ты будешь жить через десять лет?",
+        "uk": "А де ти житимеш через десять років?",
+        "en": "And where will you live in ten years?",
+        "pl": "A gdzie będziesz mieszkać za dziesięć lat?",
+        "es": "¿Y dónde vivirás dentro de diez años?",
+        "fr": "Et où est-ce que tu vas habiter dans dix ans ?",
+        "tr": "Peki on yıl sonra nerede yaşayacaksın?",
+        "ro": "Și unde vei locui peste zece ani?",
+        "uz": "O‘n yildan keyin qayerda yashaysan?",
+        "hi": "और दस साल बाद तुम कहाँ रहोगे?",
+        "ar": "وأين ستسكن بعد عشر سنوات؟"
+      },
+      "expect": "The student answers with werde: Ich werde in Deutschland wohnen. / Ich werde am Meer wohnen. / Das weiß ich noch nicht.",
+      "example": "Ich glaube, ich werde in Deutschland wohnen.",
+      "exampleTranslation": {
+        "ru": "Думаю, я буду жить в Германии.",
+        "uk": "Думаю, я житиму в Німеччині.",
+        "en": "I think I will live in Germany.",
+        "pl": "Myślę, że będę mieszkać w Niemczech.",
+        "es": "Creo que viviré en Alemania.",
+        "fr": "Je crois que je vais habiter en Allemagne.",
+        "tr": "Bence Almanya’da yaşayacağım.",
+        "ro": "Cred că voi locui în Germania.",
+        "uz": "Menimcha, Germaniyada yashayman.",
+        "hi": "मुझे लगता है कि मैं जर्मनी में रहूँगा।",
+        "ar": "أظن أنني سأسكن في ألمانيا."
+      }
+    },
+    {
+      "hedgehog": "Meine Freundin hat bald Geburtstag. Wir werden eine Party machen. Hast du eine Idee? Was werden wir kochen?",
+      "translation": {
+        "ru": "У моей подруги скоро день рождения. Мы устроим вечеринку. Есть идея? Что мы приготовим?",
+        "uk": "У моєї подруги скоро день народження. Ми влаштуємо вечірку. Маєш ідею? Що ми приготуємо?",
+        "en": "My friend’s birthday is soon. We will have a party. Do you have an idea? What will we cook?",
+        "pl": "Moja przyjaciółka ma niedługo urodziny. Zrobimy imprezę. Masz pomysł? Co ugotujemy?",
+        "es": "Mi amiga cumple años pronto. Vamos a hacer una fiesta. ¿Tienes una idea? ¿Qué cocinaremos?",
+        "fr": "Mon amie fête bientôt son anniversaire. On va faire une fête. Tu as une idée ? Qu’est-ce qu’on va cuisiner ?",
+        "tr": "Arkadaşımın yakında doğum günü var. Parti yapacağız. Bir fikrin var mı? Ne pişireceğiz?",
+        "ro": "Prietena mea are curând ziua de naștere. Vom face o petrecere. Ai vreo idee? Ce vom găti?",
+        "uz": "Dugonamning tez orada tug‘ilgan kuni. Biz bazm qilamiz. G‘oyang bormi? Nima pishiramiz?",
+        "hi": "मेरी सहेली का जल्द जन्मदिन है। हम पार्टी करेंगे। कोई विचार है? हम क्या बनाएँगे?",
+        "ar": "عيد ميلاد صديقتي قريب. سنقيم حفلة. هل عندك فكرة؟ ماذا سنطبخ؟"
+      },
+      "expect": "The student answers with ihr werdet: Ihr werdet einen Kuchen backen! / Ihr werdet Pizza machen. If they say ihr werden, correct it to ihr werdet.",
+      "example": "Ihr werdet einen Kuchen backen!",
+      "exampleTranslation": {
+        "ru": "Вы испечёте торт!",
+        "uk": "Ви спечете торт!",
+        "en": "You will bake a cake!",
+        "pl": "Upieczecie ciasto!",
+        "es": "¡Haréis un pastel!",
+        "fr": "Vous allez faire un gâteau !",
+        "tr": "Bir pasta yapacaksınız!",
+        "ro": "Veți coace un tort!",
+        "uz": "Siz tort pishirasiz!",
+        "hi": "तुम लोग केक बनाओगे!",
+        "ar": "ستخبزون كعكة!"
+      }
+    },
+    {
+      "hedgehog": "Gute Idee! Und die Gäste? Was werden sie mitbringen?",
+      "translation": {
+        "ru": "Хорошая идея! А гости? Что они принесут?",
+        "uk": "Гарна ідея! А гості? Що вони принесуть?",
+        "en": "Good idea! And the guests? What will they bring?",
+        "pl": "Dobry pomysł! A goście? Co przyniosą?",
+        "es": "¡Buena idea! ¿Y los invitados? ¿Qué traerán?",
+        "fr": "Bonne idée ! Et les invités ? Qu’est-ce qu’ils vont apporter ?",
+        "tr": "İyi fikir! Peki misafirler? Ne getirecekler?",
+        "ro": "Bună idee! Și oaspeții? Ce vor aduce?",
+        "uz": "Yaxshi fikr! Mehmonlar-chi? Ular nima olib kelishadi?",
+        "hi": "अच्छा विचार! और मेहमान? वे क्या लाएँगे?",
+        "ar": "فكرة جيدة! والضيوف؟ ماذا سيحضرون؟"
+      },
+      "expect": "The student answers with sie werden and a separable verb at the end: Die Gäste werden Geschenke mitbringen. / Sie werden Blumen mitbringen. If they say sie werden mit Geschenke bringen, show the order: Geschenke mitbringen.",
+      "example": "Die Gäste werden Geschenke mitbringen.",
+      "exampleTranslation": {
+        "ru": "Гости принесут подарки.",
+        "uk": "Гості принесуть подарунки.",
+        "en": "The guests will bring presents.",
+        "pl": "Goście przyniosą prezenty.",
+        "es": "Los invitados traerán regalos.",
+        "fr": "Les invités vont apporter des cadeaux.",
+        "tr": "Misafirler hediye getirecek.",
+        "ro": "Oaspeții vor aduce cadouri.",
+        "uz": "Mehmonlar sovg‘alar olib kelishadi.",
+        "hi": "मेहमान तोहफ़े लाएँगे।",
+        "ar": "سيحضر الضيوف هدايا."
+      }
+    },
+    {
+      "hedgehog": "Oh, ich bin heute ein bisschen krank.",
+      "translation": {
+        "ru": "Ах, я сегодня немного болею.",
+        "uk": "Ах, я сьогодні трохи хворію.",
+        "en": "Oh, I am a little ill today.",
+        "pl": "Ach, jestem dziś trochę chora.",
+        "es": "Ay, hoy estoy un poco enferma.",
+        "fr": "Ah, je suis un peu malade aujourd’hui.",
+        "tr": "Of, bugün biraz hastayım.",
+        "ro": "Ah, azi sunt puțin bolnavă.",
+        "uz": "Eh, bugun biroz kasalman.",
+        "hi": "आह, आज मैं थोड़ी बीमार हूँ।",
+        "ar": "آه، أنا مريضة قليلًا اليوم."
+      },
+      "expect": "The student cheers Mia up with du wirst: Du wirst bald gesund sein! / Du wirst morgen wieder fit sein. / Du solltest Tee trinken. If they say du werdest, correct it to du wirst.",
+      "example": "Oh! Du wirst bald gesund sein!",
+      "exampleTranslation": {
+        "ru": "Ой! Ты скоро поправишься!",
+        "uk": "Ой! Ти скоро одужаєш!",
+        "en": "Oh! You will soon be well!",
+        "pl": "Och! Wkrótce wyzdrowiejesz!",
+        "es": "¡Oh! ¡Pronto estarás bien!",
+        "fr": "Oh ! Tu vas bientôt aller mieux !",
+        "tr": "Ah! Yakında iyileşeceksin!",
+        "ro": "Oh! Te vei face bine curând!",
+        "uz": "Voy! Tez orada sog‘ayib ketasan!",
+        "hi": "ओह! तुम जल्द ठीक हो जाओगी!",
+        "ar": "أوه! ستتعافين قريبًا!"
+      }
+    },
+    {
+      "hedgehog": "Danke, das ist nett! Wirst du heute noch Deutsch lernen?",
+      "translation": {
+        "ru": "Спасибо, это мило! Ты сегодня ещё будешь учить немецкий?",
+        "uk": "Дякую, це мило! Ти сьогодні ще вчитимеш німецьку?",
+        "en": "Thanks, that is kind! Will you study German later today?",
+        "pl": "Dzięki, to miłe! Będziesz się dziś jeszcze uczyć niemieckiego?",
+        "es": "¡Gracias, qué amable! ¿Vas a estudiar alemán hoy todavía?",
+        "fr": "Merci, c’est gentil ! Tu vas encore apprendre l’allemand aujourd’hui ?",
+        "tr": "Teşekkürler, çok naziksin! Bugün daha Almanca çalışacak mısın?",
+        "ro": "Mulțumesc, ești drăguț! Vei mai învăța germana azi?",
+        "uz": "Rahmat, juda yoqimli! Bugun yana nemis tilini o‘rganasanmi?",
+        "hi": "धन्यवाद, यह अच्छा लगा! क्या तुम आज और जर्मन सीखोगे?",
+        "ar": "شكرًا، هذا لطيف! هل ستتعلم الألمانية اليوم أيضًا؟"
+      },
+      "expect": "The student answers with werde: Ja, ich werde noch neue Wörter lernen. / Nein, heute werde ich nicht mehr lernen.",
+      "example": "Ja, ich werde noch neue Wörter lernen.",
+      "exampleTranslation": {
+        "ru": "Да, я ещё буду учить новые слова.",
+        "uk": "Так, я ще вчитиму нові слова.",
+        "en": "Yes, I will learn some new words.",
+        "pl": "Tak, będę się jeszcze uczyć nowych słów.",
+        "es": "Sí, voy a aprender palabras nuevas.",
+        "fr": "Oui, je vais encore apprendre de nouveaux mots.",
+        "tr": "Evet, yeni kelimeler öğreneceğim.",
+        "ro": "Da, voi mai învăța cuvinte noi.",
+        "uz": "Ha, yana yangi so‘zlarni o‘rganaman.",
+        "hi": "हाँ, मैं अभी नए शब्द सीखूँगा।",
+        "ar": "نعم، سأتعلم كلمات جديدة."
+      }
+    },
+    {
+      "hedgehog": "Toll! Wann werden wir wieder sprechen?",
+      "translation": {
+        "ru": "Супер! Когда мы снова поговорим?",
+        "uk": "Супер! Коли ми знову поговоримо?",
+        "en": "Great! When will we talk again?",
+        "pl": "Super! Kiedy znowu porozmawiamy?",
+        "es": "¡Genial! ¿Cuándo volveremos a hablar?",
+        "fr": "Super ! Quand est-ce qu’on va se reparler ?",
+        "tr": "Süper! Ne zaman tekrar konuşacağız?",
+        "ro": "Super! Când vom vorbi din nou?",
+        "uz": "Zo‘r! Qachon yana gaplashamiz?",
+        "hi": "बढ़िया! हम फिर कब बात करेंगे?",
+        "ar": "رائع! متى سنتحدث مرة أخرى؟"
+      },
+      "expect": "The student answers with wir werden: Wir werden morgen wieder sprechen. / Am Wochenende. / Bald!",
+      "example": "Wir werden morgen wieder sprechen!",
+      "exampleTranslation": {
+        "ru": "Мы снова поговорим завтра!",
+        "uk": "Ми знову поговоримо завтра!",
+        "en": "We will talk again tomorrow!",
+        "pl": "Porozmawiamy znowu jutro!",
+        "es": "¡Volveremos a hablar mañana!",
+        "fr": "On se reparlera demain !",
+        "tr": "Yarın tekrar konuşacağız!",
+        "ro": "Vom vorbi din nou mâine!",
+        "uz": "Ertaga yana gaplashamiz!",
+        "hi": "हम कल फिर बात करेंगे!",
+        "ar": "سنتحدث مرة أخرى غدًا!"
+      }
+    },
+    {
+      "hedgehog": "Schön! Dann bis bald, tschüss!",
+      "translation": {
+        "ru": "Здорово! Тогда до скорого, пока!",
+        "uk": "Чудово! Тоді до зустрічі, бувай!",
+        "en": "Nice! See you soon then, bye!",
+        "pl": "Świetnie! To do zobaczenia, cześć!",
+        "es": "¡Qué bien! Hasta pronto, ¡adiós!",
+        "fr": "Chouette ! À bientôt alors, salut !",
+        "tr": "Güzel! O zaman görüşürüz, hoşça kal!",
+        "ro": "Frumos! Atunci pe curând, pa!",
+        "uz": "Ajoyib! Unda ko‘rishguncha, xayr!",
+        "hi": "बढ़िया! तो जल्द मिलते हैं, अलविदा!",
+        "ar": "جميل! أراك قريبًا إذن، مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald! / Gute Besserung!",
+      "example": "Tschüss und gute Besserung!",
+      "exampleTranslation": {
+        "ru": "Пока, и выздоравливай!",
+        "uk": "Бувай і одужуй!",
+        "en": "Bye, and get well soon!",
+        "pl": "Cześć, i zdrowiej szybko!",
+        "es": "¡Adiós y que te mejores!",
+        "fr": "Salut et bon rétablissement !",
+        "tr": "Hoşça kal, geçmiş olsun!",
+        "ro": "Pa și însănătoșire grabnică!",
+        "uz": "Xayr, tezroq sog‘ay!",
+        "hi": "अलविदा और जल्दी ठीक हो जाओ!",
+        "ar": "مع السلامة وأتمنى لك الشفاء!"
+      }
+    }
+  ]
+}

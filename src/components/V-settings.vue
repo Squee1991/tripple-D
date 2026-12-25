@@ -135,7 +135,7 @@ import {isSoundEnabled, setSoundEnabled, unlockAudioByUserGesture} from '~/utils
 import {useAchievementStore} from '~/store/achievementStore.js'
 import LangSwitcher from '~/src/components/langSwitcher.vue'
 import VBanner from '~/src/components/V-banner.vue'
-import SettingIcon from '../../assets/images/settings.svg'
+import SettingIcon from '../../assets/images/gear.svg'
 import VArrowNav from '~/src/components/V-arrowNav.vue'
 import VLevelPicker from '~/src/components/V-levelPicker.vue'
 import {userAuthStore} from '~/store/authStore.js'
@@ -423,9 +423,7 @@ onMounted(async () => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(15, 23, 42, 0.6);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
+  background: rgba(8, 12, 24, 0.88);
   z-index: 2000;
   padding: 20px;
 }

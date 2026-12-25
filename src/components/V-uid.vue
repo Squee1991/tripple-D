@@ -10,85 +10,20 @@
       </div>
     </template>
     <template v-else>
-      <nav class="mobile-nav" role="tablist" aria-label="Статистика и прогресс">
-        <div class="sliding-bg" :style="{ transform: `translateX(${getTransformX(activeIndex)}%)` }"></div>
-        <button
-            v-for="(tab, index) in tabs"
-            :key="tab.id"
-            class="mobile-nav__btn"
-            :class="{ 'mobile-nav__btn--active': activeTabId === tab.id }"
-            role="tab"
-            @click="setTab(tab.id)"
-        >
-          <img class="tab__icon" :src="tab.icon" :alt="tab.alt">
-        </button>
-      </nav>
-      <div class="mobile-panel" role="tabpanel">
-        <VTransition>
-          <div class="mobile-content" :key="currentTab.id">
-            <component :is="currentComponent"/>
-          </div>
-        </VTransition>
+      <div class="mobile-panel">
+        <div class="mobile-content">
+          <VLands/>
+        </div>
       </div>
     </template>
   </div>
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onBeforeUnmount } from 'vue'
+import { ref, onMounted, onBeforeUnmount } from 'vue'
 import VPoints from "~/src/components/V-points.vue";
 import VDaily from "~/src/components/Vdaily.vue";
 import VLands from "~/src/components/V-lands.vue";
-import Location from '../../assets/images/location.svg'
-import Daily from '../../assets/images/daily.svg'
-import Card from '../../assets/images/card.svg'
-import VTransition from "~/src/components/V-transition.vue";
-
-const { t, locale } = useI18n();
-
-const tabs = computed(() => [
-  {
-    id: 'locations',
-    icon: Location,
-    alt: 'achIcon',
-    label: t('tabsMobile.locations'),
-    component: VLands
-  },
-  {
-    id: 'daily',
-    icon: Daily,
-    alt: 'daily icon',
-    label: t('tabsMobile.daily'),
-    component: VDaily
-  },
-  {
-    id: 'profile',
-    icon: Card,
-    alt: 'ach icon',
-    label: t('tabsMobile.profile'),
-    component: VPoints
-  },
-]);
-
-const getTransformX = (index) => {
-  if (index === -1) return 0;
-  if (locale.value === 'ar') {
-    return (tabs.value.length - 1 - index) * 100;
-  }
-  return index * 100;
-};
-
-const savedTab = typeof window !== 'undefined' ? sessionStorage.getItem('activeMobileTab') : null
-const activeTabId = ref(savedTab || 'locations')
-const currentTab = computed(() => tabs.value.find(tab => tab.id === activeTabId.value) || tabs.value[0])
-const currentComponent = computed(() => currentTab.value.component)
-
-const activeIndex = computed(() => tabs.value.findIndex(tab => tab.id === activeTabId.value))
-
-function setTab(id) {
-  activeTabId.value = id
-  sessionStorage.setItem('activeMobileTab', id)
-}
 
 const isMobile = ref(false)
 let mql
@@ -112,13 +47,6 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
-
-.tab__icon {
-  width: 35px;
-  height: 35px;
-  object-fit: contain;
-  transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
-}
 
 .uid__container {
   display: flex;
@@ -193,47 +121,6 @@ onBeforeUnmount(() => {
     flex: 1;
     max-height: calc(100dvh - 70px);
     overflow: hidden;
-  }
-
-  .mobile-nav {
-    display: flex;
-    position: relative;
-    justify-content: space-between;
-    border-radius: 40px;
-    padding: 6px;
-    background: var(--tabBg);
-    border: 3px solid var(--tabsSlideBorderColor);
-    box-shadow: var(--boxShadowMobile);
-    margin: 0 4px;
-    z-index: 1;
-    flex-shrink: 0;
-  }
-
-  .sliding-bg {
-    position: absolute;
-    top: 5px;
-    bottom: 6px;
-    left: 6px;
-    width: calc(33.33% - 4px);
-    background: var(--tabsSlideBg);
-    box-shadow: var(--tabSlideBoxShadow);
-    border-radius: 30px;
-    transition: transform 0.4s cubic-bezier(0.34, 1.35, 0.64, 1);
-    z-index: 1;
-  }
-
-  .mobile-nav__btn {
-    border: none;
-    background: none;
-    flex: 1;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 5px 0;
-    cursor: pointer;
-    position: relative;
-    z-index: 2;
-    -webkit-tap-highlight-color: transparent;
   }
 
   .mobile-panel {

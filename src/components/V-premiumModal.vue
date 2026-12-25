@@ -70,7 +70,7 @@ const loadPrice = async () => {
     const data = await $fetch('/api/stripe/get-price')
     if (data) {
       displayPrice.value = data.amount
-      displayCurrency.value = data.currency
+      displayCurrency.value = data.currency || '€'
     }
   } catch (err) {
     console.error(err)
@@ -93,8 +93,7 @@ watch(() => props.show, (val) => {
           </div>
           <p class="premium-sheet__text">{{ t('premiumBannerText.text')}}</p>
           <button class="premium-sheet__btn" @click="goToPay">
-            {{ t('cabinet.buyPremium') }}
-            <span v-if="priceLabel" class="premium-sheet__price">{{ priceLabel }}</span>
+            <span class="premium-sheet__price">{{ priceLabel || t('cabinet.buyPremium') }}</span>
           </button>
         </div>
       </div>
@@ -179,10 +178,8 @@ watch(() => props.show, (val) => {
 
 .premium-sheet__price {
   display: block;
-  margin-top: 2px;
-  font-size: 14px;
-  font-weight: 700;
-  opacity: 0.9;
+  font-size: 17px;
+  font-weight: 800;
 }
 
 .premium-sheet__btn:active {

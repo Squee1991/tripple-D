@@ -11,7 +11,7 @@ export const dailyQuests = [
 		name: 'daily.thirteenth',
 		currentValue: 0,
 		targetValue: 1,
-		url: '/study'
+		url: '/'
 	},
 	{
 		id: 'learnWordsArticle',
@@ -32,7 +32,7 @@ export const dailyQuests = [
 		name: 'daily.thirteenth',
 		currentValue: 0,
 		targetValue: 1,
-		url: '/study'
+		url: '/'
 	},
 	{
 		id: 'streakEasy',
@@ -61,7 +61,7 @@ export const dailyQuests = [
 		name: 'daily.thirteenth',
 		currentValue: 0,
 		targetValue: 1,
-		url: '/study'
+		url: '/'
 	},
 	{
 		id: 'guess',
@@ -82,7 +82,7 @@ export const dailyQuests = [
 		name: 'daily.thirteenth',
 		currentValue: 0,
 		targetValue: 1,
-		url: '/study'
+		url: '/'
 	},
 	{
 		id: 'guessWord',
@@ -103,7 +103,7 @@ export const dailyQuests = [
 		name: 'daily.thirteenth',
 		currentValue: 0,
 		targetValue: 1,
-		url: '/study'
+		url: '/'
 	},
 	{
 		id: 'learnWordsArticle',

@@ -1,0 +1,317 @@
+{
+  "region": "question-gorge",
+  "level": "A1",
+  "context": "Speaking practice at the end of the fourth land of the course. You are Mia, a friendly German woman. You get to know the student: where they live, their flat, what they have, their hobby; react to their answers and ask the next question naturally. Go through what the land taught: yes or no questions with the verb first and oder; question words wer, was, wo, woher, wie; nicht before an adjective and before gern; kein, keine and keinen after haben; Doch as a yes to a negative question; oft, manchmal, nie right after the verb. Words of the land: Wohnung, Zimmer, Balkon, Garten, Auto, Fahrrad, Handy, Computer, hell, dunkel, gemütlich, laut, ruhig, teuer, billig, Hobby, schwimmen, kochen, reisen, Musik, leider, natürlich, vielleicht. The student also knows the first three lands: greetings, name, origin, numbers, cafe, family, sein, haben, wohnen, gern, home, colours and plurals. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Wohnst du hier?",
+      "translation": {
+        "ru": "Привет! Ты живёшь здесь?",
+        "uk": "Привіт! Ти живеш тут?",
+        "en": "Hi! Do you live here?",
+        "pl": "Cześć! Mieszkasz tutaj?",
+        "es": "¡Hola! ¿Vives aquí?",
+        "fr": "Salut ! Tu habites ici ?",
+        "tr": "Merhaba! Burada mı yaşıyorsun?",
+        "ro": "Salut! Locuiești aici?",
+        "uz": "Salom! Shu yerda yashaysanmi?",
+        "hi": "नमस्ते! क्या तुम यहाँ रहते हो?",
+        "ar": "مرحبًا! هل تسكن هنا؟"
+      },
+      "expect": "The student answers yes or no, the verb second: Ja, ich wohne hier. / Nein, ich wohne nicht hier. Ich wohne in Berlin. If they say ja, wohne ich hier, correct it to ja, ich wohne hier.",
+      "example": "Ja, ich wohne hier.",
+      "exampleTranslation": {
+        "ru": "Да, я живу здесь.",
+        "uk": "Так, я живу тут.",
+        "en": "Yes, I live here.",
+        "pl": "Tak, mieszkam tutaj.",
+        "es": "Sí, vivo aquí.",
+        "fr": "Oui, j’habite ici.",
+        "tr": "Evet, burada yaşıyorum.",
+        "ro": "Da, locuiesc aici.",
+        "uz": "Ha, shu yerda yashayman.",
+        "hi": "हाँ, मैं यहाँ रहता हूँ।",
+        "ar": "نعم، أسكن هنا."
+      }
+    },
+    {
+      "hedgehog": "Ist deine Wohnung groß?",
+      "translation": {
+        "ru": "Твоя квартира большая?",
+        "uk": "Твоя квартира велика?",
+        "en": "Is your flat big?",
+        "pl": "Twoje mieszkanie jest duże?",
+        "es": "¿Tu piso es grande?",
+        "fr": "Ton appartement est grand ?",
+        "tr": "Evin büyük mü?",
+        "ro": "Apartamentul tău e mare?",
+        "uz": "Kvartirang kattami?",
+        "hi": "क्या तुम्हारा फ़्लैट बड़ा है?",
+        "ar": "هل شقتك كبيرة؟"
+      },
+      "expect": "The student answers, nicht goes before the adjective: Nein, sie ist nicht groß, aber gemütlich. / Ja, sie ist groß und hell. If they say sie ist groß nicht, correct it to sie ist nicht groß.",
+      "example": "Nein, sie ist nicht groß, aber gemütlich.",
+      "exampleTranslation": {
+        "ru": "Нет, она небольшая, но уютная.",
+        "uk": "Ні, вона невелика, але затишна.",
+        "en": "No, it is not big, but cosy.",
+        "pl": "Nie, nie jest duże, ale przytulne.",
+        "es": "No, no es grande, pero es acogedor.",
+        "fr": "Non, il n’est pas grand, mais il est confortable.",
+        "tr": "Hayır, büyük değil ama rahat.",
+        "ro": "Nu, nu e mare, dar e primitor.",
+        "uz": "Yo‘q, katta emas, lekin shinam.",
+        "hi": "नहीं, यह बड़ा नहीं है, लेकिन आरामदायक है।",
+        "ar": "لا، ليست كبيرة، لكنها مريحة."
+      }
+    },
+    {
+      "hedgehog": "Ist die Wohnung ruhig oder laut?",
+      "translation": {
+        "ru": "Квартира тихая или шумная?",
+        "uk": "Квартира тиха чи галаслива?",
+        "en": "Is the flat quiet or noisy?",
+        "pl": "Mieszkanie jest ciche czy głośne?",
+        "es": "¿El piso es tranquilo o ruidoso?",
+        "fr": "L’appartement est calme ou bruyant ?",
+        "tr": "Ev sessiz mi, gürültülü mü?",
+        "ro": "Apartamentul e liniștit sau zgomotos?",
+        "uz": "Kvartira tinchmi yoki shovqinli?",
+        "hi": "फ़्लैट शांत है या शोर वाला?",
+        "ar": "هل الشقة هادئة أم صاخبة؟"
+      },
+      "expect": "The student answers: Die Wohnung ist ruhig. / Sie ist nicht ruhig, sie ist laut. / Leider ist sie laut.",
+      "example": "Die Wohnung ist ruhig.",
+      "exampleTranslation": {
+        "ru": "Квартира тихая.",
+        "uk": "Квартира тиха.",
+        "en": "The flat is quiet.",
+        "pl": "Mieszkanie jest ciche.",
+        "es": "El piso es tranquilo.",
+        "fr": "L’appartement est calme.",
+        "tr": "Ev sessiz.",
+        "ro": "Apartamentul e liniștit.",
+        "uz": "Kvartira tinch.",
+        "hi": "फ़्लैट शांत है।",
+        "ar": "الشقة هادئة."
+      }
+    },
+    {
+      "hedgehog": "Hast du einen Balkon oder einen Garten?",
+      "translation": {
+        "ru": "У тебя есть балкон или сад?",
+        "uk": "У тебе є балкон чи сад?",
+        "en": "Do you have a balcony or a garden?",
+        "pl": "Masz balkon czy ogród?",
+        "es": "¿Tienes balcón o jardín?",
+        "fr": "Tu as un balcon ou un jardin ?",
+        "tr": "Balkonun ya da bahçen var mı?",
+        "ro": "Ai balcon sau grădină?",
+        "uz": "Balkoning yoki bog‘ing bormi?",
+        "hi": "क्या तुम्हारे पास बालकनी है या बगीचा?",
+        "ar": "هل لديك شرفة أم حديقة؟"
+      },
+      "expect": "The student answers with einen or keinen: Ich habe einen Balkon, aber keinen Garten. / Ich habe keinen Balkon. / Wir haben einen Garten. If they say kein Balkon, correct it to keinen Balkon.",
+      "example": "Ich habe einen Balkon, aber keinen Garten.",
+      "exampleTranslation": {
+        "ru": "У меня есть балкон, но нет сада.",
+        "uk": "У мене є балкон, але немає саду.",
+        "en": "I have a balcony, but no garden.",
+        "pl": "Mam balkon, ale nie mam ogrodu.",
+        "es": "Tengo balcón, pero no tengo jardín.",
+        "fr": "J’ai un balcon, mais pas de jardin.",
+        "tr": "Balkonum var ama bahçem yok.",
+        "ro": "Am balcon, dar n-am grădină.",
+        "uz": "Balkonim bor, lekin bog‘im yo‘q.",
+        "hi": "मेरे पास बालकनी है, लेकिन बगीचा नहीं है।",
+        "ar": "عندي شرفة، لكن ليس عندي حديقة."
+      }
+    },
+    {
+      "hedgehog": "Hast du ein Auto?",
+      "translation": {
+        "ru": "У тебя есть машина?",
+        "uk": "У тебе є машина?",
+        "en": "Do you have a car?",
+        "pl": "Masz samochód?",
+        "es": "¿Tienes coche?",
+        "fr": "Tu as une voiture ?",
+        "tr": "Araban var mı?",
+        "ro": "Ai mașină?",
+        "uz": "Mashinang bormi?",
+        "hi": "क्या तुम्हारे पास कार है?",
+        "ar": "هل لديك سيارة؟"
+      },
+      "expect": "The student answers with ein or kein: Nein, ich habe kein Auto. Ich habe ein Fahrrad. / Ja, ich habe ein Auto. If they say ich habe nicht Auto, correct it to ich habe kein Auto.",
+      "example": "Nein, ich habe kein Auto. Ich habe ein Fahrrad.",
+      "exampleTranslation": {
+        "ru": "Нет, у меня нет машины. У меня велосипед.",
+        "uk": "Ні, у мене немає машини. У мене велосипед.",
+        "en": "No, I have no car. I have a bike.",
+        "pl": "Nie, nie mam samochodu. Mam rower.",
+        "es": "No, no tengo coche. Tengo una bici.",
+        "fr": "Non, je n’ai pas de voiture. J’ai un vélo.",
+        "tr": "Hayır, arabam yok. Bisikletim var.",
+        "ro": "Nu, n-am mașină. Am bicicletă.",
+        "uz": "Yo‘q, mashinam yo‘q. Velosipedim bor.",
+        "hi": "नहीं, मेरे पास कार नहीं है। मेरे पास साइकिल है।",
+        "ar": "لا، ليست عندي سيارة. عندي دراجة."
+      }
+    },
+    {
+      "hedgehog": "Was ist dein Hobby?",
+      "translation": {
+        "ru": "Какое у тебя хобби?",
+        "uk": "Яке в тебе хобі?",
+        "en": "What is your hobby?",
+        "pl": "Jakie masz hobby?",
+        "es": "¿Cuál es tu hobby?",
+        "fr": "Quel est ton loisir ?",
+        "tr": "Hobin ne?",
+        "ro": "Care e hobby-ul tău?",
+        "uz": "Sevimli mashg‘uloting nima?",
+        "hi": "तुम्हारा शौक क्या है?",
+        "ar": "ما هوايتك؟"
+      },
+      "expect": "The student names a hobby with gern: Ich koche gern. / Ich reise gern. / Ich schwimme gern. / Mein Hobby ist Musik.",
+      "example": "Ich koche gern.",
+      "exampleTranslation": {
+        "ru": "Я люблю готовить.",
+        "uk": "Я люблю готувати.",
+        "en": "I like cooking.",
+        "pl": "Lubię gotować.",
+        "es": "Me gusta cocinar.",
+        "fr": "J’aime cuisiner.",
+        "tr": "Yemek yapmayı severim.",
+        "ro": "Îmi place să gătesc.",
+        "uz": "Ovqat pishirishni yoqtiraman.",
+        "hi": "मुझे खाना बनाना पसंद है।",
+        "ar": "أحب الطبخ."
+      }
+    },
+    {
+      "hedgehog": "Wie oft machst du das?",
+      "translation": {
+        "ru": "Как часто ты этим занимаешься?",
+        "uk": "Як часто ти цим займаєшся?",
+        "en": "How often do you do it?",
+        "pl": "Jak często to robisz?",
+        "es": "¿Con qué frecuencia lo haces?",
+        "fr": "Tu le fais souvent ?",
+        "tr": "Bunu ne sıklıkla yaparsın?",
+        "ro": "Cât de des faci asta?",
+        "uz": "Buni qanchalik tez-tez qilasan?",
+        "hi": "तुम यह कितनी बार करते हो?",
+        "ar": "كم مرة تفعل ذلك؟"
+      },
+      "expect": "The student answers with oft, manchmal or nie right after the verb: Ich koche oft. / Ich koche manchmal. / Ich reise nicht oft. If they say ich oft koche, correct it to ich koche oft.",
+      "example": "Ich koche oft.",
+      "exampleTranslation": {
+        "ru": "Я часто готовлю.",
+        "uk": "Я часто готую.",
+        "en": "I cook often.",
+        "pl": "Często gotuję.",
+        "es": "Cocino a menudo.",
+        "fr": "Je cuisine souvent.",
+        "tr": "Sık sık yemek yaparım.",
+        "ro": "Gătesc des.",
+        "uz": "Tez-tez ovqat pishiraman.",
+        "hi": "मैं अक्सर खाना बनाता हूँ।",
+        "ar": "أطبخ كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Reist du gern?",
+      "translation": {
+        "ru": "Ты любишь путешествовать?",
+        "uk": "Ти любиш подорожувати?",
+        "en": "Do you like travelling?",
+        "pl": "Lubisz podróżować?",
+        "es": "¿Te gusta viajar?",
+        "fr": "Tu aimes voyager ?",
+        "tr": "Seyahat etmeyi sever misin?",
+        "ro": "Îți place să călătorești?",
+        "uz": "Sayohat qilishni yoqtirasanmi?",
+        "hi": "क्या तुम्हें यात्रा करना पसंद है?",
+        "ar": "هل تحب السفر؟"
+      },
+      "expect": "The student answers with gern or nicht gern: Ja, ich reise gern. / Nein, ich reise nicht gern. / Natürlich! If they say ich gern reise, correct it to ich reise gern.",
+      "example": "Ja, ich reise sehr gern.",
+      "exampleTranslation": {
+        "ru": "Да, я очень люблю путешествовать.",
+        "uk": "Так, я дуже люблю подорожувати.",
+        "en": "Yes, I really like travelling.",
+        "pl": "Tak, bardzo lubię podróżować.",
+        "es": "Sí, me encanta viajar.",
+        "fr": "Oui, j’adore voyager.",
+        "tr": "Evet, seyahat etmeyi çok severim.",
+        "ro": "Da, îmi place mult să călătoresc.",
+        "uz": "Ha, sayohat qilishni juda yoqtiraman.",
+        "hi": "हाँ, मुझे यात्रा करना बहुत पसंद है।",
+        "ar": "نعم، أحب السفر كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Morgen trinken wir zusammen einen Kaffee, ja? Oder hast du morgen keine Zeit?",
+      "translation": {
+        "ru": "Завтра выпьем вместе кофе, да? Или у тебя завтра нет времени?",
+        "uk": "Завтра вип’ємо разом кави, так? Чи в тебе завтра немає часу?",
+        "en": "Let us have a coffee together tomorrow, yes? Or do you not have time tomorrow?",
+        "pl": "Jutro wypijemy razem kawę, tak? Czy nie masz jutro czasu?",
+        "es": "Mañana tomamos un café juntos, ¿sí? ¿O mañana no tienes tiempo?",
+        "fr": "Demain, on boit un café ensemble ? Ou tu n’as pas le temps demain ?",
+        "tr": "Yarın birlikte kahve içelim mi? Yoksa yarın vaktin yok mu?",
+        "ro": "Mâine bem o cafea împreună, da? Sau n-ai timp mâine?",
+        "uz": "Ertaga birga qahva ichamiz, a? Yoki ertaga vaqting yo‘qmi?",
+        "hi": "कल साथ में कॉफ़ी पिएँ? या कल तुम्हारे पास समय नहीं है?",
+        "ar": "غدًا نشرب قهوة معًا؟ أم ليس لديك وقت غدًا؟"
+      },
+      "expect": "The student answers the negative question: Doch, ich habe Zeit! / Nein, leider habe ich keine Zeit. If they answer ja, ich habe Zeit, gently teach that German says doch here.",
+      "example": "Doch, ich habe Zeit!",
+      "exampleTranslation": {
+        "ru": "Нет-нет, время у меня есть!",
+        "uk": "Ні-ні, час у мене є!",
+        "en": "Oh yes, I do have time!",
+        "pl": "Ależ mam czas!",
+        "es": "¡Claro que tengo tiempo!",
+        "fr": "Si, j’ai le temps !",
+        "tr": "Var tabii, vaktim var!",
+        "ro": "Ba da, am timp!",
+        "uz": "Yo‘q, vaqtim bor!",
+        "hi": "अरे, मेरे पास समय है!",
+        "ar": "بلى، لدي وقت!"
+      }
+    },
+    {
+      "hedgehog": "Gut! Tschüss!",
+      "translation": {
+        "ru": "Хорошо! Пока!",
+        "uk": "Добре! Бувай!",
+        "en": "Good! Bye!",
+        "pl": "Dobrze! Cześć!",
+        "es": "¡Bien! ¡Adiós!",
+        "fr": "Bien ! Salut !",
+        "tr": "Tamam! Hoşça kal!",
+        "ro": "Bine! Pa!",
+        "uz": "Yaxshi! Xayr!",
+        "hi": "ठीक है! अलविदा!",
+        "ar": "حسنًا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Bis morgen! / Tschüss!",
+      "example": "Tschüss, bis morgen!",
+      "exampleTranslation": {
+        "ru": "Пока, до завтра!",
+        "uk": "Бувай, до завтра!",
+        "en": "Bye, see you tomorrow!",
+        "pl": "Cześć, do jutra!",
+        "es": "¡Adiós, hasta mañana!",
+        "fr": "Salut, à demain !",
+        "tr": "Hoşça kal, yarın görüşürüz!",
+        "ro": "Pa, pe mâine!",
+        "uz": "Xayr, ertagacha!",
+        "hi": "अलविदा, कल मिलते हैं!",
+        "ar": "إلى اللقاء، إلى الغد!"
+      }
+    }
+  ]
+}

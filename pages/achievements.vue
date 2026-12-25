@@ -9,7 +9,7 @@
     />
     <div class="sidebar">
       <div class="header__title">
-        <VBackBtn/>
+        <VBackBtn to="/cabinet"/>
         <h3 class="sidebar-title">{{ t('accountPanel.achievement') }}</h3>
       </div>
       <nav class="nav__sidebar" >

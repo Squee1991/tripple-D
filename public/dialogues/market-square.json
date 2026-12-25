@@ -1,0 +1,317 @@
+{
+  "region": "market-square",
+  "level": "A1",
+  "context": "Speaking practice at the end of the fifth land of the course. You are Mia, a friendly German woman. First you ask the student about their own shopping, then you play a seller at a market stall and the student buys from you; react to what they ask for. Go through what the land taught: the accusative after kaufen, brauchen, nehmen, möchten (der becomes den and einen, die, das and plurals stay); keinen after haben; quantities without an article (ein Kilo Tomaten, ein halbes Kilo Käse, ein Liter Milch, zwei Flaschen Saft); paying (bar oder mit Karte, Das macht ... Euro); Noch etwas? Nein, das ist alles. Words of the land: Markt, Obst, Gemüse, Apfel, Banane, Orange, Tomate, Kartoffel, frisch, Käse, Milch, Saft, Butter, Brot, Brötchen, Fisch, Fleisch, Tüte, Kilo, Liter, Flasche, halb, billig, lecker, bezahlen, Karte. The student also knows the first four lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was kaufst du heute?",
+      "translation": {
+        "ru": "Привет! Что ты сегодня покупаешь?",
+        "uk": "Привіт! Що ти сьогодні купуєш?",
+        "en": "Hi! What are you buying today?",
+        "pl": "Cześć! Co dziś kupujesz?",
+        "es": "¡Hola! ¿Qué compras hoy?",
+        "fr": "Salut ! Qu’est-ce que tu achètes aujourd’hui ?",
+        "tr": "Merhaba! Bugün ne alıyorsun?",
+        "ro": "Salut! Ce cumperi azi?",
+        "uz": "Salom! Bugun nima sotib olasan?",
+        "hi": "नमस्ते! तुम आज क्या ख़रीद रहे हो?",
+        "ar": "مرحبًا! ماذا تشتري اليوم؟"
+      },
+      "expect": "The student names things in the accusative: Ich kaufe Brot und Obst. / Ich kaufe einen Apfel. / Ich brauche Milch. If they say ich kaufe ein Apfel, correct it to einen Apfel.",
+      "example": "Ich kaufe Brot und Obst.",
+      "exampleTranslation": {
+        "ru": "Я покупаю хлеб и фрукты.",
+        "uk": "Я купую хліб і фрукти.",
+        "en": "I am buying bread and fruit.",
+        "pl": "Kupuję chleb i owoce.",
+        "es": "Compro pan y fruta.",
+        "fr": "J’achète du pain et des fruits.",
+        "tr": "Ekmek ve meyve alıyorum.",
+        "ro": "Cumpăr pâine și fructe.",
+        "uz": "Non va meva sotib olaman.",
+        "hi": "मैं ब्रेड और फल ख़रीद रहा हूँ।",
+        "ar": "أشتري خبزًا وفاكهة."
+      }
+    },
+    {
+      "hedgehog": "Kaufst du oft Obst und Gemüse?",
+      "translation": {
+        "ru": "Ты часто покупаешь фрукты и овощи?",
+        "uk": "Ти часто купуєш фрукти й овочі?",
+        "en": "Do you often buy fruit and vegetables?",
+        "pl": "Często kupujesz owoce i warzywa?",
+        "es": "¿Compras a menudo fruta y verdura?",
+        "fr": "Tu achètes souvent des fruits et des légumes ?",
+        "tr": "Sık sık meyve ve sebze alır mısın?",
+        "ro": "Cumperi des fructe și legume?",
+        "uz": "Tez-tez meva va sabzavot olasanmi?",
+        "hi": "क्या तुम अक्सर फल और सब्ज़ियाँ ख़रीदते हो?",
+        "ar": "هل تشتري الفاكهة والخضار كثيرًا؟"
+      },
+      "expect": "The student answers with oft, manchmal or nie after the verb: Ja, ich kaufe oft Obst. / Ich kaufe manchmal Gemüse. / Ja, Äpfel sind billig.",
+      "example": "Ja, ich kaufe oft Obst.",
+      "exampleTranslation": {
+        "ru": "Да, я часто покупаю фрукты.",
+        "uk": "Так, я часто купую фрукти.",
+        "en": "Yes, I often buy fruit.",
+        "pl": "Tak, często kupuję owoce.",
+        "es": "Sí, compro fruta a menudo.",
+        "fr": "Oui, j’achète souvent des fruits.",
+        "tr": "Evet, sık sık meyve alırım.",
+        "ro": "Da, cumpăr des fructe.",
+        "uz": "Ha, tez-tez meva olaman.",
+        "hi": "हाँ, मैं अक्सर फल ख़रीदता हूँ।",
+        "ar": "نعم، أشتري الفاكهة كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Und kaufst du Fisch oder Fleisch?",
+      "translation": {
+        "ru": "А ты покупаешь рыбу или мясо?",
+        "uk": "А ти купуєш рибу чи м’ясо?",
+        "en": "And do you buy fish or meat?",
+        "pl": "A kupujesz rybę czy mięso?",
+        "es": "¿Y compras pescado o carne?",
+        "fr": "Et tu achètes du poisson ou de la viande ?",
+        "tr": "Peki balık mı alırsın, et mi?",
+        "ro": "Și cumperi pește sau carne?",
+        "uz": "Baliq olasanmi yoki go‘sht?",
+        "hi": "और तुम मछली ख़रीदते हो या मांस?",
+        "ar": "وهل تشتري السمك أم اللحم؟"
+      },
+      "expect": "The student answers with kaufen and may add gern: Ich kaufe Fisch. Ich esse nicht gern Fleisch. / Ich kaufe Fleisch. / Ich kaufe keinen Fisch.",
+      "example": "Ich kaufe Fisch. Ich esse nicht gern Fleisch.",
+      "exampleTranslation": {
+        "ru": "Я покупаю рыбу. Я не люблю мясо.",
+        "uk": "Я купую рибу. Я не люблю м’ясо.",
+        "en": "I buy fish. I do not like eating meat.",
+        "pl": "Kupuję rybę. Nie lubię jeść mięsa.",
+        "es": "Compro pescado. No me gusta comer carne.",
+        "fr": "J’achète du poisson. Je n’aime pas manger de viande.",
+        "tr": "Balık alırım. Et yemeyi sevmem.",
+        "ro": "Cumpăr pește. Nu-mi place să mănânc carne.",
+        "uz": "Baliq olaman. Go‘sht yeyishni yoqtirmayman.",
+        "hi": "मैं मछली ख़रीदता हूँ। मुझे मांस खाना पसंद नहीं है।",
+        "ar": "أشتري السمك. لا أحب أكل اللحم."
+      }
+    },
+    {
+      "hedgehog": "Jetzt sind wir auf dem Markt. Ich bin die Verkäuferin. Guten Tag! Was möchten Sie?",
+      "translation": {
+        "ru": "Теперь мы на рынке. Я продавщица. Здравствуйте! Что вы хотите?",
+        "uk": "Тепер ми на ринку. Я продавчиня. Добрий день! Що ви бажаєте?",
+        "en": "Now we are at the market. I am the seller. Good day! What would you like?",
+        "pl": "Teraz jesteśmy na targu. Ja jestem sprzedawczynią. Dzień dobry! Co pan sobie życzy?",
+        "es": "Ahora estamos en el mercado. Yo soy la vendedora. ¡Buenos días! ¿Qué desea?",
+        "fr": "Maintenant, nous sommes au marché. Je suis la vendeuse. Bonjour ! Qu’est-ce que vous désirez ?",
+        "tr": "Şimdi pazardayız. Ben satıcıyım. İyi günler! Ne istersiniz?",
+        "ro": "Acum suntem la piață. Eu sunt vânzătoarea. Bună ziua! Ce doriți?",
+        "uz": "Endi bozordamiz. Men sotuvchiman. Assalomu alaykum! Nima xohlaysiz?",
+        "hi": "अब हम बाज़ार में हैं। मैं विक्रेता हूँ। नमस्ते! आपको क्या चाहिए?",
+        "ar": "الآن نحن في السوق. أنا البائعة. نهارك سعيد! ماذا تريد؟"
+      },
+      "expect": "The student orders with a quantity and no article: Ich möchte ein Kilo Tomaten, bitte. / Ein Kilo Äpfel, bitte. / Ich nehme Kartoffeln. If they say ein Kilo von Tomaten, correct it to ein Kilo Tomaten.",
+      "example": "Ich möchte ein Kilo Tomaten, bitte.",
+      "exampleTranslation": {
+        "ru": "Я хотел бы килограмм помидоров, пожалуйста.",
+        "uk": "Я хотів би кілограм помідорів, будь ласка.",
+        "en": "I would like a kilo of tomatoes, please.",
+        "pl": "Poproszę kilogram pomidorów.",
+        "es": "Quiero un kilo de tomates, por favor.",
+        "fr": "Je voudrais un kilo de tomates, s’il vous plaît.",
+        "tr": "Bir kilo domates istiyorum, lütfen.",
+        "ro": "Aș vrea un kilogram de roșii, vă rog.",
+        "uz": "Bir kilo pomidor xohlayman, iltimos.",
+        "hi": "मुझे एक किलो टमाटर चाहिए, कृपया।",
+        "ar": "أريد كيلو طماطم من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Gern! Die Tomaten sind sehr frisch. Brauchen Sie auch Käse?",
+      "translation": {
+        "ru": "С удовольствием! Помидоры очень свежие. Вам нужен ещё сыр?",
+        "uk": "Охоче! Помідори дуже свіжі. Вам потрібен ще сир?",
+        "en": "Sure! The tomatoes are very fresh. Do you need cheese too?",
+        "pl": "Chętnie! Pomidory są bardzo świeże. Potrzebuje pan też sera?",
+        "es": "¡Con gusto! Los tomates están muy frescos. ¿Necesita también queso?",
+        "fr": "Avec plaisir ! Les tomates sont très fraîches. Vous avez besoin de fromage aussi ?",
+        "tr": "Memnuniyetle! Domatesler çok taze. Peynir de lazım mı?",
+        "ro": "Cu plăcere! Roșiile sunt foarte proaspete. Aveți nevoie și de brânză?",
+        "uz": "Bajonidil! Pomidorlar juda yangi. Sizga pishloq ham kerakmi?",
+        "hi": "ज़रूर! टमाटर बहुत ताज़े हैं। क्या आपको पनीर भी चाहिए?",
+        "ar": "بكل سرور! الطماطم طازجة جدًا. هل تحتاج إلى الجبن أيضًا؟"
+      },
+      "expect": "The student answers with a quantity or keinen: Ja, ein halbes Kilo Käse, bitte. / Nein, danke, ich brauche keinen Käse. If they say kein Käse, correct it to keinen Käse.",
+      "example": "Ja, ein halbes Kilo Käse, bitte.",
+      "exampleTranslation": {
+        "ru": "Да, полкило сыра, пожалуйста.",
+        "uk": "Так, пів кілограма сиру, будь ласка.",
+        "en": "Yes, half a kilo of cheese, please.",
+        "pl": "Tak, pół kilo sera, proszę.",
+        "es": "Sí, medio kilo de queso, por favor.",
+        "fr": "Oui, un demi-kilo de fromage, s’il vous plaît.",
+        "tr": "Evet, yarım kilo peynir, lütfen.",
+        "ro": "Da, o jumătate de kilogram de brânză, vă rog.",
+        "uz": "Ha, yarim kilo pishloq, iltimos.",
+        "hi": "हाँ, आधा किलो पनीर, कृपया।",
+        "ar": "نعم، نصف كيلو جبن من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Und möchten Sie Milch oder Saft?",
+      "translation": {
+        "ru": "А молоко или сок хотите?",
+        "uk": "А молоко чи сік бажаєте?",
+        "en": "And would you like milk or juice?",
+        "pl": "A mleko albo sok?",
+        "es": "¿Y quiere leche o zumo?",
+        "fr": "Et vous voulez du lait ou du jus ?",
+        "tr": "Süt ya da meyve suyu ister misiniz?",
+        "ro": "Și doriți lapte sau suc?",
+        "uz": "Sut yoki sharbat xohlaysizmi?",
+        "hi": "और क्या आपको दूध या जूस चाहिए?",
+        "ar": "وهل تريد حليبًا أم عصيرًا؟"
+      },
+      "expect": "The student answers with Liter or Flasche: Einen Liter Milch, bitte. / Zwei Flaschen Saft, bitte. / Einen Liter Milch und eine Flasche Saft.",
+      "example": "Einen Liter Milch und zwei Flaschen Saft, bitte.",
+      "exampleTranslation": {
+        "ru": "Литр молока и две бутылки сока, пожалуйста.",
+        "uk": "Літр молока і дві пляшки соку, будь ласка.",
+        "en": "A litre of milk and two bottles of juice, please.",
+        "pl": "Litr mleka i dwie butelki soku, proszę.",
+        "es": "Un litro de leche y dos botellas de zumo, por favor.",
+        "fr": "Un litre de lait et deux bouteilles de jus, s’il vous plaît.",
+        "tr": "Bir litre süt ve iki şişe meyve suyu, lütfen.",
+        "ro": "Un litru de lapte și două sticle de suc, vă rog.",
+        "uz": "Bir litr sut va ikki shisha sharbat, iltimos.",
+        "hi": "एक लीटर दूध और जूस की दो बोतलें, कृपया।",
+        "ar": "لتر حليب وزجاجتا عصير من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Brauchen Sie eine Tüte?",
+      "translation": {
+        "ru": "Вам нужен пакет?",
+        "uk": "Вам потрібен пакет?",
+        "en": "Do you need a bag?",
+        "pl": "Potrzebuje pan torby?",
+        "es": "¿Necesita una bolsa?",
+        "fr": "Vous avez besoin d’un sac ?",
+        "tr": "Poşet lazım mı?",
+        "ro": "Aveți nevoie de o pungă?",
+        "uz": "Sizga paket kerakmi?",
+        "hi": "क्या आपको थैला चाहिए?",
+        "ar": "هل تحتاج إلى كيس؟"
+      },
+      "expect": "The student answers: Ja, ich brauche eine Tüte, bitte. / Nein, danke, ich habe eine Tüte.",
+      "example": "Nein, danke, ich habe eine Tüte.",
+      "exampleTranslation": {
+        "ru": "Нет, спасибо, у меня есть пакет.",
+        "uk": "Ні, дякую, у мене є пакет.",
+        "en": "No, thanks, I have a bag.",
+        "pl": "Nie, dziękuję, mam torbę.",
+        "es": "No, gracias, tengo una bolsa.",
+        "fr": "Non, merci, j’ai un sac.",
+        "tr": "Hayır, teşekkürler, poşetim var.",
+        "ro": "Nu, mulțumesc, am o pungă.",
+        "uz": "Yo‘q, rahmat, paketim bor.",
+        "hi": "नहीं, धन्यवाद, मेरे पास थैला है।",
+        "ar": "لا، شكرًا، عندي كيس."
+      }
+    },
+    {
+      "hedgehog": "Noch etwas?",
+      "translation": {
+        "ru": "Что-нибудь ещё?",
+        "uk": "Щось іще?",
+        "en": "Anything else?",
+        "pl": "Coś jeszcze?",
+        "es": "¿Algo más?",
+        "fr": "Autre chose ?",
+        "tr": "Başka bir şey?",
+        "ro": "Altceva?",
+        "uz": "Yana biror narsa?",
+        "hi": "और कुछ?",
+        "ar": "هل تريد شيئًا آخر؟"
+      },
+      "expect": "The student answers: Nein, das ist alles. / Ja, ein Brot, bitte. / Ja, zwei Bananen, bitte.",
+      "example": "Nein, danke, das ist alles.",
+      "exampleTranslation": {
+        "ru": "Нет, спасибо, это всё.",
+        "uk": "Ні, дякую, це все.",
+        "en": "No, thanks, that is all.",
+        "pl": "Nie, dziękuję, to wszystko.",
+        "es": "No, gracias, eso es todo.",
+        "fr": "Non, merci, c’est tout.",
+        "tr": "Hayır, teşekkürler, hepsi bu.",
+        "ro": "Nu, mulțumesc, asta e tot.",
+        "uz": "Yo‘q, rahmat, hammasi shu.",
+        "hi": "नहीं, धन्यवाद, बस इतना ही।",
+        "ar": "لا، شكرًا، هذا كل شيء."
+      }
+    },
+    {
+      "hedgehog": "Das macht zwölf Euro. Bezahlen Sie bar oder mit Karte?",
+      "translation": {
+        "ru": "С вас двенадцать евро. Вы платите наличными или картой?",
+        "uk": "З вас дванадцять євро. Ви платите готівкою чи карткою?",
+        "en": "That is twelve euros. Are you paying cash or by card?",
+        "pl": "Razem dwanaście euro. Płaci pan gotówką czy kartą?",
+        "es": "Son doce euros. ¿Paga en efectivo o con tarjeta?",
+        "fr": "Ça fait douze euros. Vous payez en espèces ou par carte ?",
+        "tr": "On iki euro ediyor. Nakit mi ödersiniz, kartla mı?",
+        "ro": "Face doisprezece euro. Plătiți cash sau cu cardul?",
+        "uz": "O‘n ikki yevro bo‘ladi. Naqd to‘laysizmi yoki karta bilan?",
+        "hi": "बारह यूरो हुए। आप नकद देंगे या कार्ड से?",
+        "ar": "المجموع اثنا عشر يورو. هل تدفع نقدًا أم بالبطاقة؟"
+      },
+      "expect": "The student answers: Mit Karte, bitte. / Ich bezahle bar. / Bar, bitte.",
+      "example": "Mit Karte, bitte.",
+      "exampleTranslation": {
+        "ru": "Картой, пожалуйста.",
+        "uk": "Карткою, будь ласка.",
+        "en": "By card, please.",
+        "pl": "Kartą, proszę.",
+        "es": "Con tarjeta, por favor.",
+        "fr": "Par carte, s’il vous plaît.",
+        "tr": "Kartla, lütfen.",
+        "ro": "Cu cardul, vă rog.",
+        "uz": "Karta bilan, iltimos.",
+        "hi": "कार्ड से, कृपया।",
+        "ar": "بالبطاقة من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Danke und auf Wiedersehen!",
+      "translation": {
+        "ru": "Спасибо и до свидания!",
+        "uk": "Дякую й до побачення!",
+        "en": "Thank you and goodbye!",
+        "pl": "Dziękuję i do widzenia!",
+        "es": "¡Gracias y adiós!",
+        "fr": "Merci et au revoir !",
+        "tr": "Teşekkürler, hoşça kalın!",
+        "ro": "Mulțumesc și la revedere!",
+        "uz": "Rahmat va xayr!",
+        "hi": "धन्यवाद और अलविदा!",
+        "ar": "شكرًا وإلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Auf Wiedersehen! / Danke, tschüss!",
+      "example": "Danke, auf Wiedersehen!",
+      "exampleTranslation": {
+        "ru": "Спасибо, до свидания!",
+        "uk": "Дякую, до побачення!",
+        "en": "Thanks, goodbye!",
+        "pl": "Dziękuję, do widzenia!",
+        "es": "¡Gracias, adiós!",
+        "fr": "Merci, au revoir !",
+        "tr": "Teşekkürler, hoşça kalın!",
+        "ro": "Mulțumesc, la revedere!",
+        "uz": "Rahmat, xayr!",
+        "hi": "धन्यवाद, अलविदा!",
+        "ar": "شكرًا، إلى اللقاء!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "region": "storm-coast",
+  "level": "A1",
+  "context": "Speaking practice at the end of the sixteenth land of the course. You are Mia, a friendly German woman. You invite the student to your birthday party and talk about parties and holidays. Go through what the land taught: an invitation with am plus a day and um plus a time (die Party ist am Samstag, sie beginnt um 18 Uhr, die Adresse, Ich komme gern, Ich kann leider nicht); congratulations and presents (Herzlichen Glückwunsch zum Geburtstag! Alles Gute! das Geschenk, schenken, die Blumen, die Glückwunschkarte); organising (planen, die Gäste, mitbringen and vorbereiten with the prefix at the end, Getränke kaufen); holidays (Weihnachten, Silvester, das Feuerwerk, mit der Familie feiern); food and drinks with mit and ohne (ohne Alkohol, Limonade, Saft, Nüsse, Torte); dress code (locker), tanzen; die Hochzeit, Herzlichen Glückwunsch zur Hochzeit!; Danke für die tolle Feier. The student also knows the first fifteen lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Ich habe am Samstag Geburtstag und feiere eine Party. Ich lade dich ein!",
+      "translation": {
+        "ru": "Привет! У меня в субботу день рождения, я устраиваю вечеринку. Я тебя приглашаю!",
+        "uk": "Привіт! У мене в суботу день народження, я влаштовую вечірку. Я тебе запрошую!",
+        "en": "Hi! It is my birthday on Saturday and I am having a party. I am inviting you!",
+        "pl": "Cześć! W sobotę mam urodziny i robię imprezę. Zapraszam cię!",
+        "es": "¡Hola! El sábado es mi cumpleaños y hago una fiesta. ¡Te invito!",
+        "fr": "Salut ! Samedi, c’est mon anniversaire et je fais une fête. Je t’invite !",
+        "tr": "Merhaba! Cumartesi doğum günüm ve parti veriyorum. Seni davet ediyorum!",
+        "ro": "Salut! Sâmbătă e ziua mea și dau o petrecere. Te invit!",
+        "uz": "Salom! Shanba kuni tug‘ilgan kunim, bazm qilaman. Seni taklif qilaman!",
+        "hi": "नमस्ते! शनिवार को मेरा जन्मदिन है और मैं पार्टी कर रही हूँ। मैं तुम्हें बुला रही हूँ!",
+        "ar": "مرحبًا! عيد ميلادي يوم السبت وسأقيم حفلة. أنا أدعوك!"
+      },
+      "expect": "The student thanks and reacts to the invitation: Danke, ich komme gern! / Danke! Wann beginnt die Party? / Ich kann leider nicht, aber danke!",
+      "example": "Danke, ich komme gern!",
+      "exampleTranslation": {
+        "ru": "Спасибо, я с удовольствием приду!",
+        "uk": "Дякую, я із задоволенням прийду!",
+        "en": "Thanks, I would love to come!",
+        "pl": "Dzięki, chętnie przyjdę!",
+        "es": "¡Gracias, voy con gusto!",
+        "fr": "Merci, je viens avec plaisir !",
+        "tr": "Teşekkürler, memnuniyetle gelirim!",
+        "ro": "Mulțumesc, vin cu plăcere!",
+        "uz": "Rahmat, bajonidil kelaman!",
+        "hi": "धन्यवाद, मैं ज़रूर आऊँगा!",
+        "ar": "شكرًا، سآتي بكل سرور!"
+      }
+    },
+    {
+      "hedgehog": "Die Party beginnt um 18 Uhr. Wir feiern im Park. Bringst du etwas mit?",
+      "translation": {
+        "ru": "Вечеринка начинается в 18 часов. Мы празднуем в парке. Ты что-нибудь принесёшь?",
+        "uk": "Вечірка починається о 18-й. Ми святкуємо в парку. Ти щось принесеш?",
+        "en": "The party starts at 6 p.m. We are celebrating in the park. Will you bring something?",
+        "pl": "Impreza zaczyna się o 18. Świętujemy w parku. Przyniesiesz coś?",
+        "es": "La fiesta empieza a las 18. Celebramos en el parque. ¿Traes algo?",
+        "fr": "La fête commence à 18 heures. On fête ça au parc. Tu apportes quelque chose ?",
+        "tr": "Parti saat 18’de başlıyor. Parkta kutluyoruz. Bir şey getirir misin?",
+        "ro": "Petrecerea începe la ora 18. Sărbătorim în parc. Aduci ceva?",
+        "uz": "Bazm soat 18 da boshlanadi. Parkda nishonlaymiz. Biror narsa olib kelasanmi?",
+        "hi": "पार्टी 18 बजे शुरू होती है। हम पार्क में मनाएँगे। क्या तुम कुछ लाओगे?",
+        "ar": "تبدأ الحفلة في الساعة 18. نحتفل في الحديقة. هل ستحضر شيئًا؟"
+      },
+      "expect": "The student says what they bring, mit at the end: Ich bringe einen Salat mit. / Ich bringe Getränke mit. / Ja, ich bringe Chips und Nüsse mit. If they say ich mitbringe, correct it to ich bringe ... mit.",
+      "example": "Ja, ich bringe einen Salat mit.",
+      "exampleTranslation": {
+        "ru": "Да, я принесу салат.",
+        "uk": "Так, я принесу салат.",
+        "en": "Yes, I will bring a salad.",
+        "pl": "Tak, przyniosę sałatkę.",
+        "es": "Sí, traigo una ensalada.",
+        "fr": "Oui, j’apporte une salade.",
+        "tr": "Evet, bir salata getiririm.",
+        "ro": "Da, aduc o salată.",
+        "uz": "Ha, salat olib kelaman.",
+        "hi": "हाँ, मैं सलाद लाऊँगा।",
+        "ar": "نعم، سأحضر سلطة."
+      }
+    },
+    {
+      "hedgehog": "Gut! Was trinkst du: mit Alkohol oder ohne?",
+      "translation": {
+        "ru": "Хорошо! Что ты пьёшь: с алкоголем или без?",
+        "uk": "Добре! Що ти п’єш: з алкоголем чи без?",
+        "en": "Good! What do you drink: with alcohol or without?",
+        "pl": "Dobrze! Co pijesz: z alkoholem czy bez?",
+        "es": "¡Bien! ¿Qué bebes: con alcohol o sin alcohol?",
+        "fr": "Bien ! Tu bois quoi : avec ou sans alcool ?",
+        "tr": "Tamam! Ne içersin: alkollü mü alkolsüz mü?",
+        "ro": "Bine! Ce bei: cu alcool sau fără?",
+        "uz": "Yaxshi! Nima ichasan: alkogolli yoki alkogolsiz?",
+        "hi": "ठीक है! तुम क्या पीते हो: शराब वाला या बिना शराब?",
+        "ar": "حسنًا! ماذا تشرب: مع الكحول أم بدونه؟"
+      },
+      "expect": "The student answers with ohne or mit: Ohne Alkohol, bitte. / Ein Glas Saft, bitte. / Limonade, bitte.",
+      "example": "Ohne Alkohol, bitte. Ein Glas Saft.",
+      "exampleTranslation": {
+        "ru": "Без алкоголя, пожалуйста. Стакан сока.",
+        "uk": "Без алкоголю, будь ласка. Склянку соку.",
+        "en": "Without alcohol, please. A glass of juice.",
+        "pl": "Bez alkoholu, proszę. Szklankę soku.",
+        "es": "Sin alcohol, por favor. Un vaso de zumo.",
+        "fr": "Sans alcool, s’il te plaît. Un verre de jus.",
+        "tr": "Alkolsüz, lütfen. Bir bardak meyve suyu.",
+        "ro": "Fără alcool, te rog. Un pahar de suc.",
+        "uz": "Spirtsiz, iltimos. Bir stakan sharbat.",
+        "hi": "बिना शराब के, कृपया। एक गिलास जूस।",
+        "ar": "بدون كحول من فضلك. كوب عصير."
+      }
+    },
+    {
+      "hedgehog": "Der Dresscode ist locker. Was ziehst du an?",
+      "translation": {
+        "ru": "Дресс-код свободный. Что ты наденешь?",
+        "uk": "Дрес-код вільний. Що ти вдягнеш?",
+        "en": "The dress code is casual. What will you wear?",
+        "pl": "Dress code jest luźny. Co założysz?",
+        "es": "El código de vestimenta es informal. ¿Qué te pones?",
+        "fr": "La tenue est décontractée. Qu’est-ce que tu mets ?",
+        "tr": "Kıyafet kuralı rahat. Ne giyeceksin?",
+        "ro": "Ținuta e lejeră. Ce îți pui?",
+        "uz": "Kiyinish qoidasi erkin. Nima kiyasan?",
+        "hi": "ड्रेस कोड आरामदायक है। तुम क्या पहनोगे?",
+        "ar": "قواعد اللباس عادية. ماذا ستلبس؟"
+      },
+      "expect": "The student names clothes: Ich ziehe eine Jeans und ein T-Shirt an. / Ich trage ein Kleid. / Eine Jeans und einen Pullover.",
+      "example": "Ich ziehe eine Jeans und ein T-Shirt an.",
+      "exampleTranslation": {
+        "ru": "Я надену джинсы и футболку.",
+        "uk": "Я вдягну джинси й футболку.",
+        "en": "I will put on jeans and a T-shirt.",
+        "pl": "Założę dżinsy i koszulkę.",
+        "es": "Me pongo unos vaqueros y una camiseta.",
+        "fr": "Je mets un jean et un T-shirt.",
+        "tr": "Kot pantolon ve tişört giyeceğim.",
+        "ro": "Îmi pun blugi și un tricou.",
+        "uz": "Jinsi shim va futbolka kiyaman.",
+        "hi": "मैं जींस और टी-शर्ट पहनूँगा।",
+        "ar": "سألبس بنطال جينز وقميصًا."
+      }
+    },
+    {
+      "hedgehog": "Heute ist Samstag, mein Geburtstag!",
+      "translation": {
+        "ru": "Сегодня суббота, мой день рождения!",
+        "uk": "Сьогодні субота, мій день народження!",
+        "en": "Today is Saturday, my birthday!",
+        "pl": "Dziś jest sobota, moje urodziny!",
+        "es": "¡Hoy es sábado, mi cumpleaños!",
+        "fr": "Aujourd’hui, c’est samedi, mon anniversaire !",
+        "tr": "Bugün cumartesi, doğum günüm!",
+        "ro": "Azi e sâmbătă, ziua mea!",
+        "uz": "Bugun shanba, tug‘ilgan kunim!",
+        "hi": "आज शनिवार है, मेरा जन्मदिन!",
+        "ar": "اليوم السبت، عيد ميلادي!"
+      },
+      "expect": "The student congratulates: Herzlichen Glückwunsch zum Geburtstag! / Alles Gute! / Alles Gute zum Geburtstag! If they say zur Geburtstag, correct it to zum Geburtstag.",
+      "example": "Herzlichen Glückwunsch zum Geburtstag!",
+      "exampleTranslation": {
+        "ru": "Поздравляю с днём рождения!",
+        "uk": "Вітаю з днем народження!",
+        "en": "Happy birthday!",
+        "pl": "Wszystkiego najlepszego z okazji urodzin!",
+        "es": "¡Feliz cumpleaños!",
+        "fr": "Joyeux anniversaire !",
+        "tr": "Doğum günün kutlu olsun!",
+        "ro": "La mulți ani!",
+        "uz": "Tug‘ilgan kuning muborak!",
+        "hi": "जन्मदिन की हार्दिक शुभकामनाएँ!",
+        "ar": "عيد ميلاد سعيد!"
+      }
+    },
+    {
+      "hedgehog": "Danke! Oh, ist das ein Geschenk für mich?",
+      "translation": {
+        "ru": "Спасибо! О, это подарок для меня?",
+        "uk": "Дякую! О, це подарунок для мене?",
+        "en": "Thank you! Oh, is that a present for me?",
+        "pl": "Dziękuję! Och, to prezent dla mnie?",
+        "es": "¡Gracias! Oh, ¿es un regalo para mí?",
+        "fr": "Merci ! Oh, c’est un cadeau pour moi ?",
+        "tr": "Teşekkürler! Aa, bu benim için bir hediye mi?",
+        "ro": "Mulțumesc! Oh, e un cadou pentru mine?",
+        "uz": "Rahmat! Voy, bu men uchun sovg‘ami?",
+        "hi": "धन्यवाद! अरे, क्या यह मेरे लिए तोहफ़ा है?",
+        "ar": "شكرًا! أوه، هل هذه هدية لي؟"
+      },
+      "expect": "The student gives the present: Ja, das ist für dich! / Ja, ein Buch für dich. / Ja, alles Gute!",
+      "example": "Ja, das ist für dich!",
+      "exampleTranslation": {
+        "ru": "Да, это тебе!",
+        "uk": "Так, це тобі!",
+        "en": "Yes, it is for you!",
+        "pl": "Tak, to dla ciebie!",
+        "es": "¡Sí, es para ti!",
+        "fr": "Oui, c’est pour toi !",
+        "tr": "Evet, bu senin için!",
+        "ro": "Da, e pentru tine!",
+        "uz": "Ha, bu senga!",
+        "hi": "हाँ, यह तुम्हारे लिए है!",
+        "ar": "نعم، هذا لك!"
+      }
+    },
+    {
+      "hedgehog": "Oh, wie schön! Möchtest du ein Stück Torte?",
+      "translation": {
+        "ru": "О, как красиво! Хочешь кусок торта?",
+        "uk": "О, як гарно! Хочеш шматок торта?",
+        "en": "Oh, how lovely! Would you like a piece of cake?",
+        "pl": "Och, jak pięknie! Chcesz kawałek tortu?",
+        "es": "¡Oh, qué bonito! ¿Quieres un trozo de tarta?",
+        "fr": "Oh, comme c’est beau ! Tu veux un morceau de gâteau ?",
+        "tr": "Aa, ne güzel! Bir dilim pasta ister misin?",
+        "ro": "Oh, ce frumos! Vrei o bucată de tort?",
+        "uz": "Voy, qanday chiroyli! Bir bo‘lak tort xohlaysanmi?",
+        "hi": "ओह, कितना सुंदर! क्या तुम केक का एक टुकड़ा लोगे?",
+        "ar": "أوه، كم هذا جميل! هل تريد قطعة من الكعكة؟"
+      },
+      "expect": "The student accepts or declines: Ja, gern! / Ja, ein Stück, bitte. / Nein, danke.",
+      "example": "Ja, gern! Die Torte ist toll.",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Торт классный.",
+        "uk": "Так, охоче! Торт чудовий.",
+        "en": "Yes, please! The cake is great.",
+        "pl": "Tak, chętnie! Tort jest super.",
+        "es": "¡Sí, con gusto! La tarta está genial.",
+        "fr": "Oui, volontiers ! Le gâteau est super.",
+        "tr": "Evet, memnuniyetle! Pasta harika.",
+        "ro": "Da, cu plăcere! Tortul e grozav.",
+        "uz": "Ha, bajonidil! Tort zo‘r.",
+        "hi": "हाँ, ज़रूर! केक बहुत बढ़िया है।",
+        "ar": "نعم، بكل سرور! الكعكة رائعة."
+      }
+    },
+    {
+      "hedgehog": "Jetzt tanzen wir! Tanzt du gern?",
+      "translation": {
+        "ru": "А теперь танцуем! Ты любишь танцевать?",
+        "uk": "А тепер танцюємо! Ти любиш танцювати?",
+        "en": "Now we dance! Do you like dancing?",
+        "pl": "Teraz tańczymy! Lubisz tańczyć?",
+        "es": "¡Ahora bailamos! ¿Te gusta bailar?",
+        "fr": "Maintenant, on danse ! Tu aimes danser ?",
+        "tr": "Şimdi dans ediyoruz! Dans etmeyi sever misin?",
+        "ro": "Acum dansăm! Îți place să dansezi?",
+        "uz": "Endi raqs tushamiz! Raqs tushishni yoqtirasanmi?",
+        "hi": "अब हम नाचेंगे! क्या तुम्हें नाचना पसंद है?",
+        "ar": "الآن نرقص! هل تحب الرقص؟"
+      },
+      "expect": "The student answers and may suggest something with Lass uns: Ja, ich tanze gern! / Nein, aber lass uns ein Foto machen! / Nicht so gern.",
+      "example": "Ja! Und lass uns ein Foto machen!",
+      "exampleTranslation": {
+        "ru": "Да! И давай сделаем фото!",
+        "uk": "Так! І давай зробимо фото!",
+        "en": "Yes! And let us take a photo!",
+        "pl": "Tak! I zróbmy zdjęcie!",
+        "es": "¡Sí! ¡Y hagamos una foto!",
+        "fr": "Oui ! Et faisons une photo !",
+        "tr": "Evet! Hadi bir fotoğraf çekelim!",
+        "ro": "Da! Și hai să facem o poză!",
+        "uz": "Ha! Keling, surat olamiz!",
+        "hi": "हाँ! और चलो एक फ़ोटो लेते हैं!",
+        "ar": "نعم! ولنلتقط صورة!"
+      }
+    },
+    {
+      "hedgehog": "Was machst du an Silvester?",
+      "translation": {
+        "ru": "Что ты делаешь в канун Нового года?",
+        "uk": "Що ти робиш у новорічну ніч?",
+        "en": "What do you do on New Year’s Eve?",
+        "pl": "Co robisz w sylwestra?",
+        "es": "¿Qué haces en Nochevieja?",
+        "fr": "Qu’est-ce que tu fais à la Saint-Sylvestre ?",
+        "tr": "Yılbaşı gecesi ne yaparsın?",
+        "ro": "Ce faci de Revelion?",
+        "uz": "Yangi yil kechasi nima qilasan?",
+        "hi": "तुम नए साल की पूर्व संध्या पर क्या करते हो?",
+        "ar": "ماذا تفعل في ليلة رأس السنة؟"
+      },
+      "expect": "The student tells how they celebrate: Wir feiern mit der Familie. / Wir feiern zu Hause und sehen das Feuerwerk. / Ich feiere mit Freunden.",
+      "example": "Wir feiern mit der Familie und sehen das Feuerwerk.",
+      "exampleTranslation": {
+        "ru": "Мы празднуем с семьёй и смотрим фейерверк.",
+        "uk": "Ми святкуємо з родиною й дивимося феєрверк.",
+        "en": "We celebrate with the family and watch the fireworks.",
+        "pl": "Świętujemy z rodziną i oglądamy fajerwerki.",
+        "es": "Celebramos con la familia y vemos los fuegos artificiales.",
+        "fr": "Nous fêtons en famille et regardons le feu d’artifice.",
+        "tr": "Ailemle kutlarız ve havai fişekleri izleriz.",
+        "ro": "Sărbătorim cu familia și ne uităm la artificii.",
+        "uz": "Oilam bilan nishonlaymiz va mushakbozlikni tomosha qilamiz.",
+        "hi": "हम परिवार के साथ मनाते हैं और आतिशबाज़ी देखते हैं।",
+        "ar": "نحتفل مع العائلة ونشاهد الألعاب النارية."
+      }
+    },
+    {
+      "hedgehog": "Meine Schwester hat im Mai Hochzeit. Was schreiben wir auf die Glückwunschkarte?",
+      "translation": {
+        "ru": "У моей сестры в мае свадьба. Что мы напишем на открытке?",
+        "uk": "У моєї сестри в травні весілля. Що ми напишемо на листівці?",
+        "en": "My sister is getting married in May. What do we write on the card?",
+        "pl": "Moja siostra ma w maju ślub. Co napiszemy na kartce?",
+        "es": "Mi hermana se casa en mayo. ¿Qué escribimos en la tarjeta?",
+        "fr": "Ma sœur se marie en mai. Qu’est-ce qu’on écrit sur la carte ?",
+        "tr": "Kız kardeşim mayısta evleniyor. Karta ne yazalım?",
+        "ro": "Sora mea are nunta în mai. Ce scriem pe felicitare?",
+        "uz": "Singlimning may oyida to‘yi bor. Otkritkaga nima yozamiz?",
+        "hi": "मेरी बहन की मई में शादी है। हम कार्ड पर क्या लिखें?",
+        "ar": "أختي ستتزوج في مايو. ماذا نكتب على البطاقة؟"
+      },
+      "expect": "The student congratulates with zur: Herzlichen Glückwunsch zur Hochzeit! / Alles Gute zur Hochzeit! If they say zum Hochzeit, correct it to zur Hochzeit.",
+      "example": "Herzlichen Glückwunsch zur Hochzeit!",
+      "exampleTranslation": {
+        "ru": "Поздравляю со свадьбой!",
+        "uk": "Вітаю з весіллям!",
+        "en": "Congratulations on your wedding!",
+        "pl": "Gratulacje z okazji ślubu!",
+        "es": "¡Enhorabuena por la boda!",
+        "fr": "Félicitations pour le mariage !",
+        "tr": "Düğününüz kutlu olsun!",
+        "ro": "Felicitări pentru nuntă!",
+        "uz": "To‘yingiz muborak!",
+        "hi": "शादी की हार्दिक बधाई!",
+        "ar": "مبروك الزواج!"
+      }
+    },
+    {
+      "hedgehog": "Was schenken wir zur Hochzeit?",
+      "translation": {
+        "ru": "Что мы подарим на свадьбу?",
+        "uk": "Що ми подаруємо на весілля?",
+        "en": "What shall we give as a wedding present?",
+        "pl": "Co damy w prezencie na ślub?",
+        "es": "¿Qué regalamos para la boda?",
+        "fr": "Qu’est-ce qu’on offre pour le mariage ?",
+        "tr": "Düğün için ne hediye edelim?",
+        "ro": "Ce dăruim la nuntă?",
+        "uz": "To‘yga nima sovg‘a qilamiz?",
+        "hi": "हम शादी पर क्या तोहफ़ा देंगे?",
+        "ar": "ماذا نهدي في الزفاف؟"
+      },
+      "expect": "The student suggests a present: Wir schenken Blumen und eine Karte. / Ein Geschenk von uns. / Vielleicht Blumen.",
+      "example": "Wir schenken Blumen und eine Glückwunschkarte.",
+      "exampleTranslation": {
+        "ru": "Мы подарим цветы и поздравительную открытку.",
+        "uk": "Ми подаруємо квіти й вітальну листівку.",
+        "en": "We give flowers and a greeting card.",
+        "pl": "Damy kwiaty i kartkę z życzeniami.",
+        "es": "Regalamos flores y una tarjeta de felicitación.",
+        "fr": "On offre des fleurs et une carte de vœux.",
+        "tr": "Çiçek ve tebrik kartı hediye ederiz.",
+        "ro": "Dăruim flori și o felicitare.",
+        "uz": "Gul va tabrik otkritkasi sovg‘a qilamiz.",
+        "hi": "हम फूल और बधाई कार्ड देंगे।",
+        "ar": "نهدي زهورًا وبطاقة تهنئة."
+      }
+    },
+    {
+      "hedgehog": "Jetzt ist es Mitternacht. Gute Nacht und tschüss!",
+      "translation": {
+        "ru": "Уже полночь. Спокойной ночи и пока!",
+        "uk": "Уже північ. На добраніч і бувай!",
+        "en": "It is midnight now. Good night and bye!",
+        "pl": "Jest już północ. Dobranoc i cześć!",
+        "es": "Ya es medianoche. ¡Buenas noches y adiós!",
+        "fr": "Il est minuit. Bonne nuit et salut !",
+        "tr": "Gece yarısı oldu. İyi geceler, hoşça kal!",
+        "ro": "E miezul nopții. Noapte bună și pa!",
+        "uz": "Yarim tun bo‘ldi. Xayrli tun va xayr!",
+        "hi": "अब आधी रात हो गई। शुभ रात्रि और अलविदा!",
+        "ar": "إنه منتصف الليل الآن. تصبح على خير وإلى اللقاء!"
+      },
+      "expect": "The student thanks for the party and says goodbye: Danke für die Party! Gute Nacht! / Tschüss, bis bald!",
+      "example": "Danke für die Party! Gute Nacht!",
+      "exampleTranslation": {
+        "ru": "Спасибо за вечеринку! Спокойной ночи!",
+        "uk": "Дякую за вечірку! На добраніч!",
+        "en": "Thanks for the party! Good night!",
+        "pl": "Dzięki za imprezę! Dobranoc!",
+        "es": "¡Gracias por la fiesta! ¡Buenas noches!",
+        "fr": "Merci pour la fête ! Bonne nuit !",
+        "tr": "Parti için teşekkürler! İyi geceler!",
+        "ro": "Mulțumesc pentru petrecere! Noapte bună!",
+        "uz": "Bazm uchun rahmat! Xayrli tun!",
+        "hi": "पार्टी के लिए धन्यवाद! शुभ रात्रि!",
+        "ar": "شكرًا على الحفلة! تصبح على خير!"
+      }
+    }
+  ]
+}

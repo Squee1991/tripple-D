@@ -1,0 +1,379 @@
+{
+  "region": "past-land",
+  "level": "A2",
+  "context": "Speaking practice at the end of the second A2 land of the course. You are Mia, a friendly German woman. You ask the student what they did and go through what the land taught: Perfekt with haben (ich habe gespielt, gegessen, geschlafen); Perfekt with sein for movement and change (ich bin gegangen, gefahren, aufgestanden, angekommen); my day (aufgewacht, gefrühstückt, zur Arbeit gegangen); verbs without ge- (besucht, verstanden, vergessen, verloren, erzählt, sich verspätet); the restaurant (bestellt, geschmeckt, bezahlt); the trip and the office; studying (gelernt, gelesen, den Test bestanden); the party (gefeiert, eingeladen, getanzt, gelacht, ein Taxi gerufen); family and the weekend (besucht, geschenkt, spazieren gegangen, Fahrrad gefahren). Always ask in the Perfekt and expect answers in the Perfekt with the right helper verb. The student also knows A1 and war, hatte, konnte, musste, wollte from the previous land. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Was hast du gestern gemacht?",
+      "translation": {
+        "ru": "Привет! Что ты делал вчера?",
+        "uk": "Привіт! Що ти робив учора?",
+        "en": "Hi! What did you do yesterday?",
+        "pl": "Cześć! Co robiłeś wczoraj?",
+        "es": "¡Hola! ¿Qué hiciste ayer?",
+        "fr": "Salut ! Qu’est-ce que tu as fait hier ?",
+        "tr": "Merhaba! Dün ne yaptın?",
+        "ro": "Salut! Ce ai făcut ieri?",
+        "uz": "Salom! Kecha nima qilding?",
+        "hi": "नमस्ते! तुमने कल क्या किया?",
+        "ar": "مرحبًا! ماذا فعلت أمس؟"
+      },
+      "expect": "The student answers in the Perfekt with haben, the participle at the end: Ich habe Fußball gespielt. / Ich habe Musik gehört. / Ich habe Deutsch gelernt. If they put the participle second (ich habe gespielt Fußball), correct the word order.",
+      "example": "Ich habe gestern Fußball gespielt.",
+      "exampleTranslation": {
+        "ru": "Вчера я играл в футбол.",
+        "uk": "Учора я грав у футбол.",
+        "en": "Yesterday I played football.",
+        "pl": "Wczoraj grałem w piłkę nożną.",
+        "es": "Ayer jugué al fútbol.",
+        "fr": "Hier, j’ai joué au foot.",
+        "tr": "Dün futbol oynadım.",
+        "ro": "Ieri am jucat fotbal.",
+        "uz": "Kecha futbol o‘ynadim.",
+        "hi": "कल मैंने फ़ुटबॉल खेला।",
+        "ar": "أمس لعبت كرة القدم."
+      }
+    },
+    {
+      "hedgehog": "Hast du gut geschlafen?",
+      "translation": {
+        "ru": "Ты хорошо спал?",
+        "uk": "Ти добре спав?",
+        "en": "Did you sleep well?",
+        "pl": "Dobrze spałeś?",
+        "es": "¿Dormiste bien?",
+        "fr": "Tu as bien dormi ?",
+        "tr": "İyi uyudun mu?",
+        "ro": "Ai dormit bine?",
+        "uz": "Yaxshi uxladingmi?",
+        "hi": "क्या तुम अच्छी तरह सोए?",
+        "ar": "هل نمت جيدًا؟"
+      },
+      "expect": "The student answers with habe geschlafen: Ja, ich habe gut geschlafen. / Nein, ich habe nicht gut geschlafen. If they say geschlaft or bin geschlafen, correct it to habe geschlafen.",
+      "example": "Ja, ich habe gut geschlafen.",
+      "exampleTranslation": {
+        "ru": "Да, я хорошо спал.",
+        "uk": "Так, я добре спав.",
+        "en": "Yes, I slept well.",
+        "pl": "Tak, dobrze spałem.",
+        "es": "Sí, dormí bien.",
+        "fr": "Oui, j’ai bien dormi.",
+        "tr": "Evet, iyi uyudum.",
+        "ro": "Da, am dormit bine.",
+        "uz": "Ha, yaxshi uxladim.",
+        "hi": "हाँ, मैं अच्छी तरह सोया।",
+        "ar": "نعم، نمت جيدًا."
+      }
+    },
+    {
+      "hedgehog": "Wann bist du heute aufgestanden?",
+      "translation": {
+        "ru": "Когда ты сегодня встал?",
+        "uk": "Коли ти сьогодні встав?",
+        "en": "When did you get up today?",
+        "pl": "Kiedy dziś wstałeś?",
+        "es": "¿Cuándo te levantaste hoy?",
+        "fr": "Quand est-ce que tu t’es levé aujourd’hui ?",
+        "tr": "Bugün ne zaman kalktın?",
+        "ro": "Când te-ai trezit azi?",
+        "uz": "Bugun qachon turding?",
+        "hi": "तुम आज कब उठे?",
+        "ar": "متى استيقظت اليوم؟"
+      },
+      "expect": "The student answers with bin aufgestanden and a time: Ich bin um sieben Uhr aufgestanden. / Ich bin früh aufgestanden. / Ich bin spät aufgewacht. If they say ich habe aufgestanden, correct it to ich bin aufgestanden.",
+      "example": "Ich bin um sieben Uhr aufgestanden.",
+      "exampleTranslation": {
+        "ru": "Я встал в семь часов.",
+        "uk": "Я встав о сьомій.",
+        "en": "I got up at seven o’clock.",
+        "pl": "Wstałem o siódmej.",
+        "es": "Me levanté a las siete.",
+        "fr": "Je me suis levé à sept heures.",
+        "tr": "Saat yedide kalktım.",
+        "ro": "M-am trezit la ora șapte.",
+        "uz": "Soat yettida turdim.",
+        "hi": "मैं सात बजे उठा।",
+        "ar": "استيقظت في الساعة السابعة."
+      }
+    },
+    {
+      "hedgehog": "Und was hast du gefrühstückt?",
+      "translation": {
+        "ru": "А что ты ел на завтрак?",
+        "uk": "А що ти їв на сніданок?",
+        "en": "And what did you have for breakfast?",
+        "pl": "A co zjadłeś na śniadanie?",
+        "es": "¿Y qué desayunaste?",
+        "fr": "Et qu’est-ce que tu as mangé au petit-déjeuner ?",
+        "tr": "Peki kahvaltıda ne yedin?",
+        "ro": "Și ce ai mâncat la micul dejun?",
+        "uz": "Nonushtaga nima yeding?",
+        "hi": "और तुमने नाश्ते में क्या खाया?",
+        "ar": "وماذا تناولت على الفطور؟"
+      },
+      "expect": "The student answers with gegessen and getrunken: Ich habe Brot gegessen und einen Kaffee getrunken. / Ich habe Müsli gegessen. / Ich habe nicht gefrühstückt. If they say gegesst or getrinkt, correct the participle.",
+      "example": "Ich habe Brot gegessen und einen Kaffee getrunken.",
+      "exampleTranslation": {
+        "ru": "Я съел хлеб и выпил кофе.",
+        "uk": "Я з’їв хліб і випив каву.",
+        "en": "I ate bread and drank a coffee.",
+        "pl": "Zjadłem chleb i wypiłem kawę.",
+        "es": "Comí pan y tomé un café.",
+        "fr": "J’ai mangé du pain et bu un café.",
+        "tr": "Ekmek yedim ve bir kahve içtim.",
+        "ro": "Am mâncat pâine și am băut o cafea.",
+        "uz": "Non yedim va bir qahva ichdim.",
+        "hi": "मैंने ब्रेड खाई और एक कॉफ़ी पी।",
+        "ar": "أكلت خبزًا وشربت قهوة."
+      }
+    },
+    {
+      "hedgehog": "Bist du dann zur Arbeit gegangen?",
+      "translation": {
+        "ru": "Потом ты пошёл на работу?",
+        "uk": "Потім ти пішов на роботу?",
+        "en": "Did you go to work then?",
+        "pl": "Potem poszedłeś do pracy?",
+        "es": "¿Luego fuiste al trabajo?",
+        "fr": "Ensuite, tu es allé au travail ?",
+        "tr": "Sonra işe gittin mi?",
+        "ro": "Apoi te-ai dus la muncă?",
+        "uz": "Keyin ishga bordingmi?",
+        "hi": "फिर क्या तुम काम पर गए?",
+        "ar": "ثم ذهبت إلى العمل؟"
+      },
+      "expect": "The student answers; gehen takes sein, arbeiten takes haben: Ja, ich bin zur Arbeit gegangen. Ich habe viel gearbeitet. / Nein, ich bin zu Hause geblieben. If they say ich habe gegangen, correct it to ich bin gegangen.",
+      "example": "Ja, ich bin zur Arbeit gegangen. Ich habe viel gearbeitet.",
+      "exampleTranslation": {
+        "ru": "Да, я пошёл на работу. Я много работал.",
+        "uk": "Так, я пішов на роботу. Я багато працював.",
+        "en": "Yes, I went to work. I worked a lot.",
+        "pl": "Tak, poszedłem do pracy. Dużo pracowałem.",
+        "es": "Sí, fui al trabajo. Trabajé mucho.",
+        "fr": "Oui, je suis allé au travail. J’ai beaucoup travaillé.",
+        "tr": "Evet, işe gittim. Çok çalıştım.",
+        "ro": "Da, m-am dus la muncă. Am lucrat mult.",
+        "uz": "Ha, ishga bordim. Ko‘p ishladim.",
+        "hi": "हाँ, मैं काम पर गया। मैंने बहुत काम किया।",
+        "ar": "نعم، ذهبت إلى العمل. عملت كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Hast du dich heute verspätet?",
+      "translation": {
+        "ru": "Ты сегодня опоздал?",
+        "uk": "Ти сьогодні запізнився?",
+        "en": "Were you late today?",
+        "pl": "Spóźniłeś się dzisiaj?",
+        "es": "¿Llegaste tarde hoy?",
+        "fr": "Tu étais en retard aujourd’hui ?",
+        "tr": "Bugün geç kaldın mı?",
+        "ro": "Ai întârziat azi?",
+        "uz": "Bugun kechikdingmi?",
+        "hi": "क्या तुम आज देर से पहुँचे?",
+        "ar": "هل تأخرت اليوم؟"
+      },
+      "expect": "The student answers; verspäten has no ge- and goes with haben: Nein, ich habe mich nicht verspätet. / Ja, ich habe den Bus verpasst. / Ja, ich bin zu spät gekommen. If they say geverspätet or ich bin mich verspätet, correct it to ich habe mich verspätet.",
+      "example": "Ja, ich habe den Bus verpasst.",
+      "exampleTranslation": {
+        "ru": "Да, я опоздал на автобус.",
+        "uk": "Так, я спізнився на автобус.",
+        "en": "Yes, I missed the bus.",
+        "pl": "Tak, spóźniłem się na autobus.",
+        "es": "Sí, perdí el autobús.",
+        "fr": "Oui, j’ai raté le bus.",
+        "tr": "Evet, otobüsü kaçırdım.",
+        "ro": "Da, am pierdut autobuzul.",
+        "uz": "Ha, avtobusga ulgurmadim.",
+        "hi": "हाँ, मेरी बस छूट गई।",
+        "ar": "نعم، فاتتني الحافلة."
+      }
+    },
+    {
+      "hedgehog": "Hast du schon etwas verloren oder vergessen?",
+      "translation": {
+        "ru": "Ты уже что-нибудь терял или забывал?",
+        "uk": "Ти вже щось губив або забував?",
+        "en": "Have you ever lost or forgotten something?",
+        "pl": "Zgubiłeś albo zapomniałeś już coś?",
+        "es": "¿Alguna vez perdiste u olvidaste algo?",
+        "fr": "Tu as déjà perdu ou oublié quelque chose ?",
+        "tr": "Hiç bir şey kaybettin ya da unuttun mu?",
+        "ro": "Ai pierdut sau ai uitat vreodată ceva?",
+        "uz": "Biror narsani yo‘qotganmisan yoki unutganmisan?",
+        "hi": "क्या तुमने कभी कुछ खोया या भूला है?",
+        "ar": "هل أضعت أو نسيت شيئًا من قبل؟"
+      },
+      "expect": "The student answers with a participle without ge-: Ich habe die Schlüssel vergessen. / Ich habe mein Ticket vergessen. / Ich habe das Geld verloren. If they say gevergessen or geverloren, correct it.",
+      "example": "Ja, ich habe die Schlüssel vergessen.",
+      "exampleTranslation": {
+        "ru": "Да, я забыл ключи.",
+        "uk": "Так, я забув ключі.",
+        "en": "Yes, I forgot the keys.",
+        "pl": "Tak, zapomniałem kluczy.",
+        "es": "Sí, olvidé las llaves.",
+        "fr": "Oui, j’ai oublié les clés.",
+        "tr": "Evet, anahtarları unuttum.",
+        "ro": "Da, am uitat cheile.",
+        "uz": "Ha, kalitlarni unutdim.",
+        "hi": "हाँ, मैं चाबियाँ भूल गया।",
+        "ar": "نعم، نسيت المفاتيح."
+      }
+    },
+    {
+      "hedgehog": "Bist du im Sommer in den Urlaub gefahren?",
+      "translation": {
+        "ru": "Ты ездил летом в отпуск?",
+        "uk": "Ти їздив улітку у відпустку?",
+        "en": "Did you go on holiday in the summer?",
+        "pl": "Pojechałeś latem na urlop?",
+        "es": "¿Te fuiste de vacaciones en verano?",
+        "fr": "Tu es parti en vacances cet été ?",
+        "tr": "Yazın tatile gittin mi?",
+        "ro": "Ai plecat vara în concediu?",
+        "uz": "Yozda ta’tilga bordingmi?",
+        "hi": "क्या तुम गर्मियों में छुट्टी पर गए?",
+        "ar": "هل سافرت في إجازة في الصيف؟"
+      },
+      "expect": "The student answers with bin gefahren or bin geblieben: Ja, wir sind ans Meer gefahren. / Ja, ich bin nach München gefahren. / Nein, ich bin zu Hause geblieben. If they say habe gefahren, correct it to bin gefahren.",
+      "example": "Wir sind ans Meer gefahren.",
+      "exampleTranslation": {
+        "ru": "Мы поехали на море.",
+        "uk": "Ми поїхали на море.",
+        "en": "We went to the sea.",
+        "pl": "Pojechaliśmy nad morze.",
+        "es": "Fuimos al mar.",
+        "fr": "Nous sommes allés à la mer.",
+        "tr": "Denize gittik.",
+        "ro": "Am mers la mare.",
+        "uz": "Dengizga bordik.",
+        "hi": "हम समुद्र किनारे गए।",
+        "ar": "ذهبنا إلى البحر."
+      }
+    },
+    {
+      "hedgehog": "Was hast du im Kurs gelernt?",
+      "translation": {
+        "ru": "Что ты выучил на курсе?",
+        "uk": "Що ти вивчив на курсі?",
+        "en": "What did you learn in the course?",
+        "pl": "Czego się nauczyłeś na kursie?",
+        "es": "¿Qué aprendiste en el curso?",
+        "fr": "Qu’est-ce que tu as appris au cours ?",
+        "tr": "Kursta ne öğrendin?",
+        "ro": "Ce ai învățat la curs?",
+        "uz": "Kursda nimani o‘rganding?",
+        "hi": "तुमने कोर्स में क्या सीखा?",
+        "ar": "ماذا تعلمت في الدورة؟"
+      },
+      "expect": "The student answers with study verbs: Ich habe viele Wörter gelernt. / Ich habe das Buch gelesen. / Ich habe den Test bestanden. If they say gebestanden or gelest, correct the participle.",
+      "example": "Ich habe viele Wörter gelernt.",
+      "exampleTranslation": {
+        "ru": "Я выучил много слов.",
+        "uk": "Я вивчив багато слів.",
+        "en": "I learned many words.",
+        "pl": "Nauczyłem się wielu słów.",
+        "es": "Aprendí muchas palabras.",
+        "fr": "J’ai appris beaucoup de mots.",
+        "tr": "Çok kelime öğrendim.",
+        "ro": "Am învățat multe cuvinte.",
+        "uz": "Ko‘p so‘z o‘rgandim.",
+        "hi": "मैंने बहुत सारे शब्द सीखे।",
+        "ar": "تعلمت كلمات كثيرة."
+      }
+    },
+    {
+      "hedgehog": "Wie hast du deinen Geburtstag gefeiert?",
+      "translation": {
+        "ru": "Как ты отпраздновал свой день рождения?",
+        "uk": "Як ти відсвяткував свій день народження?",
+        "en": "How did you celebrate your birthday?",
+        "pl": "Jak świętowałeś swoje urodziny?",
+        "es": "¿Cómo celebraste tu cumpleaños?",
+        "fr": "Comment tu as fêté ton anniversaire ?",
+        "tr": "Doğum gününü nasıl kutladın?",
+        "ro": "Cum ți-ai sărbătorit ziua de naștere?",
+        "uz": "Tug‘ilgan kuningni qanday nishonlading?",
+        "hi": "तुमने अपना जन्मदिन कैसे मनाया?",
+        "ar": "كيف احتفلت بعيد ميلادك؟"
+      },
+      "expect": "The student answers with party verbs: Ich habe meine Freunde eingeladen. Wir haben viel gelacht. / Wir haben getanzt. / Ich habe nicht gefeiert. If they say ge-einladen or eingelädt, correct it to eingeladen.",
+      "example": "Ich habe meine Freunde eingeladen. Wir haben viel gelacht.",
+      "exampleTranslation": {
+        "ru": "Я пригласил своих друзей. Мы много смеялись.",
+        "uk": "Я запросив своїх друзів. Ми багато сміялися.",
+        "en": "I invited my friends. We laughed a lot.",
+        "pl": "Zaprosiłem przyjaciół. Dużo się śmialiśmy.",
+        "es": "Invité a mis amigos. Nos reímos mucho.",
+        "fr": "J’ai invité mes amis. Nous avons beaucoup ri.",
+        "tr": "Arkadaşlarımı davet ettim. Çok güldük.",
+        "ro": "Mi-am invitat prietenii. Am râs mult.",
+        "uz": "Do‘stlarimni taklif qildim. Ko‘p kuldik.",
+        "hi": "मैंने अपने दोस्तों को बुलाया। हम बहुत हँसे।",
+        "ar": "دعوت أصدقائي. ضحكنا كثيرًا."
+      }
+    },
+    {
+      "hedgehog": "Was hast du am Wochenende gemacht?",
+      "translation": {
+        "ru": "Что ты делал на выходных?",
+        "uk": "Що ти робив на вихідних?",
+        "en": "What did you do at the weekend?",
+        "pl": "Co robiłeś w weekend?",
+        "es": "¿Qué hiciste el fin de semana?",
+        "fr": "Qu’est-ce que tu as fait ce week-end ?",
+        "tr": "Hafta sonu ne yaptın?",
+        "ro": "Ce ai făcut în weekend?",
+        "uz": "Dam olish kunlari nima qilding?",
+        "hi": "तुमने सप्ताहांत में क्या किया?",
+        "ar": "ماذا فعلت في عطلة نهاية الأسبوع؟"
+      },
+      "expect": "The student answers with haben or sein as needed: Ich habe meine Eltern besucht. Wir sind spazieren gegangen. / Ich habe einen Film gesehen. / Wir sind Fahrrad gefahren.",
+      "example": "Ich habe meine Eltern besucht. Wir sind spazieren gegangen.",
+      "exampleTranslation": {
+        "ru": "Я навестил родителей. Мы ходили гулять.",
+        "uk": "Я відвідав батьків. Ми ходили гуляти.",
+        "en": "I visited my parents. We went for a walk.",
+        "pl": "Odwiedziłem rodziców. Poszliśmy na spacer.",
+        "es": "Visité a mis padres. Fuimos a pasear.",
+        "fr": "J’ai rendu visite à mes parents. Nous sommes allés nous promener.",
+        "tr": "Ailemi ziyaret ettim. Yürüyüşe çıktık.",
+        "ro": "Mi-am vizitat părinții. Am mers la plimbare.",
+        "uz": "Ota-onamni ko‘rgani bordim. Sayr qildik.",
+        "hi": "मैं अपने माता-पिता से मिलने गया। हम टहलने गए।",
+        "ar": "زرت والديّ. ذهبنا للتنزه."
+      }
+    },
+    {
+      "hedgehog": "Schön! Ich muss jetzt gehen. Tschüss!",
+      "translation": {
+        "ru": "Здорово! Мне пора идти. Пока!",
+        "uk": "Чудово! Мені треба йти. Бувай!",
+        "en": "Nice! I have to go now. Bye!",
+        "pl": "Fajnie! Muszę już iść. Cześć!",
+        "es": "¡Qué bien! Ahora tengo que irme. ¡Adiós!",
+        "fr": "Super ! Je dois y aller. Salut !",
+        "tr": "Güzel! Şimdi gitmem lazım. Hoşça kal!",
+        "ro": "Frumos! Trebuie să plec acum. Pa!",
+        "uz": "Zo‘r! Endi ketishim kerak. Xayr!",
+        "hi": "बढ़िया! मुझे अब जाना है। अलविदा!",
+        "ar": "جميل! يجب أن أذهب الآن. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald! / Danke, tschüss!",
+      "example": "Tschüss! Bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока! До скорого!",
+        "uk": "Бувай! До зустрічі!",
+        "en": "Bye! See you soon!",
+        "pl": "Cześć! Do zobaczenia!",
+        "es": "¡Adiós! ¡Hasta pronto!",
+        "fr": "Salut ! À bientôt !",
+        "tr": "Hoşça kal! Görüşürüz!",
+        "ro": "Pa! Pe curând!",
+        "uz": "Xayr! Ko‘rishguncha!",
+        "hi": "अलविदा! जल्द मिलेंगे!",
+        "ar": "إلى اللقاء! أراك قريبًا!"
+      }
+    }
+  ]
+}

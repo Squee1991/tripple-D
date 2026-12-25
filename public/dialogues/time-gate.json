@@ -1,0 +1,379 @@
+{
+  "region": "time-gate",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land that mixes everything: Futur, Perfekt, Wo? and Wohin?, weil and dass, everyday topics. You are Mia, a friendly German woman. You catch up with the student: where they met their friends, last weekend and next weekend, their hobby and why, where they put their keys and phone, their last holiday, restaurants, what is hard in German, messages or calls, and you invite them to a museum; react to their answers and share a little about yourself. Go through what the land taught: the Perfekt with haben and sein; the Futur with werden; Wohin? with the accusative (Ich lege die Schlüssel auf den Tisch) and Wo? with the dative (Die Schlüssel liegen auf dem Tisch); weil and dass with the verb at the end. The student also knows all of A1 and the earlier A2 lands. If the student says ich habe gegangen or mixes up auf den Tisch and auf dem Tisch, gently give the right form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Schön, dich zu sehen! Sag mal, wo hast du deine Freunde kennengelernt?",
+      "translation": {
+        "ru": "Привет! Рада тебя видеть! Скажи, где ты познакомился со своими друзьями?",
+        "uk": "Привіт! Рада тебе бачити! Скажи, де ти познайомився зі своїми друзями?",
+        "en": "Hi! Nice to see you! Tell me, where did you meet your friends?",
+        "pl": "Cześć! Miło cię widzieć! Powiedz, gdzie poznałeś swoich przyjaciół?",
+        "es": "¡Hola! ¡Qué alegría verte! Dime, ¿dónde conociste a tus amigos?",
+        "fr": "Salut ! Contente de te voir ! Dis-moi, où est-ce que tu as rencontré tes amis ?",
+        "tr": "Merhaba! Seni görmek güzel! Söylesene, arkadaşlarınla nerede tanıştın?",
+        "ro": "Salut! Mă bucur să te văd! Spune-mi, unde ți-ai cunoscut prietenii?",
+        "uz": "Salom! Seni ko‘rganimdan xursandman! Ayt-chi, do‘stlaring bilan qayerda tanishgansan?",
+        "hi": "नमस्ते! तुम्हें देखकर अच्छा लगा! बताओ, तुम अपने दोस्तों से कहाँ मिले थे?",
+        "ar": "مرحبًا! سعيدة برؤيتك! قل لي، أين تعرفت على أصدقائك؟"
+      },
+      "expect": "The student answers with the Perfekt: Ich habe sie in der Schule kennengelernt. / Bei der Arbeit. / Im Urlaub. If they say ich habe kennenlernt, correct it to kennengelernt.",
+      "example": "Ich habe sie in der Schule kennengelernt.",
+      "exampleTranslation": {
+        "ru": "Я познакомился с ними в школе.",
+        "uk": "Я познайомився з ними в школі.",
+        "en": "I met them at school.",
+        "pl": "Poznałem ich w szkole.",
+        "es": "Los conocí en el colegio.",
+        "fr": "Je les ai rencontrés à l’école.",
+        "tr": "Onlarla okulda tanıştım.",
+        "ro": "I-am cunoscut la școală.",
+        "uz": "Ular bilan maktabda tanishganman.",
+        "hi": "मैं उनसे स्कूल में मिला था।",
+        "ar": "تعرفت عليهم في المدرسة."
+      }
+    },
+    {
+      "hedgehog": "Und was hast du am letzten Wochenende gemacht?",
+      "translation": {
+        "ru": "А что ты делал в прошлые выходные?",
+        "uk": "А що ти робив минулих вихідних?",
+        "en": "And what did you do last weekend?",
+        "pl": "A co robiłeś w ostatni weekend?",
+        "es": "¿Y qué hiciste el fin de semana pasado?",
+        "fr": "Et qu’est-ce que tu as fait le week-end dernier ?",
+        "tr": "Peki geçen hafta sonu ne yaptın?",
+        "ro": "Și ce ai făcut weekendul trecut?",
+        "uz": "O‘tgan dam olish kunlari nima qilding?",
+        "hi": "और पिछले सप्ताहांत तुमने क्या किया?",
+        "ar": "وماذا فعلت في عطلة نهاية الأسبوع الماضية؟"
+      },
+      "expect": "The student answers with the Perfekt, sein for movement: Ich bin ins Kino gegangen. / Ich habe lange geschlafen. / Wir sind ans Meer gefahren. If they say ich habe ins Kino gegangen, correct it to ich bin gegangen.",
+      "example": "Ich bin ins Kino gegangen.",
+      "exampleTranslation": {
+        "ru": "Я ходил в кино.",
+        "uk": "Я ходив у кіно.",
+        "en": "I went to the cinema.",
+        "pl": "Poszedłem do kina.",
+        "es": "Fui al cine.",
+        "fr": "Je suis allé au cinéma.",
+        "tr": "Sinemaya gittim.",
+        "ro": "Am fost la cinema.",
+        "uz": "Kinoga bordim.",
+        "hi": "मैं सिनेमा गया था।",
+        "ar": "ذهبت إلى السينما."
+      }
+    },
+    {
+      "hedgehog": "Und was wirst du nächstes Wochenende machen?",
+      "translation": {
+        "ru": "А что ты будешь делать в следующие выходные?",
+        "uk": "А що ти робитимеш наступних вихідних?",
+        "en": "And what will you do next weekend?",
+        "pl": "A co będziesz robić w następny weekend?",
+        "es": "¿Y qué vas a hacer el próximo fin de semana?",
+        "fr": "Et qu’est-ce que tu vas faire le week-end prochain ?",
+        "tr": "Peki gelecek hafta sonu ne yapacaksın?",
+        "ro": "Și ce vei face weekendul viitor?",
+        "uz": "Keyingi dam olish kunlari nima qilasan?",
+        "hi": "और अगले सप्ताहांत तुम क्या करोगे?",
+        "ar": "وماذا ستفعل في عطلة نهاية الأسبوع القادمة؟"
+      },
+      "expect": "The student answers with werde and the infinitive at the end: Ich werde meine Eltern besuchen. / Ich werde zu Hause bleiben.",
+      "example": "Ich werde meine Eltern besuchen.",
+      "exampleTranslation": {
+        "ru": "Я навещу родителей.",
+        "uk": "Я провідаю батьків.",
+        "en": "I will visit my parents.",
+        "pl": "Odwiedzę rodziców.",
+        "es": "Voy a visitar a mis padres.",
+        "fr": "Je vais rendre visite à mes parents.",
+        "tr": "Ailemi ziyaret edeceğim.",
+        "ro": "Îmi voi vizita părinții.",
+        "uz": "Ota-onamni ziyorat qilaman.",
+        "hi": "मैं अपने माता-पिता से मिलने जाऊँगा।",
+        "ar": "سأزور والديّ."
+      }
+    },
+    {
+      "hedgehog": "Was ist dein Hobby? Und warum magst du es?",
+      "translation": {
+        "ru": "Какое у тебя хобби? И почему оно тебе нравится?",
+        "uk": "Яке в тебе хобі? І чому воно тобі подобається?",
+        "en": "What is your hobby? And why do you like it?",
+        "pl": "Jakie masz hobby? I dlaczego je lubisz?",
+        "es": "¿Cuál es tu hobby? ¿Y por qué te gusta?",
+        "fr": "Quel est ton loisir ? Et pourquoi tu l’aimes ?",
+        "tr": "Hobin ne? Ve neden seviyorsun?",
+        "ro": "Care e hobby-ul tău? Și de ce îți place?",
+        "uz": "Sevimli mashg‘uloting nima? Nega uni yoqtirasan?",
+        "hi": "तुम्हारा शौक क्या है? और वह तुम्हें क्यों पसंद है?",
+        "ar": "ما هوايتك؟ ولماذا تحبها؟"
+      },
+      "expect": "The student answers with weil and the verb at the end: Ich jogge, weil es gesund ist. / Mein Hobby ist Kochen, weil ich gern esse. If they say weil es ist gesund, show the verb at the end.",
+      "example": "Ich jogge, weil es gesund ist.",
+      "exampleTranslation": {
+        "ru": "Я бегаю, потому что это полезно.",
+        "uk": "Я бігаю, бо це корисно.",
+        "en": "I jog because it is healthy.",
+        "pl": "Biegam, bo to zdrowe.",
+        "es": "Corro porque es sano.",
+        "fr": "Je fais du jogging parce que c’est bon pour la santé.",
+        "tr": "Koşuyorum, çünkü sağlıklı.",
+        "ro": "Alerg pentru că e sănătos.",
+        "uz": "Yuguraman, chunki bu foydali.",
+        "hi": "मैं जॉगिंग करता हूँ क्योंकि यह सेहत के लिए अच्छा है।",
+        "ar": "أركض لأن ذلك صحي."
+      }
+    },
+    {
+      "hedgehog": "Ich lege meine Schlüssel immer auf das Regal. Und du? Wohin kommen deine Schlüssel?",
+      "translation": {
+        "ru": "Я всегда кладу ключи на полку. А ты? Куда ты кладёшь свои ключи?",
+        "uk": "Я завжди кладу ключі на полицю. А ти? Куди ти кладеш свої ключі?",
+        "en": "I always put my keys on the shelf. And you? Where do your keys go?",
+        "pl": "Zawsze kładę klucze na półkę. A ty? Gdzie je kładziesz?",
+        "es": "Siempre pongo las llaves en la estantería. ¿Y tú? ¿Dónde las pones?",
+        "fr": "Je pose toujours mes clés sur l’étagère. Et toi ? Tu les poses où ?",
+        "tr": "Anahtarlarımı hep rafa koyarım. Ya sen? Nereye koyarsın?",
+        "ro": "Îmi pun mereu cheile pe raft. Și tu? Unde le pui?",
+        "uz": "Men kalitlarimni doim javonga qo‘yaman. Sen-chi? Qayerga qo‘yasan?",
+        "hi": "मैं अपनी चाबियाँ हमेशा शेल्फ़ पर रखती हूँ। और तुम? तुम उन्हें कहाँ रखते हो?",
+        "ar": "أضع مفاتيحي دائمًا على الرف. وأنت؟ أين تضعها؟"
+      },
+      "expect": "The student answers with Wohin? and the accusative: Ich lege sie auf den Tisch. / In die Tasche. If they say auf dem Tisch here, explain: lege, so Wohin?, so auf den Tisch.",
+      "example": "Ich lege sie auf den Tisch.",
+      "exampleTranslation": {
+        "ru": "Я кладу их на стол.",
+        "uk": "Я кладу їх на стіл.",
+        "en": "I put them on the table.",
+        "pl": "Kładę je na stół.",
+        "es": "Las pongo en la mesa.",
+        "fr": "Je les pose sur la table.",
+        "tr": "Masaya koyarım.",
+        "ro": "Le pun pe masă.",
+        "uz": "Ularni stolga qo‘yaman.",
+        "hi": "मैं उन्हें मेज़ पर रखता हूँ।",
+        "ar": "أضعها على الطاولة."
+      }
+    },
+    {
+      "hedgehog": "Und wo liegt dein Handy jetzt?",
+      "translation": {
+        "ru": "А где сейчас лежит твой телефон?",
+        "uk": "А де зараз лежить твій телефон?",
+        "en": "And where is your phone right now?",
+        "pl": "A gdzie teraz leży twój telefon?",
+        "es": "¿Y dónde está tu móvil ahora?",
+        "fr": "Et où est ton portable maintenant ?",
+        "tr": "Peki telefonun şu an nerede?",
+        "ro": "Și unde e acum telefonul tău?",
+        "uz": "Telefoning hozir qayerda turibdi?",
+        "hi": "और तुम्हारा फ़ोन अभी कहाँ रखा है?",
+        "ar": "وأين هاتفك الآن؟"
+      },
+      "expect": "The student answers with Wo? and the dative: Es liegt auf dem Sofa. / Auf dem Tisch. / In meiner Hand. If they say auf das Sofa here, explain: liegt, so Wo?, so auf dem Sofa.",
+      "example": "Es liegt auf dem Sofa.",
+      "exampleTranslation": {
+        "ru": "Он лежит на диване.",
+        "uk": "Він лежить на дивані.",
+        "en": "It is on the sofa.",
+        "pl": "Leży na kanapie.",
+        "es": "Está en el sofá.",
+        "fr": "Il est sur le canapé.",
+        "tr": "Kanepenin üstünde.",
+        "ro": "E pe canapea.",
+        "uz": "U divanda turibdi.",
+        "hi": "वह सोफ़े पर रखा है।",
+        "ar": "إنه على الأريكة."
+      }
+    },
+    {
+      "hedgehog": "Wo warst du im letzten Urlaub?",
+      "translation": {
+        "ru": "Где ты был в последнем отпуске?",
+        "uk": "Де ти був в останню відпустку?",
+        "en": "Where were you on your last holiday?",
+        "pl": "Gdzie byłeś na ostatnim urlopie?",
+        "es": "¿Dónde estuviste en tus últimas vacaciones?",
+        "fr": "Où est-ce que tu étais pendant tes dernières vacances ?",
+        "tr": "Son tatilinde neredeydin?",
+        "ro": "Unde ai fost în ultimul concediu?",
+        "uz": "Oxirgi ta’tilda qayerda bo‘lding?",
+        "hi": "पिछली छुट्टी में तुम कहाँ थे?",
+        "ar": "أين كنت في إجازتك الأخيرة؟"
+      },
+      "expect": "The student answers with war and the Perfekt: Ich war in Spanien. Wir sind ans Meer gefahren. / Ich bin zu Hause geblieben.",
+      "example": "Ich war in Spanien. Wir sind ans Meer gefahren.",
+      "exampleTranslation": {
+        "ru": "Я был в Испании. Мы ездили на море.",
+        "uk": "Я був в Іспанії. Ми їздили на море.",
+        "en": "I was in Spain. We went to the sea.",
+        "pl": "Byłem w Hiszpanii. Pojechaliśmy nad morze.",
+        "es": "Estuve en España. Fuimos al mar.",
+        "fr": "J’étais en Espagne. Nous sommes allés à la mer.",
+        "tr": "İspanya’daydım. Denize gittik.",
+        "ro": "Am fost în Spania. Am mers la mare.",
+        "uz": "Ispaniyada bo‘ldim. Dengizga bordik.",
+        "hi": "मैं स्पेन में था। हम समुद्र किनारे गए।",
+        "ar": "كنت في إسبانيا. ذهبنا إلى البحر."
+      }
+    },
+    {
+      "hedgehog": "Was isst du im Restaurant am liebsten?",
+      "translation": {
+        "ru": "Что ты больше всего любишь есть в ресторане?",
+        "uk": "Що ти найбільше любиш їсти в ресторані?",
+        "en": "What do you like to eat most at a restaurant?",
+        "pl": "Co najbardziej lubisz jeść w restauracji?",
+        "es": "¿Qué es lo que más te gusta comer en un restaurante?",
+        "fr": "Qu’est-ce que tu préfères manger au restaurant ?",
+        "tr": "Restoranda en çok ne yemeyi seversin?",
+        "ro": "Ce îți place cel mai mult să mănânci la restaurant?",
+        "uz": "Restoranda eng ko‘p nima yeyishni yoqtirasan?",
+        "hi": "रेस्टोरेंट में तुम्हें सबसे ज़्यादा क्या खाना पसंद है?",
+        "ar": "ما أكثر ما تحب أن تأكله في المطعم؟"
+      },
+      "expect": "The student answers with am liebsten: Am liebsten esse ich Pizza. / Ich bestelle am liebsten Fisch.",
+      "example": "Am liebsten esse ich Pizza.",
+      "exampleTranslation": {
+        "ru": "Больше всего я люблю пиццу.",
+        "uk": "Найбільше я люблю піцу.",
+        "en": "Most of all I like pizza.",
+        "pl": "Najbardziej lubię pizzę.",
+        "es": "Lo que más me gusta es la pizza.",
+        "fr": "Ce que je préfère, c’est la pizza.",
+        "tr": "En çok pizza yemeyi severim.",
+        "ro": "Cel mai mult îmi place pizza.",
+        "uz": "Eng ko‘p pitsani yoqtiraman.",
+        "hi": "मुझे सबसे ज़्यादा पिज़्ज़ा पसंद है।",
+        "ar": "أكثر ما أحبه البيتزا."
+      }
+    },
+    {
+      "hedgehog": "Was ist für dich schwer an Deutsch?",
+      "translation": {
+        "ru": "Что для тебя трудно в немецком?",
+        "uk": "Що для тебе складно в німецькій?",
+        "en": "What is hard for you about German?",
+        "pl": "Co jest dla ciebie trudne w niemieckim?",
+        "es": "¿Qué te resulta difícil del alemán?",
+        "fr": "Qu’est-ce qui est difficile pour toi en allemand ?",
+        "tr": "Almancada senin için zor olan ne?",
+        "ro": "Ce e greu pentru tine la germană?",
+        "uz": "Nemis tilida sen uchun nima qiyin?",
+        "hi": "जर्मन में तुम्हारे लिए क्या मुश्किल है?",
+        "ar": "ما الصعب عليك في الألمانية؟"
+      },
+      "expect": "The student answers, maybe with dass: Die Grammatik ist schwer. / Ich glaube, dass die Grammatik schwer ist. / Sprechen ist schwer.",
+      "example": "Ich glaube, dass die Grammatik schwer ist.",
+      "exampleTranslation": {
+        "ru": "Я думаю, что грамматика трудная.",
+        "uk": "Я думаю, що граматика складна.",
+        "en": "I think that the grammar is hard.",
+        "pl": "Myślę, że gramatyka jest trudna.",
+        "es": "Creo que la gramática es difícil.",
+        "fr": "Je crois que la grammaire est difficile.",
+        "tr": "Bence dilbilgisi zor.",
+        "ro": "Cred că gramatica e grea.",
+        "uz": "Menimcha, grammatika qiyin.",
+        "hi": "मुझे लगता है कि व्याकरण मुश्किल है।",
+        "ar": "أظن أن القواعد صعبة."
+      }
+    },
+    {
+      "hedgehog": "Ich schreibe lieber Nachrichten. Und du? Rufst du lieber an?",
+      "translation": {
+        "ru": "Я больше люблю писать сообщения. А ты? Ты больше любишь звонить?",
+        "uk": "Я більше люблю писати повідомлення. А ти? Ти більше любиш телефонувати?",
+        "en": "I prefer writing messages. And you? Do you prefer calling?",
+        "pl": "Wolę pisać wiadomości. A ty? Wolisz dzwonić?",
+        "es": "Prefiero escribir mensajes. ¿Y tú? ¿Prefieres llamar?",
+        "fr": "Je préfère écrire des messages. Et toi ? Tu préfères appeler ?",
+        "tr": "Ben mesaj yazmayı tercih ederim. Ya sen? Aramayı mı tercih edersin?",
+        "ro": "Eu prefer să scriu mesaje. Și tu? Preferi să suni?",
+        "uz": "Men xabar yozishni afzal ko‘raman. Sen-chi? Qo‘ng‘iroq qilishni afzal ko‘rasanmi?",
+        "hi": "मुझे मैसेज लिखना ज़्यादा पसंद है। और तुम? तुम्हें फ़ोन करना ज़्यादा पसंद है?",
+        "ar": "أفضل كتابة الرسائل. وأنت؟ هل تفضل الاتصال؟"
+      },
+      "expect": "The student answers, maybe with weil: Ja, ich rufe lieber an, weil es schneller ist. / Nein, ich schreibe auch lieber Nachrichten.",
+      "example": "Ja, ich rufe lieber an, weil es schneller ist.",
+      "exampleTranslation": {
+        "ru": "Да, я больше люблю звонить, потому что так быстрее.",
+        "uk": "Так, я більше люблю телефонувати, бо так швидше.",
+        "en": "Yes, I prefer calling because it is faster.",
+        "pl": "Tak, wolę dzwonić, bo to szybsze.",
+        "es": "Sí, prefiero llamar porque es más rápido.",
+        "fr": "Oui, je préfère appeler parce que c’est plus rapide.",
+        "tr": "Evet, aramayı tercih ederim çünkü daha hızlı.",
+        "ro": "Da, prefer să sun, pentru că e mai rapid.",
+        "uz": "Ha, qo‘ng‘iroq qilishni afzal ko‘raman, chunki bu tezroq.",
+        "hi": "हाँ, मुझे फ़ोन करना ज़्यादा पसंद है क्योंकि यह तेज़ है।",
+        "ar": "نعم، أفضل الاتصال لأنه أسرع."
+      }
+    },
+    {
+      "hedgehog": "Am Samstag werde ich ins Museum gehen. Kommst du mit?",
+      "translation": {
+        "ru": "В субботу я пойду в музей. Пойдёшь со мной?",
+        "uk": "У суботу я піду в музей. Підеш зі мною?",
+        "en": "On Saturday I will go to the museum. Will you come along?",
+        "pl": "W sobotę pójdę do muzeum. Pójdziesz ze mną?",
+        "es": "El sábado iré al museo. ¿Vienes?",
+        "fr": "Samedi, je vais aller au musée. Tu viens ?",
+        "tr": "Cumartesi müzeye gideceğim. Gelir misin?",
+        "ro": "Sâmbătă voi merge la muzeu. Vii și tu?",
+        "uz": "Shanba kuni muzeyga boraman. Birga borasanmi?",
+        "hi": "शनिवार को मैं संग्रहालय जाऊँगी। क्या तुम साथ चलोगे?",
+        "ar": "يوم السبت سأذهب إلى المتحف. هل تأتي معي؟"
+      },
+      "expect": "The student accepts or declines, maybe with weil: Ja, gern! / Leider nicht, weil ich arbeiten muss.",
+      "example": "Ja, gern! Ich komme mit.",
+      "exampleTranslation": {
+        "ru": "Да, с удовольствием! Я пойду с тобой.",
+        "uk": "Так, залюбки! Я піду з тобою.",
+        "en": "Yes, gladly! I will come along.",
+        "pl": "Tak, chętnie! Pójdę z tobą.",
+        "es": "¡Sí, con gusto! Voy contigo.",
+        "fr": "Oui, avec plaisir ! Je viens.",
+        "tr": "Evet, memnuniyetle! Geliyorum.",
+        "ro": "Da, cu plăcere! Vin cu tine.",
+        "uz": "Ha, bajonidil! Boraman.",
+        "hi": "हाँ, ज़रूर! मैं साथ चलूँगा।",
+        "ar": "نعم، بكل سرور! سآتي معك."
+      }
+    },
+    {
+      "hedgehog": "Schön, dass wir gesprochen haben! Tschüss!",
+      "translation": {
+        "ru": "Хорошо, что мы поговорили! Пока!",
+        "uk": "Добре, що ми поговорили! Бувай!",
+        "en": "Nice that we talked! Bye!",
+        "pl": "Fajnie, że porozmawialiśmy! Cześć!",
+        "es": "¡Qué bien que hayamos hablado! ¡Adiós!",
+        "fr": "C’était bien de parler avec toi ! Salut !",
+        "tr": "Konuşmamız güzeldi! Hoşça kal!",
+        "ro": "Mă bucur că am vorbit! Pa!",
+        "uz": "Gaplashganimiz yaxshi bo‘ldi! Xayr!",
+        "hi": "अच्छा लगा कि हमने बात की! अलविदा!",
+        "ar": "جميل أننا تحدثنا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

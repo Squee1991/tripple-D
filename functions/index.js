@@ -15,8 +15,6 @@ const GEMINI_API_KEY = defineSecret("GEMINI_API_KEY");
 const RESEND_API_KEY = defineSecret("RESEND_API_KEY");
 let timeZone = 'ru-RU'
 
-// Тексты пуш-напоминаний на языке приложения (поле users/{uid}.locale пишет клиент, utils/saveUserLocale.js).
-// Совпадают с локальными напоминаниями reminders.n1Title / n1Body
 const REMINDER_MESSAGES = {
 	en: { title: '📚 Time for German!', body: '5 minutes a day, and your goal is done' },
 	ru: { title: '📚 Время немецкого!', body: '5 минут в день, и цель выполнена' },
@@ -31,7 +29,7 @@ const REMINDER_MESSAGES = {
 	ar: { title: '📚 حان وقت الألمانية!', body: '5 دقائق يوميًا ويتحقق هدفك' }
 };
 
-// 'ru-RU' → 'ru'; язык не сохранён или неизвестен → английский
+
 const getReminderMessage = (locale) =>
 	REMINDER_MESSAGES[String(locale || '').split('-')[0].trim().toLowerCase()] || REMINDER_MESSAGES.en;
 
@@ -121,6 +119,34 @@ exports.takeFromArticlePenalty = onSchedule({
 	return null;
 });
 
+const ENGLISH_MARKERS = /\b(the|when|because|should|which|this|with|you|means|used|uses)\b/gi;
+
+const hasEnglishText = (answer) => {
+	const markers = JSON.stringify(answer).toLowerCase().match(ENGLISH_MARKERS) || [];
+	return new Set(markers).size >= 2;
+};
+
+const askAssistant = async (prompt) => {
+	const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
+	const response = await fetch(url, {
+		method: 'POST',
+		headers: { 'Content-Type': 'application/json' },
+		body: JSON.stringify({
+			contents: [{ role: 'user', parts: [{ text: prompt }] }],
+			generationConfig: {
+				temperature: 0.1,
+				response_mime_type: "application/json"
+			}
+		})
+	});
+	const resText = await response.text();
+	if (!response.ok) throw new Error(`Gemini error: ${response.status}`);
+	const content = JSON.parse(resText).candidates?.[0]?.content?.parts?.[0]?.text;
+	if (!content) throw new Error("Пустой ответ от Gemini");
+	const answer = JSON.parse(content);
+	return Array.isArray(answer) ? answer[0] || {} : answer;
+};
+
 exports.hedgehogAssistant = onCall({
 	secrets: [GEMINI_API_KEY],
 	memory: "256Mi",
@@ -148,8 +174,8 @@ exports.hedgehogAssistant = onCall({
 			}
 		}
 
-		const userLocale = String(dataIn.userLocale || 'ru').split('-')[0].trim();
-		const modelId = 'gemini-3.5-flash-lite';
+		const languageName = getExamLanguageName(dataIn.userLocale || 'ru', 'English');
+		const prepositionRule = `Only if the task is about a two-way preposition (in, an, auf, ...): place, question "Wo?", takes Dativ; direction, question "Wohin?", takes Akkusativ. Explain this in your own words in ${languageName}, never copy this English sentence.`;
 		let systemPrompt = "";
 
 		if (action === "grammar") {
@@ -166,9 +192,9 @@ User selected (if any): "${selectedAnswer}"
 Explain concisely why the article "${answer}" is needed in the blank. If the user chose "${selectedAnswer}", briefly explain why it's wrong (mention gender, case, or preposition government).
 
 STRICT RULES:
-- Write EVERYTHING strictly in ${userLocale}. Do NOT default to Russian unless userLocale is 'ru'.
+- Write EVERYTHING strictly in ${languageName}.
 - NO greetings, NO filler, NO persona ("Привет", "Я ёжик", etc.). Start immediately with the explanation.
-- When explaining location prepositions, explicitly state: "When the question is 'Where?' (Wo?), I should use Dativ and put the noun's article in Dativ. For Akkusativ, I should apply the same rule."
+- ${prepositionRule}
 
 CRITICAL: Respond ONLY with valid JSON matching this schema:
 { "explanation": "string" }`;
@@ -181,22 +207,22 @@ CRITICAL: Respond ONLY with valid JSON matching this schema:
 
 STRICT RULES FOR HINT:
 1. "hintText":
-- Exactly 1 ULTRA-SHORT sentence strictly in language: ${userLocale}.
+- Exactly 1 ULTRA-SHORT sentence strictly in language: ${languageName}.
 - STRICT BAN ON FLUFF: NO greetings, NO filler words, NO persona.
-- Instruct the user in ${userLocale} to start their sentence with the main German subject from the description and use the clues below.
-- The German subject itself must remain in German inside quotes «...», but the instruction text around it MUST be entirely in ${userLocale}.
+- Instruct the user in ${languageName} to start their sentence with the main German subject from the description and use the clues below.
+- The German subject itself must remain in German inside quotes «...», but the instruction text around it MUST be entirely in ${languageName}.
 
 2. "vocabulary":
 - Exactly 4 items.
 - "de": ONLY the German words/phrase. NEVER put translations or dashes inside "de"!
-- "tr": ONLY the short translation strictly in ${userLocale} without dashes.
+- "tr": ONLY the short translation strictly in ${languageName} without dashes.
 
 3. "grammarTip":
-- 1 short practical sentence on word order or endings strictly in ${userLocale}.
-- If explaining location prepositions, explicitly state: "When the question is 'Where?' (Wo?), I should use Dativ and put the noun's article in Dativ. For Akkusativ, I should apply the same rule."`;
+- 1 short practical sentence on word order or endings strictly in ${languageName}.
+- ${prepositionRule}`;
 
 			systemPrompt = `You are a direct and concise German language tutor.
-Target German level: ${userLevel}. User interface language: ${userLocale}.
+Target German level: ${userLevel}. User interface language: ${languageName}.
 
 ${taskInstruction}
 
@@ -229,7 +255,7 @@ LOGIC AND REALISM RULES:
 CRITICAL: Respond ONLY with valid JSON:
 { 
   "sentenceStart": "German text ending with ...", 
-  "translation": "Translation strictly in ${userLocale}" 
+  "translation": "Translation strictly in ${languageName}" 
 }`;
 			} else if (subAction === "hint") {
 				const sentenceStart = dataIn.sentenceStart || "";
@@ -238,9 +264,9 @@ Provide 3 short, distinct, and natural ways to finish it at the ${level} level.
 CRITICAL: Respond ONLY with valid JSON:
 { 
   "hints": [ 
-    { "de": "first option", "tr": "translation in ${userLocale}" },
-    { "de": "second option", "tr": "translation in ${userLocale}" },
-    { "de": "third option", "tr": "translation in ${userLocale}" }
+    { "de": "first option", "tr": "translation in ${languageName}" },
+    { "de": "second option", "tr": "translation in ${languageName}" },
+    { "de": "third option", "tr": "translation in ${languageName}" }
   ] 
 }`;
 			} else if (subAction === "evaluate") {
@@ -252,15 +278,15 @@ The user completed the sentence "${sentenceStart}" with the text "${userEnding}"
 Evaluate the grammatical correctness and naturalness of the complete sentence.
 
 STRICT RULES FOR EXPLANATION:
-- Write your feedback entirely in ${userLocale}. Do NOT default to Russian unless userLocale is 'ru'.
+- Write your feedback entirely in ${languageName}.
 - NO greetings, NO fluff, NO persona. Start immediately.
-- If the user made a mistake with prepositions of location, explicitly state: "When the question is 'Where?' (Wo?), I should use Dativ and put the noun's article in Dativ. For Akkusativ, I should apply the same rule."
+- ${prepositionRule}
 - Keep the feedback supportive but short (1-3 sentences).
 
 CRITICAL: Respond ONLY with valid JSON:
 {
   "isCorrect": boolean,
-  "feedback": "Your explanation in ${userLocale}",
+  "feedback": "Your explanation in ${languageName}",
   "betterVersion": "How a native speaker would say the full sentence"
 }`;
 			}
@@ -274,14 +300,16 @@ Task / Sentence: "${question}"
 Correct answer: "${correctAnswer}"
 
 STRICT RULES:
-1. Write EVERYTHING (including any list markers or headers) strictly in ${userLocale}. DO NOT use English words like "Translation", "Detailed Breakdown", or "Rule".
+1. Write EVERYTHING (including any list markers or headers) strictly in ${languageName}. DO NOT use English words like "Translation", "Detailed Breakdown", or "Rule".
 2. NO greetings, NO fluff, NO persona. Start immediately.
 3. DO NOT mention or analyze incorrect options. Explain ONLY the correct answer.
 4. FORMAT: 
    - First paragraph: Provide the full translation of the sentence.
-   - Following paragraphs: Break down the rule step-by-step (analyze the grammatical case, gender, and the specific rule applied).
+   - Following paragraphs: Break down the rule step-by-step (the specific rule applied; the case and gender only if they decide the answer).
    - Use bullet points or clear symbols (like "•") for the step-by-step breakdown.
-5. If explaining prepositions of location, explicitly state: "When the question is 'Where?' (Wo?), I should use Dativ and put the noun's article in Dativ. For Akkusativ, I should apply the same rule."
+5. ${prepositionRule}
+6. If the answer is a question word, a verb or another word without a case, explain only what it means and why it fits here. Do not mention cases or articles.
+7. The whole "explanation" must be in one language, ${languageName}. Only quoted German words and the names of German cases may stay in German.
 
 CRITICAL: Respond ONLY with a valid JSON object matching this schema. Format the "explanation" string with double line breaks (\\n\\n) to clearly separate the translation from the breakdown:
 {
@@ -290,29 +318,11 @@ CRITICAL: Respond ONLY with a valid JSON object matching this schema. Format the
 }`;
 		}
 
-		const url = `https://generativelanguage.googleapis.com/v1beta/models/${modelId}:generateContent?key=${GEMINI_API_KEY.value()}`;
-		const response = await fetch(url, {
-			method: 'POST',
-			headers: { 'Content-Type': 'application/json' },
-			body: JSON.stringify({
-				contents: [{ role: 'user', parts: [{ text: systemPrompt }] }],
-				generationConfig: {
-					temperature: 0.1,
-					response_mime_type: "application/json"
-				}
-			})
-		});
-
-		const resText = await response.text();
-		if (!response.ok) return { error: `Gemini error: ${response.status}` };
-
-		const resJson = JSON.parse(resText);
-		const content = resJson.candidates?.[0]?.content?.parts?.[0]?.text;
-		if (!content) return { error: "Пустой ответ от Gemini" };
-
-		let parsedContent = JSON.parse(content);
-		if (Array.isArray(parsedContent)) {
-			parsedContent = parsedContent[0] || {};
+		let parsedContent = await askAssistant(systemPrompt);
+		if (languageName !== 'English' && hasEnglishText(parsedContent)) {
+			console.warn('Assistant answered in English instead of', languageName);
+			parsedContent = await askAssistant(`${systemPrompt}\n\nYour previous answer contained English. Write every explanation only in ${languageName}.`)
+				.catch(() => parsedContent);
 		}
 
 		if (!isPremium) {
@@ -597,6 +607,219 @@ CRITICAL: Respond ONLY with valid JSON: { "text": "transcript" }`;
 		return { text: String(parsedContent.text || "").trim() };
 	} catch (err) {
 		console.error("TRANSCRIBE ERROR:", err);
+		return { error: String(err.message || err) };
+	}
+});
+
+const IS_DEV_PROJECT = process.env.GCLOUD_PROJECT === "tripple-d-dev";
+const DIALOGUE_PREMIUM_DAILY_LIMIT = IS_DEV_PROJECT ? 300 : 60;
+const DIALOGUE_FREE_DAILY_LIMIT = IS_DEV_PROJECT ? 300 : 30;
+const FREE_DIALOGUE_LAND = "east-plain";
+const DIALOGUE_ACTIONS = ["next", "longer", "retry", "stay"];
+const DIALOGUE_LOOK_AHEAD = 2;
+const DIALOGUE_PRAISE = {
+	schoen: "Schön!",
+	toll: "Toll!",
+	gut: "Gut!",
+	interessant: "Interessant!",
+	wieSchoen: "Oh, wie schön!",
+	ichAuch: "Ich auch!",
+	schade: "Oh, schade!",
+	danke: "Danke!",
+	freutMich: "Freut mich!",
+	gern: "Gern!"
+};
+const DIALOGUE_ANSWERS = {
+	mirGehtEsGut: "Mir geht es gut, danke!",
+	ichHeisse: "Ich heiße Mia.",
+	ichKomme: "Ich komme aus Hamburg."
+};
+
+const listReactions = (reactions) => Object.entries(reactions).map(([key, text]) => `${key} = "${text}"`).join(", ");
+const pickKey = (key, reactions, fallback) => Object.hasOwn(reactions, key) ? key : fallback;
+const STUDENT_QUESTIONS = [
+	{ answer: "mirGehtEsGut", asked: /wie geht('?s| es dir| es ihnen)/i, topic: /wie geht/i },
+	{ answer: "ichHeisse", asked: /wie hei(ß|ss)t du|wie ist dein name/i, topic: /hei(ß|ss)t du|dein name/i },
+	{ answer: "ichKomme", asked: /woher kommst du/i, topic: /woher kommst du/i }
+];
+const spokenWords = (text) => text.toLowerCase().replace(/ß/g, "ss").replace(/[^a-zäöü0-9\s]/g, "").replace(/e\b/g, "").split(/\s+/).filter(Boolean).join(" ");
+const editDistance = (first, second) => {
+	let previous = Array.from({ length: second.length + 1 }, (_, index) => index);
+	for (let row = 1; row <= first.length; row++) {
+		const current = [row];
+		for (let column = 1; column <= second.length; column++) {
+			const cost = first[row - 1] === second[column - 1] ? 0 : 1;
+			current[column] = Math.min(previous[column] + 1, current[column - 1] + 1, previous[column - 1] + cost);
+		}
+		previous = current;
+	}
+	return previous[second.length];
+};
+const nounPositions = (text) => text.trim().split(/\s+/).map((word, index) => index > 0 && /^[A-ZÄÖÜ]/.test(word));
+const isRecognitionSlip = (expectedWord, heardWord, isNoun) => expectedWord === heardWord || (isNoun && expectedWord.length >= 4 && editDistance(expectedWord, heardWord) <= 2);
+const sameSpokenWords = (first, second) => {
+	if (!first) return true;
+	const expectedWords = spokenWords(first).split(" ");
+	const heardWords = spokenWords(second).split(" ");
+	const nouns = nounPositions(first);
+	return expectedWords.length === heardWords.length && expectedWords.every((word, index) => isRecognitionSlip(word, heardWords[index], nouns[index]));
+};
+const findStudentQuestion = (heard, question) => {
+	const askedDirectly = STUDENT_QUESTIONS.find(item => item.asked.test(heard));
+	if (askedDirectly) return askedDirectly.answer;
+	if (!/\bund (du|dir)\b/i.test(heard)) return "";
+	return STUDENT_QUESTIONS.find(item => item.topic.test(question))?.answer || "";
+};
+
+const reserveDialogueTurn = async (uid, regionId) => {
+	const today = new Date().toISOString().split('T')[0];
+	const userRef = db.collection("users").doc(uid);
+	const usageRef = userRef.collection("usage").doc(today);
+	return db.runTransaction(async (transaction) => {
+		const [userSnap, usageSnap] = await transaction.getAll(userRef, usageRef);
+		const isPremium = userSnap.data()?.isPremium === true;
+		if (!isPremium && !IS_DEV_PROJECT && regionId !== FREE_DIALOGUE_LAND) return "PREMIUM_ONLY";
+		const dailyLimit = isPremium ? DIALOGUE_PREMIUM_DAILY_LIMIT : DIALOGUE_FREE_DAILY_LIMIT;
+		if ((usageSnap.data()?.dialogueCount || 0) >= dailyLimit) return "LIMIT_REACHED";
+		transaction.set(usageRef, {
+			dialogueCount: admin.firestore.FieldValue.increment(1),
+			updatedAt: admin.firestore.FieldValue.serverTimestamp()
+		}, { merge: true });
+		return "";
+	});
+};
+
+exports.hedgehogDialogue = onCall({
+	secrets: [GEMINI_API_KEY],
+	memory: "256Mi",
+	timeoutSeconds: 30,
+	cors: true
+}, async (request) => {
+	if (!request.auth || !request.auth.uid) {
+		return { error: "UNAUTHORIZED" };
+	}
+
+	const dataIn = request.data || {};
+	const transcripts = (Array.isArray(dataIn.transcripts) ? dataIn.transcripts : [])
+		.map(transcript => String(transcript || "").trim().slice(0, 300))
+		.filter(Boolean)
+		.slice(0, 5);
+	const question = String(dataIn.question || "").slice(0, 300);
+	const expect = String(dataIn.expect || "").slice(0, 400);
+	const nextLines = (Array.isArray(dataIn.nextLines) ? dataIn.nextLines : [])
+		.slice(0, DIALOGUE_LOOK_AHEAD)
+		.map(line => ({
+			question: String(line?.question || "").slice(0, 300),
+			expect: String(line?.expect || "").slice(0, 400)
+		}))
+		.filter(line => line.question);
+	const level = String(dataIn.level || "A1").slice(0, 2).toUpperCase();
+	const context = String(dataIn.context || "").slice(0, 1000);
+	const recentReactions = (Array.isArray(dataIn.recentReactions) ? dataIn.recentReactions : [])
+		.filter(key => Object.hasOwn(DIALOGUE_PRAISE, key))
+		.slice(-3);
+	const userLocale = String(dataIn.userLocale || 'ru').split('-')[0].trim();
+	const feedbackLanguage = getExamLanguageName(userLocale, 'Russian');
+	if (!transcripts.length) return { error: "NO_TEXT" };
+	if (!question) return { error: "NO_QUESTION" };
+
+	try {
+		const refusal = await reserveDialogueTurn(request.auth.uid, String(dataIn.regionId || ""));
+		if (refusal) return { error: refusal };
+
+		const plannedAhead = nextLines.length
+			? nextLines.map((line, index) => `${index + 1}. "${line.question}" expects: ${line.expect}`).join("\n")
+			: "(none, this is the last one)";
+		const heardVariants = transcripts.map((transcript, index) => `${index + 1}. ${transcript}`).join("\n");
+
+		const prompt = `You check the spoken answer of a student of German (level ${level}) in a short dialogue. The questions come from a fixed plan.
+Topic of the dialogue: ${context}
+Current question: "${question}"
+What we expect from the student: ${expect}
+Next questions in the plan:
+${plannedAhead}
+
+The phone's speech recognition heard these variants of the student's answer, the most likely first:
+${heardVariants}
+
+Respond ONLY with valid JSON:
+{
+  "heard": "the variant that makes the most sense as an answer, copied exactly",
+  "german": true or false,
+  "fits": true or false,
+  "correct": true or false,
+  "correction": "string",
+  "feedback": "string",
+  "action": "next" | "longer" | "retry" | "stay",
+  "answeredAhead": [numbers],
+  "reaction": "key",
+  "answer": "key or empty string"
+}
+
+RULES:
+- "fits" is true when the student answered the current question in German in a way that matches the expectation, even with small mistakes. Any name, country, job or choice is fine. Any sensible true answer also fits, even when it differs from the examples, for example "Nein, ich arbeite." to "Bist du Student?". It is false when the answer is not German, has nothing to do with the question, does not give the information the question asks for (for example "mit mir" to "Wo wohnt deine Familie?"), or makes no sense, for example random words put together.
+- "correct" is true when the answer is correct spoken German. Level ${level} is the minimum, not a limit: words, phrases and grammar above the level are welcome and never a mistake. Only real grammar mistakes make it false, for example wrong word order, a wrong verb form or a wrong article. Never the content. This is speech, so never judge spelling, capitalization, punctuation, apostrophes or ß and ss. Extra correct words like schon, auch, sehr, ja, also, noch are fine. Colloquial spoken forms like alleine, gerne, nee, ne are correct. A word that looks cut or misspelled is a speech recognition slip: assume the student said the right word and never correct it. Names of people, cities and countries are the student's free choice: any name is fine, even an unusual or made-up one like Mutter or Mutte, never correct or comment on it. Answering more than asked or asking back (Und du?, Wie geht's?) is never a mistake. Missing greetings are fine. Speech recognition can drop small words, so do not mark an answer wrong only because of that.
+- "german": false only when the student did not speak German at all.
+- "correction": only when "fits" is true and "correct" is false, a short natural German version of exactly what the student said, keeping the student's meaning, facts and extra words, changing only the grammar mistake. It must be a sentence a native speaker would really say and it must answer the current question. If you cannot make such a sentence from the student's words, set "fits" to false and leave it empty. Never invent an answer the student did not give and never shorten it. Otherwise an empty string.
+- "action": "stay" when "fits" is false; "longer" when the answer fits but is only one or two words where the expectation needs a sentence; "retry" when it fits but "correct" is false; "next" when "fits" and "correct" are true.
+- "answeredAhead": only with "next", the numbers (1 or 2) of the next planned questions the student already clearly answered, and of the next planned questions that make no sense anymore after what the student said, for example a question about their mother after they said they live alone or have no family. Otherwise an empty array.
+- "reaction": with "next", you are a friend in a conversation, not a teacher: never praise or grade the answer, the grading is shown separately. Choose a reaction only when a real person would react to the content of what the student said: ${listReactions(DIALOGUE_PRAISE)}. For greetings, names, simple facts and short answers that need no reaction, use an empty string; an empty string is the most common choice. ${recentReactions.length ? `Do not repeat these recent reactions: ${recentReactions.join(", ")}.` : ""} Otherwise an empty string.
+- "answer": when the student asked you something, also only with "Und du?" or "Und dir?", pick the answer to it: ${listReactions(DIALOGUE_ANSWERS)}. "Und du?" after the student told their name asks your name, so it is ichHeisse; after "Wie geht's?" it is mirGehtEsGut; after telling where they come from it is ichKomme. Your name is Mia. Otherwise an empty string.
+- "feedback": exactly one short, warm sentence strictly in ${feedbackLanguage}, talking to the student informally (like du, ты, ти, tu). If correct, praise briefly. If not correct, say in simple words which word to change and to what. Never use grammar terms like case, declension or conjugation, and never explain a rule you are not completely sure about. If "fits" is false, say kindly what the question asks, without giving the answer. Never use the dash characters "—" or "–".`;
+
+		const url = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=${GEMINI_API_KEY.value()}`;
+		const response = await fetch(url, {
+			method: 'POST',
+			headers: { 'Content-Type': 'application/json' },
+			body: JSON.stringify({
+				contents: [{ role: 'user', parts: [{ text: prompt }] }],
+				generationConfig: {
+					temperature: 0.2,
+					maxOutputTokens: 400,
+					response_mime_type: "application/json",
+					thinkingConfig: { thinkingLevel: "MINIMAL" }
+				}
+			})
+		});
+
+		const resText = await response.text();
+		if (!response.ok) {
+			console.error("DIALOGUE ERROR:", response.status, resText);
+			return { error: `Gemini error: ${response.status}` };
+		}
+
+		const content = JSON.parse(resText).candidates?.[0]?.content?.parts?.[0]?.text;
+		if (!content) return { error: "EMPTY" };
+		let answer = JSON.parse(content);
+		if (Array.isArray(answer)) answer = answer[0] || {};
+
+		const heard = String(answer.heard || "").trim() || transcripts[0];
+		const fits = answer.fits === true;
+		const correct = fits && answer.correct === true;
+		const chosenAction = DIALOGUE_ACTIONS.includes(answer.action) ? answer.action : (correct ? "next" : "retry");
+		const action = fits ? chosenAction : "stay";
+		const suggested = fits && !correct ? String(answer.correction || "").trim() : "";
+		const correction = sameSpokenWords(suggested, heard) ? "" : suggested;
+		const answeredAhead = action === "next" && Array.isArray(answer.answeredAhead)
+			? [...new Set(answer.answeredAhead.map(Number))].filter(offset => offset >= 1 && offset <= nextLines.length)
+			: [];
+		const reaction = action === "next"
+			? pickKey(answer.reaction, DIALOGUE_PRAISE, "")
+			: action === "stay" ? (answer.german === false ? "deutsch" : "nochmalZuhoeren") : "";
+		const studentAnswer = findStudentQuestion(heard, question) || (Object.hasOwn(DIALOGUE_ANSWERS, answer.answer) ? answer.answer : "");
+		return {
+			heard,
+			fits,
+			correct,
+			correction,
+			feedback: String(answer.feedback || "").replace(/\s*[—–]\s*/g, ", ").trim(),
+			action: action === "retry" && !correction ? "next" : action,
+			answeredAhead,
+			reaction: action === "retry" && !correction ? "" : reaction,
+			answer: studentAnswer
+		};
+	} catch (err) {
+		console.error("DIALOGUE ERROR:", err);
 		return { error: String(err.message || err) };
 	}
 });

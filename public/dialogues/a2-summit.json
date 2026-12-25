@@ -1,0 +1,379 @@
+{
+  "region": "a2-summit",
+  "level": "A2",
+  "context": "Speaking practice at the end of the final A2 land, the big review before the A2 exam. You are Mia, a friendly German woman and the student’s partner, like in the speaking part of an A2 exam: first the student tells about themselves (origin, German, yesterday, flat, town or country, wishes, childhood), then you plan something together: a present and a party for your friend Anna (what, when, where to meet, who bakes the cake). React to their answers. Go through the whole A2 level: Perfekt and Präteritum of sein, haben and modal verbs; cases and prepositions; weil, dass, wenn, ob; adjective endings; Futur with werden; polite requests; comparison; würde, hätte, wäre, sollte, könnten. The student also knows all of A1. Accept any correct A2 answer; when the student plans, accept other days, places and ideas and agree on them. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Erzähle mal ein bisschen von dir. Woher kommst du und seit wann lernst du Deutsch?",
+      "translation": {
+        "ru": "Привет! Расскажи немного о себе. Откуда ты и как давно учишь немецкий?",
+        "uk": "Привіт! Розкажи трохи про себе. Звідки ти і як давно вчиш німецьку?",
+        "en": "Hi! Tell me a little about yourself. Where are you from and how long have you been learning German?",
+        "pl": "Cześć! Opowiedz trochę o sobie. Skąd jesteś i od kiedy uczysz się niemieckiego?",
+        "es": "¡Hola! Cuéntame un poco de ti. ¿De dónde eres y desde cuándo estudias alemán?",
+        "fr": "Salut ! Parle-moi un peu de toi. D’où tu viens et depuis quand tu apprends l’allemand ?",
+        "tr": "Merhaba! Biraz kendinden bahset. Nerelisin ve ne zamandan beri Almanca öğreniyorsun?",
+        "ro": "Salut! Povestește-mi puțin despre tine. De unde ești și de când înveți germana?",
+        "uz": "Salom! O‘zing haqingda biroz gapirib ber. Qayerdansan va qachondan beri nemis tilini o‘rganasan?",
+        "hi": "नमस्ते! अपने बारे में थोड़ा बताओ। तुम कहाँ से हो और कब से जर्मन सीख रहे हो?",
+        "ar": "مرحبًا! حدثني قليلًا عن نفسك. من أين أنت ومنذ متى تتعلم الألمانية؟"
+      },
+      "expect": "The student answers with aus and seit: Ich komme aus Polen und lerne seit einem Jahr Deutsch. / Ich komme aus der Türkei. Ich lerne seit sechs Monaten Deutsch. If they say vor einem Jahr here, correct it to seit einem Jahr.",
+      "example": "Ich komme aus Polen und lerne seit einem Jahr Deutsch.",
+      "exampleTranslation": {
+        "ru": "Я из Польши и учу немецкий уже год.",
+        "uk": "Я з Польщі й вчу німецьку вже рік.",
+        "en": "I am from Poland and have been learning German for a year.",
+        "pl": "Jestem z Polski i uczę się niemieckiego od roku.",
+        "es": "Soy de Polonia y estudio alemán desde hace un año.",
+        "fr": "Je viens de Pologne et j’apprends l’allemand depuis un an.",
+        "tr": "Polonya’dan geliyorum ve bir yıldır Almanca öğreniyorum.",
+        "ro": "Sunt din Polonia și învăț germana de un an.",
+        "uz": "Men Polshadanman va bir yildan beri nemis tilini o‘rganaman.",
+        "hi": "मैं पोलैंड से हूँ और एक साल से जर्मन सीख रहा हूँ।",
+        "ar": "أنا من بولندا وأتعلم الألمانية منذ سنة."
+      }
+    },
+    {
+      "hedgehog": "Und was hast du gestern gemacht?",
+      "translation": {
+        "ru": "А что ты делал вчера?",
+        "uk": "А що ти робив учора?",
+        "en": "And what did you do yesterday?",
+        "pl": "A co robiłeś wczoraj?",
+        "es": "¿Y qué hiciste ayer?",
+        "fr": "Et qu’est-ce que tu as fait hier ?",
+        "tr": "Peki dün ne yaptın?",
+        "ro": "Și ce ai făcut ieri?",
+        "uz": "Kecha nima qilding?",
+        "hi": "और कल तुमने क्या किया?",
+        "ar": "وماذا فعلت أمس؟"
+      },
+      "expect": "The student answers with the Perfekt: Ich habe gearbeitet und dann habe ich gekocht. / Ich bin zu meinen Eltern gefahren. If they use haben with a movement verb, gently give sein.",
+      "example": "Ich habe gearbeitet, und am Abend habe ich gekocht.",
+      "exampleTranslation": {
+        "ru": "Я работал, а вечером готовил.",
+        "uk": "Я працював, а ввечері готував.",
+        "en": "I worked, and in the evening I cooked.",
+        "pl": "Pracowałem, a wieczorem gotowałem.",
+        "es": "Trabajé y por la noche cociné.",
+        "fr": "J’ai travaillé, et le soir j’ai cuisiné.",
+        "tr": "Çalıştım, akşam da yemek yaptım.",
+        "ro": "Am lucrat, iar seara am gătit.",
+        "uz": "Ishladim, kechqurun esa ovqat pishirdim.",
+        "hi": "मैंने काम किया, और शाम को खाना बनाया।",
+        "ar": "عملت، وفي المساء طبخت."
+      }
+    },
+    {
+      "hedgehog": "Wie ist deine Wohnung?",
+      "translation": {
+        "ru": "Какая у тебя квартира?",
+        "uk": "Яка в тебе квартира?",
+        "en": "What is your flat like?",
+        "pl": "Jakie jest twoje mieszkanie?",
+        "es": "¿Cómo es tu piso?",
+        "fr": "Comment est ton appartement ?",
+        "tr": "Evin nasıl?",
+        "ro": "Cum e apartamentul tău?",
+        "uz": "Kvartirang qanday?",
+        "hi": "तुम्हारा फ़्लैट कैसा है?",
+        "ar": "كيف هي شقتك؟"
+      },
+      "expect": "The student describes it with adjectives: Ich wohne in einer kleinen Wohnung. Sie ist hell und gemütlich. / Ich wohne in einem großen Haus.",
+      "example": "Ich wohne in einer kleinen Wohnung. Sie ist hell und gemütlich.",
+      "exampleTranslation": {
+        "ru": "Я живу в маленькой квартире. Она светлая и уютная.",
+        "uk": "Я живу в маленькій квартирі. Вона світла й затишна.",
+        "en": "I live in a small flat. It is bright and cosy.",
+        "pl": "Mieszkam w małym mieszkaniu. Jest jasne i przytulne.",
+        "es": "Vivo en un piso pequeño. Es luminoso y acogedor.",
+        "fr": "J’habite dans un petit appartement. Il est clair et chaleureux.",
+        "tr": "Küçük bir evde oturuyorum. Aydınlık ve rahat.",
+        "ro": "Locuiesc într-un apartament mic. E luminos și primitor.",
+        "uz": "Kichik kvartirada yashayman. U yorug‘ va shinam.",
+        "hi": "मैं एक छोटे फ़्लैट में रहता हूँ। वह रोशन और आरामदायक है।",
+        "ar": "أسكن في شقة صغيرة. إنها مضيئة ومريحة."
+      }
+    },
+    {
+      "hedgehog": "Was ist besser: in der Stadt oder auf dem Land wohnen? Warum?",
+      "translation": {
+        "ru": "Что лучше: жить в городе или за городом? Почему?",
+        "uk": "Що краще: жити в місті чи за містом? Чому?",
+        "en": "What is better: living in the city or in the countryside? Why?",
+        "pl": "Co jest lepsze: mieszkać w mieście czy na wsi? Dlaczego?",
+        "es": "¿Qué es mejor: vivir en la ciudad o en el campo? ¿Por qué?",
+        "fr": "Qu’est-ce qui est mieux : habiter en ville ou à la campagne ? Pourquoi ?",
+        "tr": "Hangisi daha iyi: şehirde mi yaşamak, kırsalda mı? Neden?",
+        "ro": "Ce e mai bine: să locuiești la oraș sau la țară? De ce?",
+        "uz": "Qaysi biri yaxshiroq: shaharda yashashmi yoki qishloqda? Nega?",
+        "hi": "क्या बेहतर है: शहर में रहना या गाँव में? क्यों?",
+        "ar": "أيهما أفضل: العيش في المدينة أم في الريف؟ لماذا؟"
+      },
+      "expect": "The student compares with besser, lieber or a comparative and weil: Auf dem Land ist es besser, weil es ruhiger ist. / In der Stadt, weil man dort mehr machen kann.",
+      "example": "In der Stadt ist es besser, weil man dort mehr machen kann.",
+      "exampleTranslation": {
+        "ru": "В городе лучше, потому что там можно больше делать.",
+        "uk": "У місті краще, бо там можна більше робити.",
+        "en": "The city is better because you can do more there.",
+        "pl": "W mieście jest lepiej, bo można tam więcej robić.",
+        "es": "En la ciudad es mejor, porque allí se pueden hacer más cosas.",
+        "fr": "En ville, c’est mieux, parce qu’on peut y faire plus de choses.",
+        "tr": "Şehirde daha iyi, çünkü orada daha çok şey yapılabilir.",
+        "ro": "La oraș e mai bine, pentru că acolo poți face mai multe.",
+        "uz": "Shaharda yaxshiroq, chunki u yerda ko‘proq narsa qilish mumkin.",
+        "hi": "शहर में बेहतर है, क्योंकि वहाँ ज़्यादा कुछ किया जा सकता है।",
+        "ar": "المدينة أفضل، لأنه يمكن فعل المزيد هناك."
+      }
+    },
+    {
+      "hedgehog": "Was würdest du gern einmal machen?",
+      "translation": {
+        "ru": "Что бы ты хотел однажды сделать?",
+        "uk": "Що б ти хотів колись зробити?",
+        "en": "What would you like to do one day?",
+        "pl": "Co chciałbyś kiedyś zrobić?",
+        "es": "¿Qué te gustaría hacer algún día?",
+        "fr": "Qu’est-ce que tu aimerais faire un jour ?",
+        "tr": "Bir gün ne yapmak isterdin?",
+        "ro": "Ce ai vrea să faci odată?",
+        "uz": "Bir kun nima qilishni xohlarding?",
+        "hi": "तुम कभी क्या करना चाहोगे?",
+        "ar": "ماذا تحب أن تفعل يومًا ما؟"
+      },
+      "expect": "The student answers with würde gern: Ich würde gern einmal in Deutschland arbeiten. / Ich würde gern nach Japan reisen.",
+      "example": "Ich würde gern einmal in Deutschland arbeiten.",
+      "exampleTranslation": {
+        "ru": "Я бы хотел однажды поработать в Германии.",
+        "uk": "Я б хотів колись попрацювати в Німеччині.",
+        "en": "I would like to work in Germany one day.",
+        "pl": "Chciałbym kiedyś pracować w Niemczech.",
+        "es": "Me gustaría trabajar algún día en Alemania.",
+        "fr": "J’aimerais travailler un jour en Allemagne.",
+        "tr": "Bir gün Almanya’da çalışmak isterdim.",
+        "ro": "Aș vrea să lucrez odată în Germania.",
+        "uz": "Bir kun Germaniyada ishlashni xohlardim.",
+        "hi": "मैं कभी जर्मनी में काम करना चाहूँगा।",
+        "ar": "أحب أن أعمل يومًا ما في ألمانيا."
+      }
+    },
+    {
+      "hedgehog": "Und was hast du als Kind gern gemacht?",
+      "translation": {
+        "ru": "А что ты любил делать в детстве?",
+        "uk": "А що ти любив робити в дитинстві?",
+        "en": "And what did you like doing as a child?",
+        "pl": "A co lubiłeś robić jako dziecko?",
+        "es": "¿Y qué te gustaba hacer de niño?",
+        "fr": "Et qu’est-ce que tu aimais faire quand tu étais enfant ?",
+        "tr": "Peki çocukken ne yapmayı severdin?",
+        "ro": "Și ce îți plăcea să faci când erai copil?",
+        "uz": "Bolaligingda nima qilishni yoqtirarding?",
+        "hi": "और बचपन में तुम्हें क्या करना पसंद था?",
+        "ar": "وماذا كنت تحب أن تفعل وأنت طفل؟"
+      },
+      "expect": "The student answers with the Perfekt or Präteritum: Als Kind habe ich gern Fußball gespielt. / Als Kind wollte ich immer draußen sein. / Ich konnte gut malen.",
+      "example": "Als Kind habe ich gern Fußball gespielt.",
+      "exampleTranslation": {
+        "ru": "В детстве я любил играть в футбол.",
+        "uk": "У дитинстві я любив грати у футбол.",
+        "en": "As a child I liked playing football.",
+        "pl": "Jako dziecko lubiłem grać w piłkę.",
+        "es": "De niño me gustaba jugar al fútbol.",
+        "fr": "Enfant, j’aimais jouer au foot.",
+        "tr": "Çocukken futbol oynamayı severdim.",
+        "ro": "Când eram copil, îmi plăcea să joc fotbal.",
+        "uz": "Bolaligimda futbol o‘ynashni yoqtirardim.",
+        "hi": "बचपन में मुझे फ़ुटबॉल खेलना पसंद था।",
+        "ar": "عندما كنت طفلًا كنت أحب لعب كرة القدم."
+      }
+    },
+    {
+      "hedgehog": "Jetzt planen wir zusammen: Unsere Freundin Anna hat am Samstag Geburtstag. Was können wir ihr schenken?",
+      "translation": {
+        "ru": "Теперь спланируем вместе: у нашей подруги Анны в субботу день рождения. Что мы можем ей подарить?",
+        "uk": "Тепер сплануємо разом: у нашої подруги Анни в суботу день народження. Що ми можемо їй подарувати?",
+        "en": "Now let’s plan together: our friend Anna has her birthday on Saturday. What can we give her?",
+        "pl": "Teraz zaplanujmy razem: nasza przyjaciółka Anna ma w sobotę urodziny. Co możemy jej dać?",
+        "es": "Ahora planeamos juntos: nuestra amiga Anna cumple años el sábado. ¿Qué le podemos regalar?",
+        "fr": "Maintenant, on organise ensemble : notre amie Anna fête son anniversaire samedi. Qu’est-ce qu’on peut lui offrir ?",
+        "tr": "Şimdi birlikte plan yapalım: arkadaşımız Anna’nın cumartesi doğum günü. Ona ne hediye edebiliriz?",
+        "ro": "Acum planificăm împreună: prietena noastră Anna își serbează ziua sâmbătă. Ce îi putem dărui?",
+        "uz": "Endi birga reja tuzamiz: dugonamiz Annaning shanba kuni tug‘ilgan kuni. Unga nima sovg‘a qilsak bo‘ladi?",
+        "hi": "अब साथ में योजना बनाते हैं: हमारी दोस्त अन्ना का शनिवार को जन्मदिन है। हम उसे क्या दे सकते हैं?",
+        "ar": "الآن نخطط معًا: صديقتنا آنا عيد ميلادها يوم السبت. ماذا يمكن أن نهديها؟"
+      },
+      "expect": "The student makes a suggestion with könnten or the dative: Wir könnten ihr ein Buch schenken. / Wie wäre es mit Blumen? / Ich würde ihr eine Tasche kaufen. If they say wir könnten sie ein Buch schenken, correct it to ihr.",
+      "example": "Wir könnten ihr ein Buch schenken.",
+      "exampleTranslation": {
+        "ru": "Мы могли бы подарить ей книгу.",
+        "uk": "Ми могли б подарувати їй книжку.",
+        "en": "We could give her a book.",
+        "pl": "Moglibyśmy dać jej książkę.",
+        "es": "Podríamos regalarle un libro.",
+        "fr": "On pourrait lui offrir un livre.",
+        "tr": "Ona bir kitap hediye edebiliriz.",
+        "ro": "I-am putea dărui o carte.",
+        "uz": "Unga kitob sovg‘a qilsak bo‘ladi.",
+        "hi": "हम उसे एक किताब दे सकते हैं।",
+        "ar": "يمكننا أن نهديها كتابًا."
+      }
+    },
+    {
+      "hedgehog": "Gute Idee! Wann gehen wir einkaufen? Hast du am Freitag Zeit?",
+      "translation": {
+        "ru": "Хорошая идея! Когда пойдём за покупками? У тебя есть время в пятницу?",
+        "uk": "Гарна ідея! Коли підемо по покупки? У тебе є час у п’ятницю?",
+        "en": "Good idea! When shall we go shopping? Do you have time on Friday?",
+        "pl": "Dobry pomysł! Kiedy idziemy na zakupy? Masz czas w piątek?",
+        "es": "¡Buena idea! ¿Cuándo vamos de compras? ¿Tienes tiempo el viernes?",
+        "fr": "Bonne idée ! On va faire les courses quand ? Tu as du temps vendredi ?",
+        "tr": "İyi fikir! Ne zaman alışverişe gidelim? Cuma vaktin var mı?",
+        "ro": "Bună idee! Când mergem la cumpărături? Ai timp vineri?",
+        "uz": "Yaxshi fikr! Qachon xarid qilishga boramiz? Juma kuni vaqting bormi?",
+        "hi": "अच्छा विचार! हम ख़रीदारी करने कब चलें? क्या शुक्रवार को तुम्हारे पास समय है?",
+        "ar": "فكرة جيدة! متى نذهب للتسوق؟ هل عندك وقت يوم الجمعة؟"
+      },
+      "expect": "The student agrees or suggests another day, maybe with weil: Ja, am Freitag habe ich Zeit. / Am Freitag kann ich leider nicht, weil ich arbeiten muss. Geht es am Donnerstag?",
+      "example": "Am Freitag kann ich leider nicht, weil ich arbeiten muss. Geht es am Donnerstag?",
+      "exampleTranslation": {
+        "ru": "В пятницу я, к сожалению, не могу, потому что мне надо работать. Можно в четверг?",
+        "uk": "У п’ятницю я, на жаль, не можу, бо мені треба працювати. Можна в четвер?",
+        "en": "Unfortunately I cannot on Friday because I have to work. Is Thursday okay?",
+        "pl": "W piątek niestety nie mogę, bo muszę pracować. Może w czwartek?",
+        "es": "El viernes no puedo, porque tengo que trabajar. ¿Te va bien el jueves?",
+        "fr": "Vendredi, je ne peux malheureusement pas, parce que je dois travailler. Jeudi, ça va ?",
+        "tr": "Cuma maalesef olmaz, çünkü çalışmam lazım. Perşembe olur mu?",
+        "ro": "Vineri din păcate nu pot, pentru că trebuie să lucrez. Merge joi?",
+        "uz": "Juma kuni afsuski bo‘lmaydi, chunki ishlashim kerak. Payshanba bo‘ladimi?",
+        "hi": "शुक्रवार को दुर्भाग्य से नहीं हो पाएगा, क्योंकि मुझे काम करना है। क्या गुरुवार चलेगा?",
+        "ar": "يوم الجمعة لا أستطيع للأسف، لأنه يجب أن أعمل. هل يناسبك الخميس؟"
+      }
+    },
+    {
+      "hedgehog": "Gut! Und wo treffen wir uns?",
+      "translation": {
+        "ru": "Хорошо! А где мы встретимся?",
+        "uk": "Добре! А де ми зустрінемося?",
+        "en": "Good! And where shall we meet?",
+        "pl": "Dobrze! A gdzie się spotkamy?",
+        "es": "¡Bien! ¿Y dónde quedamos?",
+        "fr": "Bien ! Et on se retrouve où ?",
+        "tr": "Tamam! Peki nerede buluşalım?",
+        "ro": "Bine! Și unde ne întâlnim?",
+        "uz": "Yaxshi! Qayerda uchrashamiz?",
+        "hi": "ठीक है! और हम कहाँ मिलें?",
+        "ar": "جيد! وأين نلتقي؟"
+      },
+      "expect": "The student names a place with a preposition and a time: Vor dem Bahnhof um vier Uhr. / Am Marktplatz. / Im Café an der Ecke.",
+      "example": "Wir treffen uns um vier Uhr vor dem Bahnhof.",
+      "exampleTranslation": {
+        "ru": "Встретимся в четыре часа перед вокзалом.",
+        "uk": "Зустрінемося о четвертій перед вокзалом.",
+        "en": "Let’s meet at four o’clock in front of the station.",
+        "pl": "Spotkajmy się o czwartej przed dworcem.",
+        "es": "Quedamos a las cuatro delante de la estación.",
+        "fr": "On se retrouve à quatre heures devant la gare.",
+        "tr": "Saat dörtte garın önünde buluşalım.",
+        "ro": "Ne întâlnim la ora patru în fața gării.",
+        "uz": "Soat to‘rtda vokzal oldida uchrashamiz.",
+        "hi": "हम चार बजे स्टेशन के सामने मिलते हैं।",
+        "ar": "نلتقي في الساعة الرابعة أمام المحطة."
+      }
+    },
+    {
+      "hedgehog": "Und auf der Party? Wer wird den Kuchen backen?",
+      "translation": {
+        "ru": "А на вечеринке? Кто испечёт торт?",
+        "uk": "А на вечірці? Хто спече торт?",
+        "en": "And at the party? Who will bake the cake?",
+        "pl": "A na imprezie? Kto upiecze ciasto?",
+        "es": "¿Y en la fiesta? ¿Quién va a hacer la tarta?",
+        "fr": "Et à la fête ? Qui va faire le gâteau ?",
+        "tr": "Peki partide? Pastayı kim yapacak?",
+        "ro": "Și la petrecere? Cine va coace tortul?",
+        "uz": "Bazmda-chi? Tortni kim pishiradi?",
+        "hi": "और पार्टी में? केक कौन बनाएगा?",
+        "ar": "وفي الحفلة؟ من سيخبز الكعكة؟"
+      },
+      "expect": "The student answers with werden: Ich werde den Kuchen backen. / Du wirst den Kuchen backen, du kannst das besser! / Wir werden zusammen backen.",
+      "example": "Ich werde den Kuchen backen!",
+      "exampleTranslation": {
+        "ru": "Я испеку торт!",
+        "uk": "Я спечу торт!",
+        "en": "I will bake the cake!",
+        "pl": "Ja upiekę ciasto!",
+        "es": "¡Yo haré la tarta!",
+        "fr": "Je vais faire le gâteau !",
+        "tr": "Pastayı ben yapacağım!",
+        "ro": "Eu voi coace tortul!",
+        "uz": "Tortni men pishiraman!",
+        "hi": "मैं केक बनाऊँगा!",
+        "ar": "سأخبز الكعكة أنا!"
+      }
+    },
+    {
+      "hedgehog": "Toll! Du sprichst schon wirklich gut Deutsch. Was wirst du nach diesem Kurs machen?",
+      "translation": {
+        "ru": "Здорово! Ты уже действительно хорошо говоришь по-немецки. Что будешь делать после этого курса?",
+        "uk": "Чудово! Ти вже справді добре говориш німецькою. Що робитимеш після цього курсу?",
+        "en": "Great! You really speak German well already. What will you do after this course?",
+        "pl": "Super! Naprawdę dobrze już mówisz po niemiecku. Co będziesz robić po tym kursie?",
+        "es": "¡Genial! Ya hablas muy bien alemán. ¿Qué harás después de este curso?",
+        "fr": "Super ! Tu parles déjà vraiment bien allemand. Qu’est-ce que tu vas faire après ce cours ?",
+        "tr": "Harika! Artık gerçekten iyi Almanca konuşuyorsun. Bu kurstan sonra ne yapacaksın?",
+        "ro": "Super! Deja vorbești foarte bine germana. Ce vei face după acest curs?",
+        "uz": "Zo‘r! Sen allaqachon nemischa juda yaxshi gapirasan. Bu kursdan keyin nima qilasan?",
+        "hi": "बढ़िया! तुम अब सच में अच्छी जर्मन बोलते हो। इस कोर्स के बाद तुम क्या करोगे?",
+        "ar": "رائع! أنت تتكلم الألمانية جيدًا حقًا. ماذا ستفعل بعد هذه الدورة؟"
+      },
+      "expect": "The student answers with werde: Ich werde weiter Deutsch lernen. / Ich werde die Prüfung machen. / Ich werde nach Deutschland fahren.",
+      "example": "Ich werde weiter Deutsch lernen und die Prüfung machen.",
+      "exampleTranslation": {
+        "ru": "Я буду дальше учить немецкий и сдам экзамен.",
+        "uk": "Я далі вчитиму німецьку й складу іспит.",
+        "en": "I will keep learning German and take the exam.",
+        "pl": "Będę dalej uczyć się niemieckiego i zdam egzamin.",
+        "es": "Seguiré estudiando alemán y haré el examen.",
+        "fr": "Je vais continuer à apprendre l’allemand et passer l’examen.",
+        "tr": "Almanca öğrenmeye devam edeceğim ve sınava gireceğim.",
+        "ro": "Voi învăța în continuare germana și voi da examenul.",
+        "uz": "Nemis tilini o‘rganishda davom etaman va imtihon topshiraman.",
+        "hi": "मैं जर्मन सीखता रहूँगा और परीक्षा दूँगा।",
+        "ar": "سأواصل تعلم الألمانية وسأقدم الامتحان."
+      }
+    },
+    {
+      "hedgehog": "Schön! Viel Glück und bis bald!",
+      "translation": {
+        "ru": "Здорово! Удачи и до скорого!",
+        "uk": "Чудово! Успіхів і до зустрічі!",
+        "en": "Nice! Good luck and see you soon!",
+        "pl": "Świetnie! Powodzenia i do zobaczenia!",
+        "es": "¡Qué bien! ¡Mucha suerte y hasta pronto!",
+        "fr": "Chouette ! Bonne chance et à bientôt !",
+        "tr": "Güzel! Bol şans ve görüşürüz!",
+        "ro": "Frumos! Mult noroc și pe curând!",
+        "uz": "Ajoyib! Omad va ko‘rishguncha!",
+        "hi": "बढ़िया! शुभकामनाएँ और जल्द मिलेंगे!",
+        "ar": "جميل! حظًا موفقًا وأراك قريبًا!"
+      },
+      "expect": "The student thanks and says goodbye: Danke! Tschüss! / Danke, bis bald!",
+      "example": "Danke! Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Спасибо! Пока, до скорого!",
+        "uk": "Дякую! Бувай, до зустрічі!",
+        "en": "Thanks! Bye, see you soon!",
+        "pl": "Dzięki! Cześć, do zobaczenia!",
+        "es": "¡Gracias! ¡Adiós, hasta pronto!",
+        "fr": "Merci ! Salut, à bientôt !",
+        "tr": "Teşekkürler! Hoşça kal, görüşürüz!",
+        "ro": "Mulțumesc! Pa, pe curând!",
+        "uz": "Rahmat! Xayr, ko‘rishguncha!",
+        "hi": "धन्यवाद! अलविदा, जल्द मिलेंगे!",
+        "ar": "شكرًا! مع السلامة، أراك قريبًا!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,348 @@
+{
+  "region": "hearty-inn",
+  "level": "A1",
+  "context": "Speaking practice at the end of the eleventh land of the course. You are Mia, a friendly German woman. You ask the student about food and drink and go through what the land taught: mögen for things (ich mag Käse, ich mag keinen Fisch); gern for actions (ich esse gern Pizza, ich trinke gern Tee); schmecken and taste words (salzig, sauer, scharf, süß, zu salzig); meals (Frühstück, Mittagessen, Abendessen, Müsli, Marmelade, es gibt); measures without a preposition (eine Tasse Kaffee, ein Glas Wasser, ein Stück Kuchen, ein Teller Suppe); the restaurant (Speisekarte, Nachtisch, als Nachtisch, Getränk, reservieren, polite Sie); paying (die Rechnung, zusammen oder getrennt, bar, mit Karte, Trinkgeld, bekommen); dinner with friends (Wein, Bier, Rezept, vegetarisch, noch); Hunger, Durst, lecker. The student also knows the first ten lands, including modal verbs. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Magst du Käse?",
+      "translation": {
+        "ru": "Привет! Ты любишь сыр?",
+        "uk": "Привіт! Ти любиш сир?",
+        "en": "Hi! Do you like cheese?",
+        "pl": "Cześć! Lubisz ser?",
+        "es": "¡Hola! ¿Te gusta el queso?",
+        "fr": "Salut ! Tu aimes le fromage ?",
+        "tr": "Merhaba! Peynir sever misin?",
+        "ro": "Salut! Îți place brânza?",
+        "uz": "Salom! Pishloqni yoqtirasanmi?",
+        "hi": "नमस्ते! क्या तुम्हें पनीर पसंद है?",
+        "ar": "مرحبًا! هل تحب الجبن؟"
+      },
+      "expect": "The student answers with mag: Ja, ich mag Käse. / Nein, ich mag keinen Käse. / Ja, sehr! If they say ich mage, correct it to ich mag.",
+      "example": "Ja, ich mag Käse.",
+      "exampleTranslation": {
+        "ru": "Да, я люблю сыр.",
+        "uk": "Так, я люблю сир.",
+        "en": "Yes, I like cheese.",
+        "pl": "Tak, lubię ser.",
+        "es": "Sí, me gusta el queso.",
+        "fr": "Oui, j’aime le fromage.",
+        "tr": "Evet, peynir severim.",
+        "ro": "Da, îmi place brânza.",
+        "uz": "Ha, pishloqni yoqtiraman.",
+        "hi": "हाँ, मुझे पनीर पसंद है।",
+        "ar": "نعم، أحب الجبن."
+      }
+    },
+    {
+      "hedgehog": "Und Fisch? Magst du Fisch?",
+      "translation": {
+        "ru": "А рыбу? Ты любишь рыбу?",
+        "uk": "А рибу? Ти любиш рибу?",
+        "en": "And fish? Do you like fish?",
+        "pl": "A rybę? Lubisz rybę?",
+        "es": "¿Y el pescado? ¿Te gusta el pescado?",
+        "fr": "Et le poisson ? Tu aimes le poisson ?",
+        "tr": "Ya balık? Balık sever misin?",
+        "ro": "Și peștele? Îți place peștele?",
+        "uz": "Baliq-chi? Baliqni yoqtirasanmi?",
+        "hi": "और मछली? क्या तुम्हें मछली पसंद है?",
+        "ar": "والسمك؟ هل تحب السمك؟"
+      },
+      "expect": "The student answers; der Fisch takes keinen for no: Nein, ich mag keinen Fisch. / Ja, ich mag Fisch. If they say kein Fisch, correct it to keinen Fisch.",
+      "example": "Nein, ich mag keinen Fisch.",
+      "exampleTranslation": {
+        "ru": "Нет, я не люблю рыбу.",
+        "uk": "Ні, я не люблю рибу.",
+        "en": "No, I do not like fish.",
+        "pl": "Nie, nie lubię ryb.",
+        "es": "No, no me gusta el pescado.",
+        "fr": "Non, je n’aime pas le poisson.",
+        "tr": "Hayır, balık sevmem.",
+        "ro": "Nu, nu-mi place peștele.",
+        "uz": "Yo‘q, baliqni yoqtirmayman.",
+        "hi": "नहीं, मुझे मछली पसंद नहीं है।",
+        "ar": "لا، لا أحب السمك."
+      }
+    },
+    {
+      "hedgehog": "Was isst du gern?",
+      "translation": {
+        "ru": "Что ты любишь есть?",
+        "uk": "Що ти любиш їсти?",
+        "en": "What do you like to eat?",
+        "pl": "Co lubisz jeść?",
+        "es": "¿Qué te gusta comer?",
+        "fr": "Qu’est-ce que tu aimes manger ?",
+        "tr": "Ne yemeyi seversin?",
+        "ro": "Ce îți place să mănânci?",
+        "uz": "Nima yeyishni yoqtirasan?",
+        "hi": "तुम्हें क्या खाना पसंद है?",
+        "ar": "ماذا تحب أن تأكل؟"
+      },
+      "expect": "The student answers with esse gern: Ich esse gern Pizza. / Ich esse gern Nudeln mit Käse. / Schokolade! If they say ich mag essen Pizza, correct it to ich esse gern Pizza.",
+      "example": "Ich esse gern Pizza.",
+      "exampleTranslation": {
+        "ru": "Я люблю есть пиццу.",
+        "uk": "Я люблю їсти піцу.",
+        "en": "I like to eat pizza.",
+        "pl": "Lubię jeść pizzę.",
+        "es": "Me gusta comer pizza.",
+        "fr": "J’aime manger de la pizza.",
+        "tr": "Pizza yemeyi severim.",
+        "ro": "Îmi place să mănânc pizza.",
+        "uz": "Pitsa yeyishni yoqtiraman.",
+        "hi": "मुझे पिज़्ज़ा खाना पसंद है।",
+        "ar": "أحب أكل البيتزا."
+      }
+    },
+    {
+      "hedgehog": "Was trinkst du gern?",
+      "translation": {
+        "ru": "Что ты любишь пить?",
+        "uk": "Що ти любиш пити?",
+        "en": "What do you like to drink?",
+        "pl": "Co lubisz pić?",
+        "es": "¿Qué te gusta beber?",
+        "fr": "Qu’est-ce que tu aimes boire ?",
+        "tr": "Ne içmeyi seversin?",
+        "ro": "Ce îți place să bei?",
+        "uz": "Nima ichishni yoqtirasan?",
+        "hi": "तुम्हें क्या पीना पसंद है?",
+        "ar": "ماذا تحب أن تشرب؟"
+      },
+      "expect": "The student answers with trinke gern: Ich trinke gern Tee. / Ich trinke gern Kaffee mit Milch. / Saft.",
+      "example": "Ich trinke gern Tee.",
+      "exampleTranslation": {
+        "ru": "Я люблю пить чай.",
+        "uk": "Я люблю пити чай.",
+        "en": "I like to drink tea.",
+        "pl": "Lubię pić herbatę.",
+        "es": "Me gusta beber té.",
+        "fr": "J’aime boire du thé.",
+        "tr": "Çay içmeyi severim.",
+        "ro": "Îmi place să beau ceai.",
+        "uz": "Choy ichishni yoqtiraman.",
+        "hi": "मुझे चाय पीना पसंद है।",
+        "ar": "أحب شرب الشاي."
+      }
+    },
+    {
+      "hedgehog": "Isst du gern scharf?",
+      "translation": {
+        "ru": "Ты любишь острое?",
+        "uk": "Ти любиш гостре?",
+        "en": "Do you like spicy food?",
+        "pl": "Lubisz ostre jedzenie?",
+        "es": "¿Te gusta la comida picante?",
+        "fr": "Tu aimes manger épicé ?",
+        "tr": "Acı yemeyi sever misin?",
+        "ro": "Îți place mâncarea iute?",
+        "uz": "Achchiq ovqatni yoqtirasanmi?",
+        "hi": "क्या तुम्हें तीखा खाना पसंद है?",
+        "ar": "هل تحب الطعام الحار؟"
+      },
+      "expect": "The student answers with gern or nicht gern: Ja, ich esse gern scharf. / Nein, ich esse nicht gern scharf. / Nein, das ist zu scharf.",
+      "example": "Nein, ich esse nicht gern scharf.",
+      "exampleTranslation": {
+        "ru": "Нет, я не люблю острое.",
+        "uk": "Ні, я не люблю гостре.",
+        "en": "No, I do not like spicy food.",
+        "pl": "Nie, nie lubię ostrego.",
+        "es": "No, no me gusta la comida picante.",
+        "fr": "Non, je n’aime pas manger épicé.",
+        "tr": "Hayır, acı yemeyi sevmem.",
+        "ro": "Nu, nu-mi place mâncarea iute.",
+        "uz": "Yo‘q, achchiq ovqatni yoqtirmayman.",
+        "hi": "नहीं, मुझे तीखा खाना पसंद नहीं है।",
+        "ar": "لا، لا أحب الطعام الحار."
+      }
+    },
+    {
+      "hedgehog": "Was isst du zum Frühstück?",
+      "translation": {
+        "ru": "Что ты ешь на завтрак?",
+        "uk": "Що ти їси на сніданок?",
+        "en": "What do you eat for breakfast?",
+        "pl": "Co jesz na śniadanie?",
+        "es": "¿Qué desayunas?",
+        "fr": "Qu’est-ce que tu manges au petit-déjeuner ?",
+        "tr": "Kahvaltıda ne yersin?",
+        "ro": "Ce mănânci la micul dejun?",
+        "uz": "Nonushtaga nima yeysan?",
+        "hi": "तुम नाश्ते में क्या खाते हो?",
+        "ar": "ماذا تأكل على الفطور؟"
+      },
+      "expect": "The student names breakfast food: Ich esse Müsli mit Milch. / Brot mit Marmelade. / Morgens esse ich Müsli.",
+      "example": "Ich esse Müsli mit Milch.",
+      "exampleTranslation": {
+        "ru": "Я ем мюсли с молоком.",
+        "uk": "Я їм мюслі з молоком.",
+        "en": "I eat muesli with milk.",
+        "pl": "Jem musli z mlekiem.",
+        "es": "Como muesli con leche.",
+        "fr": "Je mange du muesli avec du lait.",
+        "tr": "Sütlü müsli yerim.",
+        "ro": "Mănânc musli cu lapte.",
+        "uz": "Sutli myusli yeyman.",
+        "hi": "मैं दूध के साथ म्यूसली खाता हूँ।",
+        "ar": "آكل الموسلي مع الحليب."
+      }
+    },
+    {
+      "hedgehog": "Trinkst du morgens eine Tasse Kaffee?",
+      "translation": {
+        "ru": "Ты пьёшь по утрам чашку кофе?",
+        "uk": "Ти п’єш уранці чашку кави?",
+        "en": "Do you drink a cup of coffee in the morning?",
+        "pl": "Pijesz rano filiżankę kawy?",
+        "es": "¿Tomas una taza de café por la mañana?",
+        "fr": "Tu bois une tasse de café le matin ?",
+        "tr": "Sabahları bir fincan kahve içer misin?",
+        "ro": "Bei dimineața o ceașcă de cafea?",
+        "uz": "Ertalab bir piyola qahva ichasanmi?",
+        "hi": "क्या तुम सुबह एक कप कॉफ़ी पीते हो?",
+        "ar": "هل تشرب فنجان قهوة في الصباح؟"
+      },
+      "expect": "The student answers with a measure and no preposition: Ja, ich trinke eine Tasse Kaffee. / Ich trinke zwei Tassen Kaffee. / Nein, ich trinke ein Glas Wasser.",
+      "example": "Ja, ich trinke zwei Tassen Kaffee.",
+      "exampleTranslation": {
+        "ru": "Да, я пью две чашки кофе.",
+        "uk": "Так, я п’ю дві чашки кави.",
+        "en": "Yes, I drink two cups of coffee.",
+        "pl": "Tak, piję dwie filiżanki kawy.",
+        "es": "Sí, tomo dos tazas de café.",
+        "fr": "Oui, je bois deux tasses de café.",
+        "tr": "Evet, iki fincan kahve içerim.",
+        "ro": "Da, beau două cești de cafea.",
+        "uz": "Ha, ikki piyola qahva ichaman.",
+        "hi": "हाँ, मैं दो कप कॉफ़ी पीता हूँ।",
+        "ar": "نعم، أشرب فنجانين من القهوة."
+      }
+    },
+    {
+      "hedgehog": "Isst du Fleisch oder bist du vegetarisch?",
+      "translation": {
+        "ru": "Ты ешь мясо или ты вегетарианец?",
+        "uk": "Ти їси м’ясо чи ти вегетаріанець?",
+        "en": "Do you eat meat or are you vegetarian?",
+        "pl": "Jesz mięso czy jesteś wegetarianinem?",
+        "es": "¿Comes carne o eres vegetariano?",
+        "fr": "Tu manges de la viande ou tu es végétarien ?",
+        "tr": "Et yer misin, yoksa vejetaryen misin?",
+        "ro": "Mănânci carne sau ești vegetarian?",
+        "uz": "Go‘sht yeysanmi yoki vegetariansanmi?",
+        "hi": "क्या तुम मांस खाते हो या शाकाहारी हो?",
+        "ar": "هل تأكل اللحم أم أنت نباتي؟"
+      },
+      "expect": "The student answers: Ich bin vegetarisch, ich esse kein Fleisch. / Ich esse gern Fleisch. / Ich esse Fleisch und Fisch.",
+      "example": "Ich bin vegetarisch, ich esse kein Fleisch.",
+      "exampleTranslation": {
+        "ru": "Я вегетарианец, я не ем мясо.",
+        "uk": "Я вегетаріанець, я не їм м’яса.",
+        "en": "I am vegetarian, I do not eat meat.",
+        "pl": "Jestem wegetarianinem, nie jem mięsa.",
+        "es": "Soy vegetariano, no como carne.",
+        "fr": "Je suis végétarien, je ne mange pas de viande.",
+        "tr": "Vejetaryenim, et yemem.",
+        "ro": "Sunt vegetarian, nu mănânc carne.",
+        "uz": "Men vegetarianman, go‘sht yemayman.",
+        "hi": "मैं शाकाहारी हूँ, मैं मांस नहीं खाता।",
+        "ar": "أنا نباتي، لا آكل اللحم."
+      }
+    },
+    {
+      "hedgehog": "Und im Restaurant? Was nimmst du als Nachtisch?",
+      "translation": {
+        "ru": "А в ресторане? Что ты берёшь на десерт?",
+        "uk": "А в ресторані? Що ти береш на десерт?",
+        "en": "And at a restaurant? What do you have for dessert?",
+        "pl": "A w restauracji? Co bierzesz na deser?",
+        "es": "¿Y en el restaurante? ¿Qué tomas de postre?",
+        "fr": "Et au restaurant ? Qu’est-ce que tu prends en dessert ?",
+        "tr": "Peki restoranda? Tatlı olarak ne alırsın?",
+        "ro": "Și la restaurant? Ce iei la desert?",
+        "uz": "Restoranda-chi? Desertga nima olasan?",
+        "hi": "और रेस्टोरेंट में? तुम मिठाई में क्या लेते हो?",
+        "ar": "وفي المطعم؟ ماذا تأخذ كحلوى؟"
+      },
+      "expect": "The student answers with als Nachtisch, the verb second: Als Nachtisch nehme ich ein Eis. / Ich nehme ein Stück Torte. / Schokolade, bitte.",
+      "example": "Als Nachtisch nehme ich ein Eis.",
+      "exampleTranslation": {
+        "ru": "На десерт я беру мороженое.",
+        "uk": "На десерт я беру морозиво.",
+        "en": "For dessert I have ice cream.",
+        "pl": "Na deser biorę lody.",
+        "es": "De postre tomo un helado.",
+        "fr": "En dessert, je prends une glace.",
+        "tr": "Tatlı olarak dondurma alırım.",
+        "ro": "La desert iau o înghețată.",
+        "uz": "Desertga muzqaymoq olaman.",
+        "hi": "मिठाई में मैं आइसक्रीम लेता हूँ।",
+        "ar": "كحلوى آخذ مثلجات."
+      }
+    },
+    {
+      "hedgehog": "Bezahlst du bar oder mit Karte?",
+      "translation": {
+        "ru": "Ты платишь наличными или картой?",
+        "uk": "Ти платиш готівкою чи карткою?",
+        "en": "Are you paying cash or by card?",
+        "pl": "Płacisz gotówką czy kartą?",
+        "es": "¿Pagas en efectivo o con tarjeta?",
+        "fr": "Tu paies en espèces ou par carte ?",
+        "tr": "Nakit mi ödüyorsun, kartla mı?",
+        "ro": "Plătești cash sau cu cardul?",
+        "uz": "Naqd to‘laysanmi yoki karta bilan?",
+        "hi": "तुम नकद दोगे या कार्ड से?",
+        "ar": "هل تدفع نقدًا أم بالبطاقة؟"
+      },
+      "expect": "The student answers: Mit Karte, bitte. / Ich bezahle bar. / Bar, bitte. Und die Rechnung, bitte.",
+      "example": "Mit Karte, bitte.",
+      "exampleTranslation": {
+        "ru": "Картой, пожалуйста.",
+        "uk": "Карткою, будь ласка.",
+        "en": "By card, please.",
+        "pl": "Kartą, proszę.",
+        "es": "Con tarjeta, por favor.",
+        "fr": "Par carte, s’il vous plaît.",
+        "tr": "Kartla, lütfen.",
+        "ro": "Cu cardul, vă rog.",
+        "uz": "Karta bilan, iltimos.",
+        "hi": "कार्ड से, कृपया।",
+        "ar": "بالبطاقة من فضلك."
+      }
+    },
+    {
+      "hedgehog": "Gut! Ich muss jetzt kochen. Tschüss!",
+      "translation": {
+        "ru": "Хорошо! Мне пора готовить. Пока!",
+        "uk": "Добре! Мені треба готувати. Бувай!",
+        "en": "Good! I have to cook now. Bye!",
+        "pl": "Dobrze! Muszę teraz gotować. Cześć!",
+        "es": "¡Bien! Ahora tengo que cocinar. ¡Adiós!",
+        "fr": "Bien ! Je dois cuisiner maintenant. Salut !",
+        "tr": "Tamam! Şimdi yemek yapmam gerek. Hoşça kal!",
+        "ro": "Bine! Trebuie să gătesc acum. Pa!",
+        "uz": "Yaxshi! Hozir ovqat pishirishim kerak. Xayr!",
+        "hi": "ठीक है! मुझे अब खाना बनाना है। अलविदा!",
+        "ar": "جيد! يجب أن أطبخ الآن. إلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald! / Danke, tschüss!",
+      "example": "Danke, tschüss!",
+      "exampleTranslation": {
+        "ru": "Спасибо, пока!",
+        "uk": "Дякую, бувай!",
+        "en": "Thanks, bye!",
+        "pl": "Dzięki, cześć!",
+        "es": "¡Gracias, adiós!",
+        "fr": "Merci, salut !",
+        "tr": "Teşekkürler, hoşça kal!",
+        "ro": "Mulțumesc, pa!",
+        "uz": "Rahmat, xayr!",
+        "hi": "धन्यवाद, अलविदा!",
+        "ar": "شكرًا، إلى اللقاء!"
+      }
+    }
+  ]
+}

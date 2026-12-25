@@ -115,8 +115,8 @@ onBeforeUnmount(() => {
 <style scoped>
 .event-tile {
   position: relative;
-  width: 64px;
-  height: 64px;
+  width: 54px;
+  height: 54px;
   border-radius: 14px;
   border: 2px solid rgb(255 255 255 / 0.65);
   background:
@@ -127,8 +127,8 @@ onBeforeUnmount(() => {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 4px;
+  gap: 2px;
+  padding: 2px;
   text-decoration: none;
   color: #fff;
   font-family: "Nunito", sans-serif;
@@ -143,17 +143,17 @@ onBeforeUnmount(() => {
 
 
 .event-tile__icon {
-  width: 30px;
-  height: 30px;
+  width: 22px;
+  height: 22px;
   object-fit: contain;
   filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.25));
 }
 
 .event-tile__time {
   font-family: "Lilita One", "Nunito", sans-serif;
-  font-size: 11px;
+  font-size: 10px;
   line-height: 1.1;
-  white-space: nowrap;
+  text-align: center;
   text-shadow: 0 1px 0 rgba(0, 0, 0, 0.25);
 }
 

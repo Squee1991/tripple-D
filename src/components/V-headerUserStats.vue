@@ -3,11 +3,18 @@
     <transition name="fade">
       <div v-if="activeTooltip" class="global-overlay" @click="closeTooltips"></div>
     </transition>
+    <NuxtLink
+        to="/cabinet"
+        class="header-avatar"
+        :aria-label="t('footerNavLabel.cabinet')"
+        data-track="header_avatar_clicked"
+    >
+      <img class="header-avatar__img" :src="userAuth.avatarUrl || AccountIcon" alt="">
+    </NuxtLink>
     <div
         v-for="item in infoData"
         :key="item.id"
         class="stat-item-wrapper"
-        :class="{'plus' : item.id === 'plus'}"
     >
       <button class="stat-btn" @click.stop="handleStatClick(item)">
         <img
@@ -75,19 +82,17 @@ import {userlangStore} from "~/store/learningStore.js"
 import {userAuthStore} from '~/store/authStore.js'
 import {userChainStore} from '~/store/chainStore.js'
 import FreezeShield from '../../assets/images/FreezeShield.svg'
-import Hats from '../../assets/images/Hats.svg'
 import Articlus from '../../assets/images/article.svg'
 import Heart from '../../assets/images/heartInfo.svg'
 import Forever from '../../assets/images/forever.svg'
 import VCalendarStreak from "~/src/components/V-calendarStreak.vue"
-import LogoPlus from '../../assets/images/PlusLogo.png'
+import AccountIcon from '~/assets/images/account.png'
 import SteakIcon from '~/assets/images/fire.svg'
 
 const {t} = useI18n()
 const langStore = userlangStore()
 const userAuth = userAuthStore()
 const chainStore = userChainStore()
-const router = useRouter()
 const activeTooltip = ref(null)
 const showFreezeModal = ref(false)
 const isCalendarOpen = ref(false)
@@ -98,24 +103,13 @@ const formattedFreezeDate = computed(() => {
   return date.toLocaleDateString() + ' ' + date.toLocaleTimeString([], {hour: '2-digit', minute: '2-digit'})
 })
 
-const toPay = () => {
-  router.push('/pay')
-}
-
 const getIconClass = (item) => {
   return {
-    'heart': item.id === 'lives',
-    'plus': item.id === 'plus',
-    'grayscale': item.id === 'plus' && !userAuth.isPremium,
-
+    'heart': item.id === 'lives'
   }
 }
 
 const infoData = computed(() => [
-  {
-    id: 'plus',
-    icon: LogoPlus
-  },
   {
     id: "rank",
     title: t('pavelOverlay.streakTitle'),
@@ -156,9 +150,7 @@ const infoData = computed(() => [
 ])
 
 const handleStatClick = (item) => {
-  if (item.id === 'plus') {
-    toPay()
-  } else if (item.id === 'rank') {
+  if (item.id === 'rank') {
     isCalendarOpen.value = true
     activeTooltip.value = null
   } else {
@@ -216,14 +208,22 @@ onBeforeUnmount(() => {
   box-shadow: var(--boxShadowMobile);
 }
 
-.stat-item-wrapper.plus {
-  border: none;
-  box-shadow: none;
-  background: linear-gradient(180deg, #38bdf8 0%, #0284c7 100%);;
+.header-avatar {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+  background: var(--tabBg);
+  border-radius: 14px;
+  box-shadow: var(--boxShadowMobile);
 }
 
-.grayscale {
-  filter: grayscale(1);
+.header-avatar__img {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .stat-btn {
@@ -242,13 +242,6 @@ onBeforeUnmount(() => {
   width: 27px;
   height: 27px;
   object-fit: contain;
-}
-
-.stat-icon.plus {
-  width: 84px;
-  min-width: 100%;
-  height: 60px;
-  margin-right: 10px;
 }
 
 .freeze-icon {

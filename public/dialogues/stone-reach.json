@@ -1,0 +1,317 @@
+{
+  "region": "stone-reach",
+  "level": "A1",
+  "context": "Speaking practice at the end of the third land of the course. You are Mia, a friendly German woman. You ask the student about their own home, room by room, and react to what they say; you may share a little about your own home. Use only what the land taught: der, die, das and ein, eine; adjectives after ist without an ending (klein, groß, neu, alt, sauber, weich); colours after ist and before the noun with the ending after ein (ein grünes Sofa, eine rote Blume); plurals with a number (zwei Stühle, drei Bilder); rooms and things at home: Küche, Schlafzimmer, Badezimmer, Bett, Bild, Tisch, Stuhl, Lampe, Sofa, Teppich, Fenster, Dusche, Badewanne, Kissen, Decke, Blume, Baum. The student also knows the first two lands: greetings, name, origin, numbers, family, sein and haben, wohnen, gern. Do not use words the student does not know yet, like Wohnung, schön, Farbe or zu Hause. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Meine Küche ist sehr klein. Ist deine Küche groß?",
+      "translation": {
+        "ru": "Привет! Моя кухня очень маленькая. А твоя кухня большая?",
+        "uk": "Привіт! Моя кухня дуже маленька. А твоя кухня велика?",
+        "en": "Hi! My kitchen is very small. Is your kitchen big?",
+        "pl": "Cześć! Moja kuchnia jest bardzo mała. Twoja kuchnia jest duża?",
+        "es": "¡Hola! Mi cocina es muy pequeña. ¿Tu cocina es grande?",
+        "fr": "Salut ! Ma cuisine est très petite. Ta cuisine est grande ?",
+        "tr": "Merhaba! Mutfağım çok küçük. Senin mutfağın büyük mü?",
+        "ro": "Salut! Bucătăria mea e foarte mică. Bucătăria ta e mare?",
+        "uz": "Salom! Mening oshxonam juda kichik. Sening oshxonang kattami?",
+        "hi": "नमस्ते! मेरी रसोई बहुत छोटी है। क्या तुम्हारी रसोई बड़ी है?",
+        "ar": "مرحبًا! مطبخي صغير جدًا. هل مطبخك كبير؟"
+      },
+      "expect": "The student answers with ist and an adjective without an ending: Ja, meine Küche ist groß. / Nein, meine Küche ist auch klein.",
+      "example": "Nein, meine Küche ist auch klein.",
+      "exampleTranslation": {
+        "ru": "Нет, моя кухня тоже маленькая.",
+        "uk": "Ні, моя кухня теж маленька.",
+        "en": "No, my kitchen is small too.",
+        "pl": "Nie, moja kuchnia też jest mała.",
+        "es": "No, mi cocina también es pequeña.",
+        "fr": "Non, ma cuisine est petite aussi.",
+        "tr": "Hayır, benim mutfağım da küçük.",
+        "ro": "Nu, și bucătăria mea e mică.",
+        "uz": "Yo‘q, mening oshxonam ham kichik.",
+        "hi": "नहीं, मेरी रसोई भी छोटी है।",
+        "ar": "لا، مطبخي صغير أيضًا."
+      }
+    },
+    {
+      "hedgehog": "Hast du Stühle in der Küche?",
+      "translation": {
+        "ru": "У тебя на кухне есть стулья?",
+        "uk": "У тебе на кухні є стільці?",
+        "en": "Do you have chairs in the kitchen?",
+        "pl": "Masz krzesła w kuchni?",
+        "es": "¿Tienes sillas en la cocina?",
+        "fr": "Tu as des chaises dans la cuisine ?",
+        "tr": "Mutfakta sandalyelerin var mı?",
+        "ro": "Ai scaune în bucătărie?",
+        "uz": "Oshxonada stullaring bormi?",
+        "hi": "क्या तुम्हारी रसोई में कुर्सियाँ हैं?",
+        "ar": "هل لديك كراسٍ في المطبخ؟"
+      },
+      "expect": "The student answers with a number and the plural: Ja, ich habe vier Stühle. / Ja, zwei Stühle. If they say vier Stuhl, correct it to vier Stühle.",
+      "example": "Ja, ich habe vier Stühle.",
+      "exampleTranslation": {
+        "ru": "Да, у меня четыре стула.",
+        "uk": "Так, у мене чотири стільці.",
+        "en": "Yes, I have four chairs.",
+        "pl": "Tak, mam cztery krzesła.",
+        "es": "Sí, tengo cuatro sillas.",
+        "fr": "Oui, j’ai quatre chaises.",
+        "tr": "Evet, dört sandalyem var.",
+        "ro": "Da, am patru scaune.",
+        "uz": "Ha, to‘rtta stulim bor.",
+        "hi": "हाँ, मेरे पास चार कुर्सियाँ हैं।",
+        "ar": "نعم، عندي أربعة كراسٍ."
+      }
+    },
+    {
+      "hedgehog": "Und der Tisch? Ist der Tisch neu oder alt?",
+      "translation": {
+        "ru": "А стол? Стол новый или старый?",
+        "uk": "А стіл? Стіл новий чи старий?",
+        "en": "And the table? Is the table new or old?",
+        "pl": "A stół? Stół jest nowy czy stary?",
+        "es": "¿Y la mesa? ¿La mesa es nueva o vieja?",
+        "fr": "Et la table ? La table est neuve ou vieille ?",
+        "tr": "Peki masa? Masa yeni mi, eski mi?",
+        "ro": "Și masa? Masa e nouă sau veche?",
+        "uz": "Stol-chi? Stol yangimi yoki eski?",
+        "hi": "और मेज़? मेज़ नई है या पुरानी?",
+        "ar": "والطاولة؟ هل الطاولة جديدة أم قديمة؟"
+      },
+      "expect": "The student answers: Der Tisch ist alt. / Er ist neu. / Der Tisch ist neu und groß.",
+      "example": "Der Tisch ist alt.",
+      "exampleTranslation": {
+        "ru": "Стол старый.",
+        "uk": "Стіл старий.",
+        "en": "The table is old.",
+        "pl": "Stół jest stary.",
+        "es": "La mesa es vieja.",
+        "fr": "La table est vieille.",
+        "tr": "Masa eski.",
+        "ro": "Masa e veche.",
+        "uz": "Stol eski.",
+        "hi": "मेज़ पुरानी है।",
+        "ar": "الطاولة قديمة."
+      }
+    },
+    {
+      "hedgehog": "Ich habe ein grünes Sofa. Und du?",
+      "translation": {
+        "ru": "У меня зелёный диван. А у тебя?",
+        "uk": "У мене зелений диван. А в тебе?",
+        "en": "I have a green sofa. And you?",
+        "pl": "Mam zieloną kanapę. A ty?",
+        "es": "Tengo un sofá verde. ¿Y tú?",
+        "fr": "J’ai un canapé vert. Et toi ?",
+        "tr": "Benim yeşil bir kanepem var. Ya senin?",
+        "ro": "Eu am o canapea verde. Și tu?",
+        "uz": "Menda yashil divan bor. Senda-chi?",
+        "hi": "मेरे पास हरा सोफ़ा है। और तुम्हारे पास?",
+        "ar": "عندي أريكة خضراء. وأنت؟"
+      },
+      "expect": "The student names their sofa with a colour and the ending after ein: Ich habe ein blaues Sofa. / Ich habe ein rotes Sofa. / Mein Sofa ist schwarz. If they say ein blau Sofa, correct it to ein blaues Sofa.",
+      "example": "Ich habe ein braunes Sofa.",
+      "exampleTranslation": {
+        "ru": "У меня коричневый диван.",
+        "uk": "У мене коричневий диван.",
+        "en": "I have a brown sofa.",
+        "pl": "Mam brązową kanapę.",
+        "es": "Tengo un sofá marrón.",
+        "fr": "J’ai un canapé marron.",
+        "tr": "Benim kahverengi bir kanepem var.",
+        "ro": "Am o canapea maro.",
+        "uz": "Menda jigarrang divan bor.",
+        "hi": "मेरे पास भूरा सोफ़ा है।",
+        "ar": "عندي أريكة بنية."
+      }
+    },
+    {
+      "hedgehog": "Und das Schlafzimmer? Ist das Schlafzimmer groß?",
+      "translation": {
+        "ru": "А спальня? Спальня большая?",
+        "uk": "А спальня? Спальня велика?",
+        "en": "And the bedroom? Is the bedroom big?",
+        "pl": "A sypialnia? Sypialnia jest duża?",
+        "es": "¿Y el dormitorio? ¿El dormitorio es grande?",
+        "fr": "Et la chambre ? La chambre est grande ?",
+        "tr": "Peki yatak odası? Yatak odası büyük mü?",
+        "ro": "Și dormitorul? Dormitorul e mare?",
+        "uz": "Yotoqxona-chi? Yotoqxona kattami?",
+        "hi": "और बेडरूम? क्या बेडरूम बड़ा है?",
+        "ar": "وغرفة النوم؟ هل غرفة النوم كبيرة؟"
+      },
+      "expect": "The student answers: Nein, das Schlafzimmer ist klein. / Ja, das Schlafzimmer ist groß.",
+      "example": "Nein, das Schlafzimmer ist klein.",
+      "exampleTranslation": {
+        "ru": "Нет, спальня маленькая.",
+        "uk": "Ні, спальня маленька.",
+        "en": "No, the bedroom is small.",
+        "pl": "Nie, sypialnia jest mała.",
+        "es": "No, el dormitorio es pequeño.",
+        "fr": "Non, la chambre est petite.",
+        "tr": "Hayır, yatak odası küçük.",
+        "ro": "Nu, dormitorul e mic.",
+        "uz": "Yo‘q, yotoqxona kichik.",
+        "hi": "नहीं, बेडरूम छोटा है।",
+        "ar": "لا، غرفة النوم صغيرة."
+      }
+    },
+    {
+      "hedgehog": "Ist das Bett neu?",
+      "translation": {
+        "ru": "Кровать новая?",
+        "uk": "Ліжко нове?",
+        "en": "Is the bed new?",
+        "pl": "Łóżko jest nowe?",
+        "es": "¿La cama es nueva?",
+        "fr": "Le lit est neuf ?",
+        "tr": "Yatak yeni mi?",
+        "ro": "Patul e nou?",
+        "uz": "Karavot yangimi?",
+        "hi": "क्या बिस्तर नया है?",
+        "ar": "هل السرير جديد؟"
+      },
+      "expect": "The student answers about the bed: Ja, das Bett ist neu und weich. / Nein, das Bett ist alt. / Ja, und das Kissen ist weich.",
+      "example": "Ja, das Bett ist neu und weich.",
+      "exampleTranslation": {
+        "ru": "Да, кровать новая и мягкая.",
+        "uk": "Так, ліжко нове й м’яке.",
+        "en": "Yes, the bed is new and soft.",
+        "pl": "Tak, łóżko jest nowe i miękkie.",
+        "es": "Sí, la cama es nueva y blanda.",
+        "fr": "Oui, le lit est neuf et doux.",
+        "tr": "Evet, yatak yeni ve yumuşak.",
+        "ro": "Da, patul e nou și moale.",
+        "uz": "Ha, karavot yangi va yumshoq.",
+        "hi": "हाँ, बिस्तर नया और नरम है।",
+        "ar": "نعم، السرير جديد وناعم."
+      }
+    },
+    {
+      "hedgehog": "Hast du im Badezimmer eine Dusche oder eine Badewanne?",
+      "translation": {
+        "ru": "У тебя в ванной душ или ванна?",
+        "uk": "У тебе у ванній душ чи ванна?",
+        "en": "Do you have a shower or a bath in the bathroom?",
+        "pl": "Masz w łazience prysznic czy wannę?",
+        "es": "¿Tienes ducha o bañera en el baño?",
+        "fr": "Tu as une douche ou une baignoire dans la salle de bain ?",
+        "tr": "Banyoda duş mu var, küvet mi?",
+        "ro": "Ai în baie duș sau cadă?",
+        "uz": "Hammomda dushing bormi yoki vannang?",
+        "hi": "क्या तुम्हारे बाथरूम में शावर है या बाथटब?",
+        "ar": "هل في حمامك دش أم حوض استحمام؟"
+      },
+      "expect": "The student answers with eine: Ich habe eine Dusche. / Ich habe eine Badewanne. / Ich habe eine Dusche und eine Badewanne.",
+      "example": "Ich habe eine Dusche.",
+      "exampleTranslation": {
+        "ru": "У меня душ.",
+        "uk": "У мене душ.",
+        "en": "I have a shower.",
+        "pl": "Mam prysznic.",
+        "es": "Tengo una ducha.",
+        "fr": "J’ai une douche.",
+        "tr": "Bende duş var.",
+        "ro": "Am duș.",
+        "uz": "Menda dush bor.",
+        "hi": "मेरे पास शावर है।",
+        "ar": "عندي دش."
+      }
+    },
+    {
+      "hedgehog": "Hast du Bilder?",
+      "translation": {
+        "ru": "У тебя есть картины?",
+        "uk": "У тебе є картини?",
+        "en": "Do you have pictures?",
+        "pl": "Masz obrazy?",
+        "es": "¿Tienes cuadros?",
+        "fr": "Tu as des tableaux ?",
+        "tr": "Tabloların var mı?",
+        "ro": "Ai tablouri?",
+        "uz": "Rasmlaring bormi?",
+        "hi": "क्या तुम्हारे पास तस्वीरें हैं?",
+        "ar": "هل لديك لوحات؟"
+      },
+      "expect": "The student answers with a number and the plural: Ja, ich habe zwei Bilder. / Ja, drei Bilder. / Nein, ich habe keine Bilder. If they say zwei Bild, correct it to zwei Bilder.",
+      "example": "Ja, ich habe zwei Bilder.",
+      "exampleTranslation": {
+        "ru": "Да, у меня две картины.",
+        "uk": "Так, у мене дві картини.",
+        "en": "Yes, I have two pictures.",
+        "pl": "Tak, mam dwa obrazy.",
+        "es": "Sí, tengo dos cuadros.",
+        "fr": "Oui, j’ai deux tableaux.",
+        "tr": "Evet, iki tablom var.",
+        "ro": "Da, am două tablouri.",
+        "uz": "Ha, ikkita rasmim bor.",
+        "hi": "हाँ, मेरे पास दो तस्वीरें हैं।",
+        "ar": "نعم، عندي لوحتان."
+      }
+    },
+    {
+      "hedgehog": "Und Blumen? Hast du Blumen?",
+      "translation": {
+        "ru": "А цветы? У тебя есть цветы?",
+        "uk": "А квіти? У тебе є квіти?",
+        "en": "And flowers? Do you have flowers?",
+        "pl": "A kwiaty? Masz kwiaty?",
+        "es": "¿Y flores? ¿Tienes flores?",
+        "fr": "Et des fleurs ? Tu as des fleurs ?",
+        "tr": "Ya çiçekler? Çiçeğin var mı?",
+        "ro": "Și flori? Ai flori?",
+        "uz": "Gullar-chi? Gullaring bormi?",
+        "hi": "और फूल? क्या तुम्हारे पास फूल हैं?",
+        "ar": "والزهور؟ هل لديك زهور؟"
+      },
+      "expect": "The student answers, maybe with a colour: Ja, ich habe drei Blumen. Sie sind gelb. / Ja, eine rote Blume. / Nein, ich habe keine Blumen.",
+      "example": "Ja, ich habe drei Blumen. Sie sind gelb.",
+      "exampleTranslation": {
+        "ru": "Да, у меня три цветка. Они жёлтые.",
+        "uk": "Так, у мене три квітки. Вони жовті.",
+        "en": "Yes, I have three flowers. They are yellow.",
+        "pl": "Tak, mam trzy kwiaty. Są żółte.",
+        "es": "Sí, tengo tres flores. Son amarillas.",
+        "fr": "Oui, j’ai trois fleurs. Elles sont jaunes.",
+        "tr": "Evet, üç çiçeğim var. Sarılar.",
+        "ro": "Da, am trei flori. Sunt galbene.",
+        "uz": "Ha, uchta gulim bor. Ular sariq.",
+        "hi": "हाँ, मेरे पास तीन फूल हैं। वे पीले हैं।",
+        "ar": "نعم، عندي ثلاث زهور. إنها صفراء."
+      }
+    },
+    {
+      "hedgehog": "Sehr gut! Danke und tschüss!",
+      "translation": {
+        "ru": "Очень хорошо! Спасибо и пока!",
+        "uk": "Дуже добре! Дякую й бувай!",
+        "en": "Very good! Thanks and bye!",
+        "pl": "Bardzo dobrze! Dzięki i cześć!",
+        "es": "¡Muy bien! ¡Gracias y adiós!",
+        "fr": "Très bien ! Merci et salut !",
+        "tr": "Çok iyi! Teşekkürler, hoşça kal!",
+        "ro": "Foarte bine! Mulțumesc și pa!",
+        "uz": "Juda yaxshi! Rahmat va xayr!",
+        "hi": "बहुत अच्छा! धन्यवाद और अलविदा!",
+        "ar": "جيد جدًا! شكرًا وإلى اللقاء!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Danke, tschüss!",
+      "example": "Danke, tschüss!",
+      "exampleTranslation": {
+        "ru": "Спасибо, пока!",
+        "uk": "Дякую, бувай!",
+        "en": "Thanks, bye!",
+        "pl": "Dzięki, cześć!",
+        "es": "¡Gracias, adiós!",
+        "fr": "Merci, salut !",
+        "tr": "Teşekkürler, hoşça kal!",
+        "ro": "Mulțumesc, pa!",
+        "uz": "Rahmat, xayr!",
+        "hi": "धन्यवाद, अलविदा!",
+        "ar": "شكرًا، إلى اللقاء!"
+      }
+    }
+  ]
+}

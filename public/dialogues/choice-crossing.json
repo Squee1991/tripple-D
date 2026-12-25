@@ -1,0 +1,379 @@
+{
+  "region": "choice-crossing",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about choosing: welcher, dieser, jeder, alle, was für ein and der hier, die da. You are Mia, a friendly German woman. You ask the student where they come from and live, what kind of music, films and phone they like, what they do every day and every year, then you play a short flea market scene where you choose things together, and after it you are Mia again; react to their answers. Go through what the land taught: welcher, welche, welches (Aus welchem Land? In welcher Stadt?); dieser, diese, dieses (Ich nehme diesen Pullover); jeder, jede, jedes (jeden Tag, jedes Jahr); was für ein (Was für ein Auto hast du? Was für Musik hörst du?); der, die, das as a pointing word (Der hier. Die da. Den nehme ich.). The student also knows all of A1 and the earlier A2 lands. If the student says welches Land with aus or in, gently give welchem; if they say dieses Pullover, give diesen Pullover. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Aus welchem Land kommst du?",
+      "translation": {
+        "ru": "Привет! Из какой ты страны?",
+        "uk": "Привіт! З якої ти країни?",
+        "en": "Hi! Which country are you from?",
+        "pl": "Cześć! Z jakiego kraju jesteś?",
+        "es": "¡Hola! ¿De qué país eres?",
+        "fr": "Salut ! Tu viens de quel pays ?",
+        "tr": "Merhaba! Hangi ülkeden geliyorsun?",
+        "ro": "Salut! Din ce țară ești?",
+        "uz": "Salom! Qaysi davlatdansan?",
+        "hi": "नमस्ते! तुम किस देश से हो?",
+        "ar": "مرحبًا! من أي بلد أنت؟"
+      },
+      "expect": "The student names a country with aus: Ich komme aus Polen. / Aus der Türkei. / Aus Spanien.",
+      "example": "Ich komme aus Polen.",
+      "exampleTranslation": {
+        "ru": "Я из Польши.",
+        "uk": "Я з Польщі.",
+        "en": "I am from Poland.",
+        "pl": "Jestem z Polski.",
+        "es": "Soy de Polonia.",
+        "fr": "Je viens de Pologne.",
+        "tr": "Polonya’dan geliyorum.",
+        "ro": "Sunt din Polonia.",
+        "uz": "Men Polshadanman.",
+        "hi": "मैं पोलैंड से हूँ।",
+        "ar": "أنا من بولندا."
+      }
+    },
+    {
+      "hedgehog": "Und in welcher Stadt wohnst du jetzt?",
+      "translation": {
+        "ru": "А в каком городе ты сейчас живёшь?",
+        "uk": "А в якому місті ти зараз живеш?",
+        "en": "And which city do you live in now?",
+        "pl": "A w jakim mieście teraz mieszkasz?",
+        "es": "¿Y en qué ciudad vives ahora?",
+        "fr": "Et dans quelle ville tu habites maintenant ?",
+        "tr": "Peki şimdi hangi şehirde yaşıyorsun?",
+        "ro": "Și în ce oraș locuiești acum?",
+        "uz": "Hozir qaysi shaharda yashaysan?",
+        "hi": "और तुम अब किस शहर में रहते हो?",
+        "ar": "وفي أي مدينة تسكن الآن؟"
+      },
+      "expect": "The student names a city: Ich wohne in Berlin. / In Wien. / In meiner Stadt in Polen.",
+      "example": "Jetzt wohne ich in Berlin.",
+      "exampleTranslation": {
+        "ru": "Сейчас я живу в Берлине.",
+        "uk": "Зараз я живу в Берліні.",
+        "en": "Now I live in Berlin.",
+        "pl": "Teraz mieszkam w Berlinie.",
+        "es": "Ahora vivo en Berlín.",
+        "fr": "Maintenant, j’habite à Berlin.",
+        "tr": "Şimdi Berlin’de yaşıyorum.",
+        "ro": "Acum locuiesc în Berlin.",
+        "uz": "Hozir Berlinda yashayman.",
+        "hi": "अब मैं बर्लिन में रहता हूँ।",
+        "ar": "الآن أسكن في برلين."
+      }
+    },
+    {
+      "hedgehog": "Was für Musik hörst du gern?",
+      "translation": {
+        "ru": "Какую музыку ты любишь слушать?",
+        "uk": "Яку музику ти любиш слухати?",
+        "en": "What kind of music do you like listening to?",
+        "pl": "Jakiej muzyki lubisz słuchać?",
+        "es": "¿Qué tipo de música te gusta escuchar?",
+        "fr": "Quel genre de musique tu aimes écouter ?",
+        "tr": "Ne tür müzik dinlemeyi seversin?",
+        "ro": "Ce fel de muzică îți place să asculți?",
+        "uz": "Qanday musiqa tinglashni yoqtirasan?",
+        "hi": "तुम्हें किस तरह का संगीत सुनना पसंद है?",
+        "ar": "أي نوع من الموسيقى تحب أن تسمع؟"
+      },
+      "expect": "The student names a kind of music: Ich höre gern Rock. / Ich höre gern alte Musik. / Klassische Musik.",
+      "example": "Ich höre gern Rock.",
+      "exampleTranslation": {
+        "ru": "Я люблю слушать рок.",
+        "uk": "Я люблю слухати рок.",
+        "en": "I like listening to rock.",
+        "pl": "Lubię słuchać rocka.",
+        "es": "Me gusta escuchar rock.",
+        "fr": "J’aime écouter du rock.",
+        "tr": "Rock dinlemeyi severim.",
+        "ro": "Îmi place să ascult rock.",
+        "uz": "Rok tinglashni yoqtiraman.",
+        "hi": "मुझे रॉक सुनना पसंद है।",
+        "ar": "أحب الاستماع إلى موسيقى الروك."
+      }
+    },
+    {
+      "hedgehog": "Und was für Filme magst du?",
+      "translation": {
+        "ru": "А какие фильмы тебе нравятся?",
+        "uk": "А які фільми тобі подобаються?",
+        "en": "And what kind of films do you like?",
+        "pl": "A jakie filmy lubisz?",
+        "es": "¿Y qué tipo de películas te gustan?",
+        "fr": "Et quel genre de films tu aimes ?",
+        "tr": "Peki ne tür filmleri seversin?",
+        "ro": "Și ce fel de filme îți plac?",
+        "uz": "Qanday filmlarni yoqtirasan?",
+        "hi": "और तुम्हें किस तरह की फ़िल्में पसंद हैं?",
+        "ar": "وأي نوع من الأفلام تحب؟"
+      },
+      "expect": "The student describes films: Ich mag alte Filme. / Ich mag Filme aus Amerika. / Ich sehe keine Filme.",
+      "example": "Ich mag alte Filme.",
+      "exampleTranslation": {
+        "ru": "Мне нравятся старые фильмы.",
+        "uk": "Мені подобаються старі фільми.",
+        "en": "I like old films.",
+        "pl": "Lubię stare filmy.",
+        "es": "Me gustan las películas antiguas.",
+        "fr": "J’aime les vieux films.",
+        "tr": "Eski filmleri severim.",
+        "ro": "Îmi plac filmele vechi.",
+        "uz": "Eski filmlarni yoqtiraman.",
+        "hi": "मुझे पुरानी फ़िल्में पसंद हैं।",
+        "ar": "أحب الأفلام القديمة."
+      }
+    },
+    {
+      "hedgehog": "Was für ein Handy hast du?",
+      "translation": {
+        "ru": "Какой у тебя телефон?",
+        "uk": "Який у тебе телефон?",
+        "en": "What kind of phone do you have?",
+        "pl": "Jaki masz telefon?",
+        "es": "¿Qué móvil tienes?",
+        "fr": "Quel genre de portable tu as ?",
+        "tr": "Nasıl bir telefonun var?",
+        "ro": "Ce fel de telefon ai?",
+        "uz": "Qanday telefoning bor?",
+        "hi": "तुम्हारे पास कैसा फ़ोन है?",
+        "ar": "أي نوع من الهواتف عندك؟"
+      },
+      "expect": "The student describes the phone with ein: Ich habe ein altes Handy. / Ein neues Handy. If they say ein alter Handy, correct it to ein altes Handy.",
+      "example": "Ich habe ein altes Handy, aber es ist gut.",
+      "exampleTranslation": {
+        "ru": "У меня старый телефон, но он хороший.",
+        "uk": "У мене старий телефон, але він добрий.",
+        "en": "I have an old phone, but it is good.",
+        "pl": "Mam stary telefon, ale jest dobry.",
+        "es": "Tengo un móvil viejo, pero es bueno.",
+        "fr": "J’ai un vieux portable, mais il est bien.",
+        "tr": "Eski bir telefonum var ama iyi.",
+        "ro": "Am un telefon vechi, dar e bun.",
+        "uz": "Eski telefonim bor, lekin yaxshi.",
+        "hi": "मेरे पास पुराना फ़ोन है, लेकिन अच्छा है।",
+        "ar": "عندي هاتف قديم، لكنه جيد."
+      }
+    },
+    {
+      "hedgehog": "Was machst du jeden Tag?",
+      "translation": {
+        "ru": "Что ты делаешь каждый день?",
+        "uk": "Що ти робиш щодня?",
+        "en": "What do you do every day?",
+        "pl": "Co robisz codziennie?",
+        "es": "¿Qué haces todos los días?",
+        "fr": "Qu’est-ce que tu fais tous les jours ?",
+        "tr": "Her gün ne yaparsın?",
+        "ro": "Ce faci în fiecare zi?",
+        "uz": "Har kuni nima qilasan?",
+        "hi": "तुम हर दिन क्या करते हो?",
+        "ar": "ماذا تفعل كل يوم؟"
+      },
+      "expect": "The student answers with jeden Tag and the verb second: Jeden Tag lerne ich Deutsch. / Ich trinke jeden Tag Kaffee. If they say jede Tag, correct it to jeden Tag.",
+      "example": "Jeden Tag lerne ich Deutsch.",
+      "exampleTranslation": {
+        "ru": "Каждый день я учу немецкий.",
+        "uk": "Щодня я вчу німецьку.",
+        "en": "Every day I learn German.",
+        "pl": "Codziennie uczę się niemieckiego.",
+        "es": "Todos los días estudio alemán.",
+        "fr": "Tous les jours, j’apprends l’allemand.",
+        "tr": "Her gün Almanca öğrenirim.",
+        "ro": "În fiecare zi învăț germana.",
+        "uz": "Har kuni nemis tilini o‘rganaman.",
+        "hi": "हर दिन मैं जर्मन सीखता हूँ।",
+        "ar": "كل يوم أتعلم الألمانية."
+      }
+    },
+    {
+      "hedgehog": "Und was machst du jedes Jahr im Sommer?",
+      "translation": {
+        "ru": "А что ты делаешь каждый год летом?",
+        "uk": "А що ти робиш щороку влітку?",
+        "en": "And what do you do every year in the summer?",
+        "pl": "A co robisz każdego roku latem?",
+        "es": "¿Y qué haces cada año en verano?",
+        "fr": "Et qu’est-ce que tu fais chaque année en été ?",
+        "tr": "Peki her yıl yazın ne yaparsın?",
+        "ro": "Și ce faci în fiecare an vara?",
+        "uz": "Har yili yozda nima qilasan?",
+        "hi": "और तुम हर साल गर्मियों में क्या करते हो?",
+        "ar": "وماذا تفعل كل سنة في الصيف؟"
+      },
+      "expect": "The student answers with jedes Jahr and the verb second: Jedes Jahr fahre ich ans Meer. / Jedes Jahr besuche ich meine Eltern. / Ich arbeite. If they say jeden Jahr, correct it to jedes Jahr.",
+      "example": "Jedes Jahr fahre ich ans Meer.",
+      "exampleTranslation": {
+        "ru": "Каждый год я езжу на море.",
+        "uk": "Щороку я їжджу на море.",
+        "en": "Every year I go to the sea.",
+        "pl": "Każdego roku jeżdżę nad morze.",
+        "es": "Cada año voy al mar.",
+        "fr": "Chaque année, je vais à la mer.",
+        "tr": "Her yıl denize giderim.",
+        "ro": "În fiecare an merg la mare.",
+        "uz": "Har yili dengizga boraman.",
+        "hi": "हर साल मैं समुद्र किनारे जाता हूँ।",
+        "ar": "كل سنة أذهب إلى البحر."
+      }
+    },
+    {
+      "hedgehog": "Jetzt spielen wir: Wir sind zusammen auf dem Flohmarkt. Schau mal, hier sind zwei Lampen! Welche Lampe gefällt dir?",
+      "translation": {
+        "ru": "Теперь сыграем: мы вместе на блошином рынке. Смотри, тут две лампы! Какая лампа тебе нравится?",
+        "uk": "Тепер зіграємо: ми разом на блошиному ринку. Дивись, тут дві лампи! Яка лампа тобі подобається?",
+        "en": "Now let’s play: we are at the flea market together. Look, here are two lamps! Which lamp do you like?",
+        "pl": "Teraz zagrajmy: jesteśmy razem na pchlim targu. Zobacz, tu są dwie lampy! Która ci się podoba?",
+        "es": "Ahora jugamos: estamos juntos en el mercadillo. ¡Mira, aquí hay dos lámparas! ¿Cuál te gusta?",
+        "fr": "Maintenant on joue : on est ensemble au marché aux puces. Regarde, il y a deux lampes ! Laquelle te plaît ?",
+        "tr": "Şimdi oynayalım: birlikte bit pazarındayız. Bak, burada iki lamba var! Hangisini beğendin?",
+        "ro": "Acum ne jucăm: suntem împreună la talcioc. Uite, aici sunt două lămpi! Care îți place?",
+        "uz": "Endi o‘ynaymiz: biz birga eski buyumlar bozoridamiz. Qara, bu yerda ikkita chiroq bor! Qaysi biri senga yoqadi?",
+        "hi": "अब खेलते हैं: हम साथ में कबाड़ी बाज़ार में हैं। देखो, यहाँ दो लैंप हैं! तुम्हें कौन-सा पसंद है?",
+        "ar": "الآن نلعب: نحن معًا في سوق المستعمل. انظر، هنا مصباحان! أيهما يعجبك؟"
+      },
+      "expect": "The student chooses with a pointing word or dieser: Die hier. / Die da gefällt mir. / Diese alte Lampe gefällt mir. If they say den hier for die Lampe, correct it to die hier.",
+      "example": "Die hier! Diese alte Lampe gefällt mir.",
+      "exampleTranslation": {
+        "ru": "Вот эта! Мне нравится эта старая лампа.",
+        "uk": "Ось ця! Мені подобається ця стара лампа.",
+        "en": "This one! I like this old lamp.",
+        "pl": "Ta tutaj! Podoba mi się ta stara lampa.",
+        "es": "¡Esta! Me gusta esta lámpara antigua.",
+        "fr": "Celle-ci ! Cette vieille lampe me plaît.",
+        "tr": "Bu! Bu eski lambayı beğendim.",
+        "ro": "Asta! Îmi place lampa asta veche.",
+        "uz": "Mana bu! Bu eski chiroq menga yoqadi.",
+        "hi": "यह वाला! मुझे यह पुराना लैंप पसंद है।",
+        "ar": "هذا! يعجبني هذا المصباح القديم."
+      }
+    },
+    {
+      "hedgehog": "Und hier sind Taschen. Welche Tasche nimmst du, diese rote oder die schwarze da?",
+      "translation": {
+        "ru": "А тут сумки. Какую сумку ты возьмёшь, эту красную или вон ту чёрную?",
+        "uk": "А тут сумки. Яку сумку ти візьмеш, цю червону чи ту чорну?",
+        "en": "And here are bags. Which bag will you take, this red one or the black one there?",
+        "pl": "A tu są torby. Którą bierzesz, tę czerwoną czy tamtą czarną?",
+        "es": "Y aquí hay bolsos. ¿Cuál te llevas, este rojo o aquel negro?",
+        "fr": "Et voilà des sacs. Tu prends lequel, ce rouge ou le noir là-bas ?",
+        "tr": "Burada da çantalar var. Hangisini alıyorsun, bu kırmızıyı mı şu siyahı mı?",
+        "ro": "Și aici sunt genți. Pe care o iei, pe cea roșie sau pe cea neagră de acolo?",
+        "uz": "Mana sumkalar. Qaysi sumkani olasan, bu qizilinimi yoki anavi qorasinimi?",
+        "hi": "और यहाँ बैग हैं। तुम कौन-सा बैग लोगे, यह लाल या वह काला?",
+        "ar": "وهنا حقائب. أي حقيبة تأخذ، هذه الحمراء أم تلك السوداء؟"
+      },
+      "expect": "The student chooses: Ich nehme die schwarze da. / Diese rote hier. / Die nehme ich nicht, die ist zu teuer.",
+      "example": "Ich nehme die schwarze da.",
+      "exampleTranslation": {
+        "ru": "Я беру вон ту чёрную.",
+        "uk": "Я беру ту чорну.",
+        "en": "I will take the black one there.",
+        "pl": "Biorę tamtą czarną.",
+        "es": "Me llevo aquel negro.",
+        "fr": "Je prends le noir là-bas.",
+        "tr": "Şu siyahı alıyorum.",
+        "ro": "Iau geanta neagră de acolo.",
+        "uz": "Anavi qorasini olaman.",
+        "hi": "मैं वह काला वाला लूँगा।",
+        "ar": "سآخذ تلك السوداء."
+      }
+    },
+    {
+      "hedgehog": "Diese Lampe kostet zehn Euro. Ist das teuer?",
+      "translation": {
+        "ru": "Эта лампа стоит десять евро. Это дорого?",
+        "uk": "Ця лампа коштує десять євро. Це дорого?",
+        "en": "This lamp costs ten euros. Is that expensive?",
+        "pl": "Ta lampa kosztuje dziesięć euro. To drogo?",
+        "es": "Esta lámpara cuesta diez euros. ¿Es caro?",
+        "fr": "Cette lampe coûte dix euros. C’est cher ?",
+        "tr": "Bu lamba on euro. Pahalı mı?",
+        "ro": "Lampa asta costă zece euro. E scump?",
+        "uz": "Bu chiroq o‘n yevro turadi. Qimmatmi?",
+        "hi": "यह लैंप दस यूरो का है। क्या यह महँगा है?",
+        "ar": "هذا المصباح بعشرة يورو. هل هذا غالٍ؟"
+      },
+      "expect": "The student answers, maybe with a pointing word: Nein, das ist billig. Die nehme ich! / Ja, das ist zu teuer. / Den Preis finde ich gut.",
+      "example": "Nein, das ist billig. Die nehme ich!",
+      "exampleTranslation": {
+        "ru": "Нет, это дёшево. Её я и возьму!",
+        "uk": "Ні, це дешево. Її я й візьму!",
+        "en": "No, that is cheap. I will take it!",
+        "pl": "Nie, to tanio. Biorę ją!",
+        "es": "No, es barato. ¡Me la llevo!",
+        "fr": "Non, c’est bon marché. Je la prends !",
+        "tr": "Hayır, ucuz. Onu alıyorum!",
+        "ro": "Nu, e ieftin. O iau!",
+        "uz": "Yo‘q, arzon. Shuni olaman!",
+        "hi": "नहीं, यह सस्ता है। मैं इसे लूँगा!",
+        "ar": "لا، هذا رخيص. سآخذه!"
+      }
+    },
+    {
+      "hedgehog": "Gut, das Spiel ist vorbei! Welcher Tag in der Woche gefällt dir am besten?",
+      "translation": {
+        "ru": "Хорошо, игра окончена! Какой день недели тебе нравится больше всего?",
+        "uk": "Добре, гра закінчена! Який день тижня тобі подобається найбільше?",
+        "en": "Okay, the game is over! Which day of the week do you like best?",
+        "pl": "Dobrze, gra skończona! Który dzień tygodnia lubisz najbardziej?",
+        "es": "¡Bien, se acabó el juego! ¿Qué día de la semana te gusta más?",
+        "fr": "Bon, le jeu est fini ! Quel jour de la semaine tu préfères ?",
+        "tr": "Tamam, oyun bitti! Haftanın hangi günü en çok hoşuna gidiyor?",
+        "ro": "Bine, jocul s-a terminat! Ce zi a săptămânii îți place cel mai mult?",
+        "uz": "Yaxshi, o‘yin tugadi! Haftaning qaysi kuni senga eng ko‘p yoqadi?",
+        "hi": "ठीक है, खेल ख़त्म! हफ़्ते का कौन-सा दिन तुम्हें सबसे ज़्यादा पसंद है?",
+        "ar": "حسنًا، انتهت اللعبة! أي يوم في الأسبوع يعجبك أكثر؟"
+      },
+      "expect": "The student names a day, maybe with weil: Der Freitag, weil ich am Wochenende frei habe. / Der Samstag gefällt mir am besten.",
+      "example": "Der Freitag, weil dann das Wochenende kommt.",
+      "exampleTranslation": {
+        "ru": "Пятница, потому что потом выходные.",
+        "uk": "П’ятниця, бо потім вихідні.",
+        "en": "Friday, because then the weekend comes.",
+        "pl": "Piątek, bo potem jest weekend.",
+        "es": "El viernes, porque luego llega el fin de semana.",
+        "fr": "Le vendredi, parce qu’ensuite c’est le week-end.",
+        "tr": "Cuma, çünkü sonra hafta sonu geliyor.",
+        "ro": "Vinerea, pentru că apoi vine weekendul.",
+        "uz": "Juma, chunki keyin dam olish kunlari keladi.",
+        "hi": "शुक्रवार, क्योंकि फिर सप्ताहांत आता है।",
+        "ar": "الجمعة، لأن عطلة نهاية الأسبوع تأتي بعدها."
+      }
+    },
+    {
+      "hedgehog": "Gut! Schönes Wochenende und tschüss!",
+      "translation": {
+        "ru": "Хорошо! Хороших выходных и пока!",
+        "uk": "Добре! Гарних вихідних і бувай!",
+        "en": "Good! Have a nice weekend and bye!",
+        "pl": "Dobrze! Miłego weekendu i cześć!",
+        "es": "¡Bien! ¡Buen fin de semana y adiós!",
+        "fr": "Bien ! Bon week-end et salut !",
+        "tr": "Tamam! İyi hafta sonları, hoşça kal!",
+        "ro": "Bine! Weekend plăcut și pa!",
+        "uz": "Yaxshi! Dam olish kunlaring yaxshi o‘tsin, xayr!",
+        "hi": "ठीक है! सप्ताहांत अच्छा रहे, अलविदा!",
+        "ar": "حسنًا! عطلة سعيدة ومع السلامة!"
+      },
+      "expect": "The student says goodbye: Danke, dir auch! Tschüss! / Schönes Wochenende!",
+      "example": "Danke, dir auch! Tschüss!",
+      "exampleTranslation": {
+        "ru": "Спасибо, тебе тоже! Пока!",
+        "uk": "Дякую, тобі теж! Бувай!",
+        "en": "Thanks, you too! Bye!",
+        "pl": "Dzięki, tobie też! Cześć!",
+        "es": "¡Gracias, igualmente! ¡Adiós!",
+        "fr": "Merci, à toi aussi ! Salut !",
+        "tr": "Teşekkürler, sana da! Hoşça kal!",
+        "ro": "Mulțumesc, și ție! Pa!",
+        "uz": "Rahmat, senga ham! Xayr!",
+        "hi": "धन्यवाद, तुम्हें भी! अलविदा!",
+        "ar": "شكرًا، ولك أيضًا! مع السلامة!"
+      }
+    }
+  ]
+}

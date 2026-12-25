@@ -11,8 +11,16 @@
 <script setup>
 import { useRouter } from "vue-router";
 const router = useRouter();
-defineEmits(['click'])
-const path = () => { router.back()
+const props = defineProps({
+  manual: { type: Boolean, default: false }
+})
+const emit = defineEmits(['click'])
+const path = () => {
+  if (props.manual) {
+    emit('click')
+    return
+  }
+  router.back()
 }
 
 

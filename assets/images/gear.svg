@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#8B7FE0" stroke="#8B7FE0" stroke-linejoin="round">
+  <g stroke-width="1.2">
+    <path id="tooth" d="M10.6 2.2H13.4L14.1 6H9.9Z"/>
+    <use href="#tooth" transform="rotate(45 12 12)"/>
+    <use href="#tooth" transform="rotate(90 12 12)"/>
+    <use href="#tooth" transform="rotate(135 12 12)"/>
+    <use href="#tooth" transform="rotate(180 12 12)"/>
+    <use href="#tooth" transform="rotate(225 12 12)"/>
+    <use href="#tooth" transform="rotate(270 12 12)"/>
+    <use href="#tooth" transform="rotate(315 12 12)"/>
+  </g>
+  <circle cx="12" cy="12" r="5.5" fill="none" stroke-width="4.4"/>
+</svg>

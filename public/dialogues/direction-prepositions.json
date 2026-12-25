@@ -1,0 +1,379 @@
+{
+  "region": "direction-prepositions",
+  "level": "A2",
+  "context": "Speaking practice at the end of the A2 land about direction prepositions (Wohin? Wo? Woher?). You are Mia, a friendly German woman. You talk with the student about their way through the day, how they travel, where their family lives, their trips and where they spend the weekend; react to their answers and share a little about yourself. Go through what the land taught: zu (zum Arzt, zur Arbeit, zu meinem Freund); nach (nach Berlin, nach Spanien, nach Hause); bei (beim Arzt, bei meinen Eltern, bei mir); aus (aus Spanien, aus dem Haus); von (vom Arzt, von der Arbeit, von meiner Mutter); mit (mit dem Bus, mit meinem Bruder); zu Hause versus nach Hause. The student also knows all of A1 and the place prepositions with the dative. If the student mixes up zu, nach and bei, or zu Hause and nach Hause, gently give the right form. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Woher kommst du gerade?",
+      "translation": {
+        "ru": "Привет! Откуда ты сейчас идёшь?",
+        "uk": "Привіт! Звідки ти зараз ідеш?",
+        "en": "Hi! Where are you coming from right now?",
+        "pl": "Cześć! Skąd teraz wracasz?",
+        "es": "¡Hola! ¿De dónde vienes ahora?",
+        "fr": "Salut ! Tu viens d’où, là ?",
+        "tr": "Merhaba! Şu an nereden geliyorsun?",
+        "ro": "Salut! De unde vii acum?",
+        "uz": "Salom! Hozir qayerdan kelyapsan?",
+        "hi": "नमस्ते! तुम अभी कहाँ से आ रहे हो?",
+        "ar": "مرحبًا! من أين أنت قادم الآن؟"
+      },
+      "expect": "The student answers with von or aus, or says they are at home: Ich komme gerade von der Arbeit. / Ich komme vom Supermarkt. / Ich bin zu Hause. If they say ich komme von Arbeit, correct it to von der Arbeit.",
+      "example": "Ich komme gerade von der Arbeit.",
+      "exampleTranslation": {
+        "ru": "Я как раз иду с работы.",
+        "uk": "Я якраз іду з роботи.",
+        "en": "I am just coming from work.",
+        "pl": "Właśnie wracam z pracy.",
+        "es": "Vengo del trabajo.",
+        "fr": "Je rentre du travail.",
+        "tr": "İşten geliyorum.",
+        "ro": "Tocmai vin de la serviciu.",
+        "uz": "Hozir ishdan kelyapman.",
+        "hi": "मैं अभी काम से आ रहा हूँ।",
+        "ar": "أنا قادم من العمل الآن."
+      }
+    },
+    {
+      "hedgehog": "Wie fährst du zur Arbeit oder zur Schule?",
+      "translation": {
+        "ru": "На чём ты ездишь на работу или на учёбу?",
+        "uk": "Чим ти їздиш на роботу чи на навчання?",
+        "en": "How do you get to work or to school?",
+        "pl": "Czym jeździsz do pracy albo do szkoły?",
+        "es": "¿Cómo vas al trabajo o a clase?",
+        "fr": "Comment tu vas au travail ou à l’école ?",
+        "tr": "İşe ya da okula nasıl gidiyorsun?",
+        "ro": "Cu ce mergi la serviciu sau la școală?",
+        "uz": "Ishga yoki o‘qishga nima bilan borasan?",
+        "hi": "तुम काम या पढ़ाई पर कैसे जाते हो?",
+        "ar": "كيف تذهب إلى العمل أو إلى المدرسة؟"
+      },
+      "expect": "The student answers with mit dem or mit der: Ich fahre mit dem Bus zur Arbeit. / Mit dem Fahrrad. / Ich gehe zu Fuß. / Ich arbeite zu Hause. If they say mit den Bus, correct it to mit dem Bus.",
+      "example": "Ich fahre mit dem Bus zur Arbeit.",
+      "exampleTranslation": {
+        "ru": "Я езжу на работу на автобусе.",
+        "uk": "Я їжджу на роботу автобусом.",
+        "en": "I take the bus to work.",
+        "pl": "Jeżdżę do pracy autobusem.",
+        "es": "Voy al trabajo en autobús.",
+        "fr": "Je vais au travail en bus.",
+        "tr": "İşe otobüsle gidiyorum.",
+        "ro": "Merg la serviciu cu autobuzul.",
+        "uz": "Ishga avtobusda boraman.",
+        "hi": "मैं बस से काम पर जाता हूँ।",
+        "ar": "أذهب إلى العمل بالحافلة."
+      }
+    },
+    {
+      "hedgehog": "Und wann kommst du am Abend nach Hause?",
+      "translation": {
+        "ru": "А когда ты вечером приходишь домой?",
+        "uk": "А коли ти ввечері приходиш додому?",
+        "en": "And when do you get home in the evening?",
+        "pl": "A kiedy wieczorem wracasz do domu?",
+        "es": "¿Y cuándo llegas a casa por la noche?",
+        "fr": "Et quand tu rentres à la maison le soir ?",
+        "tr": "Peki akşam eve ne zaman geliyorsun?",
+        "ro": "Și când ajungi seara acasă?",
+        "uz": "Kechqurun uyga qachon kelasan?",
+        "hi": "और तुम शाम को घर कब आते हो?",
+        "ar": "ومتى تعود إلى البيت في المساء؟"
+      },
+      "expect": "The student answers with nach Hause and a time: Um sechs Uhr komme ich nach Hause. / Ich komme spät nach Hause. If they say zu Hause kommen, correct it to nach Hause.",
+      "example": "Um sechs Uhr komme ich nach Hause.",
+      "exampleTranslation": {
+        "ru": "В шесть часов я прихожу домой.",
+        "uk": "О шостій я приходжу додому.",
+        "en": "I get home at six o’clock.",
+        "pl": "O szóstej wracam do domu.",
+        "es": "Llego a casa a las seis.",
+        "fr": "Je rentre à la maison à six heures.",
+        "tr": "Saat altıda eve geliyorum.",
+        "ro": "Ajung acasă la ora șase.",
+        "uz": "Soat oltida uyga kelaman.",
+        "hi": "मैं छह बजे घर आता हूँ।",
+        "ar": "أعود إلى البيت في الساعة السادسة."
+      }
+    },
+    {
+      "hedgehog": "Wohnst du allein oder bei deinen Eltern?",
+      "translation": {
+        "ru": "Ты живёшь один или у родителей?",
+        "uk": "Ти живеш сам чи в батьків?",
+        "en": "Do you live alone or with your parents?",
+        "pl": "Mieszkasz sam czy u rodziców?",
+        "es": "¿Vives solo o con tus padres?",
+        "fr": "Tu habites seul ou chez tes parents ?",
+        "tr": "Yalnız mı yaşıyorsun, ailenin yanında mı?",
+        "ro": "Locuiești singur sau la părinți?",
+        "uz": "Yolg‘iz yashaysanmi yoki ota-onangnikida?",
+        "hi": "तुम अकेले रहते हो या अपने माता-पिता के साथ?",
+        "ar": "هل تسكن وحدك أم عند والديك؟"
+      },
+      "expect": "The student answers with allein, bei or mit: Ich wohne allein. / Ich wohne bei meinen Eltern. / Ich wohne mit meiner Freundin. If they say zu meinen Eltern, correct it to bei meinen Eltern.",
+      "example": "Ich wohne allein.",
+      "exampleTranslation": {
+        "ru": "Я живу один.",
+        "uk": "Я живу сам.",
+        "en": "I live alone.",
+        "pl": "Mieszkam sam.",
+        "es": "Vivo solo.",
+        "fr": "J’habite seul.",
+        "tr": "Yalnız yaşıyorum.",
+        "ro": "Locuiesc singur.",
+        "uz": "Yolg‘iz yashayman.",
+        "hi": "मैं अकेला रहता हूँ।",
+        "ar": "أسكن وحدي."
+      }
+    },
+    {
+      "hedgehog": "Meine Eltern wohnen in Hamburg. Wo wohnt deine Familie?",
+      "translation": {
+        "ru": "Мои родители живут в Гамбурге. А где живёт твоя семья?",
+        "uk": "Мої батьки живуть у Гамбурзі. А де живе твоя родина?",
+        "en": "My parents live in Hamburg. Where does your family live?",
+        "pl": "Moi rodzice mieszkają w Hamburgu. A gdzie mieszka twoja rodzina?",
+        "es": "Mis padres viven en Hamburgo. ¿Dónde vive tu familia?",
+        "fr": "Mes parents habitent à Hambourg. Où habite ta famille ?",
+        "tr": "Annemle babam Hamburg’da yaşıyor. Senin ailen nerede yaşıyor?",
+        "ro": "Părinții mei locuiesc în Hamburg. Unde locuiește familia ta?",
+        "uz": "Ota-onam Gamburgda yashaydi. Sening oilang qayerda yashaydi?",
+        "hi": "मेरे माता-पिता हैम्बर्ग में रहते हैं। तुम्हारा परिवार कहाँ रहता है?",
+        "ar": "والداي يسكنان في هامبورغ. أين تسكن عائلتك؟"
+      },
+      "expect": "The student names a city or a country: Meine Familie wohnt in Polen. / In Spanien. / Sie wohnt hier, in Berlin.",
+      "example": "Meine Familie wohnt in Polen.",
+      "exampleTranslation": {
+        "ru": "Моя семья живёт в Польше.",
+        "uk": "Моя родина живе в Польщі.",
+        "en": "My family lives in Poland.",
+        "pl": "Moja rodzina mieszka w Polsce.",
+        "es": "Mi familia vive en Polonia.",
+        "fr": "Ma famille habite en Pologne.",
+        "tr": "Ailem Polonya’da yaşıyor.",
+        "ro": "Familia mea locuiește în Polonia.",
+        "uz": "Oilam Polshada yashaydi.",
+        "hi": "मेरा परिवार पोलैंड में रहता है।",
+        "ar": "عائلتي تسكن في بولندا."
+      }
+    },
+    {
+      "hedgehog": "Besuchst du deine Familie oft?",
+      "translation": {
+        "ru": "Ты часто навещаешь свою семью?",
+        "uk": "Ти часто відвідуєш свою родину?",
+        "en": "Do you visit your family often?",
+        "pl": "Często odwiedzasz swoją rodzinę?",
+        "es": "¿Visitas a tu familia a menudo?",
+        "fr": "Tu rends souvent visite à ta famille ?",
+        "tr": "Aileni sık ziyaret eder misin?",
+        "ro": "Îți vizitezi des familia?",
+        "uz": "Oilangni tez-tez ziyorat qilasanmi?",
+        "hi": "क्या तुम अक्सर अपने परिवार से मिलने जाते हो?",
+        "ar": "هل تزور عائلتك كثيرًا؟"
+      },
+      "expect": "The student answers with zu and the dative: Ja, ich fahre jeden Monat zu meinen Eltern. / Nein, nur einmal im Jahr. / Im Sommer fahre ich nach Hause. If they say bei meinen Eltern fahren, correct it to zu meinen Eltern.",
+      "example": "Nein, ich fahre nur einmal im Jahr zu meinen Eltern.",
+      "exampleTranslation": {
+        "ru": "Нет, я езжу к родителям только раз в год.",
+        "uk": "Ні, я їжджу до батьків лише раз на рік.",
+        "en": "No, I only go to my parents once a year.",
+        "pl": "Nie, jeżdżę do rodziców tylko raz w roku.",
+        "es": "No, solo voy a ver a mis padres una vez al año.",
+        "fr": "Non, je vais chez mes parents seulement une fois par an.",
+        "tr": "Hayır, ailemin yanına yılda sadece bir kez gidiyorum.",
+        "ro": "Nu, merg la părinți doar o dată pe an.",
+        "uz": "Yo‘q, ota-onamning oldiga yilda faqat bir marta boraman.",
+        "hi": "नहीं, मैं साल में सिर्फ़ एक बार अपने माता-पिता के पास जाता हूँ।",
+        "ar": "لا، أزور والديّ مرة واحدة فقط في السنة."
+      }
+    },
+    {
+      "hedgehog": "Ich fahre immer mit dem Zug. Fährst du gern mit dem Zug?",
+      "translation": {
+        "ru": "Я всегда езжу на поезде. А ты любишь ездить на поезде?",
+        "uk": "Я завжди їжджу потягом. А ти любиш їздити потягом?",
+        "en": "I always take the train. Do you like travelling by train?",
+        "pl": "Zawsze jeżdżę pociągiem. Lubisz jeździć pociągiem?",
+        "es": "Yo siempre voy en tren. ¿Te gusta viajar en tren?",
+        "fr": "Je prends toujours le train. Tu aimes voyager en train ?",
+        "tr": "Ben hep trenle giderim. Trenle gitmeyi sever misin?",
+        "ro": "Eu merg mereu cu trenul. Îți place să mergi cu trenul?",
+        "uz": "Men doim poyezdda boraman. Poyezdda yurishni yoqtirasanmi?",
+        "hi": "मैं हमेशा ट्रेन से जाती हूँ। क्या तुम्हें ट्रेन से जाना पसंद है?",
+        "ar": "أنا أسافر دائمًا بالقطار. هل تحب السفر بالقطار؟"
+      },
+      "expect": "The student answers with mit dem: Ja, ich fahre gern mit dem Zug. / Nein, ich fliege gern mit dem Flugzeug. / Ich fahre mit dem Auto.",
+      "example": "Nein, ich fahre gern mit dem Auto.",
+      "exampleTranslation": {
+        "ru": "Нет, я люблю ездить на машине.",
+        "uk": "Ні, я люблю їздити машиною.",
+        "en": "No, I like going by car.",
+        "pl": "Nie, lubię jeździć samochodem.",
+        "es": "No, me gusta ir en coche.",
+        "fr": "Non, j’aime voyager en voiture.",
+        "tr": "Hayır, arabayla gitmeyi severim.",
+        "ro": "Nu, îmi place să merg cu mașina.",
+        "uz": "Yo‘q, mashinada yurishni yoqtiraman.",
+        "hi": "नहीं, मुझे कार से जाना पसंद है।",
+        "ar": "لا، أحب السفر بالسيارة."
+      }
+    },
+    {
+      "hedgehog": "Im Sommer fahre ich nach Italien. Wohin möchtest du gern fahren?",
+      "translation": {
+        "ru": "Летом я еду в Италию. А куда тебе хотелось бы поехать?",
+        "uk": "Улітку я їду до Італії. А куди тобі хотілося б поїхати?",
+        "en": "In the summer I am going to Italy. Where would you like to go?",
+        "pl": "Latem jadę do Włoch. A dokąd chciałbyś pojechać?",
+        "es": "En verano voy a Italia. ¿Adónde te gustaría ir?",
+        "fr": "Cet été, je vais en Italie. Où est-ce que tu aimerais aller ?",
+        "tr": "Yazın İtalya’ya gidiyorum. Sen nereye gitmek istersin?",
+        "ro": "Vara asta merg în Italia. Unde ai vrea tu să mergi?",
+        "uz": "Yozda Italiyaga boraman. Sen qayerga borishni xohlarding?",
+        "hi": "गर्मियों में मैं इटली जा रही हूँ। तुम कहाँ जाना चाहोगे?",
+        "ar": "في الصيف سأسافر إلى إيطاليا. إلى أين تحب أن تسافر؟"
+      },
+      "expect": "The student answers with nach and a city or a country: Ich möchte gern nach Spanien fahren. / Nach Wien. / Ich möchte zu meiner Familie fahren. If they say zu Spanien, correct it to nach Spanien.",
+      "example": "Ich möchte gern nach Spanien fahren.",
+      "exampleTranslation": {
+        "ru": "Мне хотелось бы поехать в Испанию.",
+        "uk": "Мені хотілося б поїхати до Іспанії.",
+        "en": "I would like to go to Spain.",
+        "pl": "Chciałbym pojechać do Hiszpanii.",
+        "es": "Me gustaría ir a España.",
+        "fr": "J’aimerais aller en Espagne.",
+        "tr": "İspanya’ya gitmek isterim.",
+        "ro": "Aș vrea să merg în Spania.",
+        "uz": "Ispaniyaga borishni xohlardim.",
+        "hi": "मैं स्पेन जाना चाहूँगा।",
+        "ar": "أحب أن أسافر إلى إسبانيا."
+      }
+    },
+    {
+      "hedgehog": "Fährst du gern allein in den Urlaub oder mit Freunden?",
+      "translation": {
+        "ru": "Ты любишь ездить в отпуск один или с друзьями?",
+        "uk": "Ти любиш їздити у відпустку сам чи з друзями?",
+        "en": "Do you like going on holiday alone or with friends?",
+        "pl": "Lubisz jeździć na urlop sam czy z przyjaciółmi?",
+        "es": "¿Te gusta irte de vacaciones solo o con amigos?",
+        "fr": "Tu aimes partir en vacances seul ou avec des amis ?",
+        "tr": "Tatile yalnız mı gitmeyi seversin, arkadaşlarla mı?",
+        "ro": "Îți place să mergi în concediu singur sau cu prieteni?",
+        "uz": "Ta’tilga yolg‘iz borishni yoqtirasanmi yoki do‘stlar bilan?",
+        "hi": "तुम्हें छुट्टी पर अकेले जाना पसंद है या दोस्तों के साथ?",
+        "ar": "هل تحب السفر في الإجازة وحدك أم مع الأصدقاء؟"
+      },
+      "expect": "The student answers with mit and the dative: Mit meiner Familie. / Mit meinen Freunden. / Mit meiner Freundin. / Allein. If they say mit meine Familie, correct it to mit meiner Familie.",
+      "example": "Ich fahre gern mit meiner Familie.",
+      "exampleTranslation": {
+        "ru": "Я люблю ездить с семьёй.",
+        "uk": "Я люблю їздити з родиною.",
+        "en": "I like going with my family.",
+        "pl": "Lubię jeździć z rodziną.",
+        "es": "Me gusta ir con mi familia.",
+        "fr": "J’aime partir avec ma famille.",
+        "tr": "Ailemle gitmeyi severim.",
+        "ro": "Îmi place să merg cu familia mea.",
+        "uz": "Oilam bilan borishni yoqtiraman.",
+        "hi": "मुझे अपने परिवार के साथ जाना पसंद है।",
+        "ar": "أحب السفر مع عائلتي."
+      }
+    },
+    {
+      "hedgehog": "Und am Wochenende? Bist du gern zu Hause oder bei Freunden?",
+      "translation": {
+        "ru": "А на выходных? Ты любишь быть дома или у друзей?",
+        "uk": "А на вихідних? Ти любиш бути вдома чи в друзів?",
+        "en": "And at the weekend? Do you like to be at home or at friends’ places?",
+        "pl": "A w weekend? Lubisz być w domu czy u przyjaciół?",
+        "es": "¿Y el fin de semana? ¿Te gusta estar en casa o con amigos?",
+        "fr": "Et le week-end ? Tu aimes rester à la maison ou être chez des amis ?",
+        "tr": "Peki hafta sonu? Evde olmayı mı seversin, arkadaşlarında mı?",
+        "ro": "Și în weekend? Îți place să stai acasă sau la prieteni?",
+        "uz": "Dam olish kunlari-chi? Uyda bo‘lishni yoqtirasanmi yoki do‘stlarnikida?",
+        "hi": "और सप्ताहांत में? तुम्हें घर पर रहना पसंद है या दोस्तों के यहाँ?",
+        "ar": "وفي عطلة نهاية الأسبوع؟ هل تحب البقاء في البيت أم عند الأصدقاء؟"
+      },
+      "expect": "The student answers with zu Hause or bei: Am Wochenende bin ich gern zu Hause. / Am Samstag bin ich bei Freunden. If they say nach Hause sein, correct it to zu Hause.",
+      "example": "Am Samstag bin ich bei Freunden, am Sonntag zu Hause.",
+      "exampleTranslation": {
+        "ru": "В субботу я у друзей, а в воскресенье дома.",
+        "uk": "У суботу я в друзів, а в неділю вдома.",
+        "en": "On Saturday I am at friends’, on Sunday at home.",
+        "pl": "W sobotę jestem u przyjaciół, a w niedzielę w domu.",
+        "es": "El sábado estoy con amigos y el domingo en casa.",
+        "fr": "Le samedi, je suis chez des amis, le dimanche à la maison.",
+        "tr": "Cumartesi arkadaşlarımdayım, pazar evdeyim.",
+        "ro": "Sâmbăta sunt la prieteni, duminica acasă.",
+        "uz": "Shanba kuni do‘stlarimnikida, yakshanba kuni uydaman.",
+        "hi": "शनिवार को मैं दोस्तों के यहाँ हूँ, रविवार को घर पर।",
+        "ar": "يوم السبت أكون عند الأصدقاء ويوم الأحد في البيت."
+      }
+    },
+    {
+      "hedgehog": "Ich muss jetzt noch zur Apotheke. Und du? Wohin gehst du heute noch?",
+      "translation": {
+        "ru": "Мне ещё нужно в аптеку. А ты? Куда ты сегодня ещё пойдёшь?",
+        "uk": "Мені ще треба в аптеку. А ти? Куди ти сьогодні ще підеш?",
+        "en": "I still have to go to the pharmacy. And you? Where are you going later today?",
+        "pl": "Muszę jeszcze iść do apteki. A ty? Dokąd jeszcze dziś idziesz?",
+        "es": "Todavía tengo que ir a la farmacia. ¿Y tú? ¿Adónde vas hoy todavía?",
+        "fr": "Je dois encore aller à la pharmacie. Et toi ? Tu vas où encore aujourd’hui ?",
+        "tr": "Daha eczaneye gitmem lazım. Ya sen? Bugün başka nereye gideceksin?",
+        "ro": "Mai trebuie să merg la farmacie. Și tu? Unde mai mergi azi?",
+        "uz": "Men hali dorixonaga borishim kerak. Sen-chi? Bugun yana qayerga borasan?",
+        "hi": "मुझे अभी दवा की दुकान जाना है। और तुम? आज तुम और कहाँ जाओगे?",
+        "ar": "علي أن أذهب إلى الصيدلية الآن. وأنت؟ إلى أين ستذهب اليوم أيضًا؟"
+      },
+      "expect": "The student answers with zu or nach Hause, or says they stay at home: Ich gehe noch zur Bank. / Ich gehe zum Supermarkt. / Ich gehe nach Hause. / Ich bleibe zu Hause.",
+      "example": "Ich gehe noch zum Supermarkt und dann nach Hause.",
+      "exampleTranslation": {
+        "ru": "Я ещё зайду в супермаркет, а потом домой.",
+        "uk": "Я ще зайду в супермаркет, а потім додому.",
+        "en": "I am going to the supermarket and then home.",
+        "pl": "Idę jeszcze do supermarketu, a potem do domu.",
+        "es": "Voy al supermercado y luego a casa.",
+        "fr": "Je vais encore au supermarché, puis à la maison.",
+        "tr": "Önce süpermarkete, sonra eve gidiyorum.",
+        "ro": "Mai merg la supermarket și apoi acasă.",
+        "uz": "Yana supermarketga, keyin uyga boraman.",
+        "hi": "मैं अभी सुपरमार्केट जाऊँगा और फिर घर।",
+        "ar": "سأذهب إلى السوبرماركت ثم إلى البيت."
+      }
+    },
+    {
+      "hedgehog": "Gut, dann bis bald! Tschüss!",
+      "translation": {
+        "ru": "Хорошо, тогда до скорого! Пока!",
+        "uk": "Добре, тоді до зустрічі! Бувай!",
+        "en": "Okay, see you soon then! Bye!",
+        "pl": "Dobrze, to do zobaczenia! Cześć!",
+        "es": "Bien, ¡hasta pronto! ¡Adiós!",
+        "fr": "Bon, à bientôt alors ! Salut !",
+        "tr": "Tamam, o zaman görüşürüz! Hoşça kal!",
+        "ro": "Bine, atunci pe curând! Pa!",
+        "uz": "Yaxshi, unda ko‘rishguncha! Xayr!",
+        "hi": "ठीक है, तो जल्द मिलते हैं! अलविदा!",
+        "ar": "حسنًا، أراك قريبًا! مع السلامة!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald!",
+      "example": "Tschüss, bis bald!",
+      "exampleTranslation": {
+        "ru": "Пока, до скорого!",
+        "uk": "Бувай, до зустрічі!",
+        "en": "Bye, see you soon!",
+        "pl": "Cześć, do zobaczenia!",
+        "es": "¡Adiós, hasta pronto!",
+        "fr": "Salut, à bientôt !",
+        "tr": "Hoşça kal, görüşürüz!",
+        "ro": "Pa, pe curând!",
+        "uz": "Xayr, ko‘rishguncha!",
+        "hi": "अलविदा, जल्द मिलेंगे!",
+        "ar": "إلى اللقاء، أراك قريبًا!"
+      }
+    }
+  ]
+}

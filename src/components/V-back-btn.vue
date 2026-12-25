@@ -11,8 +11,11 @@
 <script setup>
    import { useRouter } from "vue-router";
    const router = useRouter();
+   const props = defineProps({
+     to: { type: String, default: '/' }
+   })
    defineEmits(['click'])
-   const path = () => { router.push('/')}
+   const path = () => { router.push(props.to)}
 
 </script>
 

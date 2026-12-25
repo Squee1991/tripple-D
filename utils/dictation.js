@@ -6,7 +6,9 @@ export const GERMAN_LETTERS = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü']
 
 function words(text) {
 	return text
-		.replace(/[.,!?;:"'„”“«»()–—]/g, ' ')
+		.replace(/['’‘‚‛ʼ`´′]/g, '')
+		.replace(/(\d)[.,:](?=\d)/g, '$1')
+		.replace(/[.,!?;:"„”“«»()–—]/g, ' ')
 		.split(/\s+/)
 		.filter(Boolean)
 }

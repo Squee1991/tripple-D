@@ -160,7 +160,7 @@ onUnmounted(() => {
     <div class="ranked-sidebar-corkboard">
       <div class="ranked__header">
         <div class="ranked__side-btnBack-wrapper">
-          <VBackBtn/>
+          <VBackBtn to="/cabinet"/>
         </div>
         <h1 class="ranked-title">{{ t('ranked.label') }}</h1>
       </div>

@@ -77,7 +77,6 @@
               <p class="level-picker__subtitle">{{ t('levelPicker.resultTitle') }}</p>
               <p class="level-result__name">
                 <span class="level-result__level">{{ testResult }}</span>
-                {{ t(`levelPicker.${testResult.toLowerCase()}Name`) }}
               </p>
             </div>
             <button type="button" class="level-picker__btn" @click="confirm">
@@ -303,9 +302,7 @@ const onBackdrop = () => {
   align-items: center;
   justify-content: center;
   padding: 16px;
-  background: rgba(15, 23, 42, 0.6);
-  backdrop-filter: blur(5px);
-  -webkit-backdrop-filter: blur(5px);
+  background: rgba(8, 12, 24, 0.88);
 }
 
 .level-picker__card {

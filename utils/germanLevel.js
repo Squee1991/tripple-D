@@ -1,4 +1,5 @@
 import { regions } from '~/utils/regions.js'
+import { OPEN_ALL_FOR_TESTING } from '~/utils/testingAccess.js'
 
 export const GERMAN_LEVEL_ORDER = ['A1', 'A2', 'B1']
 
@@ -26,6 +27,7 @@ export function visibleLevels(levels, userLevel, getLevel = (l) => l) {
 }
 
 export function visibleRegionCategories(userLevel) {
+	if (OPEN_ALL_FOR_TESTING) return Object.keys(regions)
 	const hidden = GERMAN_LEVEL_ORDER.slice(0, levelIndex(userLevel)).flatMap(l => LEVEL_CATEGORIES[l] || [])
 	return Object.keys(regions).filter(key => !hidden.includes(key))
 }

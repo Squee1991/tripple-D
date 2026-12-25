@@ -1,0 +1,379 @@
+{
+  "region": "healer-hut",
+  "level": "A1",
+  "context": "Speaking practice at the end of the nineteenth land of the course. You are Mia, a friendly German woman. First you are the student’s friend, then you play the receptionist and the doctor in a practice (with Sie), then the pharmacist, and at the end the friend again. Go through what the land taught: body parts and the face; symptoms with haben and no article (Ich habe Fieber, Husten, Schnupfen, Kopfschmerzen, Bauchschmerzen); fixed phrases (Wie geht es dir? Es geht mir schlecht, gesund, krank, Gute Besserung!); an appointment (einen Termin, die Praxis, das Wartezimmer, die Ärztin, Das geht); at the doctor (tut weh, tun weh, der Hals, die Hand, advice with Sie müssen ..., im Bett bleiben); at the pharmacy (die Tablette, das Medikament, das Pflaster, dreimal am Tag); wieder gesund. The student also knows the first eighteen lands. Never assume the answer. Never give yourself a name.",
+  "lines": [
+    {
+      "hedgehog": "Hallo! Jetzt spielen wir: Du bist krank. Was hast du?",
+      "translation": {
+        "ru": "Привет! Теперь сыграем: ты заболел. Что с тобой?",
+        "uk": "Привіт! Тепер зіграємо: ти захворів. Що з тобою?",
+        "en": "Hi! Now let’s play: you are ill. What is wrong with you?",
+        "pl": "Cześć! Teraz zagramy: jesteś chory. Co ci jest?",
+        "es": "¡Hola! Ahora jugamos: estás enfermo. ¿Qué te pasa?",
+        "fr": "Salut ! Maintenant, on joue : tu es malade. Qu’est-ce que tu as ?",
+        "tr": "Merhaba! Şimdi oynayalım: Sen hastasın. Neyin var?",
+        "ro": "Salut! Acum ne jucăm: ești bolnav. Ce ai?",
+        "uz": "Salom! Endi o‘ynaymiz: sen kasalsan. Senga nima bo‘ldi?",
+        "hi": "नमस्ते! अब खेलते हैं: तुम बीमार हो। तुम्हें क्या हुआ है?",
+        "ar": "مرحبًا! الآن نلعب: أنت مريض. ماذا بك؟"
+      },
+      "expect": "The student names a symptom: Ich habe Fieber. / Ich habe Husten. / Mein Hals tut weh. / Es geht mir schlecht.",
+      "example": "Ich habe Fieber und Husten.",
+      "exampleTranslation": {
+        "ru": "У меня температура и кашель.",
+        "uk": "У мене температура й кашель.",
+        "en": "I have a fever and a cough.",
+        "pl": "Mam gorączkę i kaszel.",
+        "es": "Tengo fiebre y tos.",
+        "fr": "J’ai de la fièvre et je tousse.",
+        "tr": "Ateşim ve öksürüğüm var.",
+        "ro": "Am febră și tuse.",
+        "uz": "Isitmam va yo‘talim bor.",
+        "hi": "मुझे बुख़ार और खाँसी है।",
+        "ar": "عندي حمى وسعال."
+      }
+    },
+    {
+      "hedgehog": "Hast du auch Kopfschmerzen?",
+      "translation": {
+        "ru": "У тебя ещё и голова болит?",
+        "uk": "У тебе ще й голова болить?",
+        "en": "Do you have a headache too?",
+        "pl": "Boli cię też głowa?",
+        "es": "¿También te duele la cabeza?",
+        "fr": "Tu as aussi mal à la tête ?",
+        "tr": "Başın da ağrıyor mu?",
+        "ro": "Te doare și capul?",
+        "uz": "Boshing ham og‘riyaptimi?",
+        "hi": "क्या तुम्हें सिरदर्द भी है?",
+        "ar": "هل عندك صداع أيضًا؟"
+      },
+      "expect": "The student answers: Ja, mein Kopf tut weh. / Ja, ich habe Kopfschmerzen. / Nein, ich habe keine Kopfschmerzen.",
+      "example": "Ja, mein Kopf tut weh.",
+      "exampleTranslation": {
+        "ru": "Да, у меня болит голова.",
+        "uk": "Так, у мене болить голова.",
+        "en": "Yes, my head hurts.",
+        "pl": "Tak, boli mnie głowa.",
+        "es": "Sí, me duele la cabeza.",
+        "fr": "Oui, j’ai mal à la tête.",
+        "tr": "Evet, başım ağrıyor.",
+        "ro": "Da, mă doare capul.",
+        "uz": "Ha, boshim og‘riyapti.",
+        "hi": "हाँ, मेरा सिर दर्द कर रहा है।",
+        "ar": "نعم، رأسي يؤلمني."
+      }
+    },
+    {
+      "hedgehog": "Du musst zum Arzt. Rufst du in der Praxis an?",
+      "translation": {
+        "ru": "Тебе нужно к врачу. Позвонишь в кабинет врача?",
+        "uk": "Тобі треба до лікаря. Зателефонуєш у кабінет лікаря?",
+        "en": "You have to see a doctor. Will you call the practice?",
+        "pl": "Musisz iść do lekarza. Zadzwonisz do przychodni?",
+        "es": "Tienes que ir al médico. ¿Llamas a la consulta?",
+        "fr": "Tu dois aller chez le médecin. Tu appelles le cabinet ?",
+        "tr": "Doktora gitmen gerek. Muayenehaneyi arar mısın?",
+        "ro": "Trebuie să mergi la doctor. Suni la cabinet?",
+        "uz": "Shifokorga borishing kerak. Klinikaga qo‘ng‘iroq qilasanmi?",
+        "hi": "तुम्हें डॉक्टर के पास जाना होगा। क्या तुम क्लिनिक में फ़ोन करोगे?",
+        "ar": "يجب أن تذهب إلى الطبيب. هل تتصل بالعيادة؟"
+      },
+      "expect": "The student answers: Ja, ich rufe an. Ich brauche einen Termin. / Ja, ich rufe jetzt an.",
+      "example": "Ja, ich rufe an. Ich brauche einen Termin.",
+      "exampleTranslation": {
+        "ru": "Да, я позвоню. Мне нужна запись.",
+        "uk": "Так, я зателефоную. Мені потрібен запис.",
+        "en": "Yes, I will call. I need an appointment.",
+        "pl": "Tak, zadzwonię. Potrzebuję wizyty.",
+        "es": "Sí, llamo. Necesito una cita.",
+        "fr": "Oui, j’appelle. J’ai besoin d’un rendez-vous.",
+        "tr": "Evet, arıyorum. Randevuya ihtiyacım var.",
+        "ro": "Da, sun. Am nevoie de o programare.",
+        "uz": "Ha, qo‘ng‘iroq qilaman. Menga qabul kerak.",
+        "hi": "हाँ, मैं फ़ोन करता हूँ। मुझे अपॉइंटमेंट चाहिए।",
+        "ar": "نعم، سأتصل. أحتاج موعدًا."
+      }
+    },
+    {
+      "hedgehog": "Jetzt spiele ich die Praxis. Guten Tag! Was möchten Sie?",
+      "translation": {
+        "ru": "Теперь я играю регистратуру врача. Добрый день! Что вы хотите?",
+        "uk": "Тепер я граю реєстратуру лікаря. Добрий день! Що ви бажаєте?",
+        "en": "Now I play the doctor’s office. Good day! What would you like?",
+        "pl": "Teraz udaję rejestrację przychodni. Dzień dobry! W czym mogę pomóc?",
+        "es": "Ahora hago de consulta médica. ¡Buenos días! ¿Qué desea?",
+        "fr": "Maintenant, je joue le cabinet médical. Bonjour ! Que désirez-vous ?",
+        "tr": "Şimdi muayenehaneyi oynuyorum. İyi günler! Ne istersiniz?",
+        "ro": "Acum joc rolul cabinetului medical. Bună ziua! Ce doriți?",
+        "uz": "Endi men shifoxona qabulxonasi bo‘laman. Assalomu alaykum! Nima xohlaysiz?",
+        "hi": "अब मैं डॉक्टर का क्लिनिक बनती हूँ। नमस्ते! आपको क्या चाहिए?",
+        "ar": "الآن ألعب دور العيادة. نهارك سعيد! ماذا تريد؟"
+      },
+      "expect": "The student asks for an appointment with einen Termin and may give their name: Ich möchte einen Termin. / Mein Name ist ... Ich möchte einen Termin. If they say ein Termin, correct it to einen Termin.",
+      "example": "Guten Tag! Ich möchte einen Termin.",
+      "exampleTranslation": {
+        "ru": "Добрый день! Я хотел бы записаться на приём.",
+        "uk": "Добрий день! Я хотів би записатися на прийом.",
+        "en": "Good afternoon! I would like an appointment.",
+        "pl": "Dzień dobry! Chciałbym umówić wizytę.",
+        "es": "¡Buenos días! Quisiera una cita.",
+        "fr": "Bonjour ! Je voudrais un rendez-vous.",
+        "tr": "İyi günler! Bir randevu istiyorum.",
+        "ro": "Bună ziua! Aș dori o programare.",
+        "uz": "Assalomu alaykum! Qabulga yozilmoqchiman.",
+        "hi": "नमस्ते! मुझे एक अपॉइंटमेंट चाहिए।",
+        "ar": "مرحبًا! أريد موعدًا."
+      }
+    },
+    {
+      "hedgehog": "Haben Sie am Montag Zeit?",
+      "translation": {
+        "ru": "У вас есть время в понедельник?",
+        "uk": "У вас є час у понеділок?",
+        "en": "Do you have time on Monday?",
+        "pl": "Ma pan czas w poniedziałek?",
+        "es": "¿Tiene tiempo el lunes?",
+        "fr": "Vous êtes disponible lundi ?",
+        "tr": "Pazartesi vaktiniz var mı?",
+        "ro": "Aveți timp luni?",
+        "uz": "Dushanba kuni vaqtingiz bormi?",
+        "hi": "क्या सोमवार को आपके पास समय है?",
+        "ar": "هل لديك وقت يوم الاثنين؟"
+      },
+      "expect": "The student answers: Ja, am Montag geht es. / Am Montag kann ich leider nicht. Geht es heute? / Ja, das geht.",
+      "example": "Am Montag kann ich leider nicht. Kann ich heute kommen?",
+      "exampleTranslation": {
+        "ru": "В понедельник я, к сожалению, не могу. Можно мне прийти сегодня?",
+        "uk": "У понеділок я, на жаль, не можу. Можна мені прийти сьогодні?",
+        "en": "Unfortunately I cannot on Monday. Can I come today?",
+        "pl": "W poniedziałek niestety nie mogę. Czy mogę przyjść dziś?",
+        "es": "El lunes no puedo, lo siento. ¿Puedo ir hoy?",
+        "fr": "Lundi, je ne peux malheureusement pas. Je peux venir aujourd’hui ?",
+        "tr": "Pazartesi maalesef olmaz. Bugün gelebilir miyim?",
+        "ro": "Luni din păcate nu pot. Pot veni azi?",
+        "uz": "Dushanba kuni afsuski kela olmayman. Bugun kelsam bo‘ladimi?",
+        "hi": "सोमवार को मैं नहीं आ सकता। क्या मैं आज आ सकता हूँ?",
+        "ar": "للأسف لا أستطيع يوم الاثنين. هل يمكنني المجيء اليوم؟"
+      }
+    },
+    {
+      "hedgehog": "Ja, das geht. Jetzt bin ich die Ärztin. Was tut weh?",
+      "translation": {
+        "ru": "Да, можно. Теперь я врач. Что у вас болит?",
+        "uk": "Так, можна. Тепер я лікарка. Що у вас болить?",
+        "en": "Yes, that works. Now I am the doctor. What hurts?",
+        "pl": "Tak, może pan. Teraz jestem lekarką. Co boli?",
+        "es": "Sí, puede. Ahora soy la médica. ¿Qué le duele?",
+        "fr": "Oui, c’est possible. Maintenant, je suis la médecin. Où avez-vous mal ?",
+        "tr": "Evet, olur. Şimdi ben doktorum. Neresi ağrıyor?",
+        "ro": "Da, se poate. Acum eu sunt doctorița. Ce vă doare?",
+        "uz": "Ha, bo‘ladi. Endi men shifokorman. Qayeringiz og‘riyapti?",
+        "hi": "हाँ, ठीक है। अब मैं डॉक्टर हूँ। क्या दर्द हो रहा है?",
+        "ar": "نعم، ممكن. الآن أنا الطبيبة. ما الذي يؤلمك؟"
+      },
+      "expect": "The student answers with tut weh: Mein Hals tut weh. / Mein Kopf tut weh. / Mein Bauch tut weh.",
+      "example": "Mein Hals tut weh.",
+      "exampleTranslation": {
+        "ru": "У меня болит горло.",
+        "uk": "У мене болить горло.",
+        "en": "My throat hurts.",
+        "pl": "Boli mnie gardło.",
+        "es": "Me duele la garganta.",
+        "fr": "J’ai mal à la gorge.",
+        "tr": "Boğazım ağrıyor.",
+        "ro": "Mă doare gâtul.",
+        "uz": "Tomog‘im og‘riyapti.",
+        "hi": "मेरा गला दर्द कर रहा है।",
+        "ar": "حلقي يؤلمني."
+      }
+    },
+    {
+      "hedgehog": "Sie müssen im Bett bleiben. Was müssen Sie noch machen?",
+      "translation": {
+        "ru": "Вам нужно лежать в постели. Что ещё вам нужно делать?",
+        "uk": "Вам треба лежати в ліжку. Що ще вам треба робити?",
+        "en": "You have to stay in bed. What else do you have to do?",
+        "pl": "Musi pan zostać w łóżku. Co jeszcze musi pan robić?",
+        "es": "Tiene que quedarse en la cama. ¿Qué más tiene que hacer?",
+        "fr": "Vous devez rester au lit. Qu’est-ce que vous devez faire encore ?",
+        "tr": "Yatakta kalmanız gerek. Başka ne yapmanız gerekiyor?",
+        "ro": "Trebuie să stați în pat. Ce mai trebuie să faceți?",
+        "uz": "To‘shakda yotishingiz kerak. Yana nima qilishingiz kerak?",
+        "hi": "आपको बिस्तर पर रहना होगा। आपको और क्या करना होगा?",
+        "ar": "يجب أن تبقى في السرير. ماذا يجب أن تفعل أيضًا؟"
+      },
+      "expect": "The student answers with muss: Ich muss viel Tee trinken. / Ich muss viel schlafen. / Ich muss Tabletten nehmen.",
+      "example": "Ich muss viel Tee trinken und schlafen.",
+      "exampleTranslation": {
+        "ru": "Мне нужно пить много чая и спать.",
+        "uk": "Мені треба пити багато чаю й спати.",
+        "en": "I have to drink a lot of tea and sleep.",
+        "pl": "Muszę pić dużo herbaty i spać.",
+        "es": "Tengo que beber mucho té y dormir.",
+        "fr": "Je dois boire beaucoup de thé et dormir.",
+        "tr": "Çok çay içmem ve uyumam gerekiyor.",
+        "ro": "Trebuie să beau mult ceai și să dorm.",
+        "uz": "Ko‘p choy ichishim va uxlashim kerak.",
+        "hi": "मुझे बहुत चाय पीनी है और सोना है।",
+        "ar": "يجب أن أشرب الكثير من الشاي وأنام."
+      }
+    },
+    {
+      "hedgehog": "Und rauchen Sie?",
+      "translation": {
+        "ru": "А вы курите?",
+        "uk": "А ви курите?",
+        "en": "And do you smoke?",
+        "pl": "A pali pan?",
+        "es": "¿Y usted fuma?",
+        "fr": "Et vous fumez ?",
+        "tr": "Peki sigara içiyor musunuz?",
+        "ro": "Și fumați?",
+        "uz": "Siz chekasizmi?",
+        "hi": "और क्या आप धूम्रपान करते हैं?",
+        "ar": "وهل تدخن؟"
+      },
+      "expect": "The student answers: Nein. Rauchen ist nicht gut. / Ja, aber jetzt darf ich nicht rauchen. / Nein.",
+      "example": "Nein. Rauchen ist nicht gut.",
+      "exampleTranslation": {
+        "ru": "Нет. Курить вредно.",
+        "uk": "Ні. Курити шкідливо.",
+        "en": "No. Smoking is not good.",
+        "pl": "Nie. Palenie nie jest dobre.",
+        "es": "No. Fumar no es bueno.",
+        "fr": "Non. Fumer, ce n’est pas bon.",
+        "tr": "Hayır. Sigara içmek iyi değil.",
+        "ro": "Nu. Fumatul nu e bun.",
+        "uz": "Yo‘q. Chekish yaxshi emas.",
+        "hi": "नहीं। सिगरेट पीना अच्छा नहीं है।",
+        "ar": "لا. التدخين ليس جيدًا."
+      }
+    },
+    {
+      "hedgehog": "Jetzt sind Sie in der Apotheke. Was brauchen Sie?",
+      "translation": {
+        "ru": "Теперь вы в аптеке. Что вам нужно?",
+        "uk": "Тепер ви в аптеці. Що вам потрібно?",
+        "en": "Now you are at the pharmacy. What do you need?",
+        "pl": "Teraz jest pan w aptece. Czego pan potrzebuje?",
+        "es": "Ahora está en la farmacia. ¿Qué necesita?",
+        "fr": "Maintenant, vous êtes à la pharmacie. De quoi avez-vous besoin ?",
+        "tr": "Şimdi eczanedesiniz. Neye ihtiyacınız var?",
+        "ro": "Acum sunteți la farmacie. De ce aveți nevoie?",
+        "uz": "Endi siz dorixonadasiz. Sizga nima kerak?",
+        "hi": "अब आप दवाखाने में हैं। आपको क्या चाहिए?",
+        "ar": "الآن أنت في الصيدلية. ماذا تحتاج؟"
+      },
+      "expect": "The student asks for medicine: Ich brauche ein Medikament. / Haben Sie Tabletten? / Ich brauche Tabletten und Tee.",
+      "example": "Ich brauche ein Medikament. Haben Sie Tabletten?",
+      "exampleTranslation": {
+        "ru": "Мне нужно лекарство. У вас есть таблетки?",
+        "uk": "Мені потрібні ліки. У вас є таблетки?",
+        "en": "I need some medicine. Do you have tablets?",
+        "pl": "Potrzebuję leku. Ma pani tabletki?",
+        "es": "Necesito un medicamento. ¿Tiene pastillas?",
+        "fr": "J’ai besoin d’un médicament. Vous avez des comprimés ?",
+        "tr": "Bir ilaca ihtiyacım var. Tabletiniz var mı?",
+        "ro": "Am nevoie de un medicament. Aveți tablete?",
+        "uz": "Menga dori kerak. Tabletkalaringiz bormi?",
+        "hi": "मुझे दवा चाहिए। क्या आपके पास गोलियाँ हैं?",
+        "ar": "أحتاج دواءً. هل لديك أقراص؟"
+      }
+    },
+    {
+      "hedgehog": "Hier, bitte. Wie oft nehmen Sie die Tablette?",
+      "translation": {
+        "ru": "Вот, пожалуйста. Как часто вы принимаете таблетку?",
+        "uk": "Ось, будь ласка. Як часто ви приймаєте таблетку?",
+        "en": "Here you are. How often do you take the tablet?",
+        "pl": "Proszę. Jak często bierze pan tabletkę?",
+        "es": "Aquí tiene. ¿Con qué frecuencia toma la pastilla?",
+        "fr": "Voilà. Vous prenez le comprimé combien de fois ?",
+        "tr": "Buyurun. Tableti ne sıklıkla alıyorsunuz?",
+        "ro": "Poftiți. Cât de des luați tableta?",
+        "uz": "Mana, marhamat. Tabletkani qanchalik tez-tez ichasiz?",
+        "hi": "यह लीजिए। आप गोली कितनी बार लेते हैं?",
+        "ar": "تفضل. كم مرة تأخذ القرص؟"
+      },
+      "expect": "The student answers how often: Dreimal am Tag. / Ich nehme morgens und abends eine Tablette. / Dreimal am Tag eine Tablette.",
+      "example": "Dreimal am Tag.",
+      "exampleTranslation": {
+        "ru": "Три раза в день.",
+        "uk": "Тричі на день.",
+        "en": "Three times a day.",
+        "pl": "Trzy razy dziennie.",
+        "es": "Tres veces al día.",
+        "fr": "Trois fois par jour.",
+        "tr": "Günde üç kez.",
+        "ro": "De trei ori pe zi.",
+        "uz": "Kuniga uch marta.",
+        "hi": "दिन में तीन बार।",
+        "ar": "ثلاث مرات في اليوم."
+      }
+    },
+    {
+      "hedgehog": "Eine Woche später. Hallo! Wie geht es dir jetzt?",
+      "translation": {
+        "ru": "Неделю спустя. Привет! Как ты теперь?",
+        "uk": "Через тиждень. Привіт! Як ти тепер?",
+        "en": "A week later. Hi! How are you now?",
+        "pl": "Tydzień później. Cześć! Jak się teraz czujesz?",
+        "es": "Una semana después. ¡Hola! ¿Cómo estás ahora?",
+        "fr": "Une semaine plus tard. Salut ! Comment tu vas maintenant ?",
+        "tr": "Bir hafta sonra. Merhaba! Şimdi nasılsın?",
+        "ro": "O săptămână mai târziu. Salut! Cum te simți acum?",
+        "uz": "Bir haftadan keyin. Salom! Endi qalaysan?",
+        "hi": "एक हफ़्ते बाद। नमस्ते! अब तुम कैसे हो?",
+        "ar": "بعد أسبوع. مرحبًا! كيف حالك الآن؟"
+      },
+      "expect": "The student answers with wieder gesund: Gut, danke! Ich bin wieder gesund. / Es geht mir gut. Morgen kann ich wieder arbeiten.",
+      "example": "Gut, danke! Ich bin wieder gesund.",
+      "exampleTranslation": {
+        "ru": "Хорошо, спасибо! Я снова здоров.",
+        "uk": "Добре, дякую! Я знову здоровий.",
+        "en": "Good, thanks! I am healthy again.",
+        "pl": "Dobrze, dzięki! Znowu jestem zdrowy.",
+        "es": "¡Bien, gracias! Ya estoy sano otra vez.",
+        "fr": "Bien, merci ! Je suis de nouveau en bonne santé.",
+        "tr": "İyiyim, teşekkürler! Yeniden sağlıklıyım.",
+        "ro": "Bine, mulțumesc! Sunt din nou sănătos.",
+        "uz": "Yaxshi, rahmat! Yana sog‘ayib ketdim.",
+        "hi": "अच्छा, धन्यवाद! मैं फिर से स्वस्थ हूँ।",
+        "ar": "جيد، شكرًا! تعافيت مرة أخرى."
+      }
+    },
+    {
+      "hedgehog": "Toll! Bis bald!",
+      "translation": {
+        "ru": "Здорово! До скорого!",
+        "uk": "Чудово! До зустрічі!",
+        "en": "Great! See you soon!",
+        "pl": "Super! Do zobaczenia!",
+        "es": "¡Genial! ¡Hasta pronto!",
+        "fr": "Super ! À bientôt !",
+        "tr": "Harika! Görüşürüz!",
+        "ro": "Grozav! Pe curând!",
+        "uz": "Zo‘r! Ko‘rishguncha!",
+        "hi": "बढ़िया! फिर मिलेंगे!",
+        "ar": "رائع! إلى اللقاء قريبًا!"
+      },
+      "expect": "The student says goodbye: Tschüss! / Bis bald! / Danke, tschüss!",
+      "example": "Danke, bis bald!",
+      "exampleTranslation": {
+        "ru": "Спасибо, до скорого!",
+        "uk": "Дякую, до зустрічі!",
+        "en": "Thanks, see you soon!",
+        "pl": "Dzięki, do zobaczenia!",
+        "es": "¡Gracias, hasta pronto!",
+        "fr": "Merci, à bientôt !",
+        "tr": "Teşekkürler, görüşürüz!",
+        "ro": "Mulțumesc, pe curând!",
+        "uz": "Rahmat, ko‘rishguncha!",
+        "hi": "धन्यवाद, फिर मिलेंगे!",
+        "ar": "شكرًا، إلى اللقاء قريبًا!"
+      }
+    }
+  ]
+}

@@ -16,8 +16,8 @@
       </div>
     </div>
     <div class="layout__cabinet">
-      <aside class="sidebar-panel">
-        <button v-if="!isMobile" class="back-btn" @click="router.push('/')" aria-label="to main" type="button">
+      <aside v-if="!isMobile" class="sidebar-panel">
+        <button class="back-btn" @click="router.push('/')" aria-label="to main" type="button">
           <img class="back__btn-icon" :src="Home" alt="Home"/>
           <span class="back-label">{{ t('cabinet.main') }}</span>
         </button>
@@ -27,9 +27,7 @@
               class="sliding-bg"
               :class="{ 'no-transition': !enableTransition }"
               :style="{
-                transform: isMobile
-                  ? `translateX(${getTransform(activeIndex, tabItems.length)}%)`
-                  : `translateY(${getTransform(activeIndex, tabItems.length, true)}%)`,
+                transform: `translateY(${getTransform(activeIndex, tabItems.length, true)}%)`,
                 opacity: activeIndex === -1 ? 0 : 1
               }"
           ></div>
@@ -38,7 +36,7 @@
               :key="tabItem.key"
               class="nav-item"
               :class="{ 'is-active': activeTabKey === tabItem.key }"
-              @click="setActiveTab(tabItem)"
+              @click="setActiveTab(tabItem.key)"
               type="button"
           >
             <img class="nav-icon" :src="tabItem.icon" :alt="tabItem.alt"/>
@@ -47,6 +45,20 @@
         </nav>
       </aside>
       <section class="content-panel">
+        <div v-if="isMobile" class="page-header">
+          <VBackBtnNav manual data-track="cabinet_back_click" @click="handleCabinetBack"/>
+          <h1 class="page-title">{{ isSettingsTab ? t('cabinetSidebar.valueFour') : t('footerNavLabel.cabinet') }}</h1>
+          <button
+              v-if="!isSettingsTab"
+              class="settings-top-btn"
+              type="button"
+              :aria-label="t('cabinetSidebar.valueFour')"
+              data-track="cabinet_settings_click"
+              @click="setActiveTab(SETTINGS_TAB_KEY)"
+          >
+            <img class="settings-top-btn__icon" :src="SettingsIcon" alt="">
+          </button>
+        </div>
         <ClientOnly>
           <div class="content-body">
             <VTransition>
@@ -270,13 +282,13 @@
 
 <script setup>
 import {ref, computed, onMounted, watch, watchEffect} from 'vue'
-import {useRouter} from 'vue-router'
+import {useRoute, useRouter} from 'vue-router'
 
 import AwardsList from '~/src/components/AwardsList.vue'
-import VNews from '../src/components/V-news.vue'
+// import VNews from '../src/components/V-news.vue'
+import VBackBtnNav from '~/src/components/V-backBtnNav.vue'
 import VRank from '../src/components/V-rank.vue'
 import PersonalInfoRows from '../src/components/PersonalInfoRows.vue'
-import Shop from '../src/components/V-shop.vue'
 import VSettings from '../src/components/V-settings.vue'
 import VTransition from '~/src/components/V-transition.vue'
 
@@ -284,6 +296,7 @@ import UserAccIcon from '../assets/accountToggleIcons/user.svg'
 import FaqIcon from '../assets/accountToggleIcons/faq.svg'
 import OptionIcon from '../assets/accountToggleIcons/option.svg'
 import Home from '../assets/images/home.svg'
+import SettingsIcon from '../assets/images/gear.svg'
 
 import {userAuthStore} from '../store/authStore.js'
 import {userlangStore} from '../store/learningStore.js'
@@ -298,9 +311,9 @@ import {LEVEL_COLORS} from '~/utils/guideMenu.js'
 
 import {
   MAIN_NAV_ITEMS,
-  HOME_NAV_ITEM,
   ACCOUNT_TABS_CONFIG,
-  AVATAR_TABS_CONFIG
+  AVATAR_TABS_CONFIG,
+  SETTINGS_TAB_KEY
 } from '~/constants/cabinet.constants.js'
 import {useCabinetAvatars} from '~/composables/useCabinetAvatars.js'
 
@@ -308,6 +321,7 @@ definePageMeta({robots: {index: false, follow: false}})
 
 const {t, locale} = useI18n()
 const router = useRouter()
+const route = useRoute()
 const authStore = userAuthStore()
 const learningStore = userlangStore()
 const achievementStore = useAchievementStore()
@@ -325,16 +339,15 @@ const courseInfo = computed(() => {
   return {level, color: LEVEL_COLORS[level]}
 })
 
-const MAIN_TAB_KEY = 'cabinet_active_main_tab'
 const ACC_TAB_KEY = 'cabinet_active_acc_tab'
 
 const isSettingsOpen = ref(false)
-const isMobile = ref(false)
+const isMobile = ref(process.client && window.innerWidth < 1024)
 const enableTransition = ref(false)
 const isCancelModalOpen = ref(false)
 const isSnowWarningModalOpen = ref(false)
 
-const activeTabKey = ref((process.client && sessionStorage.getItem(MAIN_TAB_KEY)) || 'info')
+const activeTabKey = ref(route.query.tab === SETTINGS_TAB_KEY ? SETTINGS_TAB_KEY : 'info')
 const accountTab = ref((process.client && sessionStorage.getItem(ACC_TAB_KEY)) || 'common')
 
 const {
@@ -357,13 +370,9 @@ watch(isAvatarModalOpen, (opened) => {
   if (opened) selectedAvatarName.value = authStore.avatar
 })
 
-const tabItems = computed(() => {
-  const items = MAIN_NAV_ITEMS.map(i => ({...i, label: t(i.labelKey)}))
-  if (isMobile.value) {
-    return [{...HOME_NAV_ITEM, label: t(HOME_NAV_ITEM.labelKey)}, ...items]
-  }
-  return items
-})
+const tabItems = computed(() =>
+    MAIN_NAV_ITEMS.map(item => ({...item, label: t(item.labelKey)}))
+)
 
 const accountTabs = computed(() =>
     ACCOUNT_TABS_CONFIG.map(tab => ({...tab, label: t(tab.labelKey)}))
@@ -378,9 +387,8 @@ const activeAccountIndex = computed(() => accountTabs.value.findIndex(tab => tab
 const activeAvatarTabIndex = computed(() => avatarTabs.value.findIndex(tab => tab.key === activeAvatarTab.value))
 
 const TAB_COMPONENTS = {
-  archive: VNews,
-  settings: VSettings,
-  shop: Shop
+  // archive: VNews,
+  settings: VSettings
 }
 const activeComponent = computed(() => TAB_COMPONENTS[activeTabKey.value] || null)
 
@@ -392,13 +400,19 @@ const getTransform = (index, arrayLength, isVertical = false) => {
   return index * 100
 }
 
-function setActiveTab(tab) {
-  if (tab.url) {
-    router.push(tab.url)
+const isSettingsTab = computed(() => activeTabKey.value === SETTINGS_TAB_KEY)
+
+function setActiveTab(tabKey) {
+  activeTabKey.value = tabKey
+  router.replace({query: tabKey === SETTINGS_TAB_KEY ? {tab: tabKey} : {}})
+}
+
+function handleCabinetBack() {
+  if (isSettingsTab.value) {
+    setActiveTab('info')
     return
   }
-  activeTabKey.value = tab.key
-  sessionStorage.setItem(MAIN_TAB_KEY, tab.key)
+  router.push('/')
 }
 
 watch(accountTab, (newTab) => {
@@ -942,61 +956,10 @@ onMounted(async () => {
   height: 16px;
 }
 
-@media (max-width: 767px) {
-  .nav-label {
-    display: none;
-  }
-}
-
 @media (max-width: 1023px) {
-  .sidebar-panel {
-    position: fixed;
-    left: 50%;
-    bottom: 27px;
-    transform: translateX(-50%);
-    width: calc(100% - 20px);
-    height: 63px;
-    padding: 6px;
-    z-index: 1100;
-    flex-direction: row;
-    align-items: center;
-    gap: 10px;
-    border-radius: 40px;
-    border: 3px solid var(--tabsSlideBorderColor);
-    box-shadow: var(--boxShadowMobile);
-    background: var(--tabBg);
-    overflow: visible;
-  }
-
-  .sidebar-title {
-    display: none;
-  }
-
-  .nav-container {
-    flex-direction: row;
-    flex: 1;
-    background: transparent;
-    border: none;
-    box-shadow: none;
-    padding: 0;
-    height: 100%;
-  }
-
-  .sliding-bg {
-    width: 20%;
-    height: 100%;
-    top: 0;
-    left: 0;
-    border-radius: 30px;
-  }
-
-  .nav-item {
-    justify-content: center;
-  }
-
-  .nav-icon {
-    width: 35px;
-    height: 35px;
+  .account-tab-body {
+    max-height: calc(100dvh - 255px);
+    padding-bottom: calc(24px + env(safe-area-inset-bottom));
   }
 
   .content-panel {
@@ -1013,6 +976,51 @@ onMounted(async () => {
 .menu-appear-enter-from {
   opacity: 0;
   transform: translateY(15px);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 0 0 15px;
+  flex-shrink: 0;
+}
+
+.page-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  color: var(--title);
+  font-size: 23px;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.settings-top-btn {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  padding: 5px;
+  border: 2px solid var(--tabsSlideBorderColor);
+  border-radius: 12px;
+  background: var(--tabBg);
+  box-shadow: var(--boxShadowMobile);
+  cursor: pointer;
+}
+
+.settings-top-btn__icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.settings-top-btn:active .settings-top-btn__icon {
+  transform: rotate(60deg);
 }
 
 .user-block {

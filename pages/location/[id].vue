@@ -25,11 +25,17 @@
               :quests="processedQuests"
               :region="currentRegion"
               :write-progress="writeProgress"
+              :speaking-results="speakingResults"
               :chest-claimed="chestClaimed"
               :chest-reward="CHEST_REWARD"
+              :has-dialogue="dialogueStore.hasDialogue(currentRegion?.id)"
+              :dialogue-result="dialogueStore.resultOf(currentRegion?.id)"
+              :dialogue-premium="!dialogueStore.isDialogueAllowed(currentRegion?.id, authStore.isPremium)"
+              @talk="handleTalk"
               @start="handleStartQuest"
               @learn="handleLearnWords"
               @write="handleWrite"
+              @speak="handleSpeak"
               @claim-chest="handleClaimChest"
           />
         </VTransition>
@@ -50,6 +56,7 @@
         :cancel-text="t('themeModal.close')"
     />
     <VLandIntro v-if="hasLandIntro" v-model="showLandIntro" :region="currentRegion"/>
+    <VPlusModal v-model="showPremiumModal" on-demand/>
   </div>
 </template>
 
@@ -60,6 +67,7 @@ import {regions} from "~/utils/regions.js";
 import {userChainStore} from "~/store/chainStore.js";
 import {userlangStore} from '~/store/learningStore.js';
 import {userAuthStore} from "~/store/authStore.js";
+import { OPEN_ALL_FOR_TESTING } from '~/utils/testingAccess.js'
 import {useSeoMeta} from '#imports';
 import VHearts from '../../src/components/V-hearts.vue';
 import VBackBtn from "~/src/components/V-back-btn.vue";
@@ -72,6 +80,9 @@ import VLandIntro from "~/src/components/V-landIntro.vue";
 import {isLandIntroSeen} from "~/utils/landIntro.js";
 import {requestReviewAtPeak} from "~/utils/appReview.js";
 import {useDictationStore} from "~/store/dictationStore.js";
+import {useDialogueStore} from "~/store/dialogueStore.js";
+import {getRegionSpeakingResults} from "~/utils/speakingProgress.js";
+import VPlusModal from "~/src/components/overlays/V-plusModal.vue";
 
 const route = useRoute();
 const router = useRouter();
@@ -80,12 +91,14 @@ const chainStore = userChainStore();
 const langStore = userlangStore();
 const authStore = userAuthStore();
 const dictationStore = useDictationStore();
+const dialogueStore = useDialogueStore();
 const { $track } = useNuxtApp()
 const questList = ref([]);
 const isLoading = ref(true);
 const errorMessage = ref("");
 const showRewardBtn = ref(false);
 const showNoLivesModal = ref(false);
+const showPremiumModal = ref(false);
 const isAdLoading = ref(false);
 const pendingQuest = ref(null);
 const PRICE = 5;
@@ -203,12 +216,17 @@ function proceedToQuest(quest) {
   });
 }
 
+function isQuestLocked(quest) {
+  if (OPEN_ALL_FOR_TESTING || quest.isSuccess || quest.hasMistakes) return false;
+  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
+  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
+  return firstOpen !== -1 && index > firstOpen;
+}
+
 function handleStartQuest(quest) {
   if (!quest?.questId) return;
   // через задания не перескакиваем: можно только пройденные и первое непройденное
-  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
-  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
-  if (firstOpen !== -1 && index > firstOpen && !quest.isSuccess && !quest.hasMistakes) return;
+  if (isQuestLocked(quest)) return;
   isApplication();
   if (!authStore.isPremium && chainStore.lives <= 0) {
     pendingQuest.value = quest;
@@ -222,9 +240,7 @@ function handleStartQuest(quest) {
 function handleLearnWords(quest) {
   if (!quest?.questId) return;
   // материал закрытого задания не открываем, как и само задание
-  const index = processedQuests.value.findIndex(item => item.questId === quest.questId);
-  const firstOpen = processedQuests.value.findIndex(item => !item.isSuccess);
-  if (firstOpen !== -1 && index > firstOpen && !quest.isSuccess && !quest.hasMistakes) return;
+  if (isQuestLocked(quest)) return;
   router.push({
     path: `/location/word-session`,
     query: { questId: quest.questId, region: currentRegionKey.value }
@@ -234,13 +250,23 @@ function handleLearnWords(quest) {
 // ветка «Письмо»: диктант из фраз квеста, после него — обратно на эту землю
 // письмо открывается только после прохождения квеста (тряску и подсказку показывает VQuestPath)
 function handleWrite(quest) {
-  if (!quest?.questId || !currentRegion.value || !quest.isSuccess) return;
+  if (!quest?.questId || !currentRegion.value || !(OPEN_ALL_FOR_TESTING || quest.isSuccess)) return;
   dictationStore.setCurrent(currentRegion.value.id, quest.questId);
   router.push({
     path: '/dictation/session',
     query: {back: `/location/${currentRegionKey.value}`}
   });
 }
+
+function handleSpeak(stop) {
+  if (!stop?.isOpen || !currentRegionKey.value) return;
+  router.push({
+    path: '/location/speaking',
+    query: {region: currentRegionKey.value, stop: stop.id, quests: stop.questIds.join(',')}
+  });
+}
+
+const speakingResults = computed(() => getRegionSpeakingResults(currentRegionKey.value));
 
 const dictationParts = ref([]);
 
@@ -255,6 +281,14 @@ const writeProgress = computed(() => {
 const CHEST_REWARD = 10;
 
 const chestClaimed = computed(() => dictationStore.isChestClaimed(currentRegion.value?.id));
+
+function handleTalk() {
+  if (!dialogueStore.isDialogueAllowed(currentRegion.value?.id, authStore.isPremium)) {
+    showPremiumModal.value = true;
+    return;
+  }
+  router.push({path: '/location/dialogue', query: {region: currentRegion.value?.id}});
+}
 
 async function handleClaimChest() {
   const regionId = currentRegion.value?.id;
@@ -354,6 +388,7 @@ onMounted(async () => {
   await chainStore.loadProgressFromFirebase();
   updateRemainingAds();
   await dictationStore.loadUserProgress();
+  await dialogueStore.loadUserProgress();
 });
 </script>
 
